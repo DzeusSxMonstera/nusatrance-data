@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T00:50:53",
+  "generated": "2026-11-29T13:25:11",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -420,6 +420,12 @@
           "source_slug": "longsor-banjarnegara-1-tewas-6-dicari",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
+        },
+        {
+          "file": "longsor-banjarnegara-5-tewas-2-dicari.jpg",
+          "source_slug": "longsor-banjarnegara-5-tewas-2-dicari",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -439,6 +445,12 @@
           "source_slug": "supermoon-24-november-banjir-rob",
           "first_used": "2026-11-23",
           "last_used": "2026-11-26"
+        },
+        {
+          "file": "bmkg-11-wilayah-siaga-hujan-lebat.jpg",
+          "source_slug": "bmkg-11-wilayah-siaga-hujan-lebat",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -610,7 +622,7 @@
           "file": "film-20261121.jpg",
           "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-23"
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -841,6 +853,12 @@
           "source_slug": "tambang-emas-ilegal-bogor-16-tewas",
           "first_used": "2026-11-26",
           "last_used": "2026-11-27"
+        },
+        {
+          "file": "emas-antam-20261129.jpg",
+          "source_slug": "emas-antam-rp2514000-stagnan",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -1307,6 +1325,12 @@
           "source_slug": "influenza-1527-kasus-2026",
           "first_used": "2026-11-26",
           "last_used": "2026-11-26"
+        },
+        {
+          "file": "influenza-20261129.jpg",
+          "source_slug": "influenza-1527-kasus-2026",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -1411,6 +1435,12 @@
           "source_slug": "joyland-sessions-2026-slowdive-caribou",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
+        },
+        {
+          "file": "joyland-sessions-20261129.jpg",
+          "source_slug": "joyland-sessions-2026-hari-kedua",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -2285,6 +2315,46 @@
     "gibran-mundur-wajib-dituangkan-tap-mpr": {
       "file": "gibran-mundur-wajib-dituangkan-tap-mpr.jpg",
       "title": "MPR: Pemberhentian Gibran Wajib Dituangkan dalam TAP MPR",
+      "first_used": "2026-11-29"
+    },
+    "kerusuhan-malang-2-mobil-polisi-dibakar": {
+      "file": "kerusuhan-malang-2-mobil-polisi-dibakar.jpg",
+      "title": "Kerusuhan Malang: 2 Mobil Polisi Dibakar, 48 Orang Diamankan",
+      "first_used": "2026-11-29"
+    },
+    "longsor-banjarnegara-5-tewas-2-dicari": {
+      "file": "longsor-banjarnegara-5-tewas-2-dicari.jpg",
+      "title": "Longsor Banjarnegara: 5 Tewas, 2 Masih Dicari",
+      "first_used": "2026-11-29"
+    },
+    "dssa-3-tersangka-ditahan-rugi-rp16t": {
+      "file": "dssa-3-tersangka-ditahan-rugi-rp16t.jpg",
+      "title": "DSSA: 3 Tersangka Ditahan, Kerugian Ditaksir Rp16 Triliun",
+      "first_used": "2026-11-29"
+    },
+    "syed-modi-2-wakil-runner-up": {
+      "file": "syed-modi-2-wakil-runner-up.jpg",
+      "title": "Syed Modi: 2 Wakil RI Runner-up, 2 Final Lain Belum Terkonfirmasi",
+      "first_used": "2026-11-29"
+    },
+    "api-bangkalan-belum-padam": {
+      "file": "api-bangkalan-belum-padam.jpg",
+      "title": "Semburan Api Bangkalan Belum Padam, 2 Kali Pemadaman Gagal",
+      "first_used": "2026-11-29"
+    },
+    "tiga-partai-dukung-sugiono-wapres": {
+      "file": "tiga-partai-dukung-sugiono-wapres.jpg",
+      "title": "Tiga Partai Dukung Sugiono Jadi Wapres, PKS Bahas Pilihan Senin",
+      "first_used": "2026-11-29"
+    },
+    "bmkg-11-wilayah-siaga-hujan-lebat": {
+      "file": "bmkg-11-wilayah-siaga-hujan-lebat.jpg",
+      "title": "BMKG: 11 Wilayah Siaga Hujan Lebat, 2 Bibit Siklon Aktif",
+      "first_used": "2026-11-29"
+    },
+    "ransomware-ri-naik-2x-lipat": {
+      "file": "ransomware-ri-naik-2x-lipat.jpg",
+      "title": "Ransomware RI Naik Hampir 2x Lipat, AI Jadi Pemicu",
       "first_used": "2026-11-29"
     }
   }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T00:51:15",
- "total": 403,
+ "generated": "2026-11-29T13:25:58",
+ "total": 414,
  "days": [
   {
    "date": "2026-11-29",
@@ -140,6 +140,132 @@
        "time": "29 Nov 2026",
        "editionDate": "2026-11-29",
        "editionLabel": "Pagi"
+      }
+     ]
+    },
+    {
+     "label": "Malam",
+     "items": [
+      {
+       "slug": "kerusuhan-malang-2-mobil-polisi-dibakar",
+       "title": "Kerusuhan Malang: 2 Mobil Polisi Dibakar, 48 Orang Diamankan",
+       "summary": "Ratusan warga mendatangi Perumahan Emerald Garden, Pakis, Malang, Jumat malam hingga Sabtu dini hari, dipicu kemarahan atas kematian Silva Nur Intania Putri, 17 tahun, siswi SMAN 7 Kota Malang yang diduga tewas dikeroyok. Massa menerobos gerbang, merusak fasilitas, dan membakar dua mobil dinas polisi. Empat anggota Polri luka. Polisi mengamankan 48 orang, 22 di antaranya anak di bawah umur. Dugaan warga tewas tertabrak mobil polisi masih diselidiki Bidpropam Polda Jatim.",
+       "category": "Peristiwa",
+       "source": "Tribratanews Polres Malang",
+       "sourceUrl": "https://tribratanews.resmalang.jatim.polri.go.id/polres-malang-redam-kericuhan-di-pakis-dua-mobil-dinas-dibakar-massa-948",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "longsor-banjarnegara-5-tewas-2-dicari",
+       "title": "Longsor Banjarnegara: 5 Tewas, 2 Masih Dicari",
+       "summary": "Tim SAR gabungan menemukan empat korban longsor di Kecamatan Susukan, Banjarnegara, dalam kondisi meninggal dunia pada Minggu, sehingga total korban tewas menjadi lima orang. Dua warga masih diduga tertimbun dan terus dicari. Longsor terjadi Jumat malam setelah hujan lebat, menimbun rumah di tiga desa. Empat warga luka-luka dan 55 keluarga atau 170 jiwa mengungsi. Pemkab menetapkan status tanggap darurat bencana selama tujuh hari, sejak 28 November hingga 4 Desember 2026.",
+       "category": "Bencana",
+       "source": "BNPB",
+       "sourceUrl": "https://bnpb.go.id/berita/update-operasi-sar-hari-kedua-longsor-banjarnegara-temukan-empat-korban-dua-warga-masih-dicari",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "dssa-3-tersangka-ditahan-rugi-rp16t",
+       "title": "DSSA: 3 Tersangka Ditahan, Kerugian Ditaksir Rp16 Triliun",
+       "summary": "Bareskrim Polri menetapkan tiga tersangka dugaan manipulasi saham PT Dian Swastatika Sentosa Tbk dan menahan mereka. Penyidik juga menggeledah sejumlah lokasi dan menyita barang bukti elektronik serta 17 buku rekening. OJK menyebut sekitar 60 orang telah diperiksa. Dugaan transaksi semu berlangsung 2023 hingga awal 2026, dengan 5.840 transaksi dalam kurang dari satu menit. Kerugian ditaksir Rp16 triliun, sementara harga saham DSSA anjlok 88 persen menjadi Rp565.",
+       "category": "Hukum",
+       "source": "Fakta Nasional",
+       "sourceUrl": "https://faktanasional.net/berita/bareskrim-tetapkan-tiga-tersangka-manipulasi-saham-dssa-rp16-triliun",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "syed-modi-2-wakil-runner-up",
+       "title": "Syed Modi: 2 Wakil RI Runner-up, 2 Final Lain Belum Terkonfirmasi",
+       "summary": "Indonesia menempatkan empat wakil di final Syed Modi India International 2026 di Lucknow, Minggu. Ganda campuran Jafar Hidayatullah dan Rinjani Kwinnara Nastine menjadi runner-up setelah kalah 17-21, 17-21 dari pasangan Malaysia. Tunggal putra Richie Duta Richardo juga runner-up usai kalah 15-21, 17-21 dari Arnaud Merkle asal Prancis. Hasil final ganda putra dan ganda putri belum terkonfirmasi saat edisi ini disusun.",
+       "category": "Olahraga",
+       "source": "Bolasport",
+       "sourceUrl": "http://arenanews1.blogspot.com/2026/11/hasil-final-syed-modi-international.html",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "api-bangkalan-belum-padam",
+       "title": "Semburan Api Bangkalan Belum Padam, 2 Kali Pemadaman Gagal",
+       "summary": "Semburan api dari sumur bor warga di Desa Sendang Dajah, Bangkalan, masih menyala hingga Minggu, 29 November. Dua kali upaya pemadaman pada Sabtu gagal karena stok air tidak cukup dan tekanan gas kembali membesar. Tim gabungan menambah bubuk pemadam dry powder dan mengerahkan delapan mobil damkar. Tiga keluarga dalam radius 50 hingga 100 meter dievakuasi. Gas diduga kuat berasal dari gas rawa, namun sumber pastinya belum diketahui.",
+       "category": "Sains",
+       "source": "Fativa",
+       "sourceUrl": "https://www.fativa.id/baca/84745/dua-kali-upaya-pemadaman-gagal-semburan-api-bangkalan-masih-menyala/",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "tiga-partai-dukung-sugiono-wapres",
+       "title": "Tiga Partai Dukung Sugiono Jadi Wapres, PKS Bahas Pilihan Senin",
+       "summary": "Dukungan partai politik terhadap calon wakil presiden Sugiono menguat menjelang pemilihan di MPR. Gerindra, NasDem, dan Golkar menyatakan dukungan terbuka kepada Sugiono, yang juga Sekretaris Jenderal Gerindra. Sementara itu, PKS akan menggelar rapat internal pada Senin, 30 November, untuk menentukan pilihan antara Sugiono dan Andi Amran Sulaiman. Tim Verifikasi MPR menggelar pleno pada hari yang sama, dan sidang paripurna pemilihan dijadwalkan 11 Desember 2026.",
+       "category": "Politik",
+       "source": "Samudra Fakta",
+       "sourceUrl": "https://samudrafakta.com/pks-bahas-dukungan-cawapres-jelang-pleno-mpr/",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "bmkg-11-wilayah-siaga-hujan-lebat",
+       "title": "BMKG: 11 Wilayah Siaga Hujan Lebat, 2 Bibit Siklon Aktif",
+       "summary": "BMKG menetapkan 11 wilayah siaga hujan lebat hingga sangat lebat pada Minggu, 29 November 2026, dari Aceh hingga Sulawesi Utara. Dua bibit siklon tropis, 90S dan 91W, terpantau aktif di perairan Indonesia dan memicu daerah pertemuan angin. BMKG juga memperingatkan gelombang tinggi 2,5 hingga 4 meter di Samudra Hindia, dari barat Bengkulu hingga selatan Nusa Tenggara Barat. Potensi hujan lebat berlanjut hingga awal Desember.",
+       "category": "Bencana",
+       "source": "Garuda Citizen",
+       "sourceUrl": "https://www.garudacitizen.com/prakiraan-cuaca-bmkg/",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "ransomware-ri-naik-2x-lipat",
+       "title": "Ransomware RI Naik Hampir 2x Lipat, AI Jadi Pemicu",
+       "summary": "Serangan ransomware terhadap organisasi di Indonesia melonjak hampir dua kali lipat selama dua tahun berturut-turut. Cyble Research and Intelligence Labs mencatat 56 serangan sepanjang Januari hingga 23 November 2026, naik dari 30 serangan pada 2025 dan 16 pada 2024. Instansi pemerintah dan penegak hukum menjadi sasaran terbanyak, dengan sembilan serangan. Menurut CRIL, kecerdasan buatan membuat serangan berjalan lebih cepat dan murah, termasuk lewat pesan phishing berbahasa Indonesia yang meyakinkan.",
+       "category": "Teknologi",
+       "source": "Telset",
+       "sourceUrl": "https://telset.id/news/internet/serangan-ransomware-indonesia-naik-hampir-dua-kali-lipat-ai-jadi-pemicu",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "emas-antam-rp2514000-stagnan",
+       "title": "Emas Antam Stagnan Rp2.514.000 per Gram",
+       "summary": "Harga emas batangan Antam tidak bergerak pada Minggu, 29 November — 1 gram tetap Rp2.514.000, buyback Rp2.171.000 per gram. Sepanjang sepekan emas menguat Rp19.000, dari Rp2.495.000 pada Senin 23 November. Di Pegadaian, Antam 1 gram Rp2.552.000 dengan buyback Rp2.208.000. Pembaruan laman resmi Logam Mulia Minggu pukul 07.31 WIB.",
+       "category": "Ekonomi",
+       "source": "Logam Mulia",
+       "sourceUrl": "https://www.intarta.com/harga-emas",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "joyland-sessions-2026-hari-kedua",
+       "title": "Joyland Sessions 2026 Hari Kedua: Caribou, Ichiko Aoba, DOMi & JD Beck",
+       "summary": "Festival musik Joyland Sessions 2026 di GBK Senayan memasuki hari kedua, Minggu (29/11) — Caribou, Ichiko Aoba, DOMi & JD Beck, dan Float dijadwalkan tampil. Hari pertama Sabtu ditutup Slowdive, debut mereka di Indonesia. Tiket hari kedua Rp588.000–Rp1,18 juta.",
+       "category": "Entertainment",
+       "source": "Sarjana Ekonomi",
+       "sourceUrl": "https://sarjanaekonomi.co.id/acara-jakarta-29-november-2026",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "kiff-2026-tutup-hari-ini",
+       "title": "Korea-Indonesia Film Festival 2026 Tutup Hari Ini di 5 Kota",
+       "summary": "KIFF 2026 resmi dibuka Kamis (26/11) dan berlangsung hingga Minggu (29/11) di jaringan bioskop CGV lima kota — Jakarta, Makassar, Batam, Medan, Mataram. Sebanyak 20 film Korea dan Indonesia ditayangkan, plus satu film kejutan di lima bioskop terpilih. Tiket Rp25.000.",
+       "category": "Budaya",
+       "source": "Sarjana Ekonomi",
+       "sourceUrl": "https://sarjanaekonomi.co.id/acara-jakarta-29-november-2026",
+       "time": "29 Nov 2026",
+       "editionDate": "2026-11-29",
+       "editionLabel": "Malam"
       }
      ]
     }
