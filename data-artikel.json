@@ -1214,6 +1214,33 @@
       ],
       "readMinutes": 3,
       "_words": 492
+    },
+    {
+      "slug": "peralatan-dasar-memulai-streaming-gta-6-dari-konsol",
+      "title": "Peralatan Dasar untuk Memulai Streaming GTA 6 dari Konsol",
+      "excerpt": "Grand Theft Auto VI rilis 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S, dan banyak pemain ingin menyiarkan permainan mereka. Kabar baiknya, memulai siaran tidak menuntut belanja besar di awal.",
+      "category": "Hobi",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-11-29",
+      "dateLabel": "29 November 2026",
+      "tags": [
+        "GTA 6",
+        "Grand Theft Auto VI",
+        "streaming",
+        "panduan",
+        "peralatan"
+      ],
+      "body": [
+        "Grand Theft Auto VI rilis 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S, dan banyak pemain ingin menyiarkan permainan mereka. Kabar baiknya, memulai siaran tidak menuntut belanja besar di awal. Kedua konsol sudah punya fitur siaran bawaan, sehingga kita bisa siaran pertama hanya dengan konsol yang sudah kita miliki. Artikel ini mengurutkan peralatan dari yang wajib sampai yang bisa ditunda, supaya kita mulai siaran dulu dan menambah peralatan seiring kanal tumbuh.",
+        "Yang wajib ada tiga: konsol, akun di platform siaran, dan koneksi internet yang stabil. Di PS5, hubungkan akun Twitch atau YouTube di pengaturan, lalu tekan tombol Create di kontroler DualSense dan pilih Broadcast. Di Xbox Series X|S, siaran bawaan memakai aplikasi Twitch yang diunduh gratis dari Store. Sebelum siaran panjang, lakukan siaran uji yang singkat untuk memeriksa gambar dan suara, dan periksa kembali rekamannya sebelum mengumumkan jadwal ke penonton.",
+        "Suara adalah peningkatan pertama yang paling terasa. Mikrofon headset yang biasa dipakai bermain sehari-hari sudah cukup untuk siaran pertama. Yang penting, suara permainan tidak menenggelamkan suara kita. Rekam beberapa menit, dengarkan kembali, lalu atur keseimbangan suara game dan suara mikrofon di pengaturan siaran. Bila suara sudah terasa kurang jernih, mikrofon USB adalah pembelian berikutnya yang paling masuk akal, sebelum kamera atau lampu.",
+        "Kamera tidak wajib di siaran pertama. Penonton datang untuk permainan dan komentar kita, bukan untuk melihat wajah kita. Bila sudah siap menampilkan wajah, kamera bawaan konsol atau webcam USB yang didukung konsol sudah memadai. Letakkan kamera sejajar mata, pastikan wajah mendapat cahaya dari depan, dan jangan duduk membelakangi jendela, supaya wajah tidak gelap di layar.",
+        "Untuk tampilan yang lebih rapi, jalurnya adalah capture card dan PC. Capture card menghubungkan konsol ke PC, lalu siaran dijalankan memakai OBS Studio yang gratis. Dengan cara ini kita bisa menambah overlay, peringatan donasi, dan tata letak layar sesuai keinginan. Cara ini juga jalan yang dipakai bila kita bermain di Xbox dan ingin siaran ke YouTube, karena siaran bawaan Xbox hanya mendukung Twitch. Bila memakai capture card di PS5, matikan HDCP di pengaturan sistem, supaya sinyal gambar bisa diteruskan ke PC.",
+        "Dua pelengkap yang murah tapi besar pengaruhnya adalah layar kedua dan pencahayaan. Layar kedua, misalnya ponsel, tablet, atau laptop, dipakai untuk membaca komentar penonton tanpa menutup layar permainan. Untuk cahaya, lampu sederhana yang diletakkan di depan wajah lebih berguna daripada lampu mahal yang datang dari samping. Untuk internet, kabel LAN memberi koneksi yang lebih stabil daripada Wi-Fi untuk siaran yang panjang.",
+        "Urutan belanja yang masuk akal adalah: mulai dengan siaran bawaan konsol, perbaiki suara, tambah kamera, dan terakhir capture card beserta PC bila sudah rutin siaran. Jangan menunggu peralatan lengkap untuk memulai, karena siaran pertama yang sederhana lebih berharga daripada rencana peralatan yang tidak pernah dipakai. Peralatan terbaik adalah yang sudah kita miliki dan sudah kita uji sendiri."
+      ],
+      "readMinutes": 3,
+      "_words": 458
     }
   ]
 }
