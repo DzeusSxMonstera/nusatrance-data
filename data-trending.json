@@ -1,75 +1,75 @@
 {
- "updated": "2026-11-29T21:25:58+08:00",
- "edition": "malam",
+ "updated": "2026-11-30T05:58:06+08:00",
+ "edition": "pagi",
  "items": [
   {
-   "topic": "Real Madrid Dipermalukan Alaves 1-2, Bellingham Kartu Merah",
-   "label": "Real Madrid kalah 1-2 dari Alaves di Bernabeu; Bellingham kartu merah",
-   "keyword": "Alaves",
+   "topic": "Priska Nugroho Juara ITF W15 Kolkata",
+   "label": "Priska Nugroho juara ITF W15 Kolkata, menang 6-3, 6-1 atas Jensi Kanabar",
+   "keyword": "Priska Nugroho",
    "kategori": "Olahraga",
    "rank": 1
   },
   {
-   "topic": "Delegasi ULMWP Gagal Terbang ke Vanuatu",
-   "label": "12 delegasi ULMWP batal berangkat ke Port Vila setelah tertahan di Bali",
-   "keyword": "ULMWP",
-   "kategori": "Politik",
+   "topic": "Liga 1: Arema Menang 1-0 atas Persebaya",
+   "label": "Arema menang 1-0 atas Persebaya di Liga 1",
+   "keyword": "Arema",
+   "kategori": "Olahraga",
    "rank": 2
   },
   {
-   "topic": "BNPB: 437 Warga Meninggal akibat Bencana Sepanjang 2026",
-   "label": "BNPB: 437 meninggal, 21 hilang, 3.306 luka, 6,2 juta terdampak sepanjang 2026",
-   "keyword": "Bencana 2026",
-   "kategori": "Bencana",
+   "topic": "Liga 1: Persita Menang 2-1 atas Persib",
+   "label": "Persita menang 2-1 atas Persib di Liga 1",
+   "keyword": "Persita",
+   "kategori": "Olahraga",
    "rank": 3
   },
   {
-   "topic": "Lazio Menang 2-1 atas Torino, Makin Kokoh di Puncak",
-   "label": "Lazio menang 2-1 atas Torino dan makin kokoh di puncak Serie A",
-   "keyword": "Lazio",
+   "topic": "Liga 1: Borneo Menang 3-2 atas Persik",
+   "label": "Borneo menang 3-2 atas Persik di Liga 1",
+   "keyword": "Borneo",
    "kategori": "Olahraga",
    "rank": 4
   },
   {
-   "topic": "FFI 2026: Para Perasuk Dinobatkan Film Terbaik",
+   "topic": "FFI 2026: Para Perasuk Film Terbaik",
    "label": "Para Perasuk dinobatkan Film Terbaik FFI 2026",
    "keyword": "Para Perasuk",
    "kategori": "Entertainment",
    "rank": 5
   },
   {
-   "topic": "Atletico Madrid Menang Dramatis 3-2 atas Elche",
-   "label": "Atletico Madrid menang dramatis 3-2 atas Elche di LaLiga",
-   "keyword": "Atletico",
+   "topic": "HUT ke-97 Persija",
+   "label": "Persija merayakan HUT ke-97",
+   "keyword": "Persija",
    "kategori": "Olahraga",
    "rank": 6
   },
   {
-   "topic": "PSG Menang 2-0 atas Lorient",
-   "label": "PSG menang 2-0 atas Lorient di Ligue 1",
-   "keyword": "PSG",
-   "kategori": "Olahraga",
+   "topic": "Delegasi ULMWP Gagal Terbang ke Vanuatu",
+   "label": "12 delegasi ULMWP batal berangkat ke Port Vila; status keberangkatan simpang siur",
+   "keyword": "ULMWP",
+   "kategori": "Politik",
    "rank": 7
   },
   {
-   "topic": "Amran: Jet Pribadi dan Helikopter Tak Pakai APBN",
-   "label": "Mentan Amran: jet pribadi dan helikopter tak dibiayai APBN",
-   "keyword": "Jet Pribadi",
-   "kategori": "Politik",
+   "topic": "Pembukaan Lahan Kulonprogo Diprotes",
+   "label": "Pembukaan lahan di Kulonprogo diprotes warga",
+   "keyword": "Kulonprogo",
+   "kategori": "Peristiwa",
    "rank": 8
   },
   {
-   "topic": "Harga Pangan Jelang Nataru Aman, Mendag Kejar Impor Daging Sapi",
-   "label": "Harga pangan jelang Nataru stabil; impor daging sapi baru 67 persen",
-   "keyword": "Nataru",
-   "kategori": "Ekonomi",
+   "topic": "Dubes Palestina Terharu Aksi Bundaran HI",
+   "label": "Dubes Palestina terharu atas aksi solidaritas di Bundaran HI",
+   "keyword": "Palestina",
+   "kategori": "Politik",
    "rank": 9
   },
   {
-   "topic": "92 WNI Noida: 9 WNA Lain Dilaporkan Masih Belum Ditemukan",
-   "label": "92 WNI Noida sudah dipulangkan; 9 WNA lain dilaporkan masih belum ditemukan",
-   "keyword": "9 WNA",
-   "kategori": "Peristiwa",
+   "topic": "Real Madrid Kalah 1-2 dari Alaves",
+   "label": "Real Madrid kalah 1-2 dari Alaves di Bernabeu; Bellingham kartu merah",
+   "keyword": "Alaves",
+   "kategori": "Olahraga",
    "rank": 10
   }
  ]

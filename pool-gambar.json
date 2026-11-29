@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T13:25:11",
+  "generated": "2026-11-29T21:57:40",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -198,7 +198,7 @@
           "file": "as-wajibkan-izin-ekspor-chip-ai.jpg",
           "source_slug": "as-wajibkan-izin-ekspor-chip-ai",
           "first_used": "2026-11-28",
-          "last_used": "2026-11-29"
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -272,7 +272,7 @@
           "file": "iu-world-tour-jis.jpg",
           "source_slug": "iu-world-tour-jis",
           "first_used": "2026-11-24",
-          "last_used": "2026-11-29"
+          "last_used": "2026-11-30"
         },
         {
           "file": "gnr-november-rain-hujan-gbk.jpg",
@@ -426,6 +426,12 @@
           "source_slug": "longsor-banjarnegara-5-tewas-2-dicari",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
+        },
+        {
+          "file": "banjir-longsor-sumatera-174-tewas.jpg",
+          "source_slug": "banjir-longsor-sumatera-174-tewas",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -517,7 +523,7 @@
           "file": "ckg-20261121.jpg",
           "source_slug": "cek-kesehatan-gratis-114-juta-warga",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-29"
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -622,7 +628,7 @@
           "file": "film-20261121.jpg",
           "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-29"
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -715,7 +721,7 @@
           "file": "gempa-m72-laut-banda-maluku.jpg",
           "source_slug": "gempa-m72-laut-banda-maluku",
           "first_used": "2026-11-22",
-          "last_used": "2026-11-29"
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -771,6 +777,12 @@
           "source_slug": "gibran-mundur-wajib-dituangkan-tap-mpr",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
+        },
+        {
+          "file": "img/pool/pleno-mpr-cawapres-20261130.jpg",
+          "source_slug": "pleno-mpr-putuskan-cawapres-pks-rapat",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -858,7 +870,7 @@
           "file": "emas-antam-20261129.jpg",
           "source_slug": "emas-antam-rp2514000-stagnan",
           "first_used": "2026-11-29",
-          "last_used": "2026-11-29"
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -1597,6 +1609,45 @@
           "source_slug": "cross-musea-surabaya-lathi",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
+        }
+      ]
+    },
+    "Red Notice": {
+      "aliases": [
+        "red notice"
+      ],
+      "images": [
+        {
+          "file": "img/pool/red-notice-arif-kurniawan-20261130.jpg",
+          "source_slug": "kejagung-red-notice-arif-kurniawan",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
+    },
+    "Kapal": {
+      "aliases": [
+        "kapal"
+      ],
+      "images": [
+        {
+          "file": "img/pool/km-lbn-1-terbakar-20261130.jpg",
+          "source_slug": "km-lbn-1-terbakar-laut-jawa-20-abk-selamat",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
+    },
+    "Puskesmas": {
+      "aliases": [
+        "puskesmas"
+      ],
+      "images": [
+        {
+          "file": "img/pool/prabowo-renovasi-semua-puskesmas.jpg",
+          "source_slug": "prabowo-renovasi-semua-puskesmas-ambulans-udara",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
         }
       ]
     }
@@ -2356,6 +2407,46 @@
       "file": "ransomware-ri-naik-2x-lipat.jpg",
       "title": "Ransomware RI Naik Hampir 2x Lipat, AI Jadi Pemicu",
       "first_used": "2026-11-29"
+    },
+    "prabowo-listyo-sigit-mau-bunuh-saya": {
+      "file": "prabowo-listyo-sigit-mau-bunuh-saya.jpg",
+      "title": "Prabowo: Listyo Sigit Mau Bunuh Saya",
+      "first_used": "2026-11-30"
+    },
+    "banjir-longsor-sumatera-174-tewas": {
+      "file": "banjir-longsor-sumatera-174-tewas.jpg",
+      "title": "Banjir dan Longsor Sumatera: 174 Tewas, 79 Hilang",
+      "first_used": "2026-11-30"
+    },
+    "motogp-valencia-fernandez-juara-marquez-p2": {
+      "file": "motogp-valencia-fernandez-juara-marquez-p2.jpg",
+      "title": "Fernandez Juara Valencia, Marquez P2 di Balapan Terakhir",
+      "first_used": "2026-11-30"
+    },
+    "isyana-rinjani-juara-syed-modi": {
+      "file": "isyana-rinjani-juara-syed-modi.jpg",
+      "title": "Isyana/Rinjani Juara Syed Modi, 3 Wakil Lain Runner-up",
+      "first_used": "2026-11-30"
+    },
+    "kpk-sop-ayam-klaten-mark-up-rp35-ribu": {
+      "file": "kpk-sop-ayam-klaten-mark-up-rp35-ribu.jpg",
+      "title": "Sop Ayam Rp35 Ribu: KPK Usut Mark-up Rekor MURI Klaten",
+      "first_used": "2026-11-30"
+    },
+    "pemadaman-api-bangkalan-ditunda": {
+      "file": "pemadaman-api-bangkalan-ditunda.jpg",
+      "title": "Pemadaman Api Bangkalan Ditunda, Bahan Khusus Harus Dibuat",
+      "first_used": "2026-11-30"
+    },
+    "durov-iphone-diretas-update-ios": {
+      "file": "durov-iphone-diretas-update-ios.jpg",
+      "title": "Durov: iPhone Diretas Besar-besaran, Segera Update iOS",
+      "first_used": "2026-11-30"
+    },
+    "klaim-90-juta-data-paspor-bocor-dibantah": {
+      "file": "klaim-90-juta-data-paspor-bocor-dibantah.jpg",
+      "title": "Klaim 90 Juta Data Paspor Bocor Dibantah Imigrasi",
+      "first_used": "2026-11-30"
     }
   }
 }
