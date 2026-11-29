@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
   "articles": [
     {
@@ -1294,6 +1294,33 @@
       ],
       "readMinutes": 3,
       "_words": 533
+    },
+    {
+      "slug": "syarat-umum-melamar-cpns-yang-wajib-dipenuhi",
+      "title": "Syarat Umum Melamar CPNS yang Wajib Dipenuhi",
+      "excerpt": "Satu syarat yang tidak terpenuhi bisa menghentikan pendaftaran CPNS sebelum ujian dimulai. Seleksi administrasi memeriksa syarat itu satu per satu, dan pelamar yang gagal di tahap ini tidak bisa lanjut ke SKD.",
+      "category": "CPNS",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-11-30",
+      "dateLabel": "30 November 2026",
+      "tags": [
+        "cpns",
+        "syarat cpns",
+        "sscasn"
+      ],
+      "body": [
+        "Satu syarat yang tidak terpenuhi bisa menghentikan pendaftaran CPNS sebelum ujian dimulai. Seleksi administrasi memeriksa syarat itu satu per satu, dan pelamar yang gagal di tahap ini tidak bisa lanjut ke SKD.",
+        "Syarat umum pelamar CPNS diatur dalam PermenPANRB Nomor 18 Tahun 2026 tentang Pengadaan Pegawai ASN. Aturan ini berlaku untuk semua pelamar, apa pun instansi dan jabatan yang dituju. Isinya tidak panjang, tapi tiap butirnya mengikat.",
+        "Pertama, pelamar harus warga negara Indonesia dan berusia paling rendah 18 tahun dan paling tinggi 35 tahun pada saat melamar. Batas atas 35 tahun dikecualikan untuk jabatan tertentu: dokter dan dokter gigi spesialis, dokter pendidik klinis, dosen, peneliti, dan perekayasa dengan kualifikasi pendidikan doktor dapat melamar sampai usia 40 tahun. Usia dihitung pada saat melamar, jadi periksa tanggal lahir di KTP dan ijazah sebelum mendaftar.",
+        "Kedua, pelamar tidak boleh pernah dipidana penjara dua tahun atau lebih berdasarkan putusan pengadilan yang sudah berkekuatan hukum tetap. Ketiga, pelamar tidak boleh pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau diberhentikan tidak dengan hormat sebagai PNS, PPPK, prajurit TNI, atau anggota Polri, dan tidak boleh pernah diberhentikan tidak dengan hormat sebagai pegawai swasta.",
+        "Keempat, saat melamar, pelamar tidak boleh sedang berkedudukan sebagai CPNS, PNS, prajurit TNI, atau anggota Polri. Kelima, pelamar tidak boleh menjadi anggota atau pengurus partai politik, dan tidak boleh terlibat politik praktis.",
+        "Keenam, pelamar harus punya kualifikasi pendidikan yang sesuai dengan persyaratan jabatan. Ijazah dan jurusan yang tidak cocok dengan formasi akan gugur di seleksi administrasi, walau nilai ujiannya bagus. Ketujuh, pelamar harus sehat jasmani dan rohani serta bersedia ditempatkan di mana pun sesuai kebutuhan instansi. Kedelapan, pelamar tidak boleh pernah terlibat pelanggaran seleksi ASN.",
+        "Sebelum mendaftar, periksa diri sendiri dengan daftar ini. Cocokkan usia dengan batas yang berlaku untuk jabatan yang dituju. Cocokkan jenjang dan jurusan ijazah dengan kualifikasi di pengumuman formasi, bukan dengan perkiraan sendiri. Siapkan dokumen yang diminta: KTP, Kartu Keluarga, transkrip nilai, serta surat lamaran dan surat pernyataan. Untuk seleksi 2026, BKN mengumumkan penyederhanaan: pelamar tidak lagi wajib mengunggah ijazah dan pas foto, sedangkan surat lamaran dan surat pernyataan digabung menjadi satu dokumen.",
+        "Akun pendaftaran dibuat di portal SSCASN di sscasn.bkn.go.id. Satu nomor induk kependudukan hanya bisa dipakai untuk satu akun, dan satu pelamar hanya boleh mendaftar ke satu instansi dan satu jabatan. Karena pilihan ini mengikat, baca pengumuman formasi sampai habis sebelum menentukan jabatan yang dilamar.",
+        "Pendaftaran CPNS tidak dipungut biaya. Bila ada pihak yang meminta bayaran dengan janji meloloskan, itu bukan bagian dari seleksi resmi. Semua syarat dan jadwal mengikuti pengumuman resmi BKN dan instansi yang dilamar, jadi pantau kanal resmi itu sampai proses selesai."
+      ],
+      "readMinutes": 3,
+      "_words": 428
     }
   ]
 }
