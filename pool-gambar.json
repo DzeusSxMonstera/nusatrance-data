@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T10:27:38",
+  "generated": "2026-11-29T00:50:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -198,7 +198,7 @@
           "file": "as-wajibkan-izin-ekspor-chip-ai.jpg",
           "source_slug": "as-wajibkan-izin-ekspor-chip-ai",
           "first_used": "2026-11-28",
-          "last_used": "2026-11-28"
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -272,7 +272,7 @@
           "file": "iu-world-tour-jis.jpg",
           "source_slug": "iu-world-tour-jis",
           "first_used": "2026-11-24",
-          "last_used": "2026-11-28"
+          "last_used": "2026-11-29"
         },
         {
           "file": "gnr-november-rain-hujan-gbk.jpg",
@@ -414,6 +414,12 @@
           "source_slug": "longsor-susukan-banjarnegara",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
+        },
+        {
+          "file": "longsor-banjarnegara-1-tewas-6-dicari.jpg",
+          "source_slug": "longsor-banjarnegara-1-tewas-6-dicari",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -499,7 +505,7 @@
           "file": "ckg-20261121.jpg",
           "source_slug": "cek-kesehatan-gratis-114-juta-warga",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-28"
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -697,7 +703,7 @@
           "file": "gempa-m72-laut-banda-maluku.jpg",
           "source_slug": "gempa-m72-laut-banda-maluku",
           "first_used": "2026-11-22",
-          "last_used": "2026-11-28"
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -747,6 +753,12 @@
           "source_slug": "tes-kesehatan-cawapres-diserahkan-mpr",
           "first_used": "2026-11-27",
           "last_used": "2026-11-27"
+        },
+        {
+          "file": "gibran-mundur-wajib-dituangkan-tap-mpr.jpg",
+          "source_slug": "gibran-mundur-wajib-dituangkan-tap-mpr",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
         }
       ]
     },
@@ -1505,6 +1517,58 @@
           "last_used": "2026-11-28"
         }
       ]
+    },
+    "SpaceX": {
+      "aliases": [
+        "spacex"
+      ],
+      "images": [
+        {
+          "file": "img/pool/spacex-starmind-20261129.jpg",
+          "source_slug": "spacex-starmind-satu-juta-satelit",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
+        }
+      ]
+    },
+    "Campak": {
+      "aliases": [
+        "campak"
+      ],
+      "images": [
+        {
+          "file": "img/pool/campak-2026-21101-kasus-20261129.jpg",
+          "source_slug": "campak-2026-21101-kasus",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
+        }
+      ]
+    },
+    "Kings of Convenience": {
+      "aliases": [
+        "kings of convenience"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kings-of-convenience-jakarta-20261129.jpg",
+          "source_slug": "kings-of-convenience-jakarta-dua-malam",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
+        }
+      ]
+    },
+    "Cross Musea": {
+      "aliases": [
+        "cross musea"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cross-musea-surabaya-20261129.jpg",
+          "source_slug": "cross-musea-surabaya-lathi",
+          "first_used": "2026-11-29",
+          "last_used": "2026-11-29"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -2182,6 +2246,46 @@
       "file": "dua-tiket-final-syed-modi.jpg",
       "title": "Dua Tiket Final Syed Modi: Richie & Jafar/Rinjani Lolos",
       "first_used": "2026-11-28"
+    },
+    "marquez-motor-terbakar-sprint-terakhir-valencia": {
+      "file": "marquez-motor-terbakar-sprint-terakhir-valencia.jpg",
+      "title": "Motor Marquez Terbakar di Sprint Terakhir, Bezzecchi Menang di Valencia",
+      "first_used": "2026-11-29"
+    },
+    "syed-modi-4-wakil-indonesia-final": {
+      "file": "syed-modi-4-wakil-indonesia-final.jpg",
+      "title": "Syed Modi: 4 Wakil Indonesia ke Final, Rinjani Bidik 2 Gelar",
+      "first_used": "2026-11-29"
+    },
+    "longsor-banjarnegara-1-tewas-6-dicari": {
+      "file": "longsor-banjarnegara-1-tewas-6-dicari.jpg",
+      "title": "Longsor Banjarnegara: 1 Tewas Ditemukan, 6 Masih Dicari",
+      "first_used": "2026-11-29"
+    },
+    "bbm-subsidi-dikaji-naik-awal-2027": {
+      "file": "bbm-subsidi-dikaji-naik-awal-2027.jpg",
+      "title": "BBM Subsidi Dikaji Naik Awal 2027, Pertama dalam 5 Tahun",
+      "first_used": "2026-11-29"
+    },
+    "dssa-ojk-periksa-60-orang-transaksi-semu": {
+      "file": "dssa-ojk-periksa-60-orang-transaksi-semu.jpg",
+      "title": "DSSA: OJK Periksa 60 Orang, 5.840 Transaksi Semu <1 Menit",
+      "first_used": "2026-11-29"
+    },
+    "gas-rawa-bangkalan-tak-beracun": {
+      "file": "gas-rawa-bangkalan-tak-beracun.jpg",
+      "title": "Semburan Api Bangkalan: Gas Diduga Kuat Gas Rawa, Tak Beracun",
+      "first_used": "2026-11-29"
+    },
+    "ojol-tanduk-dishub-berakhir-damai": {
+      "file": "ojol-tanduk-dishub-berakhir-damai.jpg",
+      "title": "Ojol Tanduk Dishub Berakhir Damai: Diamankan, Lalu Mediasi di Polsek Cakung",
+      "first_used": "2026-11-29"
+    },
+    "gibran-mundur-wajib-dituangkan-tap-mpr": {
+      "file": "gibran-mundur-wajib-dituangkan-tap-mpr.jpg",
+      "title": "MPR: Pemberhentian Gibran Wajib Dituangkan dalam TAP MPR",
+      "first_used": "2026-11-29"
     }
   }
 }
