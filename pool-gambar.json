@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:57:40",
+  "generated": "2026-11-30T10:22:51",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -432,6 +432,12 @@
           "source_slug": "banjir-longsor-sumatera-174-tewas",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "banjir-longsor-sumatera-442-tewas.jpg",
+          "source_slug": "banjir-longsor-sumatera-442-tewas",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
         }
       ]
     },
@@ -781,6 +787,12 @@
         {
           "file": "img/pool/pleno-mpr-cawapres-20261130.jpg",
           "source_slug": "pleno-mpr-putuskan-cawapres-pks-rapat",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        },
+        {
+          "file": "pleno-mpr-putuskan-kelayakan-cawapres.jpg",
+          "source_slug": "pleno-mpr-putuskan-kelayakan-cawapres",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
         }
@@ -1650,6 +1662,71 @@
           "last_used": "2026-11-30"
         }
       ]
+    },
+    "emas-antam": {
+      "aliases": [
+        "emas-antam"
+      ],
+      "images": [
+        {
+          "file": "emas-antam-20261130.jpg",
+          "source_slug": "emas-antam-naik-rp2519000",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
+    },
+    "gta-6": {
+      "aliases": [
+        "gta-6"
+      ],
+      "images": [
+        {
+          "file": "gta-6-soundtrack-20261130.jpg",
+          "source_slug": "gta-6-13-lagu-asia-soundtrack",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
+    },
+    "roblox-cheat": {
+      "aliases": [
+        "roblox-cheat"
+      ],
+      "images": [
+        {
+          "file": "cheat-roblox-20261130.jpg",
+          "source_slug": "cheat-roblox-malware-pencuri-data",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
+    },
+    "arema": {
+      "aliases": [
+        "arema"
+      ],
+      "images": [
+        {
+          "file": "arema-persebaya-20261130.jpg",
+          "source_slug": "arema-kalahkan-persebaya-1-0",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
+    },
+    "e-coli": {
+      "aliases": [
+        "e-coli"
+      ],
+      "images": [
+        {
+          "file": "air-minum-ecoli-20261130.jpg",
+          "source_slug": "kemenkes-air-minum-e-coli",
+          "first_used": "2026-11-30",
+          "last_used": "2026-11-30"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -2446,6 +2523,46 @@
     "klaim-90-juta-data-paspor-bocor-dibantah": {
       "file": "klaim-90-juta-data-paspor-bocor-dibantah.jpg",
       "title": "Klaim 90 Juta Data Paspor Bocor Dibantah Imigrasi",
+      "first_used": "2026-11-30"
+    },
+    "banjir-longsor-sumatera-442-tewas": {
+      "file": "banjir-longsor-sumatera-442-tewas.jpg",
+      "title": "Banjir dan Longsor Sumatera: 442 Tewas, 402 Hilang",
+      "first_used": "2026-11-30"
+    },
+    "sidang-etik-listyo-sigit-in-absentia": {
+      "file": "sidang-etik-listyo-sigit-in-absentia.jpg",
+      "title": "Sidang Etik Listyo In Absentia, Hak Banding Hangus",
+      "first_used": "2026-11-30"
+    },
+    "komnas-ham-pidie-pelanggaran-ham": {
+      "file": "komnas-ham-pidie-pelanggaran-ham.jpg",
+      "title": "Komnas HAM: Penembakan Pidie Pelanggaran HAM",
+      "first_used": "2026-11-30"
+    },
+    "pleno-mpr-putuskan-kelayakan-cawapres": {
+      "file": "pleno-mpr-putuskan-kelayakan-cawapres.jpg",
+      "title": "Pleno MPR Putuskan Kelayakan Cawapres Hari Ini",
+      "first_used": "2026-11-30"
+    },
+    "ulta-levenia-ditangkap-bandara-soetta": {
+      "file": "ulta-levenia-ditangkap-bandara-soetta.jpg",
+      "title": "Ulta Levenia Ditangkap di Bandara Soetta",
+      "first_used": "2026-11-30"
+    },
+    "dua-kapolres-malang-dimutasi": {
+      "file": "dua-kapolres-malang-dimutasi.jpg",
+      "title": "Buntut Silva: Dua Kapolres Malang Dimutasi",
+      "first_used": "2026-11-30"
+    },
+    "hut-persija-ricuh-bundaran-hi": {
+      "file": "hut-persija-ricuh-bundaran-hi.jpg",
+      "title": "HUT Persija Ricuh, Pramono Tetapkan Bulan Persija",
+      "first_used": "2026-11-30"
+    },
+    "cikande-13-korban-teridentifikasi": {
+      "file": "cikande-13-korban-teridentifikasi.jpg",
+      "title": "Cikande: 13 Korban Teridentifikasi, 30 Masih Hilang",
       "first_used": "2026-11-30"
     }
   }
