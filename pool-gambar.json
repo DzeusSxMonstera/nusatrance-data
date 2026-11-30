@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T10:22:51",
+  "generated": "2026-11-30T23:37:16",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -272,7 +272,7 @@
           "file": "iu-world-tour-jis.jpg",
           "source_slug": "iu-world-tour-jis",
           "first_used": "2026-11-24",
-          "last_used": "2026-11-30"
+          "last_used": "2026-12-01"
         },
         {
           "file": "gnr-november-rain-hujan-gbk.jpg",
@@ -634,7 +634,7 @@
           "file": "film-20261121.jpg",
           "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-30"
+          "last_used": "2026-12-01"
         }
       ]
     },
@@ -764,7 +764,7 @@
           "file": "amran-sugiono-lolos-verifikasi-mpr.jpg",
           "source_slug": "amran-sugiono-lolos-verifikasi-mpr",
           "first_used": "2026-11-25",
-          "last_used": "2026-11-25"
+          "last_used": "2026-12-01"
         },
         {
           "file": "amran-sugiono-tes-kesehatan-rspad.jpg",
@@ -882,7 +882,7 @@
           "file": "emas-antam-20261129.jpg",
           "source_slug": "emas-antam-rp2514000-stagnan",
           "first_used": "2026-11-29",
-          "last_used": "2026-11-30"
+          "last_used": "2026-12-01"
         }
       ]
     },
@@ -1141,6 +1141,12 @@
           "source_slug": "whatsapp-cabut-dukungan-ios-lawas",
           "first_used": "2026-11-24",
           "last_used": "2026-11-24"
+        },
+        {
+          "file": "whatsapp-esim-20261201.jpg",
+          "source_slug": "whatsapp-travel-esim",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
         }
       ]
     },
@@ -1727,6 +1733,45 @@
           "last_used": "2026-11-30"
         }
       ]
+    },
+    "Arsenal": {
+      "aliases": [
+        "arsenal"
+      ],
+      "images": [
+        {
+          "file": "arsenal-man-city-20261201.jpg",
+          "source_slug": "arsenal-imbang-man-city-2-2",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
+        }
+      ]
+    },
+    "Hari AIDS": {
+      "aliases": [
+        "hari aids"
+      ],
+      "images": [
+        {
+          "file": "hari-aids-20261201.jpg",
+          "source_slug": "hari-aids-sedunia-1-desember",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
+        }
+      ]
+    },
+    "WESVAE": {
+      "aliases": [
+        "wesvae"
+      ],
+      "images": [
+        {
+          "file": "wesvae-20261201.jpg",
+          "source_slug": "wesvae-2026-padang",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -2152,8 +2197,8 @@
     },
     "amran-sugiono-lolos-verifikasi-mpr": {
       "file": "amran-sugiono-lolos-verifikasi-mpr.jpg",
-      "title": "Amran dan Sugiono Lolos Verifikasi Pajak dan Kewarganegaraan MPR",
-      "first_used": "2026-11-25"
+      "title": "Amran & Sugiono Lolos Verifikasi MPR",
+      "first_used": "2026-12-01"
     },
     "persib-vs-fc-seoul-acl-two": {
       "file": "persib-vs-fc-seoul-acl-two.jpg",
@@ -2488,7 +2533,7 @@
     "prabowo-listyo-sigit-mau-bunuh-saya": {
       "file": "prabowo-listyo-sigit-mau-bunuh-saya.jpg",
       "title": "Prabowo: Listyo Sigit Mau Bunuh Saya",
-      "first_used": "2026-11-30"
+      "first_used": "2026-12-01"
     },
     "banjir-longsor-sumatera-174-tewas": {
       "file": "banjir-longsor-sumatera-174-tewas.jpg",
@@ -2564,6 +2609,36 @@
       "file": "cikande-13-korban-teridentifikasi.jpg",
       "title": "Cikande: 13 Korban Teridentifikasi, 30 Masih Hilang",
       "first_used": "2026-11-30"
+    },
+    "listyo-sigit-dipecat-tidak-hormat": {
+      "file": "listyo-sigit-dipecat-tidak-hormat.jpg",
+      "title": "Listyo Sigit Dipecat Tidak Hormat",
+      "first_used": "2026-12-01"
+    },
+    "soundtrack-gta-vi-no-1-billboard-200": {
+      "file": "soundtrack-gta-vi-no-1-billboard-200.jpg",
+      "title": "Soundtrack GTA VI No. 1 Billboard 200",
+      "first_used": "2026-12-01"
+    },
+    "tanggul-tukka-jebol-726-kk-terdampak": {
+      "file": "tanggul-tukka-jebol-726-kk-terdampak.jpg",
+      "title": "Tanggul Tukka Jebol Lagi, 726 KK Terdampak",
+      "first_used": "2026-12-01"
+    },
+    "sar-cikande-dihentikan-30-masih-hilang": {
+      "file": "sar-cikande-dihentikan-30-masih-hilang.jpg",
+      "title": "SAR Cikande Dihentikan, 30 Masih Hilang",
+      "first_used": "2026-12-01"
+    },
+    "api-bangkalan-disetop-material-khusus": {
+      "file": "api-bangkalan-disetop-material-khusus.jpg",
+      "title": "Api Bangkalan Disetop, Butuh Material Khusus",
+      "first_used": "2026-12-01"
+    },
+    "cpns-kemenkeu-1915-formasi": {
+      "file": "cpns-kemenkeu-1915-formasi.jpg",
+      "title": "CPNS Kemenkeu Buka 1.915 Formasi",
+      "first_used": "2026-12-01"
     }
   }
 }

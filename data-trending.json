@@ -1,75 +1,75 @@
 {
- "updated": "2026-11-30T18:23:14+08:00",
- "edition": "malam",
+ "updated": "2026-12-01T07:38:45+08:00",
+ "edition": "pagi",
  "items": [
   {
-   "topic": "Persita 2-1 Persib, Umuh Ngamuk soal VAR",
-   "label": "Persita menang 2-1 atas Persib; Umuh Muchtar ngamuk soal VAR dan tagih bonus juara Rp10,5 miliar",
-   "keyword": "Persita",
-   "kategori": "Olahraga",
+   "topic": "BMKG: Cuaca Ekstrem hingga Awal 2027, Dua Bibit Siklon",
+   "label": "Dua bibit siklon 90S & 91W terpantau; gelombang sampai 4 meter",
+   "keyword": "BMKG",
+   "kategori": "Bencana",
    "rank": 1
   },
   {
-   "topic": "Samsung Pamer Robot Humanoid Pertama di CES 2027",
-   "label": "Samsung pamer robot humanoid pertama, tampil di CES 2027 Las Vegas Januari",
-   "keyword": "Samsung",
-   "kategori": "Teknologi",
+   "topic": "Kasus Silva: 4 Tersangka Baru, Kapolresta Dicopot",
+   "label": "4 tersangka baru laki-laki; 2 laporan baru; Kapolresta Malang Kota dicopot",
+   "keyword": "Silva",
+   "kategori": "Hukum",
    "rank": 2
   },
   {
-   "topic": "Pabrik Plastik Cileungsi Terbakar",
-   "label": "Pabrik plastik di Cileungsi terbakar, api sambar tong thinner; 0 korban jiwa",
-   "keyword": "Cileungsi",
+   "topic": "Kerusuhan Malang Berlanjut, 172 Orang Diamankan",
+   "label": "Pospol dirusak & dibakar; Komisi III DPR berkunjung ke Malang",
+   "keyword": "Malang",
    "kategori": "Peristiwa",
    "rank": 3
   },
   {
-   "topic": "27 Ekskavator untuk Aceh Pascabencana",
-   "label": "27 ekskavator dihibahkan untuk 14 kabupaten/kota di Aceh",
-   "keyword": "ekskavator",
-   "kategori": "Bencana",
+   "topic": "Syahrini Konser 'Aku Kembali' Hari Ini di Senayan",
+   "label": "Konser tunggal pertama setelah 8 tahun vakum; persiapan hanya 4 minggu",
+   "keyword": "Syahrini",
+   "kategori": "Entertainment",
    "rank": 4
   },
   {
-   "topic": "Festival Banjari Sang Jawara Jatim 2026",
-   "label": "Festival Banjari di Sidoarjo, Asababul Mukminin juara 1",
-   "keyword": "Banjari",
-   "kategori": "Budaya",
+   "topic": "Prabowo ke Amran & Sugiono: Jangan Gontok-gontokan, Jangan Main Uang",
+   "label": "Pesan di HUT Golkar: bersaing sehat, yang kalah jangan kecewa",
+   "keyword": "Prabowo",
+   "kategori": "Politik",
    "rank": 5
   },
   {
-   "topic": "Anak SD Tewas Dihantam Truk Sampah",
-   "label": "Anak kelas 1 SD tewas usai dihantam truk sampah saat mundur",
-   "keyword": "truk sampah",
-   "kategori": "Peristiwa",
+   "topic": "Tito: 107 Kabupaten/Kota Dilanda Banjir & Longsor Sepanjang November",
+   "label": "Data BNPB 1–26 November; Jatim terbanyak dengan 15 daerah",
+   "keyword": "Tito",
+   "kategori": "Bencana",
    "rank": 6
   },
   {
-   "topic": "Priska Nugroho Juara ITF W15 Kolkata",
-   "label": "Priska Nugroho juara ITF W15 Kolkata, menang 6-3, 6-1 atas Jensi Kanabar",
-   "keyword": "Priska Nugroho",
-   "kategori": "Olahraga",
+   "topic": "Dana Haji Rp60 Miliar yang Diblokir Saudi Dikembalikan",
+   "label": "Uang muka haji 2027 sebesar 14 juta riyal sudah kembali",
+   "keyword": "haji",
+   "kategori": "Ekonomi",
    "rank": 7
   },
   {
-   "topic": "Liga 1: Borneo Menang 3-2 atas Persik",
-   "label": "Borneo menang 3-2 atas Persik di Liga 1",
-   "keyword": "Borneo",
-   "kategori": "Olahraga",
+   "topic": "DPR Mulai Revisi UU Perlindungan Anak & SPPA Usai Tragedi Malang",
+   "label": "Pembahasan dimulai 30 November; Komisi III bertolak ke Malang",
+   "keyword": "DPR",
+   "kategori": "Hukum",
    "rank": 8
   },
   {
-   "topic": "12 Delegasi ULMWP Akhirnya Terbang ke Vanuatu",
-   "label": "12 delegasi ULMWP diberangkatkan ke Vanuatu atas perintah Prabowo",
-   "keyword": "ULMWP",
-   "kategori": "Politik",
+   "topic": "ChatGPT di Android Bakal Bisa Telepon, Kirim SMS, dan Baca Layar",
+   "label": "Temuan kode versi 1.2026.328; butuh izin pengguna dulu",
+   "keyword": "ChatGPT",
+   "kategori": "Teknologi",
    "rank": 9
   },
   {
-   "topic": "Pembukaan Lahan Kulonprogo Diprotes",
-   "label": "Pembukaan lahan di Kulonprogo diprotes warga",
-   "keyword": "Kulonprogo",
-   "kategori": "Peristiwa",
+   "topic": "JAFF 2026: 254 Film dari 34 Negara, JAFF Market Tutup 30 November",
+   "label": "Festival 29 November–6 Desember; tema 'Influx'",
+   "keyword": "JAFF",
+   "kategori": "Budaya",
    "rank": 10
   }
  ]
