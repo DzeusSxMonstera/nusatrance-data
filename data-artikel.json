@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
   "articles": [
     {
@@ -1512,6 +1512,32 @@
       ],
       "readMinutes": 3,
       "_words": 484
+    },
+    {
+      "slug": "satu-instansi-satu-jabatan-aturan-yang-tidak-boleh-dilanggar",
+      "title": "Satu Instansi Satu Jabatan: Aturan yang Tidak Boleh Dilanggar",
+      "excerpt": "Satu klik di SSCASN bisa mengunci satu tahunmu. Bukan karena soalnya sulit.",
+      "category": "CPNS",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-01",
+      "dateLabel": "1 Desember 2026",
+      "tags": [
+        "cpns",
+        "formasi cpns",
+        "sscasn",
+        "aturan cpns"
+      ],
+      "body": [
+        "Satu klik di SSCASN bisa mengunci satu tahunmu. Bukan karena soalnya sulit. Pilihan formasi yang sudah dikirim tidak bisa diubah lagi, jadi satu keputusan yang terburu-buru bisa menghabiskan satu periode seleksi.",
+        "Aturannya tertulis di Peraturan Menteri PANRB Nomor 6 Tahun 2024 Pasal 25. Setiap pelamar hanya boleh melamar pada satu jenis pengadaan ASN dalam satu tahun anggaran, CPNS atau PPPK, dan hanya pada satu instansi dan satu jabatan. Satu NIK hanya bisa dipakai untuk satu akun. Sistem SSCASN membaca NIK itu, dan begitu pendaftaranmu selesai, NIK-mu terkunci pada formasi itu.",
+        "Pelanggaran aturan ini bukan sekadar ditolak. Pasal yang sama menyebut pelamar yang ketahuan melamar ke lebih dari satu instansi, lebih dari satu jenis pengadaan, atau memakai dua nomor identitas yang berbeda dianggap gugur dan dapat dikenai sanksi sesuai ketentuan yang berlaku. Jangan mencoba mengakali sistem dengan NIK lain atau akun kedua. Sistem SSCASN terhubung dengan data kependudukan, dan pendaftaran ganda yang terdeteksi membuat pelamar dinyatakan gugur di tahap awal.",
+        "Jenis formasi ikut terkunci. Bila kamu mendaftar pada formasi cum laude untuk satu jabatan, kamu tidak bisa pindah ke formasi umum untuk jabatan yang sama, atau ke formasi disabilitas, atau formasi putra-putri Papua. Satu pilihan menutup semua pintu lain dalam periode yang sama. Karena itu, putuskan jenis formasinya sebelum mengisi apa pun: baca syarat tiap jenis formasi di pengumuman instansi dan pastikan kamu memang memenuhi syaratnya.",
+        "Sampai kapan pilihan masih bisa diubah? Selama kamu belum mengakhiri tahap Resume di SSCASN, isian pendaftaran masih bisa diperbaiki. Begitu kamu menekan tombol akhiri pendaftaran dan mengunci Resume, pilihanmu final. Banyak pelamar baru tidak sadar ada garis ini. Mereka mengisi formasi asal-asalan untuk melihat tampilan, lalu menekan tombol selesai tanpa membaca ulang. Sesudah itu, tidak ada tombol kembali. Bila kamu sadar salah pilih sebelum menekan tombol itu, ubah sekarang. Sesudah melewati garis itu, satu-satunya jalan adalah menunggu periode seleksi berikutnya. Tidak ada jalur perbaikan pilihan di tengah jalan.",
+        "Cara aman memakainya: pertama, tentukan instansi dan jabatan incaran sebelum membuka SSCASN, lengkap dengan kualifikasi pendidikan dan lokasi penempatannya. Kedua, periksa pengumuman resmi instansi itu, bukan tangkapan layar yang beredar di grup chat. Ketiga, isi pendaftaran dengan tenang dan baca ulang setiap kolom sebelum mengakhiri Resume. Keempat, simpan kartu pendaftaran dan nomor registrasimu sebagai bukti.",
+        "Untuk pengadaan 2026, pemerintah membuka 154.052 formasi CPNS dan pendaftaran berjalan lewat SSCASN. Jumlahnya besar, tapi jatahmu tetap satu. Satu instansi, satu jabatan, satu jenis pengadaan. Pilih dengan data, kirim sekali, dan pastikan pilihan itu memang yang kamu mau jalani bertahun-tahun."
+      ],
+      "readMinutes": 3,
+      "_words": 409
     }
   ]
 }
