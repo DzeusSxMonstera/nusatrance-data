@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T23:37:16",
+  "generated": "2026-12-01T10:09:30",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -199,6 +199,12 @@
           "source_slug": "as-wajibkan-izin-ekspor-chip-ai",
           "first_used": "2026-11-28",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "google-tolak-data-dilatih-ai.jpg",
+          "source_slug": "google-tolak-data-dilatih-ai",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
         }
       ]
     },
@@ -431,7 +437,7 @@
           "file": "banjir-longsor-sumatera-174-tewas.jpg",
           "source_slug": "banjir-longsor-sumatera-174-tewas",
           "first_used": "2026-11-30",
-          "last_used": "2026-11-30"
+          "last_used": "2026-12-01"
         },
         {
           "file": "banjir-longsor-sumatera-442-tewas.jpg",
@@ -490,6 +496,12 @@
           "source_slug": "ipo-anthropic-rekor-dunia",
           "first_used": "2026-11-21",
           "last_used": "2026-11-23"
+        },
+        {
+          "file": "anthropic-serangan-kuantum-teoretis.jpg",
+          "source_slug": "anthropic-serangan-kuantum-teoretis",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
         }
       ]
     },
@@ -795,6 +807,12 @@
           "source_slug": "pleno-mpr-putuskan-kelayakan-cawapres",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "rapim-mpr-laporan-verifikasi.jpg",
+          "source_slug": "rapim-mpr-laporan-verifikasi",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
         }
       ]
     },
@@ -1772,6 +1790,45 @@
           "last_used": "2026-12-01"
         }
       ]
+    },
+    "Brentford": {
+      "aliases": [
+        "brentford"
+      ],
+      "images": [
+        {
+          "file": "mu-brentford-20261201.jpg",
+          "source_slug": "mu-dibantai-brentford-0-4",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
+        }
+      ]
+    },
+    "BTS": {
+      "aliases": [
+        "bts"
+      ],
+      "images": [
+        {
+          "file": "purple-jakarta-bts-20261201.jpg",
+          "source_slug": "purple-jakarta-sambut-bts",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
+        }
+      ]
+    },
+    "Banjarnegara": {
+      "aliases": [
+        "banjarnegara"
+      ],
+      "images": [
+        {
+          "file": "longsor-banjarnegara-k9-20261201.jpg",
+          "source_slug": "longsor-banjarnegara-k9-muara-serayu",
+          "first_used": "2026-12-01",
+          "last_used": "2026-12-01"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -2638,6 +2695,46 @@
     "cpns-kemenkeu-1915-formasi": {
       "file": "cpns-kemenkeu-1915-formasi.jpg",
       "title": "CPNS Kemenkeu Buka 1.915 Formasi",
+      "first_used": "2026-12-01"
+    },
+    "kasus-silva-total-8-tersangka": {
+      "file": "kasus-silva-total-8-tersangka.jpg",
+      "title": "Kasus Silva: Total 8 Tersangka, CAN Tersangkut 2 Kasus Lain",
+      "first_used": "2026-12-01"
+    },
+    "inflasi-november-301-persen": {
+      "file": "inflasi-november-301-persen.jpg",
+      "title": "Inflasi November 3,01%, Deflasi Bulanan 0,04%",
+      "first_used": "2026-12-01"
+    },
+    "syahrini-kembali-malam-ini": {
+      "file": "syahrini-kembali-malam-ini.jpg",
+      "title": "Syahrini Kembali Malam Ini Setelah 8 Tahun Vakum",
+      "first_used": "2026-12-01"
+    },
+    "rapim-mpr-laporan-verifikasi": {
+      "file": "rapim-mpr-laporan-verifikasi.jpg",
+      "title": "Rapim MPR Terima Laporan Verifikasi, Amran-Sugiono Lolos",
+      "first_used": "2026-12-01"
+    },
+    "google-tolak-data-dilatih-ai": {
+      "file": "google-tolak-data-dilatih-ai.jpg",
+      "title": "Google Izinkan Pengguna Tolak Data Dipakai Latih AI",
+      "first_used": "2026-12-01"
+    },
+    "anthropic-serangan-kuantum-teoretis": {
+      "file": "anthropic-serangan-kuantum-teoretis.jpg",
+      "title": "AI Anthropic Temukan Serangan Kuantum Teoretis",
+      "first_used": "2026-12-01"
+    },
+    "pelajar-tewas-ditikam-bulukumba": {
+      "file": "pelajar-tewas-ditikam-bulukumba.jpg",
+      "title": "Pelajar 17 Tahun Tewas Ditikam di Bulukumba",
+      "first_used": "2026-12-01"
+    },
+    "ring-jantung-210-daerah": {
+      "file": "ring-jantung-210-daerah.jpg",
+      "title": "Ring Jantung Kini Menjangkau 210 Daerah",
       "first_used": "2026-12-01"
     }
   }

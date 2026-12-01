@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T23:38:45",
- "total": 451,
+ "generated": "2026-12-01T10:09:55",
+ "total": 462,
  "days": [
   {
    "date": "2026-12-01",
@@ -118,6 +118,132 @@
        "time": "01 Dec 2026",
        "editionDate": "2026-12-01",
        "editionLabel": "Pagi"
+      }
+     ]
+    },
+    {
+     "label": "Malam",
+     "items": [
+      {
+       "slug": "kasus-silva-total-8-tersangka",
+       "title": "Kasus Silva: Total 8 Tersangka, CAN Tersangkut 2 Kasus Lain",
+       "summary": "Kasus kematian Silva Nur Intania Putri, siswi SMAN 7 Malang, kini melibatkan delapan tersangka. Empat siswi pelaku di bawah umur berinisial CAN, SP, IDH, dan WRLI kini berstatus tersangka, didampingi ibu dan kuasa hukum. Empat tersangka baru, semuanya laki-laki, turut ditangkap dan ditahan dalam perkembangan terbaru. CAN juga menjadi tersangka dalam dua laporan model A lainnya — kasus perundungan korban JJ dan insiden di kafe Kahuripan. Kapolda Jawa Timur menggelar konferensi pers hari ini.",
+       "category": "Hukum",
+       "source": "CNA.id",
+       "sourceUrl": "https://www.cna.id/indonesia/siswi-sman-7-malang-silva-8-tersangka-53651",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "inflasi-november-301-persen",
+       "title": "Inflasi November 3,01%, Deflasi Bulanan 0,04%",
+       "summary": "BPS mencatat inflasi tahunan November 2026 mencapai 3,01 persen, diumumkan Senin, 1 Desember, pukul 11.00 WIB. Inflasi bulanan tercatat deflasi 0,04 persen, dengan inflasi tahun kalender 2,36 persen dan inflasi inti 2,41 persen. Kelompok makanan, minuman, dan tembakau naik 4,52 persen secara tahunan. Cabai rawit, beras, dan bensin menjadi penyumbang utama. Inflasi tertinggi terjadi di Sulawesi Utara. IHSG menutup hari di kisaran 5.469–5.476, naik sekitar 1,4–1,5 persen.",
+       "category": "Ekonomi",
+       "source": "iNews",
+       "sourceUrl": "https://beta.inews.co.id/news/nasional/bps-ungkap-inflasi-tahunan-301-persen-per-november-2026-cabai-beras-jadi-pemicu",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "syahrini-kembali-malam-ini",
+       "title": "Syahrini Kembali Malam Ini Setelah 8 Tahun Vakum",
+       "summary": "Syahrini menggelar konser tunggal malam ini, Senin 1 Desember, di Tennis Indoor Senayan, Jakarta, pukul 20.00 WIB atau 21.00 WITA. Ini konser tunggal pertamanya setelah delapan tahun vakum dari panggung. Persiapan konser hanya memakan waktu empat minggu. Syahrini menggandeng komposer internasional dan tampil sebagai creative director. Tiket dibanderol Rp500 ribu hingga Rp35 juta; kategori termahal yang disebut ludes terjual. Syahrini berjanji tampil lebih hangat dan dekat dengan penonton.",
+       "category": "Entertainment",
+       "source": "Liputan6",
+       "sourceUrl": "https://lapor.co.id/berita/syahrini-kembali-gelar-konser-tunggal-setelah-8-tahun-persiapan-hanya-4-minggu",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "rapim-mpr-laporan-verifikasi",
+       "title": "Rapim MPR Terima Laporan Verifikasi, Amran-Sugiono Lolos",
+       "summary": "Rapat pimpinan MPR menerima laporan hasil verifikasi dokumen calon wakil presiden pengganti Gibran Rakabuming Raka, Senin 1 Desember pukul 10.00 WIB di Senayan. Tim Verifikasi pimpinan Eddy Soeparno menyatakan Amran Sulaiman dan Sugiono lolos verifikasi. Sidang paripurna pemilihan sekaligus pelantikan dijadwalkan Jumat, 11 Desember. Verifikasi berjalan 23 November sampai 1 Desember, memeriksa 15 dokumen sesuai Pasal 227 UU Pemilu. Pemeriksaan kesehatan dilakukan di RSPAD oleh 25 dokter spesialis dalam 14 jenis tes.",
+       "category": "Politik",
+       "source": "Investor.id",
+       "sourceUrl": "https://investor.id/national/464058/rapim-mpr-pemilihan-cawapres-digelar-tim-verifikasi-sampaikan-pernyataan-resmi",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "google-tolak-data-dilatih-ai",
+       "title": "Google Izinkan Pengguna Tolak Data Dipakai Latih AI",
+       "summary": "Google mengumumkan fitur baru yang memungkinkan pengguna menolak data mereka dipakai untuk melatih model AI, diumumkan 30 November 2026 melalui blog perusahaan. Pengguna bisa memilih tidak ikut pelatihan AI tanpa mematikan riwayat pencarian atau menghapus data lama, yang tetap bisa dipakai layanan lain. Fitur berlaku untuk aktivitas ke depan, meliputi Search, Maps, Shopping, Flights, Hotels, News, dan Translate. Data yang sudah dikumpulkan sebelumnya bisa disimpan hingga empat tahun. Peluncuran bertahap dalam beberapa bulan mendatang.",
+       "category": "Teknologi",
+       "source": "TechCrunch",
+       "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "anthropic-serangan-kuantum-teoretis",
+       "title": "AI Anthropic Temukan Serangan Kuantum Teoretis",
+       "summary": "Anthropic merilis empat makalah pada 30 November 2026 yang menunjukkan sistem AI-nya menemukan serangan teoretis terhadap kriptografi pascakuantum. Sebanyak 21 kriptografer independen mengonfirmasi sistem enkripsi saat ini tetap aman — temuan ini tidak menyentuh RSA maupun enkripsi internet yang dipakai sekarang. Rumor akhir pekan bahwa RSA-2048 atau kripto telah dibobol adalah salah. Temuan justru memperkuat pentingnya transisi ke standar enkripsi pascakuantum yang sudah berjalan.",
+       "category": "Sains",
+       "source": "CoinDesk",
+       "sourceUrl": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "pelajar-tewas-ditikam-bulukumba",
+       "title": "Pelajar 17 Tahun Tewas Ditikam di Bulukumba",
+       "summary": "Pelajar 17 tahun berinisial FR tewas setelah ditikam di depan rumahnya di Kelurahan Bintarore, Kecamatan Ujung Bulu, Bulukumba, Senin 1 Desember dini hari. Pelaku diduga menyerang dari arah belakang dan melarikan diri sebelum warga dan keluarga korban sempat mengejar. Korban meninggal di rumah sakit akibat luka tusuk di bagian belakang badan. Polisi menangkap tiga remaja kurang dari 12 jam setelah kejadian; penyelidikan masih berjalan dan ketiganya masih berstatus terduga.",
+       "category": "Peristiwa",
+       "source": "RubrikNews",
+       "sourceUrl": "https://rubriknews.id/2026/12/01/tikam-pelajar-hingga-meninggal-dunia-tiga-remaja-di-bulukumba-ditangkap-polisi?page&year=2026&monthnum=12&day=01&name=tikam-pelajar-hingga-meninggal-dunia-tiga-remaja-di-bulukumba-ditangkap-polisi",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "ring-jantung-210-daerah",
+       "title": "Ring Jantung Kini Menjangkau 210 Daerah",
+       "summary": "Layanan pemasangan ring jantung di Indonesia kini menjangkau 210 kabupaten/kota, naik dari 54 daerah pada 2020, menurut Kementerian Kesehatan, Senin 1 Desember. Operasi bedah jantung terbuka sudah tersedia di 30 dari 38 provinsi. Penyakit jantung membunuh sekitar 300 ribu orang per tahun, atau satu nyawa setiap dua menit. RS Jantung Harapan Kita melayani sekitar 280 ribu pasien per tahun. Presiden Prabowo meresmikan gedung baru RS Jantung Harapan Kita-Tokushukai; target harapan hidup naik dari 72 ke 76 tahun.",
+       "category": "Kesehatan",
+       "source": "Kemenkes",
+       "sourceUrl": "https://kemkes.go.id/eng/presiden-prabowo-resmikan-gedung-harapan-kitatokushukai-perkuat-layanan-jantung-berteknologi-modern",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "mu-dibantai-brentford-0-4",
+       "title": "MU Dibantai Brentford 0-4, Terbenam di Peringkat 19",
+       "summary": "Manchester United digilas Brentford 0-4 di Old Trafford, Sabtu 28 November 2026. Dua kekalahan 0-4 beruntun — dari Liverpool lalu Brentford — membuat MU baru mengoleksi 8 poin dari 12 laga dan terbenam di peringkat 19, zona degradasi. Gol dicetak Callum Wilson (19', 32'), Kristoffer Ajer (82'), dan Kevin Schade (90+2'). Pelatih Mauricio Pochettino belum pernah menang sejak menangani Setan Merah; Brentford naik ke papan atas klasemen.",
+       "category": "Olahraga",
+       "source": "ANTARA",
+       "sourceUrl": "https://lapor.co.id/berita/mu-digilas-brentford-0-4",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "purple-jakarta-sambut-bts",
+       "title": "Purple Jakarta Sambut Konser BTS di GBK 26-29 Desember",
+       "summary": "Kementerian Pariwisata bersama Pemprov DKI Jakarta meluncurkan program Purple Jakarta, 22-30 Desember 2026, menyambut konser BTS World Tour 'Arirang' di GBK pada 26, 27, dan 29 Desember. Sebanyak 12 ikon ibu kota diterangi ungu — Monas, kawasan GBK, Bundaran HI, Simpang Susun Semanggi, Kota Tua, TMII, dan lainnya — umumnya menyala 18.00-06.00 WIB. Panduan digital 'ARMY Visits Jakarta Guide' disiapkan untuk penggemar; live viewing hari terakhir 29 Desember digelar di sejumlah bioskop Jakarta.",
+       "category": "Budaya",
+       "source": "PortalKompas",
+       "sourceUrl": "https://portalkompas.co/2026/11/29/program-purple-jakarta-22-30-desember-2026-sambut-bts-di-gbk/",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
+      },
+      {
+       "slug": "longsor-banjarnegara-k9-muara-serayu",
+       "title": "Longsor Banjarnegara: K-9 Dikerahkan, Pencarian ke Muara Serayu",
+       "summary": "Longsor di Kecamatan Susukan, Banjarnegara, Jumat 27 November menimbun tujuh warga. Pada Selasa 1 Desember, hari keempat operasi, Polres Banjarnegara mengerahkan anjing pelacak K-9 dan tim SAR gabungan memperluas pencarian dua korban hilang — Sunarja dan Nasrulloh dari Desa Gumelem Kulon — hingga muara Sungai Serayu sejauh ±50 km. Lima korban meninggal sudah teridentifikasi, termasuk Raswi, 67 tahun, yang ditemukan di aliran Sungai Serayu wilayah Cilacap. Sebanyak 170 warga mengungsi, 16 rumah rusak, dan tiga akses jalan terputus; status tanggap darurat berlaku 28 November-4 Desember.",
+       "category": "Bencana",
+       "source": "Garuda Citizen",
+       "sourceUrl": "https://www.garudacitizen.com/longsor-banjarnegara/",
+       "time": "01 Dec 2026",
+       "editionDate": "2026-12-01",
+       "editionLabel": "Malam"
       }
      ]
     }
