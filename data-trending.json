@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-01T18:09:55+08:00",
- "edition": "malam",
+ "updated": "2026-12-02T06:08:01+08:00",
+ "edition": "pagi",
  "items": [
   {
-   "topic": "Molecule.one: AI Rancang Obat, 15 Ribu Proposal Ilmiah",
-   "label": "Molecule.one: platform AI rancang obat, 15 ribu proposal ilmiah masuk",
-   "keyword": "Molecule",
-   "kategori": "Teknologi",
+   "topic": "DWP 2026 Siap Digelar, Line-up Diumumkan",
+   "label": "DWP 2026 siap digelar, line-up diumumkan",
+   "keyword": "DWP",
+   "kategori": "Entertainment",
    "rank": 1
   },
   {
-   "topic": "Rifky Balweel Gugat PH Rp3,8 M, Minta Maaf",
-   "label": "Rifky Balweel gugat rumah produksi Rp3,8 miliar dan minta maaf",
-   "keyword": "Rifky",
-   "kategori": "Entertainment",
+   "topic": "Gemini 2.5 Pensiun, Pengguna Diminta Pindah",
+   "label": "Gemini 2.5 pensiun, pengguna diminta pindah ke versi baru",
+   "keyword": "Gemini",
+   "kategori": "Teknologi",
    "rank": 2
   },
   {
-   "topic": "Listyo Sigit Hilang, Pensiun 2027",
-   "label": "Listyo Sigit hilang dari publik, pensiun 2027 jadi pertanyaan",
-   "keyword": "Pensiun",
-   "kategori": "Hukum",
+   "topic": "Madura United Menang 5-2, Pesta Gol di Kandang",
+   "label": "Madura United menang 5-2, pesta gol di kandang",
+   "keyword": "Madura",
+   "kategori": "Olahraga",
    "rank": 3
   },
   {
-   "topic": "KPK Telkom Rp333,6 M, 10 Saksi Diperiksa",
-   "label": "KPK usut Telkom Rp333,6 miliar, 10 saksi diperiksa",
-   "keyword": "333,6",
-   "kategori": "Hukum",
+   "topic": "Leptospirosis: 5.702 Suspek, Waspada Musim Hujan",
+   "label": "Leptospirosis 5.702 suspek, waspada di musim hujan",
+   "keyword": "Leptospirosis",
+   "kategori": "Kesehatan",
    "rank": 4
   },
   {
-   "topic": "KPK Panggil Dirut Djarum",
-   "label": "KPK panggil direktur Djarum sebagai saksi soal setoran cukai",
-   "keyword": "Djarum",
-   "kategori": "Hukum",
+   "topic": "Teleskop Webb Ungkap Misteri Little Red Dot",
+   "label": "Teleskop Webb ungkap misteri Little Red Dot",
+   "keyword": "Webb",
+   "kategori": "Sains",
    "rank": 5
   },
   {
-   "topic": "Paspampres Perketat Pengamanan",
-   "label": "Paspampres perketat pengamanan presiden pasca-ancaman",
-   "keyword": "Paspampres",
-   "kategori": "Politik",
+   "topic": "Banjir Riau Rendam Ribuan Rumah",
+   "label": "Banjir Riau rendam ribuan rumah warga",
+   "keyword": "Riau",
+   "kategori": "Bencana",
    "rank": 6
   },
   {
-   "topic": "Baleg Bahas Revisi UU Anak",
-   "label": "Baleg DPR bahas revisi UU Perlindungan Anak, pidana anak dikaji",
-   "keyword": "Baleg",
+   "topic": "Muzani dan Dana Rp54 M Jadi Sorotan",
+   "label": "Muzani dan dana Rp54 miliar jadi sorotan",
+   "keyword": "Muzani",
    "kategori": "Politik",
    "rank": 7
   },
   {
-   "topic": "Demo Jogja, Gas Air Mata ke SMPN 2",
-   "label": "Demo di Jogja, gas air mata masuk ke SMPN 2; polisi minta maaf",
-   "keyword": "SMPN",
-   "kategori": "Peristiwa",
+   "topic": "DBD Tembus 98.946 Kasus, Kemenkes Waspada",
+   "label": "DBD tembus 98.946 kasus, Kemenkes waspada",
+   "keyword": "DBD",
+   "kategori": "Kesehatan",
    "rank": 8
   },
   {
@@ -66,9 +66,9 @@
    "rank": 9
   },
   {
-   "topic": "Samsung Pamer Robot Humanoid di CES 2027",
-   "label": "Samsung pamer robot humanoid pertama, tampil di CES 2027 Las Vegas",
-   "keyword": "Samsung",
+   "topic": "Vivo X500 Rilis, Kamera 200MP Jadi Andalan",
+   "label": "Vivo X500 rilis, kamera 200MP jadi andalan",
+   "keyword": "Vivo",
    "kategori": "Teknologi",
    "rank": 10
   }

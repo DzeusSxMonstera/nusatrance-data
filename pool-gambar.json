@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T10:09:30",
+  "generated": "2026-12-01T22:08:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -53,6 +53,12 @@
           "source_slug": "ump-2027-33-provinsi",
           "first_used": "2026-11-24",
           "last_used": "2026-11-24"
+        },
+        {
+          "file": "ump-bali-jabar-dievaluasi.jpg",
+          "source_slug": "ump-bali-jabar-dievaluasi",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -444,6 +450,12 @@
           "source_slug": "banjir-longsor-sumatera-442-tewas",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "k9-cari-dua-korban-longsor-banjarnegara.jpg",
+          "source_slug": "k9-cari-dua-korban-longsor-banjarnegara",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -646,7 +658,7 @@
           "file": "film-20261121.jpg",
           "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-01"
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -900,7 +912,7 @@
           "file": "emas-antam-20261129.jpg",
           "source_slug": "emas-antam-rp2514000-stagnan",
           "first_used": "2026-11-29",
-          "last_used": "2026-12-01"
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -1829,6 +1841,84 @@
           "last_used": "2026-12-01"
         }
       ]
+    },
+    "KPK Telkom": {
+      "aliases": [
+        "kpk telkom"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kpk-telkom-333-miliar-20261202.jpg",
+          "source_slug": "kpk-tahan-3-tersangka-telkom-333-miliar",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "Samsung Humanoid": {
+      "aliases": [
+        "samsung humanoid"
+      ],
+      "images": [
+        {
+          "file": "img/pool/samsung-humanoid-ces-20261202.jpg",
+          "source_slug": "samsung-robot-humanoid-ces-2027",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "Demo Jogja": {
+      "aliases": [
+        "demo jogja"
+      ],
+      "images": [
+        {
+          "file": "img/pool/demo-jogja-gas-air-mata-20261202.jpg",
+          "source_slug": "demo-mahasiswa-papua-jogja-ricuh",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "KPK": {
+      "aliases": [
+        "kpk"
+      ],
+      "images": [
+        {
+          "file": "kpk-telkom-333-miliar-20261202.jpg",
+          "source_slug": "kpk-tahan-3-tersangka-telkom-333-miliar",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "Samsung": {
+      "aliases": [
+        "samsung"
+      ],
+      "images": [
+        {
+          "file": "samsung-humanoid-ces-20261202.jpg",
+          "source_slug": "samsung-robot-humanoid-ces-2027",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "Demo": {
+      "aliases": [
+        "demo"
+      ],
+      "images": [
+        {
+          "file": "demo-jogja-gas-air-mata-20261202.jpg",
+          "source_slug": "demo-mahasiswa-papua-jogja-ricuh",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -2736,6 +2826,46 @@
       "file": "ring-jantung-210-daerah.jpg",
       "title": "Ring Jantung Kini Menjangkau 210 Daerah",
       "first_used": "2026-12-01"
+    },
+    "syahrini-comeback-pecah": {
+      "file": "syahrini-comeback-pecah.jpg",
+      "title": "Syahrini Comeback Pecah, Duet Cakra Khan",
+      "first_used": "2026-12-02"
+    },
+    "amran-sugiono-lolos-pakta-hari-ini": {
+      "file": "amran-sugiono-lolos-pakta-hari-ini.jpg",
+      "title": "Amran & Sugiono Lolos, Pakta Integritas Hari Ini",
+      "first_used": "2026-12-02"
+    },
+    "k9-cari-dua-korban-longsor-banjarnegara": {
+      "file": "k9-cari-dua-korban-longsor-banjarnegara.jpg",
+      "title": "K-9 Dikerahkan Cari 2 Korban Longsor Banjarnegara",
+      "first_used": "2026-12-02"
+    },
+    "ump-bali-jabar-dievaluasi": {
+      "file": "ump-bali-jabar-dievaluasi.jpg",
+      "title": "UMP Bali 42% & Jabar 29% Dievaluasi",
+      "first_used": "2026-12-02"
+    },
+    "pandu-sjahrir-mundur-danantara": {
+      "file": "pandu-sjahrir-mundur-danantara.jpg",
+      "title": "Pandu Sjahrir Mundur dari Danantara",
+      "first_used": "2026-12-02"
+    },
+    "kevin-diks-peringkat-26-asia": {
+      "file": "kevin-diks-peringkat-26-asia.jpg",
+      "title": "Kevin Diks Peringkat 26 Ballon d'Or Asia",
+      "first_used": "2026-12-02"
+    },
+    "serangga-cyborg-undip": {
+      "file": "serangga-cyborg-undip.jpg",
+      "title": "Serangga Cyborg UNDIP Jadi Sampul Jurnal",
+      "first_used": "2026-12-02"
+    },
+    "mendagri-bencana-sumatera-kurang-siap": {
+      "file": "mendagri-bencana-sumatera-kurang-siap.jpg",
+      "title": "Mendagri: Bencana Sumatera, Kita Kurang Siap",
+      "first_used": "2026-12-02"
     }
   }
 }
