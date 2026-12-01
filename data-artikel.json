@@ -1619,6 +1619,34 @@
    ],
    "readMinutes": 3,
    "_words": 402
+  },
+  {
+   "slug": "akun-sscasn-cara-membuat-dan-hal-yang-sering-gagal",
+   "title": "Akun SSCASN: Cara Membuat dan Hal yang Sering Gagal",
+   "excerpt": "Satu angka salah ketik bisa menahan pendaftaranmu berhari-hari. Akun SSCASN adalah pintu masuk seleksi CPNS, dan pintu itu macet bukan karena antrean.",
+   "category": "CPNS",
+   "author": "Redaksi NusaTrance",
+   "date": "2026-12-01",
+   "dateLabel": "1 Desember 2026",
+   "tags": [
+    "cpns",
+    "sscasn",
+    "akun sscasn",
+    "pendaftaran cpns"
+   ],
+   "body": [
+    "Satu angka salah ketik bisa menahan pendaftaranmu berhari-hari. Akun SSCASN adalah pintu masuk seleksi CPNS, dan pintu itu macet bukan karena antrean. Penyebabnya sering sepele: data yang tidak cocok dengan catatan kependudukan, pindai KTP yang tidak terbaca, atau email yang sudah tidak aktif.",
+    "Sebelum membuka portal, siapkan dulu semuanya di satu tempat. KTP dan Kartu Keluarga terbaru, nomor HP aktif, alamat email pribadi yang masih bisa dibuka, dan hasil pindai KTP format JPG atau JPEG sesuai ketentuan portal. Buka hanya portal resmi SSCASN di sscasn.bkn.go.id dan ketik alamatnya langsung di browser. BKN mengingatkan pelamar mengetik alamat situs secara langsung untuk menghindari tautan palsu yang mengatasnamakan seleksi ASN.",
+    "Menurut buku panduan SSCASN dari BKN, pembuatan akun terdiri dari lima langkah: Cek Identitas, Lengkapi Data, Swafoto, Konfirmasi, dan Selesai. Di langkah pertama, isi NIK 16 digit, nomor KK, nama lengkap persis seperti di KTP, tempat dan tanggal lahir, lalu pilih kabupaten atau kota penerbit KTP dari daftar yang muncul. Isi juga nomor HP dan email aktif, lalu kode CAPTCHA yang tampil di layar.",
+    "Di langkah kedua, lengkapi data pendidikan sesuai ijazah, unggah hasil pindai KTP, lalu buat kata sandi. Kata sandi yang diminta portal minimal 8 karakter, gabungan huruf besar, huruf kecil, angka, dan karakter khusus. Catat juga jawaban pertanyaan pengaman yang kamu isi, karena itu jalan pemulihan akun bila kata sandi terlupa.",
+    "Langkah ketiga adalah swafoto untuk verifikasi wajah. Ikuti petunjuk di layar, pastikan wajah terlihat jelas dan cahaya cukup. Setelah itu, halaman konfirmasi menampilkan seluruh isianmu. Baca ulang semuanya sebelum menekan tombol selesai, karena data identitas yang sudah terkunci tidak bisa diubah sembarangan.",
+    "Kegagalan yang paling sering dilaporkan adalah NIK tidak ditemukan. Penyebabnya biasanya salah ketik satu digit, nomor KK lama padahal KK sudah diperbarui, atau nama dan tanggal lahir yang tidak persis sama dengan catatan Dukcapil. Periksa ulang digit per digit dari dokumen fisik, bukan dari foto yang buram. Satu lagi yang sering luput: kolom kabupaten atau kota penerbit KTP harus diisi daerah yang menerbitkan KTP-mu, bukan kota kelahiranmu. Bila semua isian sudah persis tapi sistem tetap menolak, datangi Disdukcapil kabupaten atau kota penerbit KTP dengan membawa KTP dan KK asli untuk konsolidasi data.",
+    "Kegagalan kedua: NIK sudah terdaftar. Pesan ini berarti NIK itu pernah dipakai membuat akun. Bila kamu belum pernah membuat akun, laporkan lewat Helpdesk SSCASN di helpdesk-sscasn.bkn.go.id, lewat menu NIK Didaftarkan Orang Lain. Jangan membuat akun baru dengan data orang lain. Halaman pembuatan akun sendiri memperingatkan bahwa memakai NIK atau data orang lain adalah tindak pidana.",
+    "Kegagalan ketiga datang dari hal kecil: CAPTCHA yang tidak terbaca, pindai KTP yang ditolak, dan email yang tidak aktif. Muat ulang CAPTCHA atau pakai opsi audio bila tersedia. Pindai ulang KTP dengan pencahayaan rata dan ukuran sesuai ketentuan portal. Email harus aktif, karena alamat itu dipakai untuk verifikasi dan informasi seleksi sampai penetapan NIP.",
+    "Buat akun jauh sebelum pendaftaran formasi dibuka, supaya ada waktu membereskan masalah data tanpa dikejar tenggat. Simpan kata sandi, jawaban pertanyaan pengaman, dan kartu informasi akun di tempat yang aman. Satu NIK hanya untuk satu akun, dan satu akun itu yang dipakai dari melengkapi profil sampai mengunggah dokumen. Urus dari sekarang, supaya saat pendaftaran dibuka, kamu tinggal memilih formasi."
+   ],
+   "readMinutes": 3,
+   "_words": 523
   }
  ]
 }
