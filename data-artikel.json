@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
   "articles": [
     {
@@ -1759,6 +1759,35 @@
       ],
       "readMinutes": 3,
       "_words": 517
+    },
+    {
+      "slug": "update-kedua-gta-6-perbaikan-30-november-2026",
+      "title": "Update Kedua GTA 6: Perbaikan Rockstar pada 30 November 2026",
+      "excerpt": "Rockstar merilis update kedua GTA 6 pada 30 November 2026, sebelas hari sesudah game ini rilis. Update ini bernama Title Update 930.087.001 dan tampil sebagai versi 1.003.000 di PlayStation 5 serta 1.0.3.0 di Xbox Series X|S.",
+      "category": "Hobi",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-02",
+      "dateLabel": "2 Desember 2026",
+      "tags": [
+        "GTA 6",
+        "Grand Theft Auto VI",
+        "update",
+        "patch",
+        "Rockstar",
+        "PS5",
+        "Xbox Series X|S"
+      ],
+      "body": [
+        "Rockstar merilis update kedua GTA 6 pada 30 November 2026, sebelas hari sesudah game ini rilis. Update ini bernama Title Update 930.087.001 dan tampil sebagai versi 1.003.000 di PlayStation 5 serta 1.0.3.0 di Xbox Series X|S. Isinya bukan konten baru, melainkan perbaikan atas berbagai masalah yang dilaporkan pemain sejak hari pertama. Kalau kamu sempat mentok di sebuah misi atau game tiba-tiba menutup sendiri, update ini layak dipasang sebelum melanjutkan cerita.",
+        "Fokus terbesarnya adalah progresi cerita. Rockstar memperbaiki sejumlah masalah di semua chapter yang bisa menghalangi pemain melanjutkan cerita, termasuk misi cerita yang tidak muncul dan progres misi opsional yang terhenti. Satu contoh yang disebut namanya adalah Chapter 3: sesudah menyelesaikan misi Missing Tourists, ada pemain yang tidak bisa berganti karakter, dan masalah itu sudah diperbaiki. Misi Catering Truck yang bisa muncul dua kali dan menghalangi penyelesaian juga sudah ditangani.",
+        "Perbaikan teknisnya juga luas. Update ini memperbaiki penyebab game crash, layar hitam, dan audio yang hilang atau tidak sinkron. Cuaca yang macet dan tidak berubah juga diperbaiki, begitu pula peringatan autosave yang muncul secara keliru. Di Xbox, ada perbaikan untuk frame rate yang keliru sesudah pemain melanjutkan game dari jeda. Salah satu perbaikan yang paling banyak dibicarakan pemain adalah karakter yang bisa terjebak dalam kondisi berkeringat terus-menerus, dan itu juga sudah diperbaiki.",
+        "Kendaraan dan penduduk kota ikut disentuh. Rockstar memperbaiki kendaraan yang menghilang, menembus permukaan, atau jatuh menembus tanah, serta masalah kecepatan lalu lintas dan kerusakan kendaraan. Perilaku NPC dan karakter pendamping juga diperbaiki, termasuk gerakan, animasi, dan senjata yang bermasalah. Sejumlah media menghitung catatan perbaikannya memuat 117 butir dalam sepuluh kategori, walaupun Rockstar sendiri tidak menuliskan totalnya di pengumuman resmi.",
+        "Ukuran unduhannya dilaporkan sekitar 1,2 GB di PS5 dan sekitar 2,3 GB di Xbox Series X|S. Seperti update sebelumnya, Rockstar membagikannya secara bertahap, jadi sebagian pemain menerimanya beberapa jam lebih lambat. Itu normal dan bukan tanda ada yang rusak di konsolmu. Kalau update belum muncul, periksa pembaruan game lewat menu konsol, pastikan ruang kosong cukup, lalu mulai ulang konsol dan periksa lagi.",
+        "Yang tidak dibawa update ini sama pentingnya untuk diketahui. Tidak ada misi baru, kendaraan baru, mode online, atau versi PC. GTA 6 tetap hanya untuk PS5 dan Xbox Series X|S, dan mode online memang belum dirilis sampai saat ini. Update ini murni perawatan, dan itu kabar baik: Rockstar memperbaiki dulu fondasinya sebelum menambah isi.",
+        "Sesudah memasang update, periksa nomor versinya di menu game atau di info game konsolmu. Kalau kamu sempat terjebak di sebuah misi sebelum update, muat save terakhir dan coba lagi, karena perbaikan progresi biasanya langsung berlaku tanpa perlu memulai ulang cerita. Dan seperti biasa, buat save manual di slot terpisah sebelum misi besar, supaya selalu ada jalan kembali kalau sesuatu yang tidak terduga muncul lagi."
+      ],
+      "readMinutes": 3,
+      "_words": 450
     }
   ]
 }
