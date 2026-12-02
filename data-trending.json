@@ -1,76 +1,197 @@
 {
- "updated": "2026-12-02T18:07:13+08:00",
- "edition": "malam",
- "items": [
-  {
-   "topic": "Reuni Akbar 212 di Monas, 6.000 Peserta",
-   "label": "Reuni Akbar 212 di Monas, 6.000 peserta hadir",
-   "keyword": "212",
-   "kategori": "Politik",
-   "rank": 1
-  },
-  {
-   "topic": "Jensen Huang Diperiksa Kongres AS",
-   "label": "Jensen Huang diperiksa Kongres AS soal skandal mata-mata",
-   "keyword": "Huang",
-   "kategori": "Teknologi",
-   "rank": 2
-  },
-  {
-   "topic": "Komisi III DPR Kirim Tim ke Kendari",
-   "label": "Komisi III DPR kirim tim ke Kendari usut asrama Papua",
-   "keyword": "Kendari",
-   "kategori": "Politik",
-   "rank": 3
-  },
-  {
-   "topic": "Fin.K.L Comeback Setelah 21 Tahun",
-   "label": "Fin.K.L comeback setelah 21 tahun",
-   "keyword": "Fin.K.L",
-   "kategori": "Entertainment",
-   "rank": 4
-  },
-  {
-   "topic": "Nathan Tjoe-A-On Cetak Gol di Belanda",
-   "label": "Nathan Tjoe-A-On cetak gol di Belanda",
-   "keyword": "Nathan",
-   "kategori": "Olahraga",
-   "rank": 5
-  },
-  {
-   "topic": "OpenAI Gugat Balik Apple Rp1 Miliar Lebih",
-   "label": "OpenAI gugat balik Apple, tuntut ganti rugi",
-   "keyword": "OpenAI",
-   "kategori": "Sains",
-   "rank": 6
-  },
-  {
-   "topic": "PMI Manufaktur 54,8, Tertinggi 61 Bulan",
-   "label": "PMI manufaktur 54,8, tertinggi 61 bulan",
-   "keyword": "PMI",
-   "kategori": "Ekonomi",
-   "rank": 7
-  },
-  {
-   "topic": "Kali Krukut Meluap, 148 Keluarga Terendam",
-   "label": "Kali Krukut meluap, 148 keluarga terendam",
-   "keyword": "Krukut",
-   "kategori": "Bencana",
-   "rank": 8
-  },
-  {
-   "topic": "I.League Batalkan Laga Persipura",
-   "label": "I.League batalkan laga Persipura vs De Red FC",
-   "keyword": "Persipura",
-   "kategori": "Olahraga",
-   "rank": 9
-  },
-  {
-   "topic": "Festival Tak Dung-dung di Benteng Marlborough",
-   "label": "Festival Tak Dung-dung di Benteng Marlborough",
-   "keyword": "Dung-dung",
-   "kategori": "Budaya",
-   "rank": 10
-  }
- ]
+  "updated": "2026-12-02T18:07:13+08:00",
+  "edition": "malam",
+  "items": [
+    {
+      "topic": "Reuni Akbar 212 di Monas, 6.000 Peserta",
+      "label": "Reuni Akbar 212 di Monas, 6.000 peserta hadir",
+      "keyword": "212",
+      "kategori": "Politik",
+      "rank": 1,
+      "slug": "reuni-akbar-212-di-monas-6-000-peserta",
+      "body": [
+        "JAKARTA. Reuni Akbar 212 digelar di kawasan Monumen Nasional (Monas), Jakarta Pusat, pada Rabu, 2 Desember 2026. Kegiatan yang dikemas sebagai zikir dan doa bersama itu dijadwalkan berlangsung mulai pukul 17.00 WIB hingga tengah malam, dan diperkirakan dihadiri sekitar 6.000 peserta. Angka itu merupakan perkiraan sementara kepolisian, disampaikan oleh Kepala Bidang Humas Polda Metro Jaya Komisaris Besar Polisi Budi Hermanto pada Selasa, 1 Desember 2026.",
+        "Reuni tahun ini menandai satu dekade Aksi 212, demonstrasi besar pada 2 Desember 2016 menjelang Pemilihan Gubernur Jakarta 2017. Penyelenggaranya, Persaudaraan Alumni (PA) 212, mengusung tema utama Adili Jokowi dan Gengnya. Pimpinan PA 212, Rizieq Shihab, mengajak masyarakat hadir melalui sebuah video yang diputar pada Sabtu, 28 November 2026. Dari Istanbul saya serukan, ayo hadiri acara Satu Dekade Aksi Reuni Akbar 212 pada hari Rabu malam tanggal 2 Desember 2026 di Monas, Jakarta dengan tema utama Adili Jokowi dan Gengnya, kata Rizieq.",
+        "Dalam video itu Rizieq juga menyampaikan sejumlah tuntutan terhadap Presiden ketujuh RI Joko Widodo, antara lain dugaan Islamofobia serta pengusutan kematian petugas Pemilu 2019, Tragedi Kanjuruhan 2022, dan kematian enam anggota Laskar FPI dalam peristiwa KM50 pada 2020. Ketua DPP Advokat Persaudaraan Islam, Aziz Yanuar, menyebut Adili Jokowi sebagai salah satu tema yang diusung pada reuni kali ini. Selain itu, reuni ini juga memadukan doa untuk solidaritas Palestina dengan penyampaian aspirasi penegakan hukum nasional.",
+        "Rangkaian acara dimulai pukul 17.00 WIB dengan salat Magrib dan Isya berjemaah, lalu zikir, istigasah, munajat, kasidah, tilawah Al-Quran, menyanyikan lagu Indonesia Raya, dan sambutan sejumlah tokoh. Acara direncanakan berakhir pada Kamis, 3 Desember 2026, pukul 00.00 WIB.",
+        "Polda Metro Jaya menyiapkan pengamanan dengan pendekatan persuasif dan humanis. Kami siap memberikan pelayanan dan pengamanan agar kegiatan berjalan aman, tertib, dan lancar. Kami juga memperhatikan kepentingan masyarakat lainnya yang beraktivitas di sekitar kawasan Monas, ujar Budi Hermanto. Direktorat Lalu Lintas Polda Metro Jaya juga mengingatkan pengguna jalan akan potensi kepadatan di sekitar Monas. Akan ada kegiatan masyarakat pada Rabu, 2 Desember 2026, pukul 17.00 WIB hingga selesai di kawasan Monumen Nasional (Monas), diperkirakan terjadi peningkatan volume kendaraan dan kepadatan arus lalu lintas di sekitar lokasi kegiatan, kata Direktur Lalu Lintas Polda Metro Jaya Komisaris Besar Polisi Firman Darmansyah.",
+        "Polisi menyiapkan tujuh lokasi kantong parkir di kawasan Monas dan Kemayoran. Di kawasan Monas: Silang Monas Tenggara untuk 50 bus, parkir Stasiun Gambir untuk 400 mobil dan 200 sepeda motor, parkir Masjid Istiqlal untuk 600 mobil, parkir IRTI untuk 100 mobil dan 150 sepeda motor, serta parkir Lapangan Banteng untuk 50 mobil. Di Kemayoran: parkir JIExpo untuk 600 bus dan Jalan Benyamin Sueb untuk 800 bus.",
+        "Rekayasa lalu lintas disiapkan secara situasional. Ruas yang perlu diantisipasi meliputi Jalan Medan Merdeka Barat, Jalan Medan Merdeka Utara, dan Jalan Medan Merdeka Selatan, serta Jalan MH Thamrin, Jalan Kebon Sirih, Jalan Abdul Muis, dan sejumlah ruas di sekitar Istana Negara. Polisi menyiapkan lima jalur alternatif, antara lain Harmoni menuju Bundaran HI, Tanah Abang menuju Senen, Senen menuju Grogol atau Tomang, Menteng menuju Tanah Abang, serta Gambir menuju Kota Tua. Pengguna jalan diimbau memperhatikan arahan petugas dan menyesuaikan waktu perjalanan selama kegiatan berlangsung."
+      ],
+      "source": "GenVoice",
+      "sourceUrl": "https://genvoice.id/02-12-2026/reuni-akbar-212-di-monas-hari-ini-cek-lokasi-parkir-dan-5-jalur-alternatif-jakarta"
+    },
+    {
+      "topic": "Jensen Huang Diperiksa Kongres AS",
+      "label": "Jensen Huang diperiksa Kongres AS soal skandal mata-mata",
+      "keyword": "Huang",
+      "kategori": "Teknologi",
+      "rank": 2,
+      "slug": "jensen-huang-diperiksa-kongres-as",
+      "body": [
+        "WASHINGTON. Direktur Utama Nvidia Jensen Huang, 63 tahun, diperiksa anggota Kongres Amerika Serikat pada Selasa, 1 Desember 2026, di Gedung Rayburn, Capitol Hill. Pemeriksaan tertutup yang direkam itu digelar pimpinan dan anggota senior Komisi Luar Negeri DPR serta Komite Khusus China DPR, dan berlangsung hampir 12 jam dengan jeda pemungutan suara dan istirahat. Huang datang memakai setelan gelap, bukan jaket kulit yang menjadi ciri khasnya, dan tidak menjawab pertanyaan wartawan saat tiba.",
+        "Pemeriksaan ini berpusat pada dua hal: hubungan Huang dengan Alice Huang, eksekutif perusahaan cloud Singapura Megaspeed International yang diduga menjadi aset intelijen China, dan dugaan penyelundupan chip AI Nvidia ke China. Alice Huang tidak memiliki hubungan keluarga dengan Jensen Huang. Dalam pernyataan yang disiapkan, Huang menyatakan tidak percaya Alice adalah mata-mata China, tidak pernah menerima peringatan intelijen dari pemerintah AS tentang dirinya, dan tidak mengetahui adanya pengalihan chip Nvidia oleh Megaspeed.",
+        "Huang juga mengakui kesalahannya di hadapan anggota dewan. Saya membuat kesalahan serius dalam kehidupan pribadi saya. Saya tidak setia kepada istri saya. Tindakan saya menyakiti dia, anak-anak kami, dan keluarga kami, ujarnya. Ia menambahkan, Saya tidak memenuhi standar yang diharapkan dari semua orang di Nvidia. Saya bertanggung jawab penuh atas kesalahan ini.",
+        "Anggota dewan dari kedua partai menyatakan skeptis terhadap jawaban Huang. Ketua Komite Khusus China, John Moolenaar dari Partai Republik, mengatakan kepada wartawan seusai pemeriksaan bahwa kredibilitas keamanan nasional Huang telah terpukul keras. Ketua Komisi Luar Negeri, Brian Mast, mengatakan Huang berulang kali mengaku tidak tahu saat ditanyai soal-soal kunci, termasuk soal kewajiban izin keamanannya untuk melaporkan hubungan dengan warga negara asing. Anggota Demokrat senior Komisi Luar Negeri, Gregory Meeks, mengatakan Huang mengakui chip AI canggih telah sampai ke China, tetapi tidak mengatakan bahwa itu chip Nvidia.",
+        "Anggota Demokrat senior Komite Intelijen, Jim Himes, mengatakan pertanyaan kuncinya adalah hubungan Alice dengan Kementerian Keamanan Negara China, dinas intelijen utama China. Kami masih belum tahu apa hubungan dia dengan MSS. Itulah pertanyaan kuncinya. Kami perlu tahu apa yang mungkin dikatakan Jensen kepadanya, kata Himes. Komite Intelijen sendiri batal ikut dalam pemeriksaan setelah ketuanya dari Partai Republik menarik keikutsertaan pada menit terakhir dan meminta pengarahan rahasia terpisah, keputusan yang dikecam Pemimpin Demokrat DPR Hakeem Jeffries.",
+        "Kasus ini berawal jauh sebelum pemeriksaan. Pada Mei 2025, televisi Taiwan merekam Huang makan malam dengan Alice Huang di sela pameran teknologi Computex di Taipei. Pada 9 Oktober 2025, The New York Times melaporkan pejabat AS menyelidiki dugaan pengalihan prosesor AI Nvidia yang dibeli Megaspeed ke China. Pada musim semi 2026, Menteri Luar Negeri Marco Rubio disebut mengawasi penyusunan memo intelijen rahasia yang memperingatkan bahwa Kementerian Keamanan Negara China membina Alice Huang untuk mengumpulkan informasi lewat hubungan pribadinya dengan Huang. Pada 29 Oktober 2026, The New York Times melaporkan pejabat intelijen AS menduga Alice memata-matai untuk Beijing.",
+        "Pada 4 November 2026, ketua tiga komite DPR, termasuk Moolenaar dan Mast, mengirim surat meminta pengarahan tertutup dari Huang. Pada 8 November, Huang mengakui perselingkuhan dalam surat kepada karyawan. Saya tidak setia kepada istri saya. Tidak ada alasan untuk apa yang saya lakukan. Saya sangat menyesal, tulisnya. Pada 11 dan 12 November, setelah laporan tentang perselingkuhan lain muncul, Huang mengundurkan diri sebagai direktur utama, presiden, dan direktur Nvidia, mengakhiri 33 tahun memimpin perusahaan yang ia dirikan pada 1993. Direktur Keuangan Colette Kress ditunjuk sebagai direktur utama sementara.",
+        "Pada 16 November, Departemen Perdagangan AS menerbitkan aturan yang mewajibkan izin ekspor untuk pengiriman chip AI canggih ke perusahaan di Singapura, Malaysia, Thailand, Indonesia, dan Brasil, untuk menutup celah penyelundupan lewat negara ketiga. Sehari kemudian, Kress melaporkan pendapatan kuartal ketiga fiskal sebesar 115,8 miliar dolar AS, rekor perusahaan, dan mengumumkan penghentian penjualan chip AI H200 ke China. Saham Nvidia tercatat turun sekitar 35 persen dari puncak awal Oktober.",
+        "Hanya 11 hari setelah pengunduran diri diumumkan, pada 22 dan 23 November, dewan direksi Nvidia memutuskan dengan suara bulat mengangkat kembali Huang sebagai direktur utama, presiden, dan direktur. Presiden Donald Trump kemudian mengonfirmasi ia turun tangan membela kembalinya Huang, seraya menyamakannya dengan mengeluarkan Babe Ruth dari tim bisbol Yankees. Menjelang pemeriksaan, pada 30 November, Nvidia mengumumkan rencana merekrut tiga pejabat senior kepatuhan dan keamanan, termasuk kepala kepatuhan baru, serta meluncurkan alat pelacak verifikasi lokasi untuk pusat data di luar negeri.",
+        "Departemen Kehakiman AS menyelidiki Megaspeed dan perusahaan lain yang terkait dengan Alice Huang. Penasihat umum Nvidia, Tim Teter, dijadwalkan menjalani pemeriksaan tercatat pada Rabu, 2 Desember, dan Huang dijadwalkan memberikan kesaksian publik di hadapan Komite Perbankan Senat pada Kamis. Pimpinan komite menargetkan transkrip pemeriksaan tertutup dirilis sebelum Kamis."
+      ],
+      "source": "Fox Business",
+      "sourceUrl": "https://foxbusiness.com/fox-news-tech/jensen-huang-nvidia-controversy-timeline-scandal-resignation-congressional-probe"
+    },
+    {
+      "topic": "Komisi III DPR Kirim Tim ke Kendari",
+      "label": "Komisi III DPR kirim tim ke Kendari usut asrama Papua",
+      "keyword": "Kendari",
+      "kategori": "Politik",
+      "rank": 3,
+      "slug": "komisi-iii-dpr-kirim-tim-ke-kendari",
+      "body": [
+        "JAKARTA. Komisi III DPR mengirim tiga anggotanya ke Kendari, Sulawesi Tenggara, pada Rabu, 2 Desember 2026, untuk mengusut pembakaran asrama mahasiswa Papua. Asrama mahasiswa asal Nduga itu dibakar pada Selasa, 1 Desember 2026, malam hingga Rabu dini hari, setelah bentrokan antara kelompok pemuda dan mahasiswa Papua. Satu warga Papua meninggal dunia, puluhan orang luka-luka, dan 72 mahasiswa Papua dievakuasi ke markas Kepolisian Daerah Sulawesi Tenggara untuk mendapat perlindungan.",
+        "Ketua Komisi III DPR, Habiburokhman, mengutuk keras pembakaran itu dalam konferensi pers di Kompleks Parlemen, Jakarta, Rabu, 2 Desember 2026. Kami mengutuk keras pembakaran tersebut dan tidak bisa ditolerir. Kami meminta agar pelaku kekerasan dan pembakaran tersebut ditindak secara hukum dengan tegas, tanpa adanya perlindungan atau keistimewaan apa pun, kata Habiburokhman.",
+        "Tim yang dikirim terdiri dari Bahtra Banong dari daerah pemilihan Sulawesi Tenggara, Soedeson Tandra dari daerah pemilihan Papua, dan Yan Permenas Mandenas, juga anggota DPR dari Papua. Kami dari Komisi III hari ini juga akan mengirimkan tim ke Kendari untuk mengecek langsung dan untuk berkomunikasi dengan mitra kami, yaitu kepolisian, ujar Habiburokhman. Tim itu ditugaskan berkoordinasi dengan kepolisian, menggali informasi mengenai penyebab kericuhan, serta memastikan kondisi dan perlindungan mahasiswa Papua di Kendari.",
+        "Habiburokhman juga menyerukan semua pihak menahan diri selama penanganan berlangsung. Kami menyerukan kepada para pihak untuk cool down. Kami yakinkan bahwa kami akan melakukan upaya terbaik mengawal kasus ini dengan sangat serius. Siapa yang melakukan kesalahan harus ditindak dengan tegas, siapa pun, ujarnya.",
+        "Kericuhan bermula dari aksi unjuk rasa Aliansi Mahasiswa Papua di Bundaran Kantor Gubernur Sulawesi Tenggara, Kendari, pada Selasa, 1 Desember 2026, untuk memperingati deklarasi kemerdekaan Papua yang diperingati setiap 1 Desember. Aksi yang semula dikawal aparat itu berlanjut menjadi bentrokan pada malam hingga Rabu dini hari, ketika asrama mahasiswa asal Nduga diserang orang tak dikenal dan terbakar. Beredarnya video pembakaran asrama itu kemudian memicu kemarahan warga di Sorong dan sejumlah kota di Papua.",
+        "Data korban masih bergerak pada Rabu siang. Sejumlah laporan menyebut 29 orang luka-luka hingga Rabu siang, sementara data penanganan korban yang dikutip media lain mencatat 38 orang luka-luka. Pemerintah, melalui Menteri Koordinator Politik dan Keamanan Dudung Abdurachman, mencatat total tujuh orang tewas dan 22 luka akibat kerusuhan di Kendari dan Jayapura, dengan rincian satu tewas di Kendari dan enam tewas di Jayapura, termasuk polisi AKP Freddy Nixon Julis Simetau. Kabar yang menyebut 18 mahasiswa tewas ditegaskan sebagai hoaks oleh Gubernur Papua Tengah, Meky Nawipa.",
+        "Komisi III menyatakan akan mengawal penyelesaian perkara ini secara serius. Dampak kerusuhan sudah merembet ke agenda lain pada hari yang sama, antara lain pembatalan laga I.League Cup antara Persipura Jayapura dan De Red FC di Stadion Lukas Enembe, Jayapura, karena situasi keamanan dinilai belum memungkinkan. Aparat diminta menindak pelaku kekerasan dan pembakaran tanpa pandang bulu, sementara mahasiswa Papua di Kendari diminta tetap tenang selama proses hukum berjalan."
+      ],
+      "source": "Bloomberg Technoz",
+      "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129566/dpr-ke-kendari-kawal-pembakaran-asrama-mahasiswa-papua"
+    },
+    {
+      "topic": "Fin.K.L Comeback Setelah 21 Tahun",
+      "label": "Fin.K.L comeback setelah 21 tahun",
+      "keyword": "Fin.K.L",
+      "kategori": "Entertainment",
+      "rank": 4,
+      "slug": "fin-k-l-comeback-setelah-21-tahun",
+      "body": [
+        "SEOUL. Grup idola generasi pertama Fin.K.L resmi kembali beraktivitas sebagai grup lengkap setelah 21 tahun. Agensi GEMSTONE E&M mengumumkan pada 21 September 2026 bahwa keempat anggota, Lee Hyori, Ok Joo Hyun, Lee Jin, dan Sung Yuri, bersiap untuk reuni penuh Fin.K.L. Ini menjadi comeback pertama mereka dalam sekitar 21 tahun sejak single digital Forever FIN.K.L pada 2005.",
+        "Agensi yang merencanakan dan mengelola aktivitas grup itu menegaskan reuni ini bukan acara sekali lewat. GEMSTONE E&M menyebut reuni ini sebagai awal baru untuk aktivitas yang berkelanjutan. Agensi itu juga menyatakan, Fin.K.L adalah grup yang memiliki makna simbolis dalam sejarah musik populer Korea Selatan. Kami akan mengungkap berbagai aktivitas secara berurutan agar kami dapat menciptakan momen baru bersama penggemar yang telah lama menunggu Fin.K.L, demikian pernyataan agensi.",
+        "Langkah konkret pertama diambil pada 18 November 2026 pukul 15.00, ketika Fin.K.L membuka akun media sosial resmi dan merilis foto profil grup serta foto individu keempat anggota. Dalam foto-foto itu, keempatnya tampil dengan gaya serba hitam yang tegas, meninggalkan citra polos bak peri yang melekat pada mereka sejak akhir 1990-an. Sung Yu-ri membagikan foto pemotretan grup itu di akun pribadinya dengan keterangan, Seperti mimpi yang selalu kuharapkan.",
+        "Menurut Sports Chosun, pengumuman itu disampaikan beberapa hari setelah Mahkamah Agung Korea pada 12 November menguatkan putusan bebas suami Sung Yu-ri, Ahn Sung-hyun, yang didakwa atas penipuan dan penerimaan suap. Setelah putusan itu berkekuatan hukum tetap, Sung Yu-ri mengumumkan kembalinya Fin.K.L secara resmi, mengakhiri masa panjang menahan diri.",
+        "Pada 27 November, Fin.K.L mengunggah video pendek pertama lewat akun resminya dengan sapaan Hello FINKY. Dalam video itu, keempat anggota muncul bergiliran sambil membacakan potongan lirik lagu hit mereka. Penggemar menyambutnya dengan antusias, dengan komentar seperti The comedy group is back dan harapan agar grup itu segera menggelar konser. Di sisi lain, sebagian warganet mengkritik penataan gaya dan konsep foto-foto comeback tersebut.",
+        "Reuni ini dirancang sebagai proyek jangka panjang selama sekitar dua tahun, hingga 2028, ketika grup itu memperingati 30 tahun debut. Proyek yang diberi nama Fin.K.L RE:BLOOM itu berpusat pada musik dan penampilan baru, dan mencakup dokumenter, konten variety, pameran, merchandise resmi, kolaborasi merek, iklan, dan proyek penggemar. Jadwal rinci proyek itu akan diumumkan secara bertahap.",
+        "Fin.K.L debut pada 1998 dengan album pertama Blue Rain dan dicintai sebagai salah satu girl group generasi pertama, dengan lagu hit seperti Eternal Love, To My Boyfriend, Now, dan Forever. Keempat anggota sempat bersatu kembali pada 2019 untuk merilis lagu baru lewat program variety JTBC Camping Club dan merilis album terbaik, tetapi itu merupakan acara sekali saja yang berpusat pada siaran. Kembalinya Fin.K.L kali ini juga beriringan dengan kabar grup generasi pertama lain, S.E.S., sehingga memicu harapan akan kebangkitan K-pop generasi pertama menjelang peringatan 30 tahun debut masing-masing grup."
+      ],
+      "source": "Soompi",
+      "sourceUrl": "https://www.soompi.com/article/1872035wpp/fin-k-l-announces-full-group-comeback"
+    },
+    {
+      "topic": "Nathan Tjoe-A-On Cetak Gol di Belanda",
+      "label": "Nathan Tjoe-A-On cetak gol di Belanda",
+      "keyword": "Nathan",
+      "kategori": "Olahraga",
+      "rank": 5,
+      "slug": "nathan-tjoe-a-on-cetak-gol-di-belanda",
+      "body": [
+        "TILBURG. Bek tim nasional Indonesia Nathan Tjoe-A-On mencetak gol pembuka saat Willem II menyingkirkan Excelsior Rotterdam pada putaran kedua KNVB Beker 2026/2027. Laga di Stadion Koning Willem II, Tilburg, pada Rabu, 2 Desember 2026, dini hari WIB itu berakhir imbang 1-1 hingga perpanjangan waktu, sebelum Willem II menang 11-10 melalui adu penalti dan melangkah ke babak 16 besar Piala Belanda.",
+        "Nathan langsung memberi kejutan ketika pertandingan baru berjalan tiga menit. Memanfaatkan umpan Devin Haen, ia melakukan penetrasi dari tengah lapangan, masuk ke kotak penalti, lalu melepaskan tembakan kaki kiri yang membawa Willem II unggul 1-0. Gol itu menjadi gol pertama Nathan pada musim 2026/2027 sekaligus gol keduanya sejak bergabung dengan Willem II.",
+        "Excelsior baru mampu menyamakan kedudukan pada menit ke-62 melalui Lennard Hartjes, dan skor 1-1 bertahan hingga waktu normal maupun perpanjangan waktu selesai. Nathan tampil sebagai starter dan bermain selama 105 menit sebelum digantikan Alessandro Ciranni, sehingga ia tidak ikut dalam adu penalti. Penentuan pemenang berlangsung panjang dan berakhir 11-10 untuk Willem II setelah tendangan terakhir Excelsior, yang dieksekusi Jan Plug, berhasil digagalkan.",
+        "Willem II tampil dengan formasi 4-2-3-1 dan Nathan dipasang sebagai bek kiri dalam susunan yang diturunkan pelatih. Laga dimulai pukul 20.00 waktu setempat dan disiarkan langsung ESPN 4. Gol Nathan lahir dari situasi satu lawan satu dengan kiper Excelsior di Piala Belanda, Celton Biai, setelah ia menerima umpan terobosan Haen saat menghadapi mantan klubnya, dan bola ditempatkan ke sudut jauh gawang. Statistik Sofascore memberikan rating 7,3 untuk Nathan, dengan catatan tiga aksi pertahanan, empat pemulihan bola, dan satu umpan kunci.",
+        "Gol ini datang pada laga kembalinya Nathan setelah menjalani sanksi kartu merah. Kemenangan ini juga menjadi pembalasan setelah Willem II kalah 0-3 dari Excelsior dalam pertandingan Liga Belanda pada September lalu. Kemenangan ini menjadi modal berharga bagi Nathan dan Willem II yang sedang terpuruk di dasar klasemen Eredivisie, dengan baru mengoleksi empat poin dari 14 laga dan belum pernah menang. Willem II selanjutnya dijadwalkan menghadapi Feyenoord di Eredivisie pada Sabtu, 5 Desember 2026.",
+        "Gol ini datang pada laga kembalinya Nathan setelah menjalani sanksi kartu merah. Kemenangan ini juga menjadi pembalasan setelah Willem II kalah 0-3 dari Excelsior dalam pertandingan Liga Belanda pada September lalu. Willem II selanjutnya dijadwalkan menghadapi Feyenoord di Eredivisie pada Sabtu, 5 Desember 2026."
+      ],
+      "source": "AFU.id",
+      "sourceUrl": "https://afu.id/olahraga/hasil-willem-ii-vs-excelsior-nathan-cetak-gol-perdana-willem-ii-menang-adu-penalti-dan-lolos-16-besar-piala-belanda"
+    },
+    {
+      "topic": "OpenAI Gugat Balik Apple Rp1 Miliar Lebih",
+      "label": "OpenAI gugat balik Apple, tuntut ganti rugi",
+      "keyword": "OpenAI",
+      "kategori": "Sains",
+      "rank": 6,
+      "slug": "openai-gugat-balik-apple-rp1-miliar-lebih",
+      "body": [
+        "CALIFORNIA. OpenAI mengajukan gugatan balik terhadap Apple di pengadilan federal California pada Jumat, 27 November 2026, dengan tuduhan pencurian rahasia dagang perangkat keras AI dan campur tangan terhadap pemasok. Menurut dokumen pengadilan yang dikutip media teknologi, ganti rugi yang dituntut ditaksir melebihi 1 miliar dolar AS. Perkara itu tercatat dengan nomor 5:26-cv-07078-EJD dan ditangani Hakim E. Davila.",
+        "Gugatan balik itu diajukan bersama mantan karyawan Apple Chang Liu dan Tang Tan, dan menjadi jawaban atas gugatan Apple yang lebih dulu menuduh OpenAI mencuri rahasia dagang. OpenAI menuding Apple memperoleh informasi rahasia pengembangan perangkat keras lewat seorang mantan karyawan yang kembali ke Apple setelah sekitar enam bulan bekerja di OpenAI. Klaim utama diajukan berdasarkan Undang-Undang Pembelaan Rahasia Dagang AS, dan OpenAI juga menuntut ganti rugi atas campur tangan terhadap kontrak pemasok serta penerapan pembatasan kerja yang dinilai melanggar hukum.",
+        "Dalam berkas gugatannya, OpenAI menilai gugatan Apple tidak akan begitu memalukan jika Apple sendiri tidak mencuri rahasia dagang OpenAI. OpenAI juga menyebut Apple menciptakan situasi yang memungkinkan perusahaan itu menuduh hampir semua mantan karyawan dan atasan baru mereka mencuri rahasia dagang, melalui pintu jebakan dalam kebijakan dan produk, serta mendorong karyawan memakai akun pribadi iCloud dan iMessage untuk urusan pekerjaan.",
+        "Jika Apple bisa bersaing dengan OpenAI berdasarkan kemampuan, mereka akan melakukannya. Tapi mereka tidak bisa. Jadi Apple malah berusaha memanfaatkan ukuran dan kekayaannya untuk menghambat persaingan dari OpenAI melalui berbagai tindakan melawan hukum, tidak adil, dan melanggar aturan, demikian pernyataan OpenAI dalam berkas gugatan. OpenAI menggambarkan situasi karyawan yang ingin pindah seperti Hotel California: Anda bisa keluar kapan saja, tapi tidak akan pernah bisa benar-benar pergi.",
+        "Tuduhan soal pemasok dirinci dalam gugatan itu. OpenAI mengklaim Apple menekan mitra rantai pasok untuk mengungkap proyek OpenAI mereka, termasuk dengan meminta nama, lokasi, dan penugasan pekerja yang memiliki pengalaman di Apple. Informasi itu kemudian disebut dipakai untuk mencegah pekerja yang pernah terlibat proyek OpenAI agar tidak lagi mengerjakan pekerjaan untuk Apple. Satu pemasok yang menyediakan layanan finishing khusus dilaporkan memindahkan pekerjaan manufaktur untuk OpenAI ke shift malam agar tidak berbenturan dengan pekerjaan untuk Apple, langkah yang disebut menimbulkan kenaikan biaya bagi OpenAI. Pemasok telah menyatakan ketakutan kehilangan bisnis Apple dan memindahkan atau menjadwalkan ulang pertemuan dengan OpenAI agar Apple tidak melihatnya, demikian pernyataan OpenAI dalam berkas itu.",
+        "Dalam gugatannya, OpenAI juga menyebut sejauh ini 400 karyawan Apple telah meninggalkan Apple untuk bergabung dengan OpenAI, dan Apple ingin menakut-nakuti 400 karyawan berikutnya sebelum mereka juga pindah ke perusahaan lain. Sebelum menggugat balik, OpenAI mengirim surat peringatan kepada Apple pada Oktober 2026 dan meminta penyelidikan, pengamanan materi, serta pertanggungjawaban, yang menurut gugatan itu ditolak Apple.",
+        "Apple membantah seluruh tudingan tersebut. Perusahaan itu menyebut gugatan balik OpenAI sebagai upaya transparan untuk mengalihkan perhatian dari gugatannya sendiri, dan menyatakan pemeriksaan internal tidak menemukan materi rahasia milik OpenAI maupun hambatan di rantai manufaktur. Dalam pernyataan kepada CNN, Apple mengatakan melatih karyawan untuk memisahkan file pekerjaan dan pribadi, dan tidak menindaklanjuti klaim terhadap mantan staf yang secara tidak sengaja menyimpan file cloud terkait pekerjaan.",
+        "Akar sengketa ini adalah gugatan Apple pada Juli 2026 terhadap OpenAI dan io Products, studio perangkat keras bentukan mantan kepala desain Apple Jony Ive yang diakuisisi OpenAI senilai sekitar 6,5 miliar dolar AS pada Mei 2025. Gugatan itu juga menyeret kepala perangkat keras OpenAI Tang Tan serta mantan insinyur iPhone Chang Liu, yang dituduh mengakses dan mengunduh puluhan file perangkat keras rahasia Apple. Sidang untuk gugatan Apple terhadap OpenAI dijadwalkan mulai 19 Juli 2027. Bagi pengguna, sengketa ini belum berdampak langsung karena aplikasi ChatGPT di iPhone tetap berfungsi normal."
+      ],
+      "source": "Telset.id",
+      "sourceUrl": "https://telset.id/news/ai/openai-gugat-balik-apple-tuding-curi-rahasia-dagang-dan-tekan-pemasok"
+    },
+    {
+      "topic": "PMI Manufaktur 54,8, Tertinggi 61 Bulan",
+      "label": "PMI manufaktur 54,8, tertinggi 61 bulan",
+      "keyword": "PMI",
+      "kategori": "Ekonomi",
+      "rank": 7,
+      "slug": "pmi-manufaktur-54-8-tertinggi-61-bulan",
+      "body": [
+        "JAKARTA. Aktivitas manufaktur Indonesia semakin ekspansif pada November 2026. Purchasing Managers Index (PMI) Manufaktur Indonesia yang dirilis S&P Global pada Selasa, 1 Desember 2026, naik menjadi 54,8 dari 54,0 pada Oktober 2026. Capaian itu menjadi yang tertinggi dalam 61 bulan terakhir, atau sejak November 2021. Survei S&P Global itu dilakukan pada 12 hingga 23 November 2026.",
+        "Kenaikan ini didorong derasnya pesanan baru dari pasar domestik maupun internasional. Pesanan baru tumbuh dengan laju yang menyamai level tertinggi dalam lima tahun terakhir, sementara pesanan ekspor mencatat laju kenaikan tertinggi sejak survei dimulai pada 2011. PMI di atas 50 menandakan aktivitas industri sedang berekspansi, sementara di bawah 50 berarti kontraksi.",
+        "PMI Indonesia pada November juga lebih tinggi dibanding sejumlah negara. Amerika Serikat tercatat 54,5, Jepang 53,7, Inggris 52,7, Korea Selatan 52,4, Vietnam 52,1, Tiongkok 51,6, Malaysia 50, dan Filipina 48,4. Menteri Perindustrian Muhammad Sarmuji menyambut capaian itu dengan optimistis. Alhamdulillah. Luar biasa. PMI 54,8 tertinggi sejak November 2021, ujarnya.",
+        "Namun penguatan ini belum merata di semua subsektor. Wakil Ketua Umum Bidang Perindustrian Kamar Dagang dan Industri Indonesia, Saleh Husin, mengatakan penguatan PMI ke level 54,8 menunjukkan perbaikan aktivitas manufaktur yang cukup kuat, tetapi belum sepenuhnya merata. Berdasarkan data Indeks Kepercayaan Industri Kementerian Perindustrian November 2026, 18 dari 23 subsektor industri pengolahan telah berada dalam fase ekspansi, dengan kontribusi mencapai 85,8 persen terhadap PDB industri pengolahan nonmigas, kata Saleh Husin kepada InvestorTrust, Rabu, 2 Desember 2026.",
+        "Sejumlah subsektor menunjukkan kinerja positif, antara lain industri makanan dan minuman yang tumbuh 7,09 persen serta industri kimia, farmasi, dan obat tradisional yang tumbuh 8,10 persen pada Triwulan III 2026. Meski demikian, masih terdapat lima subsektor yang mengalami kontraksi, yaitu industri minuman, kayu dan barang dari kayu, pencetakan, bahan kimia, serta peralatan listrik, sehingga diperlukan dukungan yang lebih terarah agar peningkatan permintaan dan produksi dapat dirasakan secara lebih merata, tutur Saleh Husin.",
+        "Di tengah penguatan permintaan, industri masih menghadapi tekanan biaya akibat kenaikan harga bahan baku, pelemahan rupiah, dan gangguan pasokan. Pelaku industri cenderung hanya meneruskan sebagian kenaikan biaya itu ke harga jual, sementara sebagian lainnya masih ditanggung perusahaan untuk menjaga daya saing dan mempertahankan permintaan. Ke depan, stabilitas nilai tukar, kelancaran pasokan bahan baku, serta ketersediaan energi dengan harga kompetitif menjadi faktor penting untuk menjaga keberlanjutan industri, tegas Saleh Husin.",
+        "Kunci agar momentum manufaktur berlanjut hingga 2027, menurut Saleh Husin, adalah memastikan penguatan pesanan saat ini benar-benar berlanjut menjadi peningkatan produksi, investasi, dan penyerapan tenaga kerja. Pemerintah perlu menjaga permintaan domestik, memperluas akses pasar ekspor, memperkuat rantai pasok dan ketersediaan bahan baku, serta mendorong efisiensi dan produktivitas industri. Bila momentum ini terjaga, ekspansi manufaktur diharapkan membuka lapangan kerja baru dan memperkuat ekspor nasional."
+      ],
+      "source": "InvestorTrust",
+      "sourceUrl": "https://investortrust.id/business/124323/pmi-manufaktur-indonesia-tertinggi-dalam-5-tahun-terakhir-lampaui-china-dan-as"
+    },
+    {
+      "topic": "Kali Krukut Meluap, 148 Keluarga Terendam",
+      "label": "Kali Krukut meluap, 148 keluarga terendam",
+      "keyword": "Krukut",
+      "kategori": "Bencana",
+      "rank": 8,
+      "slug": "kali-krukut-meluap-148-keluarga-terendam",
+      "body": [
+        "JAKARTA. Luapan Kali Krukut memicu banjir di sejumlah kawasan Jakarta Selatan pada Selasa malam, 1 Desember 2026. Air sungai yang meluap setelah hujan deras merendam Jalan TB Simatupang, permukiman Kelurahan Pondok Labu, dan Kelurahan Jagakarsa, dengan genangan terdalam mencapai 150 sentimeter di kawasan permukiman. Sekitar 148 kepala keluarga terdampak, dan hingga Rabu pagi sebagian besar titik genangan dilaporkan telah surut.",
+        "Hujan dengan intensitas 135 milimeter yang turun dalam rentang dua jam menjadi pemicu utama meluapnya sungai. Tinggi muka air di Pos Krukut Hulu sudah berstatus Siaga 3 sejak pukul 17.00 WIB, sekitar tiga jam sebelum air akhirnya merangsek ke badan jalan dan permukiman pada sekitar pukul 20.00 WIB. Staf Khusus Gubernur DKI Jakarta Bidang Komunikasi Publik, Chico Hakim, menyatakan hujan ekstrem sebagai penyebab luapan. Hujan dengan intensitas tinggi mencapai 135 mm dalam dua jam memicu luapan Kali Krukut, ujarnya.",
+        "Di Jalan TB Simatupang, air yang meluap mencapai ketinggian 30 hingga 50 sentimeter. Genangan itu membuat arus kendaraan tersendat dan memicu kemacetan panjang pada jam-jam sibuk malam, sebelum lalu lintas kembali normal sekitar pukul 00.00 WIB. Genangan juga sempat muncul di Jalan Moch Kafi I, Kelurahan Cipedak, Kecamatan Jagakarsa, serta Jalan Raya Lenteng Agung, Kelurahan Srengseng Sawah, sebelum akhirnya surut.",
+        "Di permukiman, banjir paling parah terjadi di RT 10, RT 11, RT 12, dan RT 13 RW 03 Pondok Labu, yang terendam air hingga 150 sentimeter dan berdampak pada sekitar 148 kepala keluarga. Data BPBD DKI Jakarta mencatat, hingga Rabu pukul 05.00 WIB, 12 RT yang sebelumnya tergenang telah surut total. Masih tersisa satu RT di Kelurahan Pondok Labu dengan genangan setinggi 30 sentimeter, serta satu keluarga beranggotakan lima jiwa yang mengungsi di rumah dinas Kelurahan Jagakarsa. Kepala Pelaksana BPBD DKI Jakarta, Marulitua Sijabat, menyebut curah hujan tinggi dan luapan Kali Krukut menjadi penyebab genangan, dengan ketinggian air di kawasan terdampak berkisar 100 hingga 150 sentimeter.",
+        "Banjir di Pondok Labu tidak hanya dipicu curah hujan dan debit sungai yang tinggi. Lurah Pondok Labu, Nachnoer Vernier Atom, mengatakan pembangunan waduk dan tanggul di kawasan itu belum selesai sehingga air sungai lebih dulu masuk ke rumah warga. Setelah saya cek tadi, itu belum selesai dibangun, kata Vernier di lokasi, Rabu, 2 Desember 2026. Menurutnya, proyek yang belum rampung itu masih menyisakan celah yang membuat air Kali Krukut meluber. Iya, jadi tanggulnya itu setelah saya cek tadi, itu tanggulnya belum selesai dibangun, namun keburu air Kali Krukut itu masuk, ujarnya.",
+        "Ketua RT 11, Sardi, menyampaikan hal senada dan menegaskan konstruksi itu tidak jebol, melainkan belum tuntas dikerjakan. Bukan jebol, kan dia lagi dikerjain, artinya turap itu dibikin landai itu. Jadi air ke permukaan, ini tinggi kan itu kan, kata Sardi. Vernier meminta pembangunan waduk dan tanggul dipercepat, terutama karena Jakarta belakangan kerap diguyur hujan. Kita sudah mencoba untuk mengingatkan dari pihak pembangunan waduk supaya untuk mempercepat pembangunan tanggulnya, ya, mudah-mudahan di minggu ini bisa selesai, jelasnya.",
+        "Pemerintah Provinsi DKI Jakarta menyiagakan 589 pintu air, 709 pompa, dan 1.236 personel gabungan untuk mengantisipasi potensi hujan ekstrem sesuai prakiraan BMKG. Petugas BPBD, Dinas Sumber Daya Air, dan Dinas Penanggulangan Kebakaran dan Penyelamatan diterjunkan memantau lokasi hingga air benar-benar surut. Gubernur DKI Jakarta Pramono Anung juga meminta petugas Dinas Perhubungan segera turun ke lapangan mengatur lalu lintas setiap kali banjir menghambat perjalanan warga. Genangan yang terjadi di Jalan TB Simatupang, Jakarta Selatan, akibat luapan Kali Krukut pada Selasa malam telah surut, ujar Chico Hakim. Warga diimbau memantau kondisi melalui aplikasi JAKI dan menghubungi Jakarta Siaga 112 dalam keadaan darurat. Normalisasi Kali Krukut sendiri masih dikerjakan secara bertahap dan diperkirakan berlanjut hingga 2027, sementara Kelurahan Pondok Labu menyiagakan personel dan Posko Siaga Jaga Jakarta yang beroperasi 24 jam."
+      ],
+      "source": "Inforiau",
+      "sourceUrl": "https://www.inforiau.co/kali-krukut-meluap-148-keluarga-di-pondok-labu-terendam-hingga-15-meter-28151"
+    },
+    {
+      "topic": "I.League Batalkan Laga Persipura",
+      "label": "I.League batalkan laga Persipura vs De Red FC",
+      "keyword": "Persipura",
+      "kategori": "Olahraga",
+      "rank": 9,
+      "slug": "i-league-batalkan-laga-persipura",
+      "body": [
+        "JAYAPURA. I.League resmi membatalkan pertandingan I.League Cup 2026/2027 antara Persipura Jayapura dan De Red FC. Laga matchday ketiga Grup K itu semula dijadwalkan berlangsung pada Rabu, 2 Desember 2026, pukul 16.00 WIB atau 18.00 WIT di Stadion Lukas Enembe, Kabupaten Jayapura. Keputusan diambil menyusul situasi keamanan di Jayapura dan sekitarnya yang dinilai belum memungkinkan untuk menggelar pertandingan.",
+        "Pembatalan diputuskan setelah I.League mempertimbangkan perkembangan kondisi keamanan serta rekomendasi dari Polda Papua terkait penyelenggaraan laga. Menindaklanjuti rekomendasi itu, Match Commissioner menggelar rapat darurat dengan melibatkan pihak-pihak terkait untuk membahas situasi dan pelaksanaan pertandingan. Dalam kondisi saat ini, pertandingan tidak memungkinkan untuk diselenggarakan dengan memenuhi standar keamanan, keselamatan, dan kenyamanan seluruh pihak yang terlibat, demikian pernyataan resmi I.League.",
+        "Ketua Panitia Pelaksana Persipura, Jack Komboy, menjelaskan seluruh persiapan pertandingan sebenarnya telah diselesaikan. Ia memastikan keputusan itu merupakan pembatalan permanen untuk pertandingan tersebut, bukan penundaan sementara, sehingga tidak ada jadwal pengganti untuk mempertemukan kedua kesebelasan dalam ajang tersebut. Yang jelas dari I-League, konfirmasi resminya itu dibatalkan sehingga tidak ada lagi partai berikutnya. Jadi Persipura dan De Red bisa tetap fokus ke Liga 2, kata Jack Komboy. Menurutnya, pemulihan situasi keamanan menjadi hal penting agar agenda pertandingan pada 12 Desember mendatang dapat terlaksana sesuai rencana.",
+        "Keterangan panitia soal jadwal masih menyisakan perbedaan. Wakil Ketua Panitia Pelaksana Persipura, Fison Merauje, membenarkan penundaan atau pembatalan pertandingan, tetapi belum bisa memastikan jadwal terbaru dari kedua tim. Pertandingan tunda, kita masih menunggu keputusan operator I.League terkait jadwal baru, ungkap Fison Merauje. I.League sendiri belum mengumumkan informasi lebih lanjut mengenai penjadwalan ulang pertandingan tersebut.",
+        "Secara klasemen, laga ini sudah tidak menentukan kelolosan. Persipura dan De Red FC sama-sama sudah tidak memiliki peluang lolos ke babak selanjutnya setelah keduanya dikalahkan PSM Makassar, yang mengunci juara Grup K dengan enam poin. Namun laga ini tetap memiliki gengsi tersendiri bagi kedua tim yang berkiprah di Championship 2026/2027, kompetisi kasta kedua Indonesia. Dengan kepastian pembatalan, kedua tim dapat kembali memusatkan perhatian pada kompetisi Liga 2.",
+        "Latar pembatalan ini adalah kerusuhan di Jayapura yang terjadi sejak Rabu dini hari, buntut dari aksi unjuk rasa mahasiswa Papua di Kendari, Sulawesi Tenggara, pada Selasa, 1 Desember 2026, yang berakhir ricuh dan berujung pada pembakaran asrama mahasiswa Papua. Pemerintah mencatat tujuh orang tewas dan 22 luka akibat kerusuhan di Kendari dan Jayapura. I.League berharap situasi keamanan di Jayapura dan wilayah sekitarnya segera membaik sehingga kembali kondusif."
+      ],
+      "source": "Skor.id",
+      "sourceUrl": "https://skor.id/posts/795463/i-league-batalkan-laga-persipura-jayapura-vs-de-red-fc-ini-alasannya"
+    },
+    {
+      "topic": "Festival Tak Dung-dung di Benteng Marlborough",
+      "label": "Festival Tak Dung-dung di Benteng Marlborough",
+      "keyword": "Dung-dung",
+      "kategori": "Budaya",
+      "rank": 10,
+      "slug": "festival-tak-dung-dung-di-benteng-marlborough",
+      "body": [
+        "BENGKULU. Pemerintah Kota Bengkulu menggelar Festival Tak Dung-Dung pada 2 hingga 6 Desember 2026 di kawasan bersejarah Benteng Marlborough. Perhelatan seni dan budaya yang digagas Dinas Pariwisata Kota Bengkulu itu tidak hanya menjadi panggung pelestarian tradisi musik perkusi daerah, tetapi juga diarahkan untuk memperkuat daya tarik wisata dan menggerakkan ekonomi kreatif lokal.",
+        "Festival ini mengusung tema Tradisi, Ritme, Kreativitas, Untuk Dunia, dengan perpaduan seni tradisional, pertunjukan musik etnik, kompetisi kreativitas, hingga kegiatan yang melibatkan pelaku usaha mikro, kecil, dan menengah. Kepala Dinas Pariwisata Kota Bengkulu, Nina Nurdin, menjelaskan nama Tak Dung-Dung memiliki filosofi yang berakar dari identitas seni musik perkusi khas daerah. Tak Dung-Dung adalah representasi bunyi yang lahir dari denyut perkusi. Sebuah ritme yang merekam energi, menyatukan tradisi, kreativitas, dan inovasi dalam harmoni bunyi yang melintasi batas budaya, ujar Nina, Rabu, 25 November 2026.",
+        "Pembukaan digelar pada Rabu, 2 Desember 2026, di Benteng Marlborough. Gerbang dibuka pukul 10.00 WIB, persiapan pembukaan dengan Tari Sekapur Sirih dan Tari Pedang dimulai pukul 16.00 WIB, pembukaan resmi oleh Wali Kota Bengkulu dijadwalkan pukul 19.00 WIB, dan malam ditutup Tari Komando serta Pagelaran Musik Etnik Nusantara mulai pukul 20.00 WIB hingga selesai. Wali Kota Bengkulu Dedy Wahyudi bersama Wakil Wali Kota Ronny PL Tobing mengajak seluruh warga hadir dan memeriahkan festival yang berlangsung lima hari itu. Ayo adik sanak warga Kota Bengkulu, mari kita datang dan saksikan acara program terbaik dari Dinas Pariwisata, yaitu program Tak Dung-dung yang akan diadakan pada tanggal 2 sampai tanggal 6 Desember ini, ujar Ronny.",
+        "Rangkaian berlanjut pada Kamis, 3 Desember, dengan Lomba Mewarnai tingkat PAUD dan TK mulai pukul 08.00 WIB, Lomba Drum Band tingkat TK, PAUD, dan SD, serta Lomba Komposisi Perkusi Bengkulu tingkat umum pukul 15.00 WIB. Pada Jumat, 4 Desember, digelar Festival Drum Band tingkat SMP pukul 13.30 WIB, cek sound, dan Pagelaran Musik Etnik Nusantara pukul 19.30 WIB. Pada Sabtu, 5 Desember, agenda meliputi Lomba Musik Dol Anak-Anak pukul 09.00 WIB di Benteng Marlborough, Lomba Drum Band tingkat SMA pukul 14.00 WIB di Kampung Cina Town, cek sound talenta nasional pukul 15.00 WIB, dan Pagelaran Musik Etnik Nusantara pada malam hari.",
+        "Selain lomba dan pertunjukan, festival ini menghadirkan stan kuliner lokal, bazar UMKM, jalan santai komunitas, dan gerak komando TNI dan Polri. Dedy Wahyudi menyebut Festival Tak Dung-Dung sebagai agenda rutin tahunan khusus untuk para seniman perkusi atau alat pukul, dengan lokasi di Benteng Marlborough. Festival ini menjadi satu dari empat agenda hiburan dan kreativitas Kota Bengkulu sepanjang Desember 2026, bersama Semarak Merah Putih, Glow Night Party Run pada malam 5 Desember di Belungguk Point, dan Car Free Night Kampung Cina yang peluncurannya diundur menjadi 19 Desember karena agenda yang padat.",
+        "Pemilihan Benteng Marlborough sebagai lokasi utama memberi nilai tambah bagi festival ini. Benteng peninggalan Inggris itu, yang disebut berusia 307 tahun dalam ajakan anggota DPRD Kota Bengkulu, menjadi latar bersejarah bagi pertunjukan musik perkusi Bengkulu. Kawasan Kampung Cina Town juga dilibatkan sebagai lokasi rangkaian kegiatan pada 5 Desember. Festival ini diharapkan tidak hanya menghibur, tetapi juga memperkenalkan seni perkusi Bengkulu kepada wisatawan dan membuka peluang usaha bagi pelaku UMKM di sekitar lokasi."
+      ],
+      "source": "Publik Bisnis",
+      "sourceUrl": "https://publikbisnis.com/festival-tak-dung-dung-angkat-budaya-dan-gerakkan-ekonomi-kreatif-bengkulu-ini-jadwal-dan-agendanya/"
+    }
+  ]
 }
