@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T10:07:13",
+  "generated": "2026-12-02T21:52:10",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -149,7 +149,7 @@
           "file": "ihsg-melonjak-5338.jpg",
           "source_slug": "ihsg-melonjak-5338",
           "first_used": "2026-11-27",
-          "last_used": "2026-11-27"
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -456,6 +456,12 @@
           "source_slug": "k9-cari-dua-korban-longsor-banjarnegara",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "banjir-sumatera-712-tewas.jpg",
+          "source_slug": "banjir-sumatera-712-tewas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -480,7 +486,7 @@
           "file": "bmkg-11-wilayah-siaga-hujan-lebat.jpg",
           "source_slug": "bmkg-11-wilayah-siaga-hujan-lebat",
           "first_used": "2026-11-29",
-          "last_used": "2026-12-02"
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -664,7 +670,7 @@
           "file": "film-20261121.jpg",
           "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-02"
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -837,6 +843,12 @@
           "source_slug": "mpr-musyawarah-dulu-voting-terakhir",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "mpr-kunci-cawapres-tak-bisa-mundur.jpg",
+          "source_slug": "mpr-kunci-cawapres-tak-bisa-mundur",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -1963,6 +1975,32 @@
           "last_used": "2026-12-02"
         }
       ]
+    },
+    "Kemenkes": {
+      "aliases": [
+        "kemenkes"
+      ],
+      "images": [
+        {
+          "file": "kemenkes-pengungsian-sumatera-20261203.jpg",
+          "source_slug": "kemenkes-penyakit-pengungsian-sumatera",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Geminid": {
+      "aliases": [
+        "geminid"
+      ],
+      "images": [
+        {
+          "file": "geminid-supermoon-20261203.jpg",
+          "source_slug": "geminid-supermoon-desember-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -2950,6 +2988,46 @@
       "file": "kyber-galaxy-data-center-orbit.jpg",
       "title": "Data Center AI di Orbit Bumi",
       "first_used": "2026-12-02"
+    },
+    "banjir-sumatera-712-tewas": {
+      "file": "banjir-sumatera-712-tewas.jpg",
+      "title": "Banjir Sumatera: 712 Tewas, 507 Hilang",
+      "first_used": "2026-12-03"
+    },
+    "kerusuhan-papua-17-tewas": {
+      "file": "kerusuhan-papua-17-tewas.jpg",
+      "title": "Kerusuhan Papua: 17 Tewas, 6 Anak di Paniai",
+      "first_used": "2026-12-03"
+    },
+    "budaya-tempe-diakui-unesco": {
+      "file": "budaya-tempe-diakui-unesco.jpg",
+      "title": "Budaya Tempe Resmi Diakui UNESCO",
+      "first_used": "2026-12-03"
+    },
+    "mpr-kunci-cawapres-tak-bisa-mundur": {
+      "file": "mpr-kunci-cawapres-tak-bisa-mundur.jpg",
+      "title": "MPR Kunci Cawapres: Tak Bisa Mundur",
+      "first_used": "2026-12-03"
+    },
+    "bareskrim-kaji-panggil-jokowi": {
+      "file": "bareskrim-kaji-panggil-jokowi.jpg",
+      "title": "Bareskrim Kaji Panggil Jokowi Jadi Saksi",
+      "first_used": "2026-12-03"
+    },
+    "aktor-tabah-penemuan-meninggal": {
+      "file": "aktor-tabah-penemuan-meninggal.jpg",
+      "title": "Aktor Tabah Penemuan Siregar Meninggal Dunia",
+      "first_used": "2026-12-03"
+    },
+    "persikad-bantai-psim-4-0": {
+      "file": "persikad-bantai-psim-4-0.jpg",
+      "title": "Persikad Bantai PSIM 4-0, Lolos 12 Besar",
+      "first_used": "2026-12-03"
+    },
+    "chatgpt-bakal-bisa-telepon-sms": {
+      "file": "chatgpt-bakal-bisa-telepon-sms.jpg",
+      "title": "ChatGPT Bakal Bisa Telepon & Kirim SMS",
+      "first_used": "2026-12-03"
     }
   }
 }

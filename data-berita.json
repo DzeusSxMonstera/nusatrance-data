@@ -1,195 +1,113 @@
 {
   "edition": {
-    "date": "Rabu, 2 Desember 2026",
-    "label": "Edisi Malam"
+    "date": "Kamis, 3 Desember 2026",
+    "label": "Edisi Pagi"
   },
   "ticker": [
-    "Jayapura Rusuh, 6 Tewas — Satu Polisi Gugur",
-    "MPR: Musyawarah Dulu, Voting Jalan Terakhir",
-    "Rupiah Rekor Terlemah Rp18.399",
-    "Chip AI Rp6,12 Triliun di Indonesia",
-    "Syahrini Viral: Gaun Copot di Panggung",
-    "Sorong Rusuh, 4 Mobil Dibakar",
-    "Ninja Xpress Tutup Setelah 10 Tahun",
-    "Data Center AI di Orbit Bumi"
+    "Banjir Sumatera: 712 Tewas, 507 Hilang",
+    "Kerusuhan Papua: 17 Tewas, 6 Anak di Paniai",
+    "Budaya Tempe Resmi Diakui UNESCO",
+    "MPR Kunci Cawapres: Tak Bisa Mundur",
+    "Bareskrim Kaji Panggil Jokowi Jadi Saksi",
+    "Aktor Tabah Penemuan Siregar Meninggal Dunia",
+    "Persikad Bantai PSIM 4-0, Lolos 12 Besar",
+    "ChatGPT Bakal Bisa Telepon & Kirim SMS"
   ],
   "headlines": [
     {
-      "slug": "jayapura-rusuh-6-tewas",
-      "cat": "Peristiwa",
-      "title": "Jayapura Rusuh, 6 Tewas — Satu Polisi Gugur",
-      "excerpt": "Polda selidiki motif; situasi terkendali.",
+      "slug": "banjir-sumatera-712-tewas",
+      "cat": "Bencana",
+      "title": "Banjir Sumatera: 712 Tewas, 507 Hilang",
+      "excerpt": "BNPB perbarui data Selasa sore; 3,3 juta terdampak.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jayapura-rusuh-6-tewas.jpg",
-      "alt": "Jalanan kota di siang cerah setelah kerusuhan, polisi membantu warga",
-      "score": 9,
-      "body": [
-        "Kericuhan yang disertai pembakaran terjadi di sejumlah titik Kota Jayapura pada Rabu dini hari, 2 Desember 2026, dan menewaskan enam orang. Lima korban adalah warga sipil, sementara satu korban lainnya adalah anggota Polri. Peristiwa itu antara lain terjadi di kawasan Perumnas III, Waena, Distrik Heram, dan berlangsung sejak dini hari hingga menjelang subuh.",
-        "Anggota Polri yang gugur adalah AKP Freddy Nixon Julius Simetau, personel Direktorat Reserse Kriminal Khusus Polda Papua. Menurut keterangan Kepala Bidang Hubungan Masyarakat Polda Papua Kombes Cahyo Sukarnito, Freddy meninggal setelah terjatuh dan tidak sadarkan diri ketika membantu evakuasi serta pemadaman api. Ia sempat dibawa ke rumah sakit, tetapi nyawanya tidak tertolong.",
-        "Tiga warga sipil ditemukan meninggal di lokasi pembakaran kios mi ayam. Mereka adalah Yasmani, Suharti, dan Muhammad Rizki Iryansa. Ketiganya disebut merupakan satu keluarga dan diduga tidak sempat menyelamatkan diri ketika api membakar kios tempat mereka berada.",
-        "Dua korban sipil lainnya ditemukan di lokasi yang berbeda. Jaylani Goran Ashuruddin Rumalian, 21 tahun, ditemukan di depan ATM Perumnas III dengan luka akibat benda tumpul dan benda tajam. Sementara itu, Robby Runtuwene, 70 tahun, ditemukan di pinggir Jalan Kampung Wolker, Distrik Heram, dengan luka di kepala.",
-        "Kombes Cahyo menjelaskan bahwa kericuhan tersebut disertai pembakaran kios serta penganiayaan. Polisi masih menangani rangkaian pembakaran dan penganiayaan di sejumlah titik. Laporan media lain menyebut kerusuhan itu juga membakar bangunan dan kendaraan di kawasan Perumnas III, Waena.",
-        "Aparat keamanan mengimbau masyarakat untuk menahan diri dan tidak terprovokasi. TNI menyampaikan imbauan tersebut setelah kericuhan di Jayapura dan Kendari. Penanganan perkara di Jayapura tetap menjadi kewenangan aparat kepolisian setempat, dan penyelidikan mengenai motif serta rangkaian peristiwa masih berjalan.",
-        "Kericuhan itu terjadi di sejumlah titik sekaligus. Kawasan Perumnas III di Waena, Distrik Heram, menjadi salah satu pusat peristiwa, dengan pembakaran kios dan bangunan serta penganiayaan terhadap warga. Menurut laporan media, bangunan dan kendaraan di kawasan tersebut ikut terbakar. Peristiwa berlangsung sejak dini hari hingga menjelang subuh, ketika sebagian warga masih berada di dalam rumah dan kios mereka.",
-        "Tiga korban yang ditemukan di lokasi pembakaran kios mi ayam diduga tidak sempat menyelamatkan diri. Mereka merupakan satu keluarga. Dua korban lainnya ditemukan di lokasi yang berbeda, masing-masing di depan sebuah ATM di Perumnas III dan di pinggir jalan di Distrik Heram. Polisi mencatat luka-luka yang dialami para korban, termasuk luka akibat benda tumpul dan benda tajam serta luka di kepala.",
-        "Keterangan mengenai peristiwa ini disampaikan Kepala Bidang Hubungan Masyarakat Polda Papua Kombes Cahyo Sukarnito, yang dikutip JawaPos.com dan CNNIndonesia.com. JawaPos.com melaporkan bahwa polisi masih menangani rangkaian pembakaran dan penganiayaan di sejumlah titik. Sementara itu, TNI mengimbau masyarakat untuk menahan diri dan tidak terprovokasi, setelah kericuhan terjadi di Jayapura dan Kendari. Penanganan perkara di Jayapura tetap menjadi kewenangan aparat kepolisian setempat."
-      ]
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-712-tewas.jpg",
+      "alt": "Tim SAR dengan perahu oranye di jalan banjir kota Sumatera di siang cerah",
+      "score": 10
     },
     {
-      "slug": "mpr-musyawarah-dulu-voting-terakhir",
+      "slug": "kerusuhan-papua-17-tewas",
+      "cat": "Peristiwa",
+      "title": "Kerusuhan Papua: 17 Tewas, 6 Anak di Paniai",
+      "excerpt": "11 jenazah ditemukan di Paniai; Jayapura terkendali.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kerusuhan-papua-17-tewas.jpg",
+      "alt": "Ruko terbakar dengan asap tipis, petugas pemadam menyemprot air di siang cerah",
+      "score": 9
+    },
+    {
+      "slug": "budaya-tempe-diakui-unesco",
+      "cat": "Budaya",
+      "title": "Budaya Tempe Resmi Diakui UNESCO",
+      "excerpt": "Elemen warisan takbenda Indonesia ke-17.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/budaya-tempe-diakui-unesco.jpg",
+      "alt": "Perajin tempe menata tempe di nampan bambu di bawah sinar matahari pagi",
+      "score": 9
+    },
+    {
+      "slug": "mpr-kunci-cawapres-tak-bisa-mundur",
       "cat": "Politik",
-      "title": "MPR: Musyawarah Dulu, Voting Jalan Terakhir",
-      "excerpt": "Dasco sampaikan kesepakatan Ad Hoc; paripurna 11 Desember.",
+      "title": "MPR Kunci Cawapres: Tak Bisa Mundur",
+      "excerpt": "Amran nomor 1, Sugiono nomor 2; pakta diteken.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-musyawarah-dulu-voting-terakhir.jpg",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-kunci-cawapres-tak-bisa-mundur.jpg",
       "alt": "Gedung MPR/DPR di Jakarta di siang cerah dengan bendera merah putih",
-      "score": 9,
-      "body": [
-        "Pemilihan calon wakil presiden pengganti Gibran Rakabuming Raka di MPR RI akan mengutamakan mekanisme musyawarah sebelum voting. Hal itu disampaikan Wakil Ketua DPR RI Sufmi Dasco Ahmad setelah meninjau kesiapan Panitia Ad Hoc di Kompleks Parlemen, Senayan, Jakarta, Rabu, 2 Desember 2026.",
-        "Dasco menjelaskan bahwa Panitia Ad Hoc telah menyepakati tata cara pemilihan tersebut. Musyawarah dilakukan terlebih dahulu, dan voting baru ditempuh apabila musyawarah tidak menghasilkan kesepakatan atau kata mufakat di antara anggota MPR. Menurut Dasco, urutan itu sesuai dengan jati diri MPR sebagai Majelis Permusyawaratan Rakyat.",
-        "Penentuan tercapai atau tidaknya mufakat akan dilakukan langsung dalam sidang paripurna MPR. Dengan demikian, keputusan mengenai mekanisme lanjutan tidak ditentukan di luar forum pengambilan keputusan. Hasil pembahasan Panitia Ad Hoc selanjutnya akan dibawa ke rapat gabungan MPR untuk diselesaikan agar tahapan pemilihan dapat berlanjut.",
-        "Dasco juga memastikan unsur Dewan Perwakilan Daerah telah dilibatkan dalam pembahasan mekanisme itu. Anggota DPD turut menjadi bagian dari Panitia Ad Hoc yang menyepakati musyawarah sebagai tahapan awal. Ia menilai pelibatan DPD penting karena anggota DPD juga akan mengambil bagian dalam proses pemilihan di MPR.",
-        "Menurut Dasco, pemilihan melalui musyawarah terlebih dahulu dipilih karena MPR merupakan lembaga yang mengedepankan tradisi permusyawaratan. Tradisi itu sudah menjadi kebiasaan di MPR. Namun mekanisme voting tetap disiapkan apabila kesepakatan tidak tercapai, sehingga proses pemilihan tetap memiliki jalan keluar.",
-        "Di sisi lain, panitia masih menyusun rancangan acara dan jadwal sidang pemilihan calon wakil presiden. Dasco mengatakan rancangan itu kemungkinan baru terlihat pada minggu depan. Panitia juga masih mempertimbangkan kemungkinan kehadiran Presiden Prabowo Subianto dalam sidang tersebut, apakah sejak awal atau hanya saat pelantikan.",
-        "Panitia juga masih mengkaji apakah kedua calon wakil presiden perlu menyampaikan visi dan misi dalam proses pemilihan. Menurut Dasco, hal itu perlu dipertimbangkan karena visi dan misi calon wakil presiden semestinya sejalan dengan presiden. Selain itu, mekanisme seperti ini belum pernah terjadi di MPR, sehingga panitia akan melihat hasil rapat lanjutan.",
-        "Sementara itu, perdebatan mengenai landasan mekanisme tersebut masih berlanjut di Panitia Ad Hoc. Ketua Pelaksana Harian Panitia Ad Hoc MPR RI Benny K Harman mengatakan perdebatan itu belum selesai karena tim masih mendalami landasan konstitusional yang mengatur pengisian jabatan wakil presiden untuk sisa masa jabatan 2024-2029. Menurut Benny, persoalannya bukan soal suara terbanyak, melainkan apa kata konstitusi tentang pemilihan tersebut. Panitia berpegang pada ketentuan konstitusi dalam merumuskan mekanisme pemilihan, dan pembahasan akan diperdalam dalam rapat lanjutan.",
-        "Ketua Pelaksana Harian Panitia Ad Hoc MPR RI Benny K Harman menegaskan bahwa Panitia Ad Hoc berpegang pada ketentuan konstitusi dalam merumuskan mekanisme pemilihan. Menurut Benny, perdebatan mengenai dua mekanisme itu masih akan diperdalam dalam rapat lanjutan. Panitia Ad Hoc belum menetapkan rumusan final mengenai tata cara pemilihan pengganti Gibran.",
-        "Di sisi lain, kedua calon wakil presiden dijadwalkan hadir pukul 16.00 WIB untuk menandatangani pakta integritas sekaligus menyerahkan dokumen kelayakan yang sebelumnya telah diumumkan. Hasil pembahasan Panitia Ad Hoc itu selanjutnya akan dibawa ke rapat gabungan MPR untuk diselesaikan, agar tahapan pemilihan dapat berlanjut."
-      ]
+      "score": 8
     },
     {
-      "slug": "rupiah-rekor-terlemah-rp18399",
-      "cat": "Ekonomi",
-      "title": "Rupiah Rekor Terlemah Rp18.399",
-      "excerpt": "Sempat sentuh Rp18.405; BI belum beri sinyal suku bunga.",
+      "slug": "bareskrim-kaji-panggil-jokowi",
+      "cat": "Hukum",
+      "title": "Bareskrim Kaji Panggil Jokowi Jadi Saksi",
+      "excerpt": "Dalam penyidikan dugaan makar Listyo Sigit Cs.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rupiah-rekor-terlemah-rp18399.jpg",
-      "alt": "Gedung Bank Indonesia di Jakarta di siang cerah",
-      "score": 9,
-      "body": [
-        "Rupiah menutup perdagangan Rabu, 2 Desember 2026, di level Rp18.399 per dolar Amerika Serikat, level penutupan terlemah sepanjang sejarah. Mata uang Garuda melemah 0,16 persen pada perdagangan hari itu, setelah sempat menyentuh posisi terendah sepanjang sejarah di Rp18.405 per dolar AS pada pukul 14.00 WIB.",
-        "Level penutupan ini melanjutkan rekor pelemahan sebelumnya. Pada penutupan pasar spot Senin, 30 November 2026, rupiah berada di posisi Rp18.390 per dolar AS. Dalam dua hari perdagangan, rupiah mencatatkan dua rekor beruntun di level terlemah sepanjang masa.",
-        "Pelemahan ini memperpanjang tren depresiasi rupiah di tengah tekanan eksternal dan meningkatnya premi risiko terhadap aset domestik. Tekanan terhadap rupiah terjadi ketika dolar Amerika Serikat sendiri relatif tidak banyak berubah dan berada di kisaran 104,74.",
-        "Tekanan tidak hanya dialami rupiah. Mayoritas mata uang negara berkembang justru melemah terhadap dolar AS pada perdagangan sore itu. Ringgit Malaysia dan rupee India menjadi mata uang berkinerja buruk, dengan pelemahan masing-masing 0,74 persen dan 0,7 persen.",
-        "Mata uang Asia lain yang ikut melemah antara lain baht Thailand, peso Filipina, dolar Taiwan, dolar Singapura, dan yen Jepang. Sebaliknya, won Korea Selatan menguat sangat terbatas bersama yuan China dan yuan offshore.",
-        "Pelemahan rupiah yang beruntun ini menjadi perhatian pasar karena levelnya terus menjauhi posisi penutupan-penutupan sebelumnya. Bank Indonesia sendiri belum memberi sinyal mengenai suku bunga di tengah pelemahan rupiah yang mencatat rekor terlemah ini. Pelaku pasar kini menunggu langkah bank sentral serta perkembangan sentimen eksternal yang memengaruhi pergerakan mata uang Garuda.",
-        "Pada perdagangan Rabu itu, rupiah sempat menyentuh posisi terendah sepanjang sejarah di Rp18.405 per dolar AS pada pukul 14.00 WIB, sebelum akhirnya ditutup di Rp18.399 per dolar AS. Pelemahan 0,16 persen pada hari itu melanjutkan rekor penutupan terlemah yang baru saja dicatatkan dua hari sebelumnya.",
-        "Tekanan terhadap mata uang Asia terjadi secara luas. Ringgit Malaysia melemah 0,74 persen dan rupee India melemah 0,7 persen, menjadi dua mata uang berkinerja buruk pada sore itu. Baht Thailand, peso Filipina, dolar Taiwan, dolar Singapura, dan yen Jepang juga ikut melemah. Sebaliknya, won Korea Selatan menguat sangat terbatas bersama yuan China dan yuan offshore.",
-        "Pelemahan rupiah terjadi di tengah tekanan eksternal dan meningkatnya premi risiko terhadap aset domestik. Dolar Amerika Serikat sendiri relatif tidak banyak berubah dan berada di kisaran 104,74. Bank Indonesia sendiri belum memberi sinyal mengenai suku bunga di tengah pelemahan rupiah yang mencatat rekor terlemah ini, dan pelaku pasar kini menunggu langkah bank sentral serta perkembangan sentimen eksternal.",
-        "Grafik pergerakan rupiah dalam sebulan terakhir hingga Rabu itu menunjukkan tren pelemahan yang terus berlanjut. Level penutupan Rp18.399 menjadi yang terlemah sepanjang masa dan melampaui penutupan pasar spot Senin, 30 November 2026, yang berada di Rp18.390 per dolar AS."
-      ]
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bareskrim-kaji-panggil-jokowi.jpg",
+      "alt": "Gedung Mabes Polri dengan fasad modern dan bendera merah putih di siang cerah",
+      "score": 8
     },
     {
-      "slug": "chip-ai-rp612-triliun-indonesia",
-      "cat": "Teknologi",
-      "title": "Chip AI Rp6,12 Triliun di Indonesia",
-      "excerpt": "Dokumen Megaspeed ungkap 625 sistem komputasi.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chip-ai-rp612-triliun-indonesia.jpg",
-      "alt": "Koridor pusat data modern dengan rak server di siang cerah",
-      "score": 9,
-      "body": [
-        "Dokumen internal perusahaan Singapura Megaspeed mencatat proyek komputasi di Indonesia senilai 340 juta dolar Amerika Serikat atau sekitar Rp6,12 triliun dengan asumsi kurs Rp18.000 per dolar AS. Proyek itu disebut mencakup 625 sistem komputasi, tetapi belum diketahui apakah transaksinya berupa pembelian server fisik atau penyewaan kapasitas komputasi untuk menjalankan kecerdasan buatan.",
-        "Temuan tersebut muncul dalam investigasi yang dipublikasikan Reuters pada Selasa, 1 Desember 2026. Nama Indonesia dalam dokumen itu menambah perhatian terhadap bisnis chip Nvidia di Asia Tenggara, di tengah pengawasan Amerika Serikat atas perdagangan chip AI canggih yang berpotensi diakses perusahaan China.",
-        "Dokumen internal Megaspeed yang ditelaah Reuters berisi 110 catatan transaksi dan perjanjian bisnis selama 2024-2025. Nilai keseluruhannya mencapai 13,3 miliar dolar AS atau sekitar Rp239,4 triliun. Salah satu perusahaan yang berulang kali tercantum adalah Apex Enterprise Solutions, anak usaha raksasa teknologi China Alibaba yang berbasis di Singapura.",
-        "Catatan transaksi dalam dokumen tersebut meliputi deposit 2,12 miliar dolar AS untuk 615 modul komputasi, deposit 1,52 miliar dolar AS untuk 440 sistem komputasi berbasis chip Nvidia Blackwell, serta perjanjian senilai 445 juta dolar AS yang mencakup 2.248 modul komputasi. Selain itu terdapat pesanan 2.362 server dengan chip Nvidia H100 senilai 578 juta dolar AS.",
-        "Namun nilai 13,3 miliar dolar AS itu tidak dapat disamakan dengan pendapatan Megaspeed. Dokumen tersebut juga memuat uang muka, pinjaman, perubahan kontrak, serta transaksi yang saling tumpang tindih. Karena itu angka total tersebut tidak serta-merta menggambarkan uang yang sudah diterima perusahaan.",
-        "Catatan proyek senilai Rp6,12 triliun itu belum menjelaskan lokasi proyek, jenis chip yang digunakan, pengguna akhirnya, maupun status realisasinya. Pembelian server AI dan penyewaan kapasitas komputasi juga merupakan dua jenis transaksi yang berbeda. Pembelian server berarti pengadaan perangkat keras, sedangkan melalui penyewaan kapasitas komputasi, perusahaan dapat mengakses kemampuan pemrosesan chip AI tanpa memiliki perangkat tersebut secara fisik.",
-        "Sebagai contoh, perusahaan bisa melatih model AI menggunakan chip Nvidia yang berada di pusat data negara lain melalui layanan komputasi awan. Karena itu catatan tentang 625 sistem komputasi belum menjadi bukti bahwa 625 server Nvidia telah masuk atau beroperasi di Indonesia.",
-        "Pemerintah Amerika Serikat memasukkan Megaspeed ke daftar hitam pada 23 November 2026 karena kekhawatiran chip AI canggih Nvidia dialihkan kepada pengguna yang tidak berhak di China. Nvidia mengatakan kepada Reuters bahwa perusahaan telah memenuhi permintaan dokumen terkait Megaspeed dan bekerja sama dengan penyelidikan Kongres AS. Megaspeed sendiri tidak menanggapi permintaan komentar mengenai laporan terbaru Reuters.",
-        "Sebelumnya, Megaspeed membantah melakukan pelanggaran dan menyatakan kegiatan bisnisnya mematuhi peraturan yang berlaku. Hingga kini, Reuters belum dapat memastikan transaksi mana yang telah terealisasi, siapa pengguna akhir seluruh perangkat komputasi tersebut, ataupun apakah izin ekspor AS yang diperlukan telah diperoleh. Kemunculan nama Indonesia dalam dokumen Megaspeed juga belum membuktikan adanya pengalihan chip Nvidia melalui Indonesia menuju China."
-      ]
-    },
-    {
-      "slug": "syahrini-gaun-copot-viral",
+      "slug": "aktor-tabah-penemuan-meninggal",
       "cat": "Entertainment",
-      "title": "Syahrini Viral: Gaun Copot di Panggung",
-      "excerpt": "Ivan Gunawan naik panggung; gaun 50 kg.",
+      "title": "Aktor Tabah Penemuan Siregar Meninggal Dunia",
+      "excerpt": "Pemeran Kolor Ijo wafat di Cibinong, 55 tahun.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/syahrini-gaun-copot-viral.jpg",
-      "alt": "Panggung konser megah dengan lampu sorot emas dan gaun elegan",
-      "score": 8,
-      "body": [
-        "Syahrini baru saja menggelar konser tunggal bertajuk Syahrini: Aku Kembali Live in Concert pada Selasa malam, 1 Desember 2026, di Tennis Indoor Senayan, Jakarta. Konser yang menandai kembalinya ia ke panggung konser solo setelah vakum sekitar tujuh hingga delapan tahun ini langsung viral di media sosial.",
-        "Momen yang paling banyak dibicarakan adalah insiden gaun yang copot di atas panggung. Gaun polkadot hitam-putih Syahrini sempat terlepas saat ia menyapa penonton dari area tribun. Syahrini kemudian memanggil Ivan Gunawan dan Caren Delano ke atas panggung untuk membenahi busana secara langsung di hadapan ribuan penonton.",
-        "Sebagai desainer dan penata gaya utama konser tersebut, Ivan Gunawan dan Caren Delano naik ke atas panggung di tengah pertunjukan. Dengan sigap, keduanya mencopot ekor gaun polkadot hitam-putih yang panjang dan menggantinya dengan ekor gaun baru bermotif mawar merah. Momen bongkar-pasang gaun itu dibalut interaksi jenaka khas ketiganya, sehingga kendala kostum yang awalnya tak terduga justru berubah menjadi suguhan teaterikal yang membuat penonton tertawa dan bertepuk tangan.",
-        "Ivan dan Caren tidak sekadar tampil sebagai tim di balik layar. Keduanya tampil penuh gaya mengenakan setelan busana bertema polkadot hitam-putih yang serasi dengan gaun Syahrini, lengkap dengan properti balon hingga kostum para penari latar.",
-        "Syahrini tampil dengan lima konsep busana dalam konser itu, mulai dari maskulin, princessy, romantis, hingga dramatis. Salah satu busana berbentuk awan dikenakan saat membawakan lagu Kau yang Utama, sementara sebuah gaun disebut memiliki berat mencapai sekitar 50 kilogram.",
-        "Kehadiran Rina Nose menjadi salah satu kejutan paling pecah dan viral dalam konser tersebut. Rina tampil cosplay total menirukan gaya ikonik Syahrini era 2011 lengkap dengan Jambul Khatulistiwa. Banyak penonton yang awalnya mengira sosok yang berdiri membelakangi panggung itu adalah Syahrini asli. Begitu berbalik badan, Rina melontarkan kalimat pembuka bahwa hari itu ia menjadi Syahrini, dengan intonasi manja persis seperti Syahrini, yang langsung disambut tawa riuh penonton.",
-        "Syahrini ikut meladeni aksi parodi tersebut dengan candaan bahwa Rina rela operasi hidung demi mirip dirinya. Keduanya juga saling menggerutu kocak karena gaun mewah mereka membuat keduanya kesulitan menaiki tangga panggung. Di penghujung segmen komedinya, Rina Nose dan Syahrini berduet membawakan lagu Cinta Terbaik.",
-        "Konser itu juga dimeriahkan sejumlah duet lain. Syahrini berduet bersama Cakra Khan membawakan lagu Cinta Sendirian, sementara Uan dari Juicy Luicy berduet membawakan lagu Jangan Memilih Aku. Syahrini juga menyanyikan lagu berbahasa Jepang berjudul Anata dari L Arc-en-Ciel sebagai kejutan romantis untuk sang suami, Reino Barack, serta lagu berbahasa Inggris Die On This Hill dengan iringan paduan suara dan balutan busana serba putih.",
-        "Harga tiket konser tunggal itu dibanderol mulai dari Rp500.000 hingga Rp35.000.000 sebelum pajak dan biaya administrasi. Tersedia delapan kategori tiket yang namanya diambil dari jargon dan judul lagu ikonik Syahrini. Setelah ditambah PPN dan biaya layanan, harga tiket kategori Kau Yang Utama mencapai sekitar Rp40 juta hingga Rp45 juta per lembar. Pemegang tiket termahal mendapatkan akses VIP, private lounge, posisi duduk tepat di depan panggung utama, suvenir khusus, hingga kesempatan meet and greet atau makan malam bersama Syahrini."
-      ]
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/aktor-tabah-penemuan-meninggal.jpg",
+      "alt": "Studio televisi lawas dengan kamera siaran dan lampu hangat",
+      "score": 8
     },
     {
-      "slug": "sorong-rusuh-4-mobil-dibakar",
-      "cat": "Peristiwa",
-      "title": "Sorong Rusuh, 4 Mobil Dibakar",
-      "excerpt": "5 polisi luka; 200 Brimob tiba Kamis.",
+      "slug": "persikad-bantai-psim-4-0",
+      "cat": "Olahraga",
+      "title": "Persikad Bantai PSIM 4-0, Lolos 12 Besar",
+      "excerpt": "Tim kasta kedua singkirkan tim Super League.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sorong-rusuh-4-mobil-dibakar.jpg",
-      "alt": "Jalanan kota di siang cerah setelah kebakaran, pemadam menyemprot air",
-      "score": 8,
-      "body": [
-        "Ketegangan keamanan di Kota Sorong, Papua Barat Daya, kembali meningkat setelah sekelompok orang membakar kendaraan dan bangunan serta memblokade sejumlah ruas jalan pada Rabu pagi, 2 Desember 2026. Aksi tersebut diduga dipicu informasi bohong mengenai penyerangan mahasiswa Papua di Kendari, Sulawesi Tenggara.",
-        "Pantauan di lapangan menunjukkan pembakaran terjadi di beberapa lokasi. Tiga mobil dilalap api di Jalan Basuki Rahmat, tepatnya di depan MAN Model Sorong, sedangkan satu kendaraan lainnya dibakar di Jalan Cenderawasih. Selain kendaraan, sejumlah bangunan di sepanjang Jalan Utama Basuki Rahmat dan beberapa gedung perkantoran juga menjadi sasaran pembakaran.",
-        "Petugas kepolisian yang berusaha mengendalikan massa mendapat lemparan batu sehingga sejumlah anggota mengalami luka-luka. Insiden tersebut merupakan perkembangan terbaru setelah gangguan keamanan sehari sebelumnya. Pada Selasa, 1 Desember 2026, aksi pemalangan jalan dan pembakaran ban juga terjadi di sejumlah titik Kota Sorong.",
-        "Kapolresta Sorong Kota Kombes Pol Amry Siahaan menjelaskan bahwa aparat telah disiagakan bersama Polda Papua Barat Daya sejak Senin malam untuk mengantisipasi gangguan keamanan menjelang 1 Desember. Laporan masyarakat melalui layanan pengaduan 110 diterima sekitar pukul 04.00 WIT pada Selasa, berkaitan dengan pemalangan jalan dan pembakaran ban di Jalan Jenderal Sudirman.",
-        "Setelah dilakukan pengecekan, petugas menemukan lebih dari 20 titik pembakaran ban dan pemalangan jalan yang terjadi pada pagi hari. Menurut Amry, sekelompok orang mendatangi sejumlah lokasi, membakar ban di tengah jalan, kemudian meninggalkan tempat kejadian. Polisi selanjutnya mengerahkan personel untuk memadamkan api, membersihkan material pembakaran, dan memulihkan akses transportasi.",
-        "Dalam pengamanan tersebut, Polresta Sorong Kota mengerahkan 400 personel. Jumlah itu diperkuat 100 personel Polda Papua Barat Daya dan 100 personel Satuan Brimob Polda Papua Barat Daya. Begitu menerima laporan, anggota langsung menuju tempat kejadian untuk melakukan pemadaman dan pembersihan. Menurut Amry, titik-titik pemalangan dan pembakaran ban saat ini sudah tidak ada lagi.",
-        "Meski akses jalan sebelumnya telah dipulihkan, kepolisian masih menyelidiki pihak-pihak yang diduga terlibat dalam pembakaran ban dan pemalangan jalan. Lima anggota polisi tercatat mengalami luka dalam rangkaian insiden tersebut. Mereka adalah Bripda Yulius, Bripda Hendra, dan Bripda Amir yang mendapatkan perawatan di Rumah Sakit Herlina Kota Sorong. Bripda Yambres Jekson Mjam juga kembali mengeluhkan bagian tubuh yang sebelumnya mengalami cedera akibat pelemparan batu di Rufei. Sementara itu, AIPDA Ribut Riyanto, anggota Bagian Perencanaan Polresta Sorong Kota, mengalami luka akibat terkena anak panah di bagian paha di kawasan Ringgo, Jalan Baru.",
-        "Kapolda Papua Barat Daya Brigjen Hengki Haryadi sebelumnya menyampaikan laporan mengenai anggota kepolisian yang terluka ketika mengamankan kericuhan pada Selasa. Menurutnya, lima anggota Polri dilaporkan mengalami luka-luka saat menjalankan tugas pengamanan, bahkan satu personel mengalami luka akibat terkena panah.",
-        "Gubernur Papua Barat Daya Elisa Kambu turut mengingatkan masyarakat agar tidak melakukan tindakan anarkis. Menurutnya, kerusuhan tidak hanya merugikan masyarakat dari sisi kerusakan bangunan dan fasilitas umum, tetapi juga berdampak terhadap aktivitas pendidikan anak-anak. Ia juga menyoroti besarnya sumber daya yang diperlukan untuk membangun kembali fasilitas umum yang rusak akibat pembakaran. Menurut Elisa, membakar itu mudah, tetapi membangun kembali membutuhkan waktu yang lama dan biaya yang mahal."
-      ]
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persikad-bantai-psim-4-0.jpg",
+      "alt": "Stadion sepak bola dengan lapangan hijau di siang cerah",
+      "score": 7
     },
     {
-      "slug": "ninja-xpress-tutup-10-tahun",
-      "cat": "Ekonomi",
-      "title": "Ninja Xpress Tutup Setelah 10 Tahun",
-      "excerpt": "Likuidasi efektif 10 November; PHK belum pasti.",
+      "slug": "chatgpt-bakal-bisa-telepon-sms",
+      "cat": "Teknologi",
+      "title": "ChatGPT Bakal Bisa Telepon & Kirim SMS",
+      "excerpt": "Kode Android 1.2026.328 bocor; belum ada tanggal rilis.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ninja-xpress-tutup-10-tahun.jpg",
-      "alt": "Gudang ekspedisi dengan paket dan mobil pengiriman di siang cerah",
-      "score": 8,
-      "body": [
-        "Layanan ekspedisi Ninja Xpress resmi mengakhiri operasional di Indonesia setelah 10 tahun berjalan, sejak 2015. PT Andiarta Muzizat, perusahaan yang menaungi layanan pengiriman Ninja Xpress di Indonesia, resmi dibubarkan dan memasuki proses likuidasi.",
-        "Keputusan pembubaran itu berlaku efektif sejak 10 November 2026. Para pemegang saham telah menyetujui pembubaran dan likuidasi perseroan melalui keputusan sirkuler sebagai pengganti Rapat Umum Pemegang Saham Luar Biasa. Perusahaan mengumumkan pembubaran melalui pemberitahuan resmi pada 20 November 2026.",
-        "Perusahaan kemudian menunjuk Roni Heilig Marpaung sebagai likuidator. Ia bertugas menangani proses pemberesan perusahaan, termasuk menerima dan memeriksa tagihan dari para kreditor. Kreditor diberikan waktu 60 hari sejak pengumuman pembubaran di surat kabar untuk mengajukan tagihan secara tertulis. Pengajuan wajib menyertakan identitas kreditor, jumlah dan dasar tagihan, serta dokumen pendukung.",
-        "Dokumen tagihan dapat disampaikan secara langsung, melalui pos, atau melalui email. Likuidator dapat dihubungi melalui Roni Marpaung Studio Legal di Park Tower, Jalan Kebon Sirih Kavling 17 sampai 19, Jakarta Pusat, melalui telepon, maupun melalui email yang dicantumkan dalam pengumuman pembubaran.",
-        "Ninja Xpress mulai beroperasi di Indonesia pada 2015 sebagai bagian dari grup logistik Ninja Van asal Singapura. Berdasarkan profilnya, perusahaan menyediakan jasa pengiriman yang fleksibel dengan fitur pelacakan paket secara real-time dan dukungan layanan pelanggan.",
-        "Selain jasa pengiriman, Ninja Xpress mengembangkan berbagai program untuk mendukung pertumbuhan usaha mikro, kecil, dan menengah. Program tersebut meliputi Point Rewards, Creative Hub, Prima Benefit, Aksilerasi, dan Capital Loans.",
-        "Sebelum pengumuman pembubaran perusahaan, sejumlah agen Ninja Xpress di berbagai daerah dilaporkan telah menutup layanan. Beberapa karyawan juga mengungkapkan bahwa mereka terkena pemutusan hubungan kerja melalui LinkedIn dan media sosial.",
-        "Ninja Xpress turut mengundurkan diri dari keanggotaan Asosiasi Perusahaan Jasa Pengiriman Ekspres, Pos, dan Logistik Indonesia. Pemberitahuan pengunduran diri tersebut tercantum dalam surat Nomor 012/LGL-NXP/XI/2026. Sekretaris Jenderal DPP ASPERINDO Tekad Sukatno menyatakan bahwa selama menjadi anggota asosiasi, Ninja Xpress tidak memiliki persoalan dalam memenuhi kewajibannya kepada organisasi.",
-        "Seiring dengan pembubaran perusahaan, Ninja Xpress menyampaikan pesan perpisahan melalui unggahan di LinkedIn. Dalam unggahan tersebut, Ninja Xpress berterima kasih kepada karyawan yang telah membangun bisnis perusahaan dan pelanggan yang mempercayakan pengiriman paketnya. Apresiasi juga disampaikan kepada vendor dan mitra yang selama ini mendukung kegiatan operasional. Meski perjalanan bisnisnya berakhir, perusahaan menyatakan kontribusi dan hubungan yang terjalin selama 10 tahun akan tetap dikenang.",
-        "Perjalanan Ninja Xpress di Indonesia dimulai pada 2015. Selama lebih dari satu dekade, perusahaan melayani pengiriman paket sebagai bagian dari grup logistik Ninja Van asal Singapura. Keputusan pembubaran berlaku efektif sejak 10 November 2026, dan diumumkan secara resmi sepuluh hari kemudian, pada 20 November 2026. Setelah pengumuman itu, proses likuidasi berjalan untuk menyelesaikan aset dan kewajiban perusahaan.",
-        "Unggahan perpisahan itu diberi judul 10 Years. Countless Stories. One Journey We Will Always Remember. Perusahaan menulis bahwa siapa pun yang pernah menjadi bagian dari Ninja akan selalu menjadi bagian dari ceritanya. Pesan itu menjadi penutup perjalanan sepuluh tahun Ninja Xpress di Indonesia."
-      ]
-    },
-    {
-      "slug": "kyber-galaxy-data-center-orbit",
-      "cat": "Sains",
-      "title": "Data Center AI di Orbit Bumi",
-      "excerpt": "Nvidia + SpaceX luncurkan Kyber Galaxy, 2027.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kyber-galaxy-data-center-orbit.jpg",
-      "alt": "Satelit dengan panel surya mengorbit di atas Bumi yang biru",
-      "score": 8,
-      "body": [
-        "Nvidia memperkenalkan superkomputer ringkas untuk pusat data di luar angkasa, menjelang konferensi pengembang GTC di Washington pada Selasa, 1 Desember 2026. Infrastruktur luar angkasa itu disebut Kyber Galaxy, dan dirancang bersama SpaceX dengan jadwal peluncuran ke orbit pada 2027.",
-        "Kyber Galaxy merupakan versi rancangan ulang dari rak superkomputer Vera Rubin NVL72 yang mulai dikirim Nvidia kepada pelanggan pada awal tahun ini. Menurut Ian Buck, wakil presiden hyperscale dan high-performance computing Nvidia, versi luar angkasa itu direkayasa menjadi sekitar tiga kali lebih kecil dari segi ukuran dan bobot dibandingkan rak yang dipasang di Bumi.",
-        "Kyber Galaxy berbobot sekitar 0,5 metrik ton, yang menurut Nvidia mewakili ukuran paket muatan satelit komersial pada umumnya. Nvidia bekerja sama dengan SpaceX, yang pemimpinnya Elon Musk selama ini dikenal sebagai pendukung gagasan pusat data satelit, untuk merancang infrastruktur tersebut.",
-        "Peluncuran Kyber Galaxy berlangsung pada hari yang sama ketika CEO Nvidia Jensen Huang menghadapi anggota parlemen Amerika Serikat. Huang dimintai keterangan di bawah sumpah dalam wawancara tertutup oleh Komite Urusan Luar Negeri DPR dan Komite Khusus mengenai Partai Komunis China. Pemeriksaan itu merupakan bagian dari pengawasan Kongres atas dugaan hubungan Huang dengan seorang perempuan yang disebut sebagai mata-mata China serta apa yang diketahui Nvidia tentang pengalihan produknya ke China.",
-        "Huang yang biasanya menjadi daya tarik utama di konferensi AI Nvidia kali ini tidak dijadwalkan tampil di acara publik selama GTC. Sejumlah eksekutif Nvidia lainnya tetap dijadwalkan berbicara di konferensi tersebut pada Selasa sore.",
-        "Para ahli telah memperingatkan bahwa pusat data berbasis luar angkasa masih jauh dari kenyataan karena konsep itu menghadapi tantangan besar dan sarat risiko teknis. Hal-hal yang belum jelas antara lain soal radiasi, puing luar angkasa, manajemen panas, latensi, serta hitung-hitungan ekonominya.",
-        "Nvidia tetap bertaruh bahwa pusat data orbital akan menjadi bisnis yang didukung perusahaan. Menurut Ian Buck, pusat data orbital yang baru akan menambah kapasitas inferensi untuk membantu memenuhi permintaan di Bumi. Pusat data itu juga dapat menempatkan komputasi tepat di samping satelit yang mengumpulkan data dalam jumlah besar, serta memanfaatkan agen untuk mempercepat penggunaan geospasial.",
-        "Buck menepis anggapan soal hambatan rantai pasok dan menyatakan rancangan ulang itu tidak memerlukan pengerjaan ulang pada proses mekanis maupun termal superkomputer tersebut. Menurutnya, pusat data luar angkasa dapat membuka peluang bisnis bagi setiap perusahaan. Ia menambahkan, dengan menambah lebih banyak infrastruktur di Bumi dan di luar angkasa, pertumbuhan ekonomi negara dapat dipercepat.",
-        "Konferensi pengembang GTC di Washington menjadi panggung pengenalan Kyber Galaxy. Huang yang biasanya menjadi daya tarik utama di konferensi AI Nvidia kali ini tidak dijadwalkan tampil di acara publik selama GTC. Sejumlah eksekutif Nvidia lainnya tetap dijadwalkan berbicara di konferensi tersebut pada Selasa sore.",
-        "Para ahli telah memperingatkan bahwa pusat data berbasis luar angkasa masih jauh dari kenyataan. Selain soal radiasi, puing luar angkasa, manajemen panas, dan latensi, hitung-hitungan ekonominya juga belum jelas. Meski demikian, Nvidia menilai peluang bisnisnya tetap ada dan menyatakan akan mendukung bisnis pusat data orbital."
-      ]
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chatgpt-bakal-bisa-telepon-sms.jpg",
+      "alt": "Smartphone modern di meja terang dengan layar gradien warna",
+      "score": 7
     }
   ],
   "categories": {
     "Politik": [
+      {
+        "slug": "mpr-kunci-cawapres-tak-bisa-mundur",
+        "title": "MPR Kunci Cawapres: Tak Bisa Mundur",
+        "summary": "MPR menetapkan nomor urut kedua cawapres pengganti Gibran: Andi Amran Sulaiman nomor 1 dan Sugiono nomor 2. Keduanya menerima surat ketetapan dan menandatangani pakta integritas di Senayan, Rabu, 2 Desember, berisi janji tidak mundur sampai Sidang Paripurna 11 Desember. Mekanisme pemilihan tetap musyawarah mufakat dulu, baru voting bila mufakat gagal. Fraksi PDIP meminta pemilihan dilakukan lewat voting.",
+        "source": "One News",
+        "sourceUrl": "https://one.news/id/nasional/158814/mpr-kunci-dua-cawapres-tak-bisa-mundur-usai-teken-pakta-integritas",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-kunci-cawapres-tak-bisa-mundur.jpg"
+      },
       {
         "slug": "mpr-musyawarah-dulu-voting-terakhir",
         "title": "MPR: Musyawarah Dulu, Voting Jalan Terakhir",
@@ -329,27 +247,20 @@
           "Basarah menyebut pemeriksaan faktual telah dirampungkan sehari sebelumnya, dan pada Kamis itu kelompok kerja tiga hanya tinggal melakukan verifikasi faktual di Rumah Sakit Kepresidenan. “Verifikasi faktual sudah kita rampungkan kemarin dan hari ini pokja tiga hanya tinggal verifikasi faktual di Rumah Sakit Kepresidenan gitu. Jadi alhamdulillah verifikasi faktual lapangan hari ini sudah dilakukan oleh seluruh anggota pokja tim verifikasi,” kata politikus PDIP itu. Dengan pleno ini, tahapan verifikasi memasuki penentuan akhir sebelum laporan resmi disampaikan ke pimpinan MPR dan sidang paripurna pemilihan wakil presiden digelar.",
           "Sumber: Arah Bangsa, 30 November 2026. Artikel terkait di edisi ini: “Pleno MPR Putuskan Kelayakan Cawapres Hari Ini” dan “Tiga Partai Dukung Sugiono Jadi Wapres, PKS Bahas Pilihan Senin”."
         ]
-      },
-      {
-        "slug": "tiga-partai-dukung-sugiono-wapres",
-        "title": "Tiga Partai Dukung Sugiono Jadi Wapres, PKS Bahas Pilihan Senin",
-        "summary": "Dukungan partai politik terhadap calon wakil presiden Sugiono menguat menjelang pemilihan di MPR. Gerindra, NasDem, dan Golkar menyatakan dukungan terbuka kepada Sugiono, yang juga Sekretaris Jenderal Gerindra. Sementara itu, PKS akan menggelar rapat internal pada Senin, 30 November, untuk menentukan pilihan antara Sugiono dan Andi Amran Sulaiman. Tim Verifikasi MPR menggelar pleno pada hari yang sama, dan sidang paripurna pemilihan dijadwalkan 11 Desember 2026.",
-        "source": "Samudra Fakta",
-        "sourceUrl": "https://samudrafakta.com/pks-bahas-dukungan-cawapres-jelang-pleno-mpr/",
-        "time": "29 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiga-partai-dukung-sugiono-wapres.jpg",
-        "body": [
-          "JAKARTA. Dukungan partai politik terhadap calon wakil presiden Sugiono menguat menjelang pemilihan di MPR, sementara Partai Keadilan Sejahtera (PKS) masih menimbang pilihan. Fraksi PKS di MPR menggelar rapat internal pada Senin, 30 November 2026, untuk membahas dukungan kepada Andi Amran Sulaiman atau Sugiono.",
-          "“Fraksi PKS Senin besok akan rapat khusus internal. Insyaallah akan ada kabar terkait dengan pilihan PKS di MPR nanti,” kata anggota MPR Mardani Ali Sera kepada wartawan, Minggu, 29 November 2026. Mardani mengatakan arahan Presiden Prabowo Subianto akan menjadi pertimbangan utama, dan PKS juga akan menilai rekam jejak kedua calon. Sekretaris Jenderal PKS Muhammad Kholid mengatakan Dewan Pimpinan Tingkat Pusat akan menentukan dukungan lewat musyawarah, dan Fraksi PKS di MPR akan menjalankan keputusan itu.",
-          "Fraksi Gerindra mendeklarasikan dukungan kepada Sugiono pada Rabu, 25 November 2026. Sehari kemudian, Bendahara Umum NasDem Ahmad Sahroni menyatakan fraksinya juga memilih Sugiono. PAN menyambut baik ajakan Gerindra untuk mendukung Sugiono, sementara Fraksi Golkar menyatakan siap mendukung calon yang dipilih Prabowo. Ketua Fraksi PDI Perjuangan di MPR Ahmad Basarah mengatakan masih menunggu arahan Megawati Soekarnoputri, PKB masih mendalami profil kedua calon, dan Demokrat membahas pilihannya di internal partai.",
-          "Peta dukungan itu terbentuk bersamaan dengan berjalannya verifikasi di MPR. Tim MPR memulai verifikasi faktual pada 25 November, dengan mencocokkan data kependudukan, catatan pengadilan, dan keterangan kepolisian kedua calon. Pada hari yang sama dengan rapat PKS, Tim Verifikasi MPR dijadwalkan menggelar pleno untuk menentukan apakah berkas Amran dan Sugiono memenuhi syarat pencalonan. Hasil verifikasi dijadwalkan dibawa ke rapat gabungan MPR pada Selasa, 1 Desember, dan sidang paripurna pemilihan wakil presiden dijadwalkan pada Jumat, 11 Desember 2026.",
-          "Sumber: Samudra Fakta, 29 November 2026. Artikel terkait di edisi ini: “Pleno MPR Hari Ini Putuskan Kelayakan Cawapres, PKS Rapat” dan “Amran dan Sugiono Lolos Verifikasi MPR”."
-        ]
       }
     ],
     "Ekonomi": [
+      {
+        "slug": "ihsg-melemah-5434",
+        "title": "IHSG Melemah 0,76% ke 5.434,58",
+        "summary": "IHSG mengakhiri perdagangan Rabu, 2 Desember, di zona merah — koreksi 41,6 poin (0,76%) ke 5.434,58 — menghentikan reli empat sesi berturut-turut, terseret pelemahan rupiah yang kembali mencetak rekor terlemah dan transisi kepemimpinan Danantara.",
+        "source": "Bloomberg Technoz",
+        "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129586/ihsg-ditutup-melemah-tertekan-depresiasi-rupiah",
+        "time": "03 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-melonjak-5338.jpg"
+      },
       {
         "slug": "ninja-xpress-tutup-10-tahun",
         "title": "Ninja Xpress Tutup Setelah 10 Tahun",
@@ -488,27 +399,20 @@
           "Sementara itu, harga emas dunia melesat pagi itu. Pada pukul 07.10 WIB, harga emas dunia di pasar spot melejit 1,09 persen ke 3.683,66 dolar AS per troy ons. Kenaikan harga emas dunia sudah terjadi sejak pekan lalu: secara mingguan, harga aset ini mengalami kenaikan 3,08 persen, jauh membaik ketimbang pekan sebelumnya yang jatuh lebih dari 8 persen.",
           "Sumber: Bloomberg Technoz, 30 November 2026. Catatan redaksi: teks sumber yang dapat dibuka hanya memuat harga beli dan buyback 1 gram serta harga emas dunia; rincian harga pecahan lain tidak tercantum dalam teks tersebut."
         ]
-      },
-      {
-        "slug": "emas-antam-rp2514000-stagnan",
-        "title": "Emas Antam Stagnan Rp2.514.000 per Gram",
-        "summary": "Harga emas batangan Antam tidak bergerak pada Minggu, 29 November — 1 gram tetap Rp2.514.000, buyback Rp2.171.000 per gram. Sepanjang sepekan emas menguat Rp19.000, dari Rp2.495.000 pada Senin 23 November. Pengamat memperkirakan harga bergerak Senin pagi, naik ke Rp2.524.000–Rp2.544.000 bila menguat atau koreksi ke Rp2.500.000. Harga resmi Senin diperkirakan tersedia sekitar pukul 08.30 WIB.",
-        "source": "Investor.id",
-        "sourceUrl": "https://investor.id/market/463726/harga-emas-antam-antm-menguat-tajam-rp-19000",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/emas-antam-20261129.jpg",
-        "body": [
-          "JAKARTA. Harga emas batangan PT Antam Tbk (ANTM) dalam sepekan terakhir terangkat. Harga emas Antam secara kumulatif menguat tajam Rp19.000 ke level Rp2.514.000 per gram selama periode 23-28 November 2026, berdasarkan pantauan dari laman Logam Mulia.",
-          "Pergerakan harian selama sepekan itu naik turun. Dipantau dari laman Logam Mulia, harga emas Antam pada awal pekan, Senin, 23 November 2026, melonjak sebesar Rp10.000 ke level Rp2.505.000 per gram. Harga emas Antam kemudian kembali naik Rp2.000 ke level Rp2.507.000 per gram pada Selasa, 24 November 2026. Namun pada Rabu, 25 November 2026, harga emas Antam turun Rp8.000 menjadi Rp2.499.000 per gram.",
-          "Selanjutnya, Kamis, 26 November 2026, harga emas Antam berbalik menguat sebesar Rp2.000 ke level Rp2.501.000 per gram. Harga emas Antam lalu stagnan di level Rp2.501.000 per gram pada Jumat, 27 November 2026. Terakhir, Sabtu, 28 November 2026, harga emas Antam melejit Rp13.000 menjadi Rp2.514.000 per gram. Dengan demikian, dari titik terendah pekan itu di Rp2.499.000 per gram pada Rabu, harga emas naik Rp15.000 hingga Sabtu, dan total penguatan sepekan mencapai Rp19.000 per gram.",
-          "Sementara itu, harga beli kembali atau buyback emas Antam pada Sabtu, 28 November 2026, juga naik sebesar Rp4.000 ke level Rp2.171.000 per gram. Transaksi buyback emas Antam dikenakan potongan pajak sesuai dengan Peraturan Menteri Keuangan (PMK) Nomor 34/PMK.10/2017. Bagi pembeli, selisih antara harga beli Rp2.514.000 dan harga buyback Rp2.171.000 per gram pada Sabtu itu tercatat Rp343.000 per gram.",
-          "Sumber: Investor.id, 29 November 2026 (editor Jauhari Mahardhika). Artikel terkait di edisi ini: “Emas Antam Naik ke Rp2.519.000, Buyback Rp2.188.000”."
-        ]
       }
     ],
     "Hukum": [
+      {
+        "slug": "bareskrim-kaji-panggil-jokowi",
+        "title": "Bareskrim Kaji Panggil Jokowi Jadi Saksi",
+        "summary": "Bareskrim Polri mengkaji pemanggilan Presiden ke-7 Joko Widodo sebagai saksi dalam penyidikan kasus dugaan makar yang menyeret eks Kapolri Listyo Sigit Prabowo dan lima perwira lainnya. Direktur Tindak Pidana Umum Brigjen Susatyo Purnomo Condro menyebut rencana itu masih dikaji dan akan dijelaskan dalam konferensi pers. Jokowi berstatus calon saksi, bukan tersangka, dan belum ada jadwal pemanggilan resmi.",
+        "source": "Investor.id",
+        "sourceUrl": "https://investor.id/national/464279/bareskrim-kaji-peluang-periksa-jokowi-terkait-kasus-dugaan-makar",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bareskrim-kaji-panggil-jokowi.jpg"
+      },
       {
         "slug": "kpk-periksa-5-direktur-notaris-hgb",
         "title": "KPK Periksa 5 Direktur & 3 Notaris Kasus Suap HGB",
@@ -640,28 +544,20 @@
           "Sanksi pemberhentian tidak dengan hormat (PTDH) dijatuhkan kepada Ahrie, Eko, dan Tedjo. Chairul Anam serta Guntur Yayus Putra juga dijatuhi PTDH karena membantu Tedjo melakukan pengawasan terhadap pejabat yang tidak berkaitan dengan perkara. Dengan putusan yang bersifat final dan mengikat itu, rangkaian sidang etik terhadap Listyo Sigit memasuki tahap akhir, sementara perkara pidana dugaan penyadapan ilegal dan makar terhadapnya tetap berjalan di jalur penyidikan.",
           "Sumber: Tri3news, 30 November 2026. Artikel terkait di edisi ini: “Listyo Sigit Dipecat Tidak Hormat” dan “Prabowo: Listyo Sigit Mau Bunuh Saya”."
         ]
-      },
-      {
-        "slug": "kejagung-red-notice-arif-kurniawan",
-        "title": "Kejagung Buka Opsi Red Notice untuk Bos Nikel Arif Kurniawan",
-        "summary": "Kejaksaan Agung membuka peluang mengajukan red notice ke Interpol untuk memburu pengusaha tambang nikel Arif Kurniawan, tersangka tindak pidana pencucian uang yang diduga kabur ke luar negeri setelah berulang kali mangkir dari panggilan. Arif belum berstatus DPO — penetapan itu harus melalui tahapan penyidikan, dan pencekalan masih diproses. Penyidik menyita Rp55,82 miliar, emas 37,8 kilogram, dan dua mobil mewah dalam perkara yang dikembangkan dari dugaan korupsi tata kelola nikel Sulawesi Tenggara.",
-        "source": "MediaSulsel",
-        "sourceUrl": "https://mediasulsel.id/kejagung-arif-kurniawan-belum-masuk-dpo-red-notice-interpol-dipertimbangkan/",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/red-notice-arif-kurniawan-20261130.jpg",
-        "body": [
-          "JAKARTA. Kejaksaan Agung belum memasukkan pengusaha tambang nikel Arif Kurniawan ke dalam daftar pencarian orang (DPO), meski membuka peluang mengajukan red notice ke Interpol bila ia tetap mangkir dari panggilan penyidik. Kepala Pusat Penerangan Hukum Kejagung Anang Supriatna menyampaikan perkembangan itu di sela Pameran Kinerja Kejaksaan 2026 di Lapangan Banteng, Jakarta Pusat, Minggu, 29 November 2026. Arif sudah dipanggil beberapa kali dan tidak pernah hadir, sehingga penyidik menduga ia berada di luar negeri. Kejagung juga masih memproses pencekalan Arif ke luar negeri, sementara Direktorat Jenderal Imigrasi menyatakan belum menerima surat permohonan pencegahan dari Kejagung.",
-          "Anang menjelaskan penetapan DPO tidak bisa dilakukan seketika karena harus melalui tahapan penyidikan, termasuk pemanggilan tersangka secara berulang. “Yang bersangkutan sudah dipanggil beberapa kali tidak pernah hadir. Dan setelah penyidik telusuri, diduga yang bersangkutan berada di luar negeri,” kata Anang Supriatna, Kapuspenkum Kejagung, Minggu, 29 November 2026. “Belum (DPO) sampai saat ini. Tapi yang jelas sudah dipanggil. Nanti ada tahapan. Ketika kita menetapkan DPO itu ada tahapan proses penyidikan yang harus kita lalui,” kata Anang. Bila Arif tetap tidak hadir pada panggilan berikutnya, penyidik dapat menetapkannya sebagai DPO, dan Kejagung membuka kemungkinan mengajukan permohonan red notice kepada Interpol sebagai langkah berikutnya. “Bahkan nanti ke depan kita red notice, kita permohonan red notice ke Interpol menjadi buronan internasional,” kata Anang.",
-          "Red notice merupakan pemberitahuan melalui jaringan kepolisian internasional untuk membantu menemukan orang yang dicari. Anang menegaskan perkara ini tetap dapat disidangkan secara in absentia, tanpa kehadiran terdakwa, apabila seluruh prosedur hukum telah terpenuhi. Selain memburu keberadaan Arif, penyidik Kejagung juga menggeledah sejumlah perusahaan yang terafiliasi dengannya dan menyita dokumen, uang, serta emas. “Jadi beberapa perusahaan yang terafiliasi dengan yang bersangkutan, dan kita sudah melakukan penggeledahan dan penyitaan terhadap beberapa dokumen dan barang bukti lainnya seperti uang dan emas,” kata Anang. Anang menyampaikan pencekalan Arif ke luar negeri masih diproses penyidik, dan pernyataan itu sudah disampaikannya sejak Rabu, 25 November 2026, sementara Direktorat Jenderal Imigrasi pada Sabtu, 28 November 2026, menyatakan belum menerima surat permohonan pencegahan dari Kejagung.",
-          "Di sisi lain, Kepala Badan Komunikasi Pemerintah (Bakom) Syahganda Nainggolan meralat pernyataannya soal Arif Kurniawan dalam dugaan makar. Syahganda menegaskan ia tidak pernah menyebut Arif sebagai aktor intelektual makar, melainkan hanya terindikasi. “Saya minta diralat itu karena saya tidak ngomong Kurniawan ini sebagai aktor, tapi terindikasi,” kata Syahganda Nainggolan di Solo, Sabtu, 28 November 2026. Syahganda meminta awak media menyampaikan informasi sesuai dengan apa yang disampaikannya dan tidak memelintir pernyataan, serta memastikan kepolisian akan memanggil Arif sebagai bagian dari proses hukum yang berjalan. Kejagung menyatakan belum memperoleh informasi dari penyidik mengenai dugaan keterlibatan Arif dalam perkara makar, dan Anang menyebut pihaknya masih berfokus pada penanganan perkara dugaan korupsi tata kelola pertambangan nikel dan tindak pidana pencucian uang. Dengan demikian, Arif berstatus tersangka tindak pidana pencucian uang, bukan tersangka makar.",
-          "Arif bersama PT Bumi Sentosa Jaya ditetapkan sebagai tersangka tindak pidana pencucian uang pada Rabu, 25 November 2026, dan Arif disebut sebagai pengendali sekaligus penerima manfaat perusahaan tersebut. Perkara itu merupakan pengembangan dugaan korupsi tata kelola pertambangan nikel di Sulawesi Tenggara periode 2013-2025, dengan dugaan pencucian uang pada periode 2021-2026. Penyidik menyita Rp55,82 miliar, 126.200 dolar Amerika Serikat, dan emas 37,8 kilogram dari perkara tersebut. Perkembangan perkara dugaan penyadapan dan makar selanjutnya dijadwalkan berlangsung Senin, 30 November 2026: sidang Komisi Kode Etik Profesi terhadap mantan Kapolri Jenderal Listyo Sigit Prabowo digelar pada panggilan kedua, setelah Listyo menolak hadir pada sidang pertama, Kamis, 26 November 2026, dan Bareskrim Polri juga menjadwalkan pemanggilan kedua terhadap Devid Agus Yunanto, mantan asisten pribadi Presiden ke-7 Joko Widodo, pada Senin, 30 November 2026, setelah Devid mangkir dari pemeriksaan sebagai saksi pada Kamis, 27 November 2026.",
-          "Sumber: MediaSulsel, 29 November 2026."
-        ]
       }
     ],
     "Entertainment": [
+      {
+        "slug": "aktor-tabah-penemuan-meninggal",
+        "title": "Aktor Tabah Penemuan Siregar Meninggal Dunia",
+        "summary": "Aktor senior Tabah Penemuan Siregar meninggal dunia pada Rabu, 2 Desember, pukul 16.58 WIB di RS Sentra Medika Cibinong, Kabupaten Bogor, dalam usia 55 tahun. Kabar duka disampaikan Ustaz Derry Sulaiman dan dikonfirmasi Sanggar Perkasa yang turut didirikan almarhum. Tabah dikenal luas sebagai Jayadi alias Kolor Ijo dalam sinetron era 2000-an. Penyebab meninggal belum diumumkan keluarga.",
+        "source": "KapanLagi",
+        "sourceUrl": "https://www.kapanlagi.com/showbiz/selebriti/aktor-senior-tabah-penemuan-meninggal-dunia-8a22d15c1a.html",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/aktor-tabah-penemuan-meninggal.jpg"
+      },
       {
         "slug": "syahrini-gaun-copot-viral",
         "title": "Syahrini Viral: Gaun Copot di Panggung",
@@ -795,28 +691,20 @@
           "Bagi para penggemar setia, dua malam pertunjukan ini menjadi kesempatan langka menyaksikan duo Norwegia itu secara langsung di atas panggung. Kehadiran Kings of Convenience sendiri menambah daftar panjang konser musisi internasional di Jakarta pada akhir 2026.",
           "Sumber: EventGuide, 27 November 2026 (penulis Muhammad Andy Setyawan). Catatan redaksi: artikel sumber terbit sebelum konser digelar; status penjualan tiket per malam tidak tercantum dalam teks sumber tersebut."
         ]
-      },
-      {
-        "slug": "dewa19-padi-satu-panggung-surabaya",
-        "title": "Dewa 19 & Padi Reborn Satu Panggung di Surabaya",
-        "summary": "Suroboyo Pride: When Legends Comeback to Surabaya mempertemukan Dewa 19 featuring Virzha dan Padi Reborn di Graha UNESA, Sabtu malam pukul 18.00 WIB. Ahmad Dhani menyebut kedua band membawakan satu lagu kolaborasi khusus yang hanya dibawakan dalam konser ini. Tampil pula Dewa Budjana, Virzha, dan Marcello Tahitoe atau Ello. Promotor JW Entertainment menjual tiket lewat DewaTiket.",
-        "source": "Oala.id",
-        "sourceUrl": "https://oala.id/agenda-event-surabaya-26-november-2-desember-2026/",
-        "time": "28 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 9,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dewa19-padi-satu-panggung-surabaya.jpg",
-        "body": [
-          "SURABAYA. Sabtu malam, 28 November 2026, menjadi malam paling padat di Surabaya. Di malam yang sama, Graha UNESA menggelar When Legends Comeback to Surabaya, yang mempertemukan Dewa 19 dan Padi Reborn dalam satu panggung, ditemani gitaris Dewa Budjana, Virzha, dan Marcello Tahitoe atau Ello. Konsepnya bertukar pengiring, dan kedua band menyiapkan satu lagu kolaborasi khusus yang hanya dibawakan di Surabaya. Promotornya JW Entertainment dan penjualan tiket lewat dewatiket.id, dengan harga yang beredar untuk satu kategori sekitar Rp2.175.000.",
-          "Di malam yang sama, Simple Plan tampil di Jatim Expo pukul 19.00 WIB lewat The Bigger Than You Think! Tour, perayaan 25 tahun karier band pop-punk asal Kanada itu, dengan LØLØ sebagai tamu spesial. Tiket Surabaya dijual dalam dua kategori berdiri, Festival A Rp1.350.000 dan Festival B Rp850.000, belum termasuk pajak dan biaya administrasi, dan penjualan resmi lewat situs Simple Plan Indonesia. Penonton minimal berusia 14 tahun.",
-          "Agenda event Surabaya dan Jawa Timur 26 November sampai 2 Desember 2026 ini disusun dari kanal resmi masing-masing penyelenggara, sehingga yang tertulis adalah yang diumumkan penyelenggara sendiri. Akhir November ini Surabaya tidak memberi jeda: dari Kamis sampai Minggu, panggung paduan suara dunia, festival film, pasar UMKM, sampai dua konser besar yang berebut Sabtu malam berjejer di kalender yang sama.",
-          "Pada Kamis, 26 November 2026, Surabaya World Choral Festival 2026 dibuka pukul 17.00 WIB di Auditorium Taman Budaya Cak Durasim, Jalan Genteng Kali, Surabaya, dengan tiket penonton Rp200.000 per orang per sesi. Di Tuban, Festival 100% Tuban membuka tiga harinya pada Kamis, 26 November 2026, pukul 13.00 sampai 22.00 WIB di kawasan Tuban Abhirama, Jalan RE Martadinata, dalam rangka Hari Jadi ke-733 Kabupaten Tuban, dengan ruang promosi gratis bagi hampir 200 pelaku UMKM, IKM, dan perajin batik. Permata Bank GAIKINDO Surabaya Auto Week 2026 berlangsung 25 sampai 29 November 2026 di Fashion Atrium, Pakuwon Mall Surabaya, dan Festival Sinema Prancis 2026 masih berlangsung sampai Selasa, 1 Desember 2026, dengan 20 film pilihan di 19 kota dan seluruh pemutarannya gratis.",
-          "Pada Sabtu, 28 November 2026, selain dua konser besar itu, FESCO 26 digelar di Hotel Ascent Premiere, Kota Malang, dengan kategori Early Bird tercatat habis, sementara Presale ditawarkan mulai Rp80.000 untuk Classic, Rp95.000 untuk Premium, Rp110.000 untuk Prestige, dan Rp135.000 untuk Exclusive. Surabaya World Choral Festival melanjutkan kompetisinya dengan dua sesi solo pada Sabtu, pukul 10.30 sampai 12.00 WIB dan 15.00 sampai 16.00 WIB, dan penyerahan penghargaan digelar pukul 19.00 sampai 21.00 WIB di Oval Atrium, Ciputra World Surabaya. Pada Minggu, 29 November 2026, INOCHI 2026 digelar di Graha ITS Surabaya, Cerita Nada Festival digelar di Tuban Sport Center dengan panggung yang mempertemukan Dewa 19, Ndarboy Genk, Rony Parulian, Ghea Indrawari, dan Whisnu Santika, dengan tiket tercatat Rp115.000 di Joytix, dan Utsuru Mart digelar di Dome UMM Malang. Jadwal dapat berubah, dan penyelenggara menyarankan penonton memeriksa kanal resmi masing-masing sebelum berangkat.",
-          "Sumber: Oala.id, 25 November 2026 (agenda event Surabaya 26 November-2 Desember 2026, disusun dari kanal resmi penyelenggara)."
-        ]
       }
     ],
     "Teknologi": [
+      {
+        "slug": "chatgpt-bakal-bisa-telepon-sms",
+        "title": "ChatGPT Bakal Bisa Telepon & Kirim SMS",
+        "summary": "Kode aplikasi ChatGPT Android versi 1.2026.328 yang dibongkar Android Authority menunjukkan OpenAI menyiapkan ChatGPT sebagai asisten sistem yang bisa menelepon, membaca dan mengirim SMS, mengontrol musik, hingga membaca isi layar. Saat ini ChatGPT di Android belum bisa menelepon atau mengirim SMS. OpenAI belum mengumumkan fitur ini dan belum ada tanggal rilis; temuan kode bisa berubah atau tidak pernah dirilis.",
+        "source": "Technologue",
+        "sourceUrl": "https://technologue.id/chatgpt-bakal-bisa-telepon-dan-kirim-sms-langsung-dari-hp-android",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chatgpt-bakal-bisa-telepon-sms.jpg"
+      },
       {
         "slug": "chip-ai-rp612-triliun-indonesia",
         "title": "Chip AI Rp6,12 Triliun di Indonesia",
@@ -946,27 +834,20 @@
           "Pada 28 November, pendiri bersama Binance Changpeng Zhao mencatat bahwa pengguna iOS 18.4 hingga iOS 18.7 akan melihat pop-up keamanan di berbagai aplikasi dan situs terkait Binance, termasuk Trust Wallet, CoinMarketCap, PancakeSwap, BNB Chain, dan Binance Wallet. Ia mendorong layanan kripto lain untuk mengeluarkan pemberitahuan serupa.",
           "Rilisan keamanan Apple saat ini meliputi iOS 27.2.1 dan iOS 26.7.3, keduanya diterbitkan 9 November 2026 untuk iPhone 11 dan yang lebih baru, sementara iOS 18.7.12 tersedia untuk iPhone XS, XS Max, dan XR. Pengguna disarankan membuka Pengaturan, memilih Umum, lalu Pembaruan Perangkat Lunak, dan memasang versi terbaru yang ditawarkan untuk perangkatnya. Pemilik model lama seperti seri iPhone XS membutuhkan iOS 18.7.12, sedangkan perangkat yang lebih baru tetapi masih memakai iOS 18 sebaiknya pindah ke iOS 26.7.3 atau 27.2.1. Memperbarui aplikasi Telegram atau aplikasi dompet kripto saja tidak memperbaiki sistem operasi."
         ]
-      },
-      {
-        "slug": "ransomware-ri-naik-2x-lipat",
-        "title": "Ransomware RI Naik Hampir 2x Lipat, AI Jadi Pemicu",
-        "summary": "Serangan ransomware terhadap organisasi di Indonesia melonjak hampir dua kali lipat selama dua tahun berturut-turut. Cyble Research and Intelligence Labs mencatat 56 serangan sepanjang Januari hingga 23 November 2026, naik dari 30 serangan pada 2025 dan 16 pada 2024. Instansi pemerintah dan penegak hukum menjadi sasaran terbanyak, dengan sembilan serangan. Menurut CRIL, kecerdasan buatan membuat serangan berjalan lebih cepat dan murah, termasuk lewat pesan phishing berbahasa Indonesia yang meyakinkan.",
-        "source": "Telset",
-        "sourceUrl": "https://telset.id/news/internet/serangan-ransomware-indonesia-naik-hampir-dua-kali-lipat-ai-jadi-pemicu",
-        "time": "29 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ransomware-ri-naik-2x-lipat.jpg",
-        "body": [
-          "Serangan ransomware terhadap organisasi di Indonesia naik hampir dua kali lipat untuk tahun kedua berturut-turut, seiring pelaku kejahatan siber memanfaatkan kecerdasan buatan. Cyble, perusahaan intelijen ancaman berbasis AI, mencatat 56 serangan ransomware terhadap organisasi di Indonesia dari Januari hingga 23 November 2026, naik dari 30 serangan sepanjang 2025 dan 16 serangan pada 2024. Angka tersebut dirilis Cyble Research and Intelligence Labs dalam siaran pers yang diterima Telset.id di Jakarta pada 27 November 2026.",
-          "Sasaran terbanyak adalah instansi pemerintah dan penegak hukum dengan sembilan serangan. Posisi berikutnya ditempati sektor perbankan, jasa keuangan, dan asuransi dengan enam serangan, lalu sektor energi dan utilitas dengan lima serangan. Ketiga sektor ini menyumbang lebih dari sepertiga total serangan. Layanan di sektor-sektor tersebut tidak boleh terhenti, dan banyak di antaranya menyimpan data sensitif masyarakat. Penyerang tidak memilih sasaran secara acak, melainkan mengincar organisasi yang paling mudah ditekan saat diserang sehingga posisi tawar penyerang lebih kuat.",
-          "Kelompok paling aktif adalah RALord/Nova dengan delapan serangan, lima di antaranya menyasar lembaga pemerintah. RansomHouse berfokus pada sektor energi, termasuk dua serangan terhadap sebuah BUMN minyak dan gas. Selain itu ada banyak kelompok yang masing-masing hanya mengklaim satu serangan, dan menurut CRIL ini tanda bahwa melancarkan serangan ransomware kini makin mudah. Kelompok hacktivist turut menambah tekanan lewat defacement, serangan denial-of-service, dan kebocoran data yang berdampak pada lebih dari 1.900 domain Indonesia pada periode yang sama.",
-          "Menurut CRIL, AI tidak memunculkan jenis serangan baru, tetapi membuat serangan yang sudah ada bisa dijalankan lebih cepat dan dengan biaya lebih murah. Pesan phishing kini ditulis dalam Bahasa Indonesia yang rapi, suara hasil kloning dipakai untuk menyamar sebagai eksekutif, dan pengintaian yang dulu memakan waktu berhari-hari kini selesai dalam hitungan jam. Data insiden industri yang dihimpun CRIL menunjukkan rata-rata serangan kini dimulai tujuh hari sebelum patch tersedia. Pemerasan hanya dengan mencuri data tanpa mengenkripsi sistem mencakup 22 persen kasus penanganan insiden, naik dari 2 persen, sementara prompt AI berisiko naik 97 persen dalam setahun di lingkungan perusahaan.",
-          "Masyarakat juga ikut menanggung kerugian. Indonesia Anti-Scam Centre menerima 432.637 laporan penipuan dari November 2024 hingga Januari 2026 dengan total kerugian Rp9,1 triliun. Badan Siber dan Sandi Negara mencatat 5,5 miliar anomali trafik pada 2025, lebih banyak daripada gabungan tahun 2020 hingga 2024, dan sebanyak 1,5 miliar anomali lainnya tercatat sepanjang 1 Januari hingga 15 April 2026. James Wong, Senior Vice President Asia Cyble, berkata, \"Banyak penipuan yang merugikan nasabah terjadi di luar sistem bank, melalui aplikasi palsu, akun tiruan, dan nomor layanan pelanggan palsu. Sistem bank mungkin tidak dibobol, tetapi bank tetap menanggung kerugian reputasi. Para pemimpin sektor keuangan perlu memantau ancaman yang muncul di luar sistem mereka, bukan hanya yang ada di dalamnya.\" Cyble menyarankan organisasi memperkuat pertahanan dengan autentikasi multifaktor, memantau kredensial dan kebocoran data di dark web, menambal kerentanan berdasarkan risiko, menyimpan cadangan data yang tidak dapat diubah dan menguji proses pemulihannya, serta memberi setiap agen AI identitasnya sendiri dengan akses terbatas dan tindakan yang tercatat."
-        ]
       }
     ],
     "Olahraga": [
+      {
+        "slug": "persikad-bantai-psim-4-0",
+        "title": "Persikad Bantai PSIM 4-0, Lolos 12 Besar",
+        "summary": "Kejutan di I.League Cup: Persikad Depok membantai PSIM Yogyakarta 4-0 di Stadion Sultan Agung, Bantul, Rabu, 2 Desember. Empat gol dicetak Fikri Ardiansyah, Habib Omar Fofana, John Mena, dan Gustavo Franca. Persikad finis puncak Grup E dengan 6 poin dan lolos ke babak gugur, sementara PSIM — tim BRI Super League — tersingkir. PSIM menjadi tim Super League kelima yang tersingkir dari turnamen ini.",
+        "source": "Bola.net",
+        "sourceUrl": "https://www.bola.net/indonesia/rekap-hasil-i-league-cup-2026-2027-hari-ini-persikad-depok-bantai-psim-4-0-garudayaksa-lolos--13731a.html",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persikad-bantai-psim-4-0.jpg"
+      },
       {
         "slug": "persib-incar-6-kemenangan-acl-two",
         "title": "Persib Incar 6 Kemenangan Beruntun di ACL Two",
@@ -1091,28 +972,20 @@
           "Hasil tersebut menjadi momen spesial bagi Marquez yang sebelumnya mengumumkan keputusan pensiun pada Jumat, 27 November 2026. Pembalap asal Spanyol berusia 33 tahun itu memilih mengakhiri karier setelah memastikan gelar juara dunia kelas premier kedelapannya di Portugal pekan lalu. Marquez mengakhiri balapan terakhirnya di MotoGP dengan podium, meski gagal meraih kemenangan dan harus mengakui keunggulan Raul Fernandez.",
           "Fernandez mengamankan kemenangan pada seri penutup MotoGP 2026 bersama Aprilia Trackhouse, dan Acosta melengkapi podium ketiga. Bagi Marquez, finis kedua di Valencia menutup perjalanan panjangnya di kelas premier dengan cara yang terhormat, naik podium di balapan terakhir setelah sebelumnya memastikan gelar juara dunia kedelapan di Portugal."
         ]
-      },
-      {
-        "slug": "syed-modi-2-wakil-runner-up",
-        "title": "Syed Modi: 2 Wakil RI Runner-up, 2 Final Lain Belum Terkonfirmasi",
-        "summary": "Indonesia menempatkan empat wakil di final Syed Modi India International 2026 di Lucknow, Minggu. Ganda campuran Jafar Hidayatullah dan Rinjani Kwinnara Nastine menjadi runner-up setelah kalah 17-21, 17-21 dari pasangan Malaysia. Tunggal putra Richie Duta Richardo juga runner-up usai kalah 15-21, 17-21 dari Arnaud Merkle asal Prancis. Hasil final ganda putra dan ganda putri belum terkonfirmasi saat edisi ini disusun.",
-        "source": "Bolasport",
-        "sourceUrl": "http://arenanews1.blogspot.com/2026/11/hasil-final-syed-modi-international.html",
-        "time": "29 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 9,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/syed-modi-2-wakil-runner-up.jpg",
-        "body": [
-          "Ganda campuran Indonesia Jafar Hidayatullah dan Rinjani Kwinnara Nastine harus rela menjadi runner-up Syed Modi International 2026 setelah kalah di final. Petualangan pasangan kombinasi baru Indonesia itu berakhir dengan podium kedua setelah mereka menelan kekalahan di BBD UP Badminton Academy, Lucknow, India, pada Minggu, 29 November 2026. Mereka kalah dari wakil Malaysia, Wee Yee Hern dan Vannee Gobi.",
-          "Jafar dan Rinjani semula bisa mengimbangi permainan lawan, yang merupakan mantan anak didik Nova Widianto. Mereka saling kejar-mengejar angka dengan sengit, dan selisih poin hanya berjarak satu sampai dua angka hingga momen setelah interval. Jafar dan Rinjani sempat unggul sementara tetapi kemudian tertikung, dan kesalahan sendiri menjadi mimpi buruk pasangan baru ini pada momen poin krusial.",
-          "Dari imbang 16-16, Jafar dan Rinjani tertinggal 16-19. Pasangan Merah-Putih harus rela menelan kekalahan di gim pertama 17-21 setelah smes Jafar membentur net. Memasuki gim kedua, asa Jafar dan Rinjani semakin menipis karena mereka menjalani start buruk sampai ketinggalan 3-8. Upaya untuk membalikkan keadaan sempat ada saat Rinjani mulai panas di depan, dan mereka mendekat 7-9 hingga 8-11.",
-          "Namun Jafar dinilai kurang dalam melakukan cover lapangan sehingga rotasi mereka semakin kacau. Jafar dan Rinjani sempat mendekat 13-14 tetapi kembali ditekan lawan, dan mereka kesulitan menerapkan taktik yang diinginkan hingga ketinggalan 13-16. Kesempatan kembali datang saat mereka mendekatkan jarak menjadi 15-17, tetapi pengembalian Jafar justru salah antisipasi sehingga mereka kembali berjarak dan berakhir kalah dengan skor akhir 17-21, 17-21.",
-          "Dengan hasil ini, Jafar dan Rinjani harus menunggu lebih sabar untuk meraih gelar juara pertama mereka di kancah World Tour. Sedangkan bagi pasangan Malaysia, Wee dan Gobi, kemenangan ini membuat mereka mengoleksi dua gelar beruntun setelah sebelumnya menjuarai turnamen Super 100 Kaohsiung Masters 2026. Indonesia sendiri tetap membawa pulang satu gelar dari Lucknow lewat ganda putri Isyana Syahira Meida dan Rinjani Kwinnara Nastine, yang menjuarai nomor ganda putri setelah mengalahkan unggulan utama tuan rumah India.",
-          "Tunggal putra Indonesia Richie Duta Richardo juga harus puas menjadi runner-up setelah kalah dua gim langsung 15-21, 17-21 dari wakil Prancis Arnaud Merkle, unggulan keenam, pada final di Lucknow, Minggu, 29 November 2026. Merkle mengendalikan gim pertama hingga menutupnya 21-15, lalu bangkit dari ketertinggalan dan menyamakan kedudukan 12-12 di gim kedua sebelum berbalik unggul dan memastikan kemenangan 21-17. Bagi Richie yang berusia 19 tahun, pencapaian ini menjadi catatan positif karena untuk pertama kalinya ia menembus final kompetisi level Super 300. Tambahan runner-up bagi Indonesia juga datang dari sektor ganda putra, sehingga Indonesia pulang dari Lucknow dengan satu gelar juara dan tiga posisi runner-up."
-        ]
       }
     ],
     "Kesehatan": [
+      {
+        "slug": "kemenkes-penyakit-pengungsian-sumatera",
+        "title": "Kemenkes: Demam–ISPA–Diare Terbanyak di Pengungsian",
+        "summary": "Kemenkes merilis daftar penyakit terbanyak di pengungsian banjir Sumatera — luka, ISPA, diare, demam, hingga myalgia — dan kebutuhan mendesak obat, masker, PMT balita dan ibu hamil, MCK portabel, serta tenaga kesehatan; Komisi IX DPR mendesak Kemenkes segera menurunkan tim medis ke Aceh, Sumut, dan Sumbar.",
+        "source": "PeluangNews",
+        "sourceUrl": "https://peluangnews.id/korban-banjir-terserang-penyakit-sumbar-kasus-demam-tertinggi-sudah-753-jiwa-dinyatakan-meninggal/",
+        "time": "03 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemenkes-pengungsian-sumatera-20261203.jpg"
+      },
       {
         "slug": "hiv-kota-batu-85-kasus",
         "title": "HIV Kota Batu Tembus 85 Kasus pada 2026",
@@ -1238,27 +1111,20 @@
           "Peningkatan kasus juga terlihat di fasilitas kesehatan sentinel. Data dari 35 rumah sakit sentinel SARI pada minggu ke-38 2026 menunjukkan proporsi kasus positif influenza meningkat menjadi 53 persen dari 28 persen pada minggu sebelumnya. Data dari 39 puskesmas sentinel menunjukkan proporsi positif influenza naik menjadi 59 persen pada minggu ke-38, dari 54 persen pada minggu sebelumnya. Kemenkes menegaskan aktivitas penularan masih dalam batas rendah dan sesuai pola musiman di Indonesia. Andi menjelaskan tren saat ini adalah siklus musiman tahunan yang wajar terjadi di negara-negara ASEAN pada bulan September, dan secara nasional positivity rate tahun ini sebesar 17 persen, jauh lebih rendah dibanding periode 2025 yang mencapai 24 persen.",
           "Kemenkes juga memantau varian influenza A(H3N2) subclade K. Pada 2026, tercatat 22 kasus subclade K yang berasal dari DKI Jakarta, Jawa Tengah, Nusa Tenggara Timur, Nusa Tenggara Barat, Sulawesi Utara, dan Papua Selatan, sangat anjlok dibandingkan 166 kasus pada 2025. Kemenkes membantah isu yang mengaitkan peningkatan kasus dengan strain berbahaya baru dan mengimbau masyarakat meningkatkan kewaspadaan terhadap penularan penyakit saluran pernapasan, terutama di wilayah padat penduduk dengan mobilitas tinggi seperti DKI Jakarta, Jawa Barat, dan Banten."
         ]
-      },
-      {
-        "slug": "campak-2026-21101-kasus",
-        "title": "Campak 2026: 21.101 Kasus di 36 Provinsi, 10 Meninggal — Mayoritas Balita",
-        "summary": "Sepanjang 2026, Kemenkes mencatat 21.101 kasus campak di 36 provinsi dengan 10 orang meninggal dunia — mayoritas balita. Hingga minggu ke-11 tercatat 58 KLB campak di 39 kabupaten/kota pada 14 provinsi; Kemenkes menjalankan imunisasi kejar di 102 kabupaten/kota. Pemicu utama: kesenjangan cakupan imunisasi.",
-        "source": "Good News From Indonesia",
-        "sourceUrl": "https://goodnewsfromindonesia.pages.dev/kkn-inspiratif/kesehatan/ketika-penyakit-masa-lalu-menjadi-krisis-masa-kini",
-        "time": "29 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/campak-2026-21101-kasus-20261129.jpg",
-        "body": [
-          "Sepanjang 2026, Kementerian Kesehatan mencatat 21.101 kasus campak yang tersebar di 36 provinsi di Indonesia. Sebanyak 10 orang meninggal dunia dan mayoritas di antaranya merupakan balita. Angka itu berdasarkan laporan rutin surveilans PD31 per 1 Agustus 2026, dan disampaikan Direktur Imunisasi Kemenkes, Indri Yogyaswari. Campak seharusnya sudah menjadi penyakit masa lalu karena vaksinnya telah tersedia sejak tahun 1960-an dengan efektivitas tinggi dan harga relatif terjangkau, tetapi angka itu menunjukkan penyakit ini kembali menjadi krisis.",
-          "Pada awal tahun, situasinya jauh lebih buruk. Hingga minggu ke-11 tahun 2026, tercatat 58 kejadian luar biasa (KLB) campak di 39 kabupaten/kota pada 14 provinsi. Kemenkes kemudian melaporkan penurunan kasus campak hingga 93 persen pada medio Maret 2026, tetapi kasus campak masih ditemukan di sejumlah wilayah hingga kini. Untuk menahan penyebaran, Kemenkes menjalankan Outbreak Response Immunization (ORI) dan Catch-Up Campaign yang digelar di 102 kabupaten/kota, dengan sasaran anak usia 9 sampai 59 bulan. Indri mengingatkan, \"Kalau tidak hati-hati, ini nanti juga bisa jadi potensi untuk merebak lagi kasusnya [campak].\"",
-          "Pemicu utama lonjakan kasus adalah kesenjangan cakupan imunisasi. Studi di Kota Palopo tahun 2026 menemukan bahwa dari 69 kasus suspek campak pada kuartal pertama, lebih dari 60 persen tidak memiliki riwayat imunisasi. Penelitian itu menyimpulkan ketepatan waktu dan kelengkapan imunisasi campak-rubela (MR) berhubungan secara signifikan dengan kejadian suspek campak pada balita. Ambang kekebalan kelompok untuk campak berada pada kisaran 92 sampai 95 persen, sehingga celah cakupan sekecil apa pun dapat memicu kembali wabah. Kementerian Kesehatan bahkan menerbitkan Surat Edaran Nomor HK.02.02/C/1602/2026 tentang Kewaspadaan Campak bagi Tenaga Medis dan Tenaga Kesehatan.",
-          "Pelaksana Tugas Direktur Jenderal Penanggulangan Penyakit Kemenkes, Andi Saguni, mengungkapkan penguatan imunisasi menjadi senjata utama pemerintah. Ia menegaskan skema imunisasi rutin kini didampingi program imunisasi kejar Measles-Rubella (MR) yang lebih intensif, dengan fokus pada daerah-daerah yang tercatat memiliki cakupan imunisasi sangat rendah, serta pemberian imunisasi MR tambahan pada daerah-daerah dengan KLB tahun 2025 sampai 2026. Andi berkata, \"Penguatan imunisasi kita lakukan secara rutin dan imunisasi kejar MR, terutama pada wilayah dengan cakupan rendah. Kemudian pemberian imunisasi MR tambahan pada daerah-daerah dengan KLB tahun 2025 sampai 2026. MR tambahan ini merupakan crash program.\" Program percepatan itu dirancang untuk menutup celah ketertinggalan cakupan vaksinasi nasional dan membangun kekebalan kelompok yang solid.",
-          "Kemenkes juga mengusung program Bulan Imunisasi Anak Sekolah (BIAS) yang diselenggarakan pada Agustus dan November, serta imunisasi penguat atau booster, karena meski sudah mendapatkan imunisasi lengkap saat balita, anak biasanya tetap membutuhkan booster. Campak sendiri tidak memiliki pengobatan antivirus yang spesifik, penanganannya bersifat suportif, sedangkan komplikasinya dapat berakibat serius seperti pneumonia, ensefalitis, hingga kematian. Campak merupakan penyakit infeksi virus dengan tingkat penularan sangat tinggi, dengan angka reproduksi dasar 12 sampai 18, dan berpotensi menimbulkan komplikasi serius terutama pada anak, dewasa dengan komorbid, serta individu dengan gangguan imunitas. Sebagai pembanding, sepanjang 2025 tercatat 63.769 kasus suspek campak, dengan 11.094 kasus terkonfirmasi laboratorium dan 69 kematian atau case fatality rate sebesar 0,1 persen. Pada 2026 hingga minggu ke-7, Kemenkes mencatat 8.224 kasus suspek campak, 572 kasus terkonfirmasi, dan 4 kematian dengan case fatality rate 0,05 persen, dengan 21 kejadian luar biasa suspek campak dan 13 KLB campak terkonfirmasi laboratorium di 17 kabupaten/kota yang tersebar pada 11 provinsi."
-        ]
       }
     ],
     "Budaya": [
+      {
+        "slug": "budaya-tempe-diakui-unesco",
+        "title": "Budaya Tempe Resmi Diakui UNESCO",
+        "summary": "Budaya tempe resmi masuk Daftar Representatif Warisan Budaya Takbenda UNESCO, diputuskan dalam Sidang ke-21 Komite Antarpemerintah UNESCO di Xiamen, China, Rabu, 2 Desember. Tempe menjadi elemen warisan budaya takbenda Indonesia ke-17 yang diakui UNESCO. Kementerian Luar Negeri menyebut inskripsi ini pengakuan internasional atas nilai budaya tempe bagi ketahanan pangan dan kesejahteraan masyarakat. Pengajuan dilakukan lewat pendekatan bottom-up dengan komunitas pelestari sebagai penggerak utama.",
+        "source": "CNA Indonesia",
+        "sourceUrl": "https://www.cna.id/indonesia/tempe-unesco-warisan-budaya-indonesia-53741",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/budaya-tempe-diakui-unesco.jpg"
+      },
       {
         "slug": "festival-tumbe-banggai-laut",
         "title": "Festival Tumbe 2026 Dibuka di Banggai Laut",
@@ -1383,26 +1249,20 @@
           "Untuk membuat sejarah lebih mudah dinikmati, penyelenggara menggunakan sejumlah teknologi digital. Kepala UPTD Museum dan Gedung Seni Balai Budaya Kota Surabaya, Saidatul Ma'munah, menjelaskan pengunjung dapat menyaksikan video mapping di Monumen Tugu Pahlawan, serta mencoba berbagai instalasi interaktif, mulai dari permainan puzzle untuk mengenali tokoh pahlawan hingga pengalaman interaktif berbasis suara. Saidatul berkata, \"Kami ingin pengunjung mendapatkan pengalaman berbeda setiap datang ke museum. Tidak hanya melihat koleksi, tetapi juga bisa mendengar, mencoba, berinteraksi, menikmati kuliner, hingga menyaksikan pertunjukan seni. Harapannya, kegiatan ini menjadi alternatif mengisi akhir pekan sekaligus mengenal sejarah dan budaya dengan cara yang lebih menyenangkan.\" Konsep tahun ini menggabungkan dua kegiatan, yakni Cross Musea dan Tjangkrukan Djuang, yang sebelumnya lebih banyak menghadirkan kuliner tradisional, musik, serta pertunjukan kesenian.",
           "Rangkaian kegiatan juga menghadirkan kuliner tempo dulu dan pertunjukan seni. Pengunjung dapat menikmati polo pendem, rangin, bubur Madura, arbanat, petulo, serabi, putu, hingga lontong mi. Pengunjung juga dihibur dengan live music, Ludruk Dagelan Luntas pada 28 November 2026, serta penampilan pelawak legendaris Surabaya, Kartolo, pada 29 November 2026. Kedua pertunjukan tersebut dijadwalkan mulai pukul 20.45 WIB. Melalui Cross Musea: Lathi x Tjangkrukan Djuang, Pemkot Surabaya berupaya mengubah pengalaman berkunjung ke museum menjadi lebih beragam, dan kolaborasi enam museum, penggunaan teknologi digital, kuliner tradisional, dan pertunjukan seni diharapkan dapat membuat masyarakat, khususnya generasi muda, semakin dekat dengan museum."
         ]
-      },
-      {
-        "slug": "rekor-muri-congklak-1200-peserta",
-        "title": "1.200 Orang Main Congklak Serentak, Rekor MURI di Festival Budaya Sumut",
-        "summary": "Festival Kebudayaan Sumatera Utara 2026 di Lapangan Astaka, Deliserdang, memecahkan rekor MURI lewat permainan tradisional congklak oleh 1.200 peserta serentak pada Sabtu ini. Festival yang dibuka Wagub Sumut Surya pada Jumat ini bertema Harmoni Warisan Budaya, dan malam harinya Kesultanan Melayu menganugerahkan gelar adat kepada Menteri Kebudayaan RI dan Gubernur Sumut.",
-        "source": "Diskominfo Sumut",
-        "sourceUrl": "https://diskominfo.sumutprov.go.id/page/berita/wagub-surya-buka-festival-kebudayaan-sumut-2026-hadirkan-rekor-muri-congklak-dan-anugerah-gelar-adat-melayu",
-        "time": "28 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/congklak-muri-20261128.jpg",
-        "body": [
-          "Festival Kebudayaan Sumatera Utara 2026 di Lapangan Astaka, Jalan Pancing, Kabupaten Deliserdang, memecahkan rekor Museum Rekor Dunia Indonesia (MURI) lewat permainan tradisional congklak oleh 1.200 peserta serentak pada Sabtu, 28 November 2026. Festival yang dibuka Wakil Gubernur Sumatera Utara Surya pada Jumat, 27 November 2026, itu mengusung tema Harmoni Warisan Budaya dan berlangsung selama tiga hari, 27 sampai 29 November 2026. Sertifikat MURI diserahkan Senior Manager MURI Triyono kepada Kepala Dinas Kebudayaan, Pariwisata, dan Ekonomi Kreatif Sumatera Utara Terang Dewi Susantri Ujung pada 28 November 2026 di Lapangan Astaka Pemprov Sumut, Deli Serdang.",
-          "Surya membuka festival dengan memukul Gondang Sembilan, didampingi Kepala Dinas Kebudayaan, Pariwisata, dan Ekonomi Kreatif Sumut Terang Dewi Susantri Ujung. Surya menyampaikan Festival Kebudayaan Sumatera Utara 2026 diharapkan menjadi ruang untuk memperkenalkan kekayaan budaya sekaligus mendorong pewarisan tradisi kepada generasi muda. Kepala Dinas Kebudayaan, Pariwisata, dan Ekonomi Kreatif Sumut Terang Dewi Susantri Ujung menjelaskan festival berlangsung selama tiga hari dengan berbagai agenda, di antaranya showcase kebudayaan dari kabupaten/kota se-Sumut, lomba vokal solo dan sejumlah perlombaan lainnya, serta penampilan artis lokal dan nasional.",
-          "Agenda utama pemecahan rekor MURI dijadwalkan berlangsung pada Sabtu, 28 November 2026, yakni permainan tradisional congklak yang melibatkan 1.200 peserta secara serentak. Pencapaian itu merupakan hasil kolaborasi dengan KPOTI Sumatera Utara untuk menghidupkan kembali congklak sebagai bagian dari warisan budaya Nusantara, dengan tujuan memperkenalkan permainan tradisional kepada generasi muda dan memperkuat komitmen pelestarian kekayaan budaya. Selain pemecahan rekor, festival menghadirkan beragam penampilan budaya dari kabupaten/kota, pertunjukan karya seni, serta penganugerahan gelar adat Melayu.",
-          "Festival Kebudayaan Sumatera Utara 2026 diharapkan menjadi ruang untuk memperkenalkan kekayaan budaya sekaligus mendorong pewarisan tradisi kepada generasi muda, serta memperkuat pelestarian warisan budaya dan meningkatkan keterlibatan generasi muda dalam kebudayaan daerah."
-        ]
       }
     ],
     "Sains": [
+      {
+        "slug": "geminid-supermoon-desember-2026",
+        "title": "Geminid dan Supermoon Hiasi Langit Desember",
+        "summary": "Langit Desember 2026 dihiasi hujan meteor Geminid yang berpuncak 14 Desember dengan potensi hingga 150 meteor per jam, dan supermoon terbesar tahun ini pada 24 Desember — keduanya bisa disaksikan dari Indonesia tanpa teleskop bila langit cerah.",
+        "source": "Topik.id",
+        "sourceUrl": "https://www.topik.id/hujan-meteor-geminid-dan-supermoon-terbesar-hiasi-langit-desember-2026-catat-tanggalnya",
+        "time": "03 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/geminid-supermoon-20261203.jpg"
+      },
       {
         "slug": "kyber-galaxy-data-center-orbit",
         "title": "Data Center AI di Orbit Bumi",
@@ -1534,27 +1394,20 @@
           "Wakil Bupati Bangkalan Fauzan Jakfar menjelaskan bahwa belum berhasilnya pemadaman bukan karena adanya kesalahan dalam pelaksanaan prosedur. Ia memastikan seluruh tahapan telah dijalankan sesuai standar operasional prosedur berdasarkan rekomendasi tim ahli geologi. \"Untuk sementara pemadaman yang kita lakukan itu masih belum berhasil,\" ungkap Fauzan.",
           "Pemerintah Kabupaten Bangkalan bersama tim gabungan akan melakukan evaluasi menyeluruh sebelum kembali melaksanakan pemadaman. Sejumlah kebutuhan, terutama ketersediaan air dan bubuk pemadam api, akan ditambah guna mendukung proses pemadaman berikutnya agar lebih optimal."
         ]
-      },
-      {
-        "slug": "gas-rawa-bangkalan-tak-beracun",
-        "title": "Semburan Api Bangkalan: Gas Diduga Kuat Gas Rawa, Tak Beracun",
-        "summary": "Tim ESDM Jawa Timur menyatakan gas dari sumur bor di Bangkalan diduga kuat gas rawa dan tidak beracun, Sabtu malam. Semburan api setinggi sekitar 15 meter masih menyala di lokasi. Sumur bor air milik warga di Desa Sendeng Dejeh, Labang, menyemburkan air lalu api sejak Kamis. Tim gabungan ESDM, SKK Migas, dan Pertamina masih meneliti kandungan gas dan penyebab pastinya.",
-        "source": "iNews",
-        "sourceUrl": "https://beta.inews.co.id/regional/jatim/esdm-dan-skk-migas-periksa-semburan-api-sumur-bor-di-bangkalan-kandungan-gas-diteliti",
-        "time": "29 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gas-rawa-bangkalan-tak-beracun.jpg",
-        "body": [
-          "Tim Dinas Energi dan Sumber Daya Mineral Jawa Timur bersama Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi dan Pertamina mendatangi lokasi semburan api dari bekas pengeboran sumur air milik warga di Kabupaten Bangkalan. Pemeriksaan awal dilakukan untuk mengetahui kandungan dan karakteristik gas yang keluar dari lubang pengeboran tersebut.",
-          "Pemeriksaan berlangsung di Dusun Mor Leke, Desa Sendeng Dejeh, Kecamatan Labang. Tim juga berkoordinasi dengan Pemerintah Kabupaten Bangkalan untuk menentukan langkah penanganan, terutama terkait potensi bahaya bagi warga sekitar.",
-          "Kepala Dinas ESDM Jawa Timur Aftabuddin Rijalu Zaman mengatakan kandungan gas yang keluar dari lubang pengeboran belum diketahui secara pasti. Tim masih melakukan penelitian untuk mengetahui jenis gas serta kekuatan semburannya. Menurut dia, penanganan lebih lanjut akan ditentukan setelah hasil pemeriksaan diketahui, sebab kewenangan penanganan sektor minyak dan gas bumi berada di pemerintah pusat.",
-          "Aftabuddin menjelaskan bahwa tujuan awal pengeboran itu adalah mengambil air, dan airnya masih terlihat banyak. \"Yang jelas ini tujuan awal kan ngambil air. Kita lihat airnya masih banyak itu. Ngambil air, jadi ketika ngambil air mungkin ada aliran yang berdekatan dengan gas itu. Nah ini kalau kita lihat apinya ada gas. Tapi kita belum tahu ini gasnya apa. Yah kita teliti dulu dengan teman-teman SKK Migas,\" kata Aftabuddin.",
-          "Pemeriksaan ini menjadi langkah awal sebelum penanganan lanjutan diputuskan. Sampai hasil penelitian keluar, tim gabungan masih meneliti kandungan gas dan penyebab pastinya, dan keputusan penanganan akan diambil setelah jenis serta kekuatan semburan gas diketahui dengan pasti."
-        ]
       }
     ],
     "Bencana": [
+      {
+        "slug": "banjir-sumatera-712-tewas",
+        "title": "Banjir Sumatera: 712 Tewas, 507 Hilang",
+        "summary": "BNPB memperbarui korban banjir bandang dan longsor di Aceh, Sumatera Utara, dan Sumatera Barat menjadi 712 orang meninggal dan 507 hilang per Selasa sore, 2 Desember. Sebanyak 3,3 juta warga terdampak dan 1,1 juta mengungsi. Sumatera Utara paling parah dengan 301 tewas. Bencana dipicu hujan ekstrem akibat Siklon Senyar sejak 22 November. Celios memperkirakan kerugian ekonomi mencapai Rp68,67 triliun. Angka masih sementara dan dapat berubah.",
+        "source": "CNN Indonesia",
+        "sourceUrl": "https://beritasama.com/update-bnpb-korban-tewas-banjir-sumatra-jadi-712-orang-507-hilang-106013.html",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 10,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-712-tewas.jpg"
+      },
       {
         "slug": "bmkg-11-provinsi-siaga-hujan-lebat",
         "title": "BMKG: 11 Provinsi Siaga Hujan Lebat",
@@ -1618,7 +1471,7 @@
         "time": "01 Dec 2026",
         "read": "1 mnt baca",
         "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/k9-cari-dua-korban-longsor-banjarnegara.jpg",
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-712-tewas.jpg",
         "body": [
           "Tim SAR gabungan memperluas pencarian dua korban longsor Banjarnegara hingga muara Sungai Serayu pada Selasa, 1 Desember 2026. Lima warga sudah ditemukan meninggal dunia, sedangkan dua warga lainnya masih hilang sejak longsor menerjang Kecamatan Susukan pada Jumat malam, 27 November 2026.",
           "Hujan lebat mengguyur Kecamatan Susukan pada Jumat malam, 27 November 2026, sekitar pukul 22.08 WIB. Material longsor kemudian menerjang sejumlah wilayah di tiga desa, yaitu Gumelem Wetan, Gumelem Kulon, dan Panerusan Wetan. Dusun yang terdampak meliputi Kalisengge di Desa Gumelem Wetan, Plendean dan Gunung Duwur di Desa Gumelem Kulon, serta Muntang di Desa Panerusan Wetan. Longsor menimbun dua rumah warga dan memutus akses jalan di kawasan itu. Badan Nasional Penanggulangan Bencana melaporkan bencana itu juga menyebabkan 170 warga mengungsi, 16 rumah mengalami kerusakan dengan delapan di antaranya masuk kategori rusak berat, serta tiga akses jalan terputus. Alat berat dikerahkan untuk membantu membuka akses menuju lokasi terdampak dan menyingkirkan material longsoran.",
@@ -1683,28 +1536,20 @@
           "Bencana ini turut mengganggu sistem jaringan telekomunikasi sehingga memicu keterlambatan pendataan, distribusi, hingga perkembangan informasi di lapangan, dan BNPB mendatangkan perangkat internet Starlink yang sementara ditempatkan di lokasi pengungsian maupun di posko penanganan darurat. \"Starlink sudah didistribusikan ke pemerintah daerah, baik di titik pengungsian maupun di posko penanganan darurat,\" kata Suharyanto. Di Aceh, perangkat Starlink telah dipasang di Gayo Lues, Aceh Tengah, dan Bener Meriah. Penyaluran logistik telah dilakukan terutama di Tapanuli Tengah dan Mandailing Natal, termasuk bantuan beras, makanan siap saji, tenda, terpal, serta family kit, dan pemerintah pusat mengerahkan 26 personel BNPB serta mengirimkan bantuan Presiden melalui tiga pesawat Hercules yang membawa logistik berupa beras, gula, minyak, mi instan, perangkat komunikasi, tenda, genset, LCR, dan kompresor, ditambah dukungan alutsista berupa pesawat Caravan, helikopter Airbus EC 155, dan alat berat untuk mempercepat pembukaan akses desa terdampak.",
           "Sebagai respons terhadap peningkatan risiko bencana hidrometeorologi, BNPB memulai Operasi Modifikasi Cuaca secara serentak di tiga provinsi untuk mengurangi potensi curah hujan di kawasan rawan bencana melalui rekayasa pengalihan awan hujan ke wilayah yang lebih aman. \"Kami melaksanakan OMC di masing-masing provinsi,\" jelas Suharyanto. Di Aceh, operasi baru resmi dimulai hari itu, Jumat, 28 November, menggunakan pesawat PK-SNP dari Posko Bandara Sultan Iskandar Muda, sementara di Sumatera Utara operasi telah dimulai lebih awal pada Kamis, 27 November, dari Posko Bandara Kualanamu, di mana hingga saat itu telah diselesaikan empat sorti penerbangan dengan total 3.200 kilogram bahan semai natrium klorida dan kalsium oksida, dan operasi di Sumatera Barat dijadwalkan mulai beroperasi besok, Sabtu, 29 November, dengan mengerahkan pesawat PK-DPI dan PK-SNK dari Posko Bandara Internasional Minangkabau. Banjir dan longsor dipicu hujan dengan intensitas sangat tinggi yang mengguyur kawasan itu sejak 22 November 2026, dengan banjir bandang dan longsor terjadi pada 25 sampai 27 November, dan BMKG juga memantau dua bibit siklon tropis, 90S dan 91W, yang aktif di sekitar Indonesia pada 28 November. Kepala BNPB hingga saat itu memimpin seluruh penanganan darurat bencana tiga provinsi dari Silangit, Tapanuli Utara, bersama Deputi Bidang Penanganan Darurat BNPB Mayjen TNI Budi Irawan."
         ]
-      },
-      {
-        "slug": "bmkg-11-wilayah-siaga-hujan-lebat",
-        "title": "BMKG: 11 Wilayah Siaga Hujan Lebat, 2 Bibit Siklon Aktif",
-        "summary": "BMKG menetapkan 11 wilayah siaga hujan lebat hingga sangat lebat pada Minggu, 29 November 2026, dari Aceh hingga Sulawesi Utara. Dua bibit siklon tropis, 90S dan 91W, terpantau aktif di perairan Indonesia dan memicu daerah pertemuan angin. BMKG juga memperingatkan gelombang tinggi 2,5 hingga 4 meter di Samudra Hindia, dari barat Bengkulu hingga selatan Nusa Tenggara Barat. Potensi hujan lebat berlanjut hingga awal Desember.",
-        "source": "Garuda Citizen",
-        "sourceUrl": "https://www.garudacitizen.com/prakiraan-cuaca-bmkg/",
-        "time": "29 Nov 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-11-wilayah-siaga-hujan-lebat.jpg",
-        "body": [
-          "Badan Meteorologi, Klimatologi, dan Geofisika menetapkan status Siaga terhadap potensi hujan lebat hingga sangat lebat di 11 wilayah Indonesia pada Minggu, 29 November 2026. Peringatan ini dikeluarkan bersamaan dengan terpantaunya dua bibit siklon tropis, 90S dan 91W, yang aktif di perairan sekitar Indonesia dan memicu terbentuknya daerah pertemuan angin.",
-          "Prakirawan BMKG Afif Shalahuddin menyampaikan bahwa kesebelas wilayah berstatus Siaga itu adalah Aceh, Sumatera Utara, Riau, Lampung, Bengkulu, Sumatera Selatan, Kepulauan Bangka Belitung, Jawa Barat, Jawa Tengah, Sulawesi Barat, dan Sulawesi Utara. \"Waspadai potensi hujan lebat hingga sangat lebat dengan kategori peringatan siaga di wilayah Aceh, kemudian Sumatera Utara, Riau, Lampung, Bengkulu, Sumatera Selatan, Kepulauan Bangka Belitung, kemudian Jawa Barat, Jawa Tengah, Sulawesi Barat, dan juga Sulawesi Utara,\" ujar Afif dalam tayangan informasi cuaca BMKG yang berlaku untuk Minggu, 29 November 2026. Selain wilayah berstatus Siaga, potensi hujan sedang hingga lebat dengan kategori Waspada juga diperkirakan terjadi di sebagian besar wilayah Sumatera, Jawa, Bali, Nusa Tenggara, Kalimantan, Sulawesi, Maluku, serta sebagian kecil Papua.",
-          "Bibit siklon tropis 90S terbentuk di Samudra Hindia sebelah barat Bengkulu pada Jumat, 28 November 2026, pukul 07.00 WIB dan bergerak ke arah selatan hingga barat daya, sementara bibit kedua, 91W, terbentuk di Laut China Selatan utara Natuna pada hari yang sama pukul 13.00 WIB dan bergerak ke barat. Keduanya berpeluang rendah menjadi siklon tropis dalam 24 jam. Afif menjelaskan bahwa kondisi atmosfer turut dipengaruhi keberadaan bibit siklon tropis 90S yang memperkuat pembentukan awan hujan di wilayah barat Indonesia, dan keberadaannya memicu daerah pertemuan dan perlambatan angin di sekitar Samudra Hindia barat Sumatera Barat hingga Bengkulu, Samudra Hindia barat daya Lampung hingga Banten, serta wilayah Sumatera Barat, Bengkulu, Sumatera Selatan, dan Lampung. Selain itu, sirkulasi siklonik terpantau di sekitar perairan barat Aceh yang memicu daerah pertemuan dan perlambatan angin di Aceh, Sumatera Utara, Riau, Kepulauan Riau, Kalimantan Barat, serta di sekitar sistem tersebut.",
-          "BMKG juga memperingatkan gelombang tinggi 2,5 hingga 4 meter di Samudra Hindia, dari barat Bengkulu hingga selatan Nusa Tenggara Barat, serta di Samudra Hindia selatan Jawa Tengah hingga Jawa Timur. Nelayan dan pengguna transportasi laut diminta mewaspadai gelombang laut setinggi itu, sedangkan pengguna transportasi udara diminta mewaspadai awan cumulonimbus di sebagian wilayah Sumatera, Jawa, Kalimantan bagian barat, tengah hingga selatan, sebagian Sulawesi, dan Papua. Sehari sebelumnya, Sabtu, 28 November 2026, BMKG sempat menetapkan status Awas terhadap potensi hujan sangat lebat hingga ekstrem di delapan wilayah Sumatera Barat, yakni Kabupaten Agam, Kota Padang, Kabupaten Padang Pariaman, Kota Pariaman, Kabupaten Pasaman, Pasaman Barat, Pesisir Selatan, dan Kabupaten Solok.",
-          "Di Pulau Sumatera, cuaca secara umum diperkirakan hujan ringan, namun masyarakat di Jambi dan Palembang perlu mewaspadai hujan yang dapat disertai kilat atau petir, sedangkan Pekanbaru berpotensi mengalami hujan lebat. Di Pulau Jawa, Bali, dan Nusa Tenggara, cuaca umumnya didominasi hujan ringan, dengan potensi hujan disertai kilat atau petir di Semarang dan Yogyakarta, sementara Serang berpotensi mengalami hujan sedang. Di Sumatera Barat, potensi hujan masih berlanjut pada Minggu, 29 November 2026: pada pagi hari hujan sedang hingga lebat berpotensi terjadi di Pasaman Barat dan Pasaman, pada siang hingga sore potensi hujan meluas ke Kabupaten Agam, Tanah Datar, dan Padang Pariaman, dan pada malam hari hujan sedang hingga lebat diperkirakan terjadi di Kabupaten Agam, Padang Pariaman, Kota Pariaman, Sijunjung, dan Dharmasraya. BMKG memperkirakan suhu udara di Sumatera Barat pada Minggu berkisar 19 sampai 31 derajat Celsius, dengan kelembapan udara 70 sampai 99 persen serta kecepatan angin 4 sampai 28 kilometer per jam dari tenggara hingga barat laut.",
-          "BMKG mengingatkan masyarakat agar tetap waspada terhadap potensi cuaca ekstrem pada masa peralihan musim serta menyesuaikan aktivitas dan rencana perjalanan dengan kondisi cuaca terkini. Dalam prospek cuaca periode 30 November hingga 3 Desember 2026, BMKG masih mencatat sembilan provinsi yang berpotensi mengalami hujan lebat dengan kategori Siaga, yakni Aceh, Sumatera Utara, Sumatera Barat, Jawa Barat, Jawa Timur, Bali, Kalimantan Timur, Papua Tengah, dan Papua Pegunungan. Informasi prakiraan cuaca terbaru dapat diperoleh melalui situs resmi BMKG, aplikasi InfoBMKG, serta akun media sosial resmi @infobmkg, dan masyarakat dapat memeriksa prakiraan berdasarkan wilayah masing-masing sebelum memulai aktivitas."
-        ]
       }
     ],
     "Peristiwa": [
+      {
+        "slug": "kerusuhan-papua-17-tewas",
+        "title": "Kerusuhan Papua: 17 Tewas, 6 Anak di Paniai",
+        "summary": "Kekerasan di Papua menewaskan sedikitnya 17 orang pada Rabu, 2 Desember. Enam tewas di Jayapura, termasuk seorang polisi yang gugur saat membantu evakuasi, dan sebelas jenazah lain — termasuk enam anak — ditemukan di Paniai, di antara sisa sekitar 40 toko yang terbakar. Kerusuhan juga pecah di Sorong, Manokwari, dan Wamena. Polda Papua menyatakan situasi Jayapura sudah terkendali dan 300 personel Brimob dikirim membantu pengamanan.",
+        "source": "Associated Press",
+        "sourceUrl": "https://dailyfoxnews.com/news/89679/17-dead-in-indonesia-s-papua-region-after-clashes",
+        "time": "03 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kerusuhan-papua-17-tewas.jpg"
+      },
       {
         "slug": "sorong-rusuh-4-mobil-dibakar",
         "title": "Sorong Rusuh, 4 Mobil Dibakar",
@@ -1838,24 +1683,6 @@
           "Gubernur menetapkan periode 25 November sampai 25 Desember sebagai Bulan Persija dan Jakmania yang dipusatkan di Jakarta International Stadium, mengingat ulang tahun Persija jatuh pada 28 November dan Jakmania pada 19 Desember, dan penetapan itu diminta diterapkan setiap tahun agar antusiasme suporter punya payung resmi sekaligus tetap tertib. \"Sehingga kita memberikan apresiasi baik kepada Jakmania maupun kepada Persija,\" kata Pramono. Pramono juga meminta agar Persija melakukan penyusunan jadwal pertandingan selama satu musim bersama Jakpro, dan penyusunan jadwal secara bersama ini dilakukan agar Persija dapat tampil di kandangnya di JIS.",
           "Pemprov DKI Jakarta dan The Jakmania sepakat menanggung bersama biaya perbaikan seluruh fasilitas umum yang rusak akibat perayaan di Bundaran HI. Selain itu, Pramono meminta setiap perayaan ulang tahun Persija maupun Jakmania yang melibatkan massa dalam jumlah besar agar dikomunikasikan kepada Pemprov DKI, agar Pemprov dapat membantu menyiapkan fasilitas transportasi dan lainnya sehingga acara berjalan lancar. Ia pun menegaskan bahwa Pemprov DKI tidak pernah menghalangi Persija memiliki stadion sendiri selama lokasinya masih berada di Jakarta. \"Jadi saya sama sekali tidak pernah menghalangi atau apapun Persija punya stadion sendiri di Jakarta,\" katanya. Ia juga mengingatkan agar setiap perayaan yang dilakukan Jakmania tidak merusak fasilitas umum. \"Bahwa perayaannya happening monggo-monggo aja. Tapi jangan sampai merusak fasilitas publik. Jangan sampai vandalisme,\" ucap Pramono.",
           "Ketua Umum The Jakmania, Muhammad Aditya Putra, menyampaikan permohonan maaf atas insiden yang mengganggu kenyamanan masyarakat pada Sabtu lalu, dan menyampaikan bahwa perayaan ulang tahun Persija merupakan tradisi yang dilakukan setiap tahun. \"Saya atas nama Jakmania ingin meminta maaf atas ketidaknyamanan yang terjadi, khususnya ketika perayaan hari ulang tahun Persija di Bundaran HI tanggal 28 November 2026,\" kata Aditya. Ia juga mengapresiasi perhatian Gubernur Pramono kepada Persija dan Jakmania untuk menggunakan JIS. Direktur Keuangan Persija, Kokoh Afiat, menyambut baik dukungan Gubernur Pramono agar Persija tetap dapat berkandang di Jakarta, dan Direktur Utama PT Jakarta Propertindo, Iwan Takwin, berkomitmen memaksimalkan penggunaan JIS untuk Persija serta duduk bersama Persija untuk menyelaraskan jadwal pertandingan Persija dengan penyelenggaraan konser. \"Kami akan duduk bersama dengan Persija dan juga Jakmania, bagaimana kemudian JIS ini benar-benar bisa secara maksimal digunakan oleh Persija, terutama di momentum-momentum yang sangat penting bagi Persija dan Jakmania,\" tandas Iwan."
-        ]
-      },
-      {
-        "slug": "dua-kapolres-malang-dimutasi",
-        "title": "Buntut Silva: Dua Kapolres Malang Dimutasi",
-        "summary": "Polda Jawa Timur merotasi 13 perwira, buntut penanganan kasus kematian Silva Nur Intania Putri, siswi 17 tahun yang diduga tewas dikeroyok di Malang. Kapolres Malang AKBP Rulian Syauri ditarik ke Yanma Mabes Polri dalam rangka pemeriksaan. Kapolresta Malang Kota Kombes Pol Danang Setiyo Pambudi Sukarno diganti Kombes Pol Lukman Cahyono. Polda Jatim menyebut mutasi itu dinamika organisasi. Sebanyak 172 orang diamankan terkait rangkaian peristiwa di Malang.",
-        "source": "iNews",
-        "sourceUrl": "https://beta.inews.co.id/regional/jatim/2-kapolres-di-malang-dimutasi-satu-ke-yanma-mabes-polri-untuk-diperiksa",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dua-kapolres-malang-dimutasi.jpg",
-        "body": [
-          "Polda Jawa Timur merotasi pejabat kepolisian di wilayah Malang, buntut penanganan kasus kematian Silva Nur Intania Putri, siswi 17 tahun SMAN 7 Malang yang diduga tewas dikeroyok. Kapolres Malang AKBP Ruliyan Syauri ditarik ke Yanma Mabes Polri dalam rangka pemeriksaan, sementara Kapolresta Malang Kota Kombes Pol Danang Setyo Pambudi diganti Kombes Pol Lukman Cahyono.",
-          "Pergantian jabatan itu diumumkan dalam rangkaian upacara serah terima jabatan pejabat utama dan sejumlah kapolres di lingkungan Polda Jawa Timur, pada Minggu, 29 November 2026, malam, di Gedung Patuh Mapolda Jawa Timur, dan Danang turut mengikuti upacara tersebut. Serah terima jabatan Kapolresta Malang Kota berlangsung pada Minggu, 29 November 2026, pukul 20.00 WIB, dan dipimpin langsung Kapolda Jawa Timur Irjen Pol Dekananto Eko Purwono. Danang meninggalkan jabatan Kapolresta Malang Kota untuk mengemban tugas baru sebagai Widyaiswara Kepolisian Madya Sespimmen Sespim Lemdiklat Polri, dan posisinya digantikan Kombes Pol Lukman Cahyono yang sebelumnya menjabat Direktur Lalu Lintas Polda Gorontalo.",
-          "Mutasi Ruliyan Syauri tertuang dalam Surat Telegram Kapolri Nomor ST/2646/XI/KEP./2026 tertanggal 29 November 2026. Mabes Polri mengambil langkah dengan menarik AKBP Ruliyan Syauri dari jabatan Kapolres Malang dan memutasikannya ke Perwira Menengah Pelayanan Markas Polri dalam rangka pemeriksaan, dan keputusan itu sekaligus membatalkan penunjukannya sebagai Kapolres Manggarai Barat, Polda Nusa Tenggara Timur, yang sebelumnya telah ditetapkan. Serah terima jabatan Kapolres Manggarai Barat dari pejabat sebelumnya, AKBP Christian Kadang, juga diminta ditunda sampai ada penunjukan pejabat baru melalui keputusan Kapolri. Karo Penmas Divhumas Polri Brigjen Trunoyudo Wisnu Andiko menjelaskan bahwa penyesuaian jabatan Ruliyan berdasarkan surat telegram tersebut.",
-          "Meski berlangsung dalam waktu berdekatan, kedua pergantian jabatan itu memiliki mekanisme dan keterangan resmi yang berbeda. Berdasarkan informasi, surat mutasi Danang sebenarnya telah terbit sebelum kasus pengeroyokan yang menewaskan Silva mencuat, namun proses serah terima jabatan dipercepat. Polda Jawa Timur tidak menyatakan secara spesifik bahwa pergantian jabatan Danang merupakan sanksi atau akibat langsung dari penanganan perkara Silva, sehingga pergantian Danang perlu dibedakan dari mutasi Ruliyan yang secara eksplisit disebut dalam rangka pemeriksaan. Mabes Polri juga telah menurunkan Divisi Profesi dan Pengamanan untuk mencermati perkembangan situasi di Malang.",
-          "Peristiwa yang melatarbelakangi pergantian itu bermula sekitar pukul 19.30 WIB pada Rabu, 25 November 2026, ketika Silva dijemput dua remaja perempuan berinisial SP, 16 tahun, dan IDH, 17 tahun, dari rumahnya di kawasan Jalan Setia, Kecamatan Blimbing, Kota Malang. Silva diduga dipukul dan ditendang sejumlah remaja, kekerasan disebut berlanjut sampai korban lemah dan kesulitan berdiri, dan Silva lalu dibawa ke rumah salah satu remaja di kawasan Lesanpuro sebelum akhirnya meninggal dunia. Polisi telah menetapkan empat remaja perempuan sebagai tersangka, yakni CAN, 16 tahun, SP, 16 tahun, IDH, 17 tahun, dan WRLI, 16 tahun, dan keempatnya telah ditahan di Lapas Perempuan Kelas IIA Malang. Danang sebelumnya memimpin langsung pengungkapan kematian Silva yang terjadi pada Rabu, 25 November 2026, malam, dan pencopotan Danang diduga berkaitan dengan pernyataannya mengenai empat anak berhadapan dengan hukum yang masih dapat mengikuti ujian meskipun telah ditahan. Sementara itu, Kasat Res PPA-PPO Polres Malang AKP Yulistiana Sri Iriana juga diganti, dan jabatan itu kini diisi Dr. Santi Wijaya, sebagaimana dibenarkan Kabid Humas Polda Jawa Timur Kombes Jules Abraham Abast."
         ]
       }
     ]

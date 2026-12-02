@@ -1,7 +1,128 @@
 {
- "generated": "2026-12-02T10:07:13",
- "total": 488,
+ "generated": "2026-12-02T21:52:20",
+ "total": 499,
  "items": [
+  {
+   "slug": "banjir-sumatera-712-tewas",
+   "title": "Banjir Sumatera: 712 Tewas, 507 Hilang",
+   "summary": "BNPB memperbarui korban banjir bandang dan longsor di Aceh, Sumatera Utara, dan Sumatera Barat menjadi 712 orang meninggal dan 507 hilang per Selasa sore, 2 Desember. Sebanyak 3,3 juta warga terdampak dan 1,1 juta mengungsi. Sumatera Utara paling parah dengan 301 tewas. Bencana dipicu hujan ekstrem akibat Siklon Senyar sejak 22 November. Celios memperkirakan kerugian ekonomi mencapai Rp68,67 triliun. Angka masih sementara dan dapat berubah.",
+   "category": "Bencana",
+   "source": "CNN Indonesia",
+   "sourceUrl": "https://beritasama.com/update-bnpb-korban-tewas-banjir-sumatra-jadi-712-orang-507-hilang-106013.html",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "kerusuhan-papua-17-tewas",
+   "title": "Kerusuhan Papua: 17 Tewas, 6 Anak di Paniai",
+   "summary": "Kekerasan di Papua menewaskan sedikitnya 17 orang pada Rabu, 2 Desember. Enam tewas di Jayapura, termasuk seorang polisi yang gugur saat membantu evakuasi, dan sebelas jenazah lain — termasuk enam anak — ditemukan di Paniai, di antara sisa sekitar 40 toko yang terbakar. Kerusuhan juga pecah di Sorong, Manokwari, dan Wamena. Polda Papua menyatakan situasi Jayapura sudah terkendali dan 300 personel Brimob dikirim membantu pengamanan.",
+   "category": "Peristiwa",
+   "source": "Associated Press",
+   "sourceUrl": "https://dailyfoxnews.com/news/89679/17-dead-in-indonesia-s-papua-region-after-clashes",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "budaya-tempe-diakui-unesco",
+   "title": "Budaya Tempe Resmi Diakui UNESCO",
+   "summary": "Budaya tempe resmi masuk Daftar Representatif Warisan Budaya Takbenda UNESCO, diputuskan dalam Sidang ke-21 Komite Antarpemerintah UNESCO di Xiamen, China, Rabu, 2 Desember. Tempe menjadi elemen warisan budaya takbenda Indonesia ke-17 yang diakui UNESCO. Kementerian Luar Negeri menyebut inskripsi ini pengakuan internasional atas nilai budaya tempe bagi ketahanan pangan dan kesejahteraan masyarakat. Pengajuan dilakukan lewat pendekatan bottom-up dengan komunitas pelestari sebagai penggerak utama.",
+   "category": "Budaya",
+   "source": "CNA Indonesia",
+   "sourceUrl": "https://www.cna.id/indonesia/tempe-unesco-warisan-budaya-indonesia-53741",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "mpr-kunci-cawapres-tak-bisa-mundur",
+   "title": "MPR Kunci Cawapres: Tak Bisa Mundur",
+   "summary": "MPR menetapkan nomor urut kedua cawapres pengganti Gibran: Andi Amran Sulaiman nomor 1 dan Sugiono nomor 2. Keduanya menerima surat ketetapan dan menandatangani pakta integritas di Senayan, Rabu, 2 Desember, berisi janji tidak mundur sampai Sidang Paripurna 11 Desember. Mekanisme pemilihan tetap musyawarah mufakat dulu, baru voting bila mufakat gagal. Fraksi PDIP meminta pemilihan dilakukan lewat voting.",
+   "category": "Politik",
+   "source": "One News",
+   "sourceUrl": "https://one.news/id/nasional/158814/mpr-kunci-dua-cawapres-tak-bisa-mundur-usai-teken-pakta-integritas",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "bareskrim-kaji-panggil-jokowi",
+   "title": "Bareskrim Kaji Panggil Jokowi Jadi Saksi",
+   "summary": "Bareskrim Polri mengkaji pemanggilan Presiden ke-7 Joko Widodo sebagai saksi dalam penyidikan kasus dugaan makar yang menyeret eks Kapolri Listyo Sigit Prabowo dan lima perwira lainnya. Direktur Tindak Pidana Umum Brigjen Susatyo Purnomo Condro menyebut rencana itu masih dikaji dan akan dijelaskan dalam konferensi pers. Jokowi berstatus calon saksi, bukan tersangka, dan belum ada jadwal pemanggilan resmi.",
+   "category": "Hukum",
+   "source": "Investor.id",
+   "sourceUrl": "https://investor.id/national/464279/bareskrim-kaji-peluang-periksa-jokowi-terkait-kasus-dugaan-makar",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "aktor-tabah-penemuan-meninggal",
+   "title": "Aktor Tabah Penemuan Siregar Meninggal Dunia",
+   "summary": "Aktor senior Tabah Penemuan Siregar meninggal dunia pada Rabu, 2 Desember, pukul 16.58 WIB di RS Sentra Medika Cibinong, Kabupaten Bogor, dalam usia 55 tahun. Kabar duka disampaikan Ustaz Derry Sulaiman dan dikonfirmasi Sanggar Perkasa yang turut didirikan almarhum. Tabah dikenal luas sebagai Jayadi alias Kolor Ijo dalam sinetron era 2000-an. Penyebab meninggal belum diumumkan keluarga.",
+   "category": "Entertainment",
+   "source": "KapanLagi",
+   "sourceUrl": "https://www.kapanlagi.com/showbiz/selebriti/aktor-senior-tabah-penemuan-meninggal-dunia-8a22d15c1a.html",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "persikad-bantai-psim-4-0",
+   "title": "Persikad Bantai PSIM 4-0, Lolos 12 Besar",
+   "summary": "Kejutan di I.League Cup: Persikad Depok membantai PSIM Yogyakarta 4-0 di Stadion Sultan Agung, Bantul, Rabu, 2 Desember. Empat gol dicetak Fikri Ardiansyah, Habib Omar Fofana, John Mena, dan Gustavo Franca. Persikad finis puncak Grup E dengan 6 poin dan lolos ke babak gugur, sementara PSIM — tim BRI Super League — tersingkir. PSIM menjadi tim Super League kelima yang tersingkir dari turnamen ini.",
+   "category": "Olahraga",
+   "source": "Bola.net",
+   "sourceUrl": "https://www.bola.net/indonesia/rekap-hasil-i-league-cup-2026-2027-hari-ini-persikad-depok-bantai-psim-4-0-garudayaksa-lolos--13731a.html",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "chatgpt-bakal-bisa-telepon-sms",
+   "title": "ChatGPT Bakal Bisa Telepon & Kirim SMS",
+   "summary": "Kode aplikasi ChatGPT Android versi 1.2026.328 yang dibongkar Android Authority menunjukkan OpenAI menyiapkan ChatGPT sebagai asisten sistem yang bisa menelepon, membaca dan mengirim SMS, mengontrol musik, hingga membaca isi layar. Saat ini ChatGPT di Android belum bisa menelepon atau mengirim SMS. OpenAI belum mengumumkan fitur ini dan belum ada tanggal rilis; temuan kode bisa berubah atau tidak pernah dirilis.",
+   "category": "Teknologi",
+   "source": "Technologue",
+   "sourceUrl": "https://technologue.id/chatgpt-bakal-bisa-telepon-dan-kirim-sms-langsung-dari-hp-android",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "ihsg-melemah-5434",
+   "title": "IHSG Melemah 0,76% ke 5.434,58",
+   "summary": "IHSG mengakhiri perdagangan Rabu, 2 Desember, di zona merah — koreksi 41,6 poin (0,76%) ke 5.434,58 — menghentikan reli empat sesi berturut-turut, terseret pelemahan rupiah yang kembali mencetak rekor terlemah dan transisi kepemimpinan Danantara.",
+   "category": "Ekonomi",
+   "source": "Bloomberg Technoz",
+   "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129586/ihsg-ditutup-melemah-tertekan-depresiasi-rupiah",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "kemenkes-penyakit-pengungsian-sumatera",
+   "title": "Kemenkes: Demam–ISPA–Diare Terbanyak di Pengungsian",
+   "summary": "Kemenkes merilis daftar penyakit terbanyak di pengungsian banjir Sumatera — luka, ISPA, diare, demam, hingga myalgia — dan kebutuhan mendesak obat, masker, PMT balita dan ibu hamil, MCK portabel, serta tenaga kesehatan; Komisi IX DPR mendesak Kemenkes segera menurunkan tim medis ke Aceh, Sumut, dan Sumbar.",
+   "category": "Kesehatan",
+   "source": "PeluangNews",
+   "sourceUrl": "https://peluangnews.id/korban-banjir-terserang-penyakit-sumbar-kasus-demam-tertinggi-sudah-753-jiwa-dinyatakan-meninggal/",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
+  {
+   "slug": "geminid-supermoon-desember-2026",
+   "title": "Geminid dan Supermoon Hiasi Langit Desember",
+   "summary": "Langit Desember 2026 dihiasi hujan meteor Geminid yang berpuncak 14 Desember dengan potensi hingga 150 meteor per jam, dan supermoon terbesar tahun ini pada 24 Desember — keduanya bisa disaksikan dari Indonesia tanpa teleskop bila langit cerah.",
+   "category": "Sains",
+   "source": "Topik.id",
+   "sourceUrl": "https://www.topik.id/hujan-meteor-geminid-dan-supermoon-terbesar-hiasi-langit-desember-2026-catat-tanggalnya",
+   "time": "03 Dec 2026",
+   "editionDate": "2026-12-03",
+   "editionLabel": "Pagi"
+  },
   {
    "slug": "jayapura-rusuh-6-tewas",
    "title": "Jayapura Rusuh, 6 Tewas — Satu Polisi Gugur",
