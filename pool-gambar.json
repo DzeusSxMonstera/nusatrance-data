@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:08:05",
+  "generated": "2026-12-02T10:07:13",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -480,7 +480,7 @@
           "file": "bmkg-11-wilayah-siaga-hujan-lebat.jpg",
           "source_slug": "bmkg-11-wilayah-siaga-hujan-lebat",
           "first_used": "2026-11-29",
-          "last_used": "2026-11-29"
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -539,6 +539,12 @@
           "source_slug": "persib-hajar-fc-seoul-3-1",
           "first_used": "2026-11-26",
           "last_used": "2026-11-26"
+        },
+        {
+          "file": "img/pool/persib-acl-two-20261202.jpg",
+          "source_slug": "persib-incar-6-kemenangan-acl-two",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -825,6 +831,12 @@
           "source_slug": "rapim-mpr-laporan-verifikasi",
           "first_used": "2026-12-01",
           "last_used": "2026-12-01"
+        },
+        {
+          "file": "mpr-musyawarah-dulu-voting-terakhir.jpg",
+          "source_slug": "mpr-musyawarah-dulu-voting-terakhir",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -1891,6 +1903,12 @@
           "source_slug": "kpk-tahan-3-tersangka-telkom-333-miliar",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "img/pool/kpk-hgb-atr-bpn-20261202.jpg",
+          "source_slug": "kpk-periksa-5-direktur-notaris-hgb",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
         }
       ]
     },
@@ -1915,6 +1933,32 @@
         {
           "file": "demo-jogja-gas-air-mata-20261202.jpg",
           "source_slug": "demo-mahasiswa-papua-jogja-ricuh",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "HIV": {
+      "aliases": [
+        "hiv"
+      ],
+      "images": [
+        {
+          "file": "img/pool/hiv-kota-batu-20261202.jpg",
+          "source_slug": "hiv-kota-batu-85-kasus",
+          "first_used": "2026-12-02",
+          "last_used": "2026-12-02"
+        }
+      ]
+    },
+    "Tumbe": {
+      "aliases": [
+        "tumbe"
+      ],
+      "images": [
+        {
+          "file": "img/pool/festival-tumbe-20261202.jpg",
+          "source_slug": "festival-tumbe-banggai-laut",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
         }
@@ -2865,6 +2909,46 @@
     "mendagri-bencana-sumatera-kurang-siap": {
       "file": "mendagri-bencana-sumatera-kurang-siap.jpg",
       "title": "Mendagri: Bencana Sumatera, Kita Kurang Siap",
+      "first_used": "2026-12-02"
+    },
+    "jayapura-rusuh-6-tewas": {
+      "file": "jayapura-rusuh-6-tewas.jpg",
+      "title": "Jayapura Rusuh, 6 Tewas — Satu Polisi Gugur",
+      "first_used": "2026-12-02"
+    },
+    "mpr-musyawarah-dulu-voting-terakhir": {
+      "file": "mpr-musyawarah-dulu-voting-terakhir.jpg",
+      "title": "MPR: Musyawarah Dulu, Voting Jalan Terakhir",
+      "first_used": "2026-12-02"
+    },
+    "rupiah-rekor-terlemah-rp18399": {
+      "file": "rupiah-rekor-terlemah-rp18399.jpg",
+      "title": "Rupiah Rekor Terlemah Rp18.399",
+      "first_used": "2026-12-02"
+    },
+    "chip-ai-rp612-triliun-indonesia": {
+      "file": "chip-ai-rp612-triliun-indonesia.jpg",
+      "title": "Chip AI Rp6,12 Triliun di Indonesia",
+      "first_used": "2026-12-02"
+    },
+    "syahrini-gaun-copot-viral": {
+      "file": "syahrini-gaun-copot-viral.jpg",
+      "title": "Syahrini Viral: Gaun Copot di Panggung",
+      "first_used": "2026-12-02"
+    },
+    "sorong-rusuh-4-mobil-dibakar": {
+      "file": "sorong-rusuh-4-mobil-dibakar.jpg",
+      "title": "Sorong Rusuh, 4 Mobil Dibakar",
+      "first_used": "2026-12-02"
+    },
+    "ninja-xpress-tutup-10-tahun": {
+      "file": "ninja-xpress-tutup-10-tahun.jpg",
+      "title": "Ninja Xpress Tutup Setelah 10 Tahun",
+      "first_used": "2026-12-02"
+    },
+    "kyber-galaxy-data-center-orbit": {
+      "file": "kyber-galaxy-data-center-orbit.jpg",
+      "title": "Data Center AI di Orbit Bumi",
       "first_used": "2026-12-02"
     }
   }

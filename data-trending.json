@@ -1,75 +1,75 @@
 {
- "updated": "2026-12-02T06:08:01+08:00",
- "edition": "pagi",
+ "updated": "2026-12-02T18:07:13+08:00",
+ "edition": "malam",
  "items": [
   {
-   "topic": "DWP 2026 Siap Digelar, Line-up Diumumkan",
-   "label": "DWP 2026 siap digelar, line-up diumumkan",
-   "keyword": "DWP",
-   "kategori": "Entertainment",
+   "topic": "Reuni Akbar 212 di Monas, 6.000 Peserta",
+   "label": "Reuni Akbar 212 di Monas, 6.000 peserta hadir",
+   "keyword": "212",
+   "kategori": "Politik",
    "rank": 1
   },
   {
-   "topic": "Gemini 2.5 Pensiun, Pengguna Diminta Pindah",
-   "label": "Gemini 2.5 pensiun, pengguna diminta pindah ke versi baru",
-   "keyword": "Gemini",
+   "topic": "Jensen Huang Diperiksa Kongres AS",
+   "label": "Jensen Huang diperiksa Kongres AS soal skandal mata-mata",
+   "keyword": "Huang",
    "kategori": "Teknologi",
    "rank": 2
   },
   {
-   "topic": "Madura United Menang 5-2, Pesta Gol di Kandang",
-   "label": "Madura United menang 5-2, pesta gol di kandang",
-   "keyword": "Madura",
-   "kategori": "Olahraga",
+   "topic": "Komisi III DPR Kirim Tim ke Kendari",
+   "label": "Komisi III DPR kirim tim ke Kendari usut asrama Papua",
+   "keyword": "Kendari",
+   "kategori": "Politik",
    "rank": 3
   },
   {
-   "topic": "Leptospirosis: 5.702 Suspek, Waspada Musim Hujan",
-   "label": "Leptospirosis 5.702 suspek, waspada di musim hujan",
-   "keyword": "Leptospirosis",
-   "kategori": "Kesehatan",
+   "topic": "Fin.K.L Comeback Setelah 21 Tahun",
+   "label": "Fin.K.L comeback setelah 21 tahun",
+   "keyword": "Fin.K.L",
+   "kategori": "Entertainment",
    "rank": 4
   },
   {
-   "topic": "Teleskop Webb Ungkap Misteri Little Red Dot",
-   "label": "Teleskop Webb ungkap misteri Little Red Dot",
-   "keyword": "Webb",
-   "kategori": "Sains",
+   "topic": "Nathan Tjoe-A-On Cetak Gol di Belanda",
+   "label": "Nathan Tjoe-A-On cetak gol di Belanda",
+   "keyword": "Nathan",
+   "kategori": "Olahraga",
    "rank": 5
   },
   {
-   "topic": "Banjir Riau Rendam Ribuan Rumah",
-   "label": "Banjir Riau rendam ribuan rumah warga",
-   "keyword": "Riau",
-   "kategori": "Bencana",
+   "topic": "OpenAI Gugat Balik Apple Rp1 Miliar Lebih",
+   "label": "OpenAI gugat balik Apple, tuntut ganti rugi",
+   "keyword": "OpenAI",
+   "kategori": "Sains",
    "rank": 6
   },
   {
-   "topic": "Muzani dan Dana Rp54 M Jadi Sorotan",
-   "label": "Muzani dan dana Rp54 miliar jadi sorotan",
-   "keyword": "Muzani",
-   "kategori": "Politik",
+   "topic": "PMI Manufaktur 54,8, Tertinggi 61 Bulan",
+   "label": "PMI manufaktur 54,8, tertinggi 61 bulan",
+   "keyword": "PMI",
+   "kategori": "Ekonomi",
    "rank": 7
   },
   {
-   "topic": "DBD Tembus 98.946 Kasus, Kemenkes Waspada",
-   "label": "DBD tembus 98.946 kasus, Kemenkes waspada",
-   "keyword": "DBD",
-   "kategori": "Kesehatan",
+   "topic": "Kali Krukut Meluap, 148 Keluarga Terendam",
+   "label": "Kali Krukut meluap, 148 keluarga terendam",
+   "keyword": "Krukut",
+   "kategori": "Bencana",
    "rank": 8
   },
   {
-   "topic": "Malioboro Culture Vibes, 2,3 Juta Wisatawan",
-   "label": "Malioboro Culture Vibes, 2,3 juta wisatawan ke Jogja",
-   "keyword": "Malioboro",
-   "kategori": "Budaya",
+   "topic": "I.League Batalkan Laga Persipura",
+   "label": "I.League batalkan laga Persipura vs De Red FC",
+   "keyword": "Persipura",
+   "kategori": "Olahraga",
    "rank": 9
   },
   {
-   "topic": "Vivo X500 Rilis, Kamera 200MP Jadi Andalan",
-   "label": "Vivo X500 rilis, kamera 200MP jadi andalan",
-   "keyword": "Vivo",
-   "kategori": "Teknologi",
+   "topic": "Festival Tak Dung-dung di Benteng Marlborough",
+   "label": "Festival Tak Dung-dung di Benteng Marlborough",
+   "keyword": "Dung-dung",
+   "kategori": "Budaya",
    "rank": 10
   }
  ]
