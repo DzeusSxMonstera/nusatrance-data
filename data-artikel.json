@@ -1983,6 +1983,34 @@
       ],
       "readMinutes": 3,
       "_words": 505
+    },
+    {
+      "slug": "cara-mengatasi-mabuk-gerak-saat-bermain-gta-6",
+      "title": "Cara Mengatasi Mabuk Gerak Saat Bermain GTA 6",
+      "excerpt": "GTA 6 berjalan dengan 30 frame per detik yang terkunci di semua konsol, dengan kamera orang ketiga dan tanpa mode orang pertama saat rilis. Perpaduan itu membuat sebagian pemain merasa pusing atau mual, terutama saat berkendara cepat atau memutar kamera.",
+      "category": "Hobi",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-03",
+      "dateLabel": "3 Desember 2026",
+      "tags": [
+        "GTA 6",
+        "Grand Theft Auto VI",
+        "mabuk gerak",
+        "pengaturan kamera",
+        "Rockstar"
+      ],
+      "body": [
+        "GTA 6 berjalan dengan 30 frame per detik yang terkunci di semua konsol, dengan kamera orang ketiga dan tanpa mode orang pertama saat rilis. Perpaduan itu membuat sebagian pemain merasa pusing atau mual, terutama saat berkendara cepat atau memutar kamera. Kabar baiknya, Rockstar menyediakan sejumlah pengaturan kenyamanan di dalam game yang bisa diubah sebelum sesi berikutnya.",
+        "Mulai dari yang paling terasa: Camera Shake. Buka pause menu, pilih Settings, lalu tab Camera, dan gulir ke kelompok Comfort. Matikan Camera Shake. Pengaturan ini mengendalikan guncangan layar saat berlari, tabrakan, atau ledakan. Setelah dimatikan, gambar terasa jauh lebih tenang saat aksi memanas.",
+        "Di kelompok yang sama ada Camera Bob, slider yang mengatur naik turunnya pandangan saat berjalan, berlari, atau berenang. Nilai bawaannya 10. Turunkan ke angka kecil, misalnya 0 sampai 3, lalu coba berjalan di jalan yang sama untuk merasakan bedanya. Ada juga Weapon Sway yang membuat senjata bergoyang saat membidik. Matikan bila goyangan itu mengganggu.",
+        "Lanjut ke tab Display. Motion Blur Strength bawaannya 3. Blur ini menghaluskan gambar saat kamera bergerak cepat, tapi justru bisa memicu pusing bagi sebagian pemain. Coba turunkan ke 0 dan mainkan satu sesi pendek. Bila gambar malah terasa patah-patah saat kamera berputar cepat, kembalikan ke 1 atau 2. Uji satu nilai dalam satu waktu supaya jelas mana yang membantu.",
+        "Buka tab UI, cari Reticle, dan nyalakan Persistent Center Dot. Titik kecil di tengah layar ini dijelaskan di dalam game sebagai bantuan untuk mabuk gerak. Titik tetap memberi mata satu acuan yang tidak bergerak saat dunia di sekitarnya berputar. Biarkan menyala selama beberapa sesi sebelum memutuskan.",
+        "Di luar pengaturan game, atur juga cara bermain. Duduk agak jauh dari layar, nyalakan lampu ruangan supaya layar bukan satu-satunya sumber cahaya, dan pastikan udara ruangan segar. Mainkan sesi pendek dulu, misalnya 20 sampai 30 menit, lalu berhenti sejenak. Jangan memaksakan diri melewati rasa mual, karena rasa itu biasanya makin parah bila dilanjutkan.",
+        "Jarak kamera juga berpengaruh. Saat berjalan kaki atau berkendara, tarik kamera ke jarak terjauh supaya lebih banyak lingkungan terlihat dan gerakan terasa lebih pelan. Bila putaran kamera terasa terlalu cepat, turunkan Look Sensitivity di tab Controller secara bertahap, satu angka dalam satu waktu. Sebaliknya, bila kamera terasa lambat dan kita jadi sering menggerakkan stik secara tiba-tiba, naikkan sedikit. Perubahan kecil di sini sering cukup untuk mengurangi rasa pusing tanpa mengubah pengaturan lain.",
+        "Terakhir, kecilkan sumber guncangan lain. Di kelompok Cinematic pada tab Camera, turunkan frekuensi Cinematic Kill Shot dan Cinematic Vehicle Crash supaya layar tidak tiba-tiba berpindah ke sudut sinematik saat terjadi tabrakan atau aksi tertentu. Ubah satu pengaturan dalam satu waktu, catat nilai awalnya, dan beri tiap perubahan satu sesi untuk dinilai. Dengan begitu, kita tahu persis pengaturan mana yang membuat GTA 6 nyaman dimainkan."
+      ],
+      "readMinutes": 3,
+      "_words": 447
     }
   ]
 }
