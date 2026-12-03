@@ -7,6 +7,15 @@ Penggunaan:
 
 items-edisi.json: daftar item {slug, title, summary, category, source,
 sourceUrl, time} — 8 headline edisi + item kategori segar edisi itu.
+Format diperluas (opsional per item): "body" (list paragraf, atau string
+yang akan dipecah per paragraf kosong) dan "img" (URL/path gambar).
+Bila input membawa body/img untuk slug yang sudah ada, record tersimpan
+DIPERBARUI dengan body/img baru itu.
+
+JAMINAN: item lama TIDAK PERNAH kehilangan body/img saat rebuild —
+saat koleksi dimuat, dibangun peta slug -> {body, img} tersimpan dan
+kedua field itu dibawa ke record yang ditulis ulang; rebuild
+data-arsip.json memakai koleksi yang sudah diperkaya itu.
 trending-edisi.json (opsional): daftar 10 item {topic, label, keyword,
 kategori} untuk data-trending.json.
 
@@ -45,6 +54,27 @@ def time_tampil(iso):
     return "%d %s %d" % (d.day, BULAN_ABBR[d.month - 1], d.year)
 
 
+def norm_body(b):
+    """Normalisasi body ke list paragraf non-kosong (atau None bila kosong).
+
+    Terima list paragraf (bentuk baku) atau string (dipecah per baris
+    kosong). Dipakai untuk body dari input --items maupun body tersimpan.
+    """
+    if b is None:
+        return None
+    if isinstance(b, str):
+        parts = [p.strip() for chunk in
+                 b.replace("\r\n", "\n").split("\n\n")
+                 for p in chunk.split("\n")]
+        parts = [p for p in parts if p]
+        return parts or None
+    if isinstance(b, list):
+        parts = [p.strip() for p in b
+                 if isinstance(p, str) and p.strip()]
+        return parts or None
+    return None
+
+
 def build_archive(items):
     days = {}
     for it in items:
@@ -77,11 +107,37 @@ def main():
     have = {i["slug"] for i in kol["items"] if i.get("slug")}
     have_titles = {re.sub(r"\s+", " ", i["title"].strip().lower())
                    for i in kol["items"]}
+    # (i) Peta body/img tersimpan: item lama TIDAK PERNAH kehilangan
+    # body/img saat rebuild — dibawa ke record yang ditulis ulang.
+    by_slug = {i["slug"]: i for i in kol["items"] if i.get("slug")}
+    stored_media = {s: {"body": norm_body(it.get("body")),
+                        "img": it.get("img") or None}
+                    for s, it in by_slug.items()}
     added = 0
+    n_updated = 0
     for it in new_items:
         slug = (it.get("slug") or "").strip()
         title_norm = re.sub(r"\s+", " ", (it.get("title") or "").strip().lower())
-        if (slug and slug in have) or title_norm in have_titles:
+        # (ii) Input membawa body/img lebih baru untuk slug yang sudah ada:
+        # perbarui record tersimpan (jangan lewati pengayaan).
+        if slug and slug in have:
+            rec = by_slug[slug]
+            nb = norm_body(it.get("body"))
+            ni = (it.get("img") or "").strip() if isinstance(
+                it.get("img"), str) else it.get("img")
+            changed = False
+            if nb and nb != norm_body(rec.get("body")):
+                rec["body"] = nb
+                changed = True
+            if ni and ni != (rec.get("img") or None):
+                rec["img"] = ni
+                changed = True
+            if changed:
+                n_updated += 1
+                stored_media[slug] = {"body": norm_body(rec.get("body")),
+                                      "img": rec.get("img") or None}
+            continue
+        if title_norm in have_titles:
             continue
         rec = {
             "slug": slug,
@@ -96,14 +152,35 @@ def main():
         }
         if not rec["title"]:
             continue
+        # (ii) Input baru BOLEH membawa body + img: baca terus ke koleksi.
+        nb = norm_body(it.get("body"))
+        if nb:
+            rec["body"] = nb
+        ni = (it.get("img") or "").strip() if isinstance(
+            it.get("img"), str) else it.get("img")
+        if ni:
+            rec["img"] = ni
         kol["items"].append(rec)
         if slug:
             have.add(slug)
+            by_slug[slug] = rec
+            stored_media[slug] = {"body": norm_body(rec.get("body")),
+                                  "img": rec.get("img") or None}
         have_titles.add(title_norm)
         added += 1
     kol["items"].sort(key=lambda i: (i["editionDate"],
                                      i["editionLabel"] == "Malam"),
                       reverse=True)
+    # (i) Pengaman akhir: kembalikan body/img tersimpan bila ada record
+    # yang kehilangannya saat penulisan ulang (mis. refactor mendatang
+    # yang membangun ulang record dari field sempit).
+    for it in kol["items"]:
+        s = it.get("slug")
+        if s and s in stored_media:
+            if stored_media[s]["body"] and not norm_body(it.get("body")):
+                it["body"] = stored_media[s]["body"]
+            if stored_media[s]["img"] and not it.get("img"):
+                it["img"] = stored_media[s]["img"]
     now = datetime.now().isoformat(timespec="seconds")
     kol["generated"] = now
     kol["total"] = len(kol["items"])
@@ -129,7 +206,8 @@ def main():
         with open(os.path.join(REPO, "data-trending.json"), "w") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         trend_n = len(data["items"])
-    print("KOLEKSI: +%d item baru -> total %d" % (added, kol["total"]))
+    print("KOLEKSI: +%d item baru -> total %d (body/img diperbarui: %d)"
+          % (added, kol["total"], n_updated))
     print("ARSIP: %d hari, %d item" % (len(arsip["days"]), arsip["total"]))
     if args.trending:
         print("TRENDING: %d topik, updated %s" % (trend_n, updated))
