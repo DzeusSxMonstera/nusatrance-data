@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T02:44:29",
+  "generated": "2026-12-03T03:12:48",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -59,6 +59,12 @@
           "source_slug": "ump-bali-jabar-dievaluasi",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "ump-jakarta-2027-tiga-opsi.jpg",
+          "source_slug": "ump-jakarta-2027-tiga-opsi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -86,6 +92,30 @@
           "source_slug": "budi-arie-diperiksa-bareskrim-9-jam-makar",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
+        },
+        {
+          "file": "ekspose-makar-kejagung.jpg",
+          "source_slug": "ekspose-makar-kejagung",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gelar-perkara-makar-berjalan.jpg",
+          "source_slug": "gelar-perkara-makar-berjalan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gelar-perkara-makar-hari-ini.jpg",
+          "source_slug": "gelar-perkara-makar-hari-ini",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pasal-makar.jpg",
+          "source_slug": "pasal-makar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -101,6 +131,12 @@
           "source_slug": "myanmar-sebut-putusan-icj-tak-adil",
           "first_used": "2026-11-20",
           "last_used": "2026-11-22"
+        },
+        {
+          "file": "icj-myanmar-genosida-rohingya.jpg",
+          "source_slug": "icj-myanmar-genosida-rohingya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -150,6 +186,54 @@
           "source_slug": "ihsg-melonjak-5338",
           "first_used": "2026-11-27",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "bei-suspensi-5-saham-free-float.jpg",
+          "source_slug": "bei-suspensi-5-saham-free-float",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bi-rate-naik-jadi-6-persen.jpg",
+          "source_slug": "bi-rate-naik-jadi-6-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ihsg.jpg",
+          "source_slug": "ihsg",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ihsg-anjlok-lagi-ke-5194.jpg",
+          "source_slug": "ihsg-anjlok-lagi-ke-5194",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ihsg-melemah-5434.jpg",
+          "source_slug": "ihsg-melemah-5434",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ihsg-rawan-melemah-lagi.jpg",
+          "source_slug": "ihsg-rawan-melemah-lagi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "rupiah-rekor-terendah-18265.jpg",
+          "source_slug": "rupiah-rekor-terendah-18265",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ihsg-melemah-5434-20261203.jpg",
+          "source_slug": "ihsg-melemah-5434",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -183,6 +267,60 @@
           "source_slug": "bitcoin-rebound-55-300-dolar",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
+        },
+        {
+          "file": "bitcoin.jpg",
+          "source_slug": "bitcoin",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-bangkit-64946.jpg",
+          "source_slug": "bitcoin-bangkit-64946",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-gagal-tembus-65ribu.jpg",
+          "source_slug": "bitcoin-gagal-tembus-65ribu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-jebol-62006.jpg",
+          "source_slug": "bitcoin-jebol-62006",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-jebol-ke-62526.jpg",
+          "source_slug": "bitcoin-jebol-ke-62526",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-macet-64ribu.jpg",
+          "source_slug": "bitcoin-macet-64ribu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-macet-takut-ekstrem.jpg",
+          "source_slug": "bitcoin-macet-takut-ekstrem",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-terjun-63944.jpg",
+          "source_slug": "bitcoin-terjun-63944",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bitcoin-terjun-66456.jpg",
+          "source_slug": "bitcoin-terjun-66456",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -211,6 +349,18 @@
           "source_slug": "google-tolak-data-dilatih-ai",
           "first_used": "2026-12-01",
           "last_used": "2026-12-01"
+        },
+        {
+          "file": "google-tutup-19372-kanal-youtube.jpg",
+          "source_slug": "google-tutup-19372-kanal-youtube",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "komdigi-google-19372-kanal-youtube.jpg",
+          "source_slug": "komdigi-google-19372-kanal-youtube",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -246,6 +396,12 @@
           "source_slug": "danantara-investasi-china-15-miliar",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
+        },
+        {
+          "file": "ri-china-sepakati-718-miliar.jpg",
+          "source_slug": "ri-china-sepakati-718-miliar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -291,6 +447,30 @@
           "source_slug": "gnr-november-rain-hujan-gbk",
           "first_used": "2026-11-24",
           "last_used": "2026-11-24"
+        },
+        {
+          "file": "konser-guns-n-roses-gbk-jakarta-2026.jpg",
+          "source_slug": "konser-guns-n-roses-gbk-jakarta-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "purple-jakarta-sambut-bts.jpg",
+          "source_slug": "purple-jakarta-sambut-bts",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "simple-plan-konser-jakarta-2026.jpg",
+          "source_slug": "simple-plan-konser-jakarta-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "toto-konser-jakarta.jpg",
+          "source_slug": "toto-konser-jakarta",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -320,6 +500,48 @@
           "source_slug": "4-timnas-lolos-piala-asia-2027",
           "first_used": "2026-11-27",
           "last_used": "2026-11-27"
+        },
+        {
+          "file": "empat-timnas-lolos-piala-asia-2027.jpg",
+          "source_slug": "empat-timnas-lolos-piala-asia-2027",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "timnas-u17-bantai-afghanistan-4-0.jpg",
+          "source_slug": "timnas-u17-bantai-afghanistan-4-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "timnas-u17-gasak-kamboja-2-0.jpg",
+          "source_slug": "timnas-u17-gasak-kamboja-2-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "timnas-u17-imbang-myanmar-juara-grup-a.jpg",
+          "source_slug": "timnas-u17-imbang-myanmar-juara-grup-a",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "timnas-u17-kamboja.jpg",
+          "source_slug": "timnas-u17-kamboja",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "timnas-u17-vs-afghanistan.jpg",
+          "source_slug": "timnas-u17-vs-afghanistan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "timnas-u17-vs-afghanistan-puncak-grup.jpg",
+          "source_slug": "timnas-u17-vs-afghanistan-puncak-grup",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -462,6 +684,60 @@
           "source_slug": "banjir-sumatera-712-tewas",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-aceh-21109-jiwa.jpg",
+          "source_slug": "banjir-aceh-21109-jiwa",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-aceh-meluas.jpg",
+          "source_slug": "banjir-aceh-meluas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-aceh-tamiang-meluas.jpg",
+          "source_slug": "banjir-aceh-tamiang-meluas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-gayo.jpg",
+          "source_slug": "banjir-gayo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-longsor-terjang-8-daerah-pasaman-barat-terdampak.jpg",
+          "source_slug": "banjir-longsor-terjang-8-daerah-pasaman-barat-terdampak",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-putussibau-surut.jpg",
+          "source_slug": "banjir-putussibau-surut",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "longsor-banjarnegara-k9-muara-serayu.jpg",
+          "source_slug": "longsor-banjarnegara-k9-muara-serayu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "longsor-garut.jpg",
+          "source_slug": "longsor-garut",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pramono-sungai.jpg",
+          "source_slug": "pramono-sungai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -486,6 +762,66 @@
           "file": "bmkg-11-wilayah-siaga-hujan-lebat.jpg",
           "source_slug": "bmkg-11-wilayah-siaga-hujan-lebat",
           "first_used": "2026-11-29",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg.jpg",
+          "source_slug": "bmkg",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-10-provinsi-siaga-hujan-lebat.jpg",
+          "source_slug": "bmkg-10-provinsi-siaga-hujan-lebat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-11-provinsi-siaga-hujan-lebat.jpg",
+          "source_slug": "bmkg-11-provinsi-siaga-hujan-lebat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-11-wilayah-siaga-hujan-lebat-20261203.jpg",
+          "source_slug": "bmkg-11-wilayah-siaga-hujan-lebat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-12-provinsi-berpotensi-hujan-lebat-21-november.jpg",
+          "source_slug": "bmkg-12-provinsi-berpotensi-hujan-lebat-21-november",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-34-provinsi-siaga-hujan.jpg",
+          "source_slug": "bmkg-34-provinsi-siaga-hujan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-8-provinsi-siaga-hujan-lebat.jpg",
+          "source_slug": "bmkg-8-provinsi-siaga-hujan-lebat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-9-provinsi-siaga-hujan.jpg",
+          "source_slug": "bmkg-9-provinsi-siaga-hujan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bmkg-iklim-jaksel-paling-cocok-nyamuk-dbd.jpg",
+          "source_slug": "bmkg-iklim-jaksel-paling-cocok-nyamuk-dbd",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sulsel-angin.jpg",
+          "source_slug": "sulsel-angin",
+          "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
       ]
@@ -520,6 +856,12 @@
           "source_slug": "anthropic-serangan-kuantum-teoretis",
           "first_used": "2026-12-01",
           "last_used": "2026-12-01"
+        },
+        {
+          "file": "ipo-anthropic-rekor-dunia.jpg",
+          "source_slug": "ipo-anthropic-rekor-dunia",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -547,10 +889,16 @@
           "last_used": "2026-11-26"
         },
         {
-          "file": "img/pool/persib-acl-two-20261202.jpg",
+          "file": "persib-acl-two-20261202.jpg",
           "source_slug": "persib-incar-6-kemenangan-acl-two",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "persib-bantai-shan-united-6-0.jpg",
+          "source_slug": "persib-bantai-shan-united-6-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -566,6 +914,30 @@
           "source_slug": "cek-kesehatan-gratis-114-juta-warga",
           "first_used": "2026-11-21",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "ckg-118-juta-peserta.jpg",
+          "source_slug": "ckg-118-juta-peserta",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ckg-pekerja-alih-daya-cirebon-percontohan-nasional.jpg",
+          "source_slug": "ckg-pekerja-alih-daya-cirebon-percontohan-nasional",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "puskesmas-kassi-kassi-jemput-bola-pemeriksaan-gratis.jpg",
+          "source_slug": "puskesmas-kassi-kassi-jemput-bola-pemeriksaan-gratis",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "skrining-ckg-44-juta-berisiko-kanker-paru.jpg",
+          "source_slug": "skrining-ckg-44-juta-berisiko-kanker-paru",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -594,6 +966,12 @@
           "source_slug": "chip-merah-putih-peruri-itb-e-paspor",
           "first_used": "2026-11-21",
           "last_used": "2026-11-23"
+        },
+        {
+          "file": "chip-merah-putih.jpg",
+          "source_slug": "chip-merah-putih",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -607,6 +985,12 @@
           "source_slug": "bnpb-dua-pesawat-cegah-banjir-aceh",
           "first_used": "2026-11-21",
           "last_used": "2026-11-23"
+        },
+        {
+          "file": "kpk-telusuri-dugaan-kickback-pengadaan-bnpb.jpg",
+          "source_slug": "kpk-telusuri-dugaan-kickback-pengadaan-bnpb",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -627,6 +1011,12 @@
           "source_slug": "ka-siantar-tabrak-angkot-1-tewas",
           "first_used": "2026-11-21",
           "last_used": "2026-11-21"
+        },
+        {
+          "file": "kai-tutup-pelintasan-liar-simalungun.jpg",
+          "source_slug": "kai-tutup-pelintasan-liar-simalungun",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -657,6 +1047,12 @@
           "source_slug": "icw-adukan-puan-mkd",
           "first_used": "2026-11-21",
           "last_used": "2026-11-22"
+        },
+        {
+          "file": "uu-perampasan-aset-disahkan.jpg",
+          "source_slug": "uu-perampasan-aset-disahkan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -675,6 +1071,24 @@
         {
           "file": "jaff-21-festival-film-20261203.jpg",
           "source_slug": "jaff-21-254-film",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "film-menang-untuk-kalah-tayang-bioskop-20261203.jpg",
+          "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "jaff-21-254-film.jpg",
+          "source_slug": "jaff-21-254-film",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kiff-2026-tutup-hari-ini.jpg",
+          "source_slug": "kiff-2026-tutup-hari-ini",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
@@ -770,6 +1184,54 @@
           "source_slug": "gempa-m72-laut-banda-maluku",
           "first_used": "2026-11-22",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "gempa-m46-sukabumi-sabtu-dini-hari.jpg",
+          "source_slug": "gempa-m46-sukabumi-sabtu-dini-hari",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-m52-simeulue.jpg",
+          "source_slug": "gempa-m52-simeulue",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-m54-gorontalo-utara.jpg",
+          "source_slug": "gempa-m54-gorontalo-utara",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-m58-manggarai-timur.jpg",
+          "source_slug": "gempa-m58-manggarai-timur",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-m71-maluku-tenggara.jpg",
+          "source_slug": "gempa-m71-maluku-tenggara",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-maluku-tanpa-kerusakan.jpg",
+          "source_slug": "gempa-maluku-tanpa-kerusakan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-sangihe-m52-dimutakhirkan-m49.jpg",
+          "source_slug": "gempa-sangihe-m52-dimutakhirkan-m49",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-susulan-sumbawa-m54.jpg",
+          "source_slug": "gempa-susulan-sumbawa-m54",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -827,7 +1289,7 @@
           "last_used": "2026-11-29"
         },
         {
-          "file": "img/pool/pleno-mpr-cawapres-20261130.jpg",
+          "file": "pleno-mpr-cawapres-20261130.jpg",
           "source_slug": "pleno-mpr-putuskan-cawapres-pks-rapat",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
@@ -853,6 +1315,30 @@
         {
           "file": "mpr-kunci-cawapres-tak-bisa-mundur.jpg",
           "source_slug": "mpr-kunci-cawapres-tak-bisa-mundur",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "mpr-cawapres.jpg",
+          "source_slug": "mpr-cawapres",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "mpr-skenario-voting-dua-putaran.jpg",
+          "source_slug": "mpr-skenario-voting-dua-putaran",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "mpr-verifikasi-cawapres-tim-36-orang.jpg",
+          "source_slug": "mpr-verifikasi-cawapres-tim-36-orang",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pleno-mpr-putuskan-cawapres-pks-rapat.jpg",
+          "source_slug": "pleno-mpr-putuskan-cawapres-pks-rapat",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
@@ -943,6 +1429,54 @@
           "source_slug": "emas-antam-rp2514000-stagnan",
           "first_used": "2026-11-29",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "emas-antam-naik-2517000.jpg",
+          "source_slug": "emas-antam-naik-2517000",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "emas-antam-naik-2522000.jpg",
+          "source_slug": "emas-antam-naik-2522000",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "emas-antam-naik-rp2519000.jpg",
+          "source_slug": "emas-antam-naik-rp2519000",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "emas-antam-rp2511000.jpg",
+          "source_slug": "emas-antam-rp2511000",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "emas-antam-turun-2515000.jpg",
+          "source_slug": "emas-antam-turun-2515000",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "emas-antam-turun-rp1000.jpg",
+          "source_slug": "emas-antam-turun-rp1000",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kickboxing-sumbar.jpg",
+          "source_slug": "kickboxing-sumbar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "tim-ui-itb-emas-igem-2026-paris.jpg",
+          "source_slug": "tim-ui-itb-emas-igem-2026-paris",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -1040,6 +1574,36 @@
           "source_slug": "kebakaran-pabrik-permen-cikande-tiga-tewas",
           "first_used": "2026-11-22",
           "last_used": "2026-11-26"
+        },
+        {
+          "file": "kebakaran-21-rumah-baduy-luar-lebak.jpg",
+          "source_slug": "kebakaran-21-rumah-baduy-luar-lebak",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kebakaran-apms-dedai-sintang.jpg",
+          "source_slug": "kebakaran-apms-dedai-sintang",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kebakaran-asrama-bogor-12-rumah.jpg",
+          "source_slug": "kebakaran-asrama-bogor-12-rumah",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kebakaran-palopo-ledakan-wna-tewas.jpg",
+          "source_slug": "kebakaran-palopo-ledakan-wna-tewas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kunstkring-gedung-kosong-saat-kebakaran.jpg",
+          "source_slug": "kunstkring-gedung-kosong-saat-kebakaran",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -1049,7 +1613,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/fortuner-tol-pandaan-20261123.jpg",
+          "file": "fortuner-tol-pandaan-20261123.jpg",
           "source_slug": "fortuner-tabrak-truk-tol-pandaan-gempol",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1062,7 +1626,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/byd-titan-7-dm-20261123.jpg",
+          "file": "byd-titan-7-dm-20261123.jpg",
           "source_slug": "byd-titan-7-dm-gaw-2026",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1075,7 +1639,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/ring-jantung-rsud-20261123.jpg",
+          "file": "ring-jantung-rsud-20261123.jpg",
           "source_slug": "kemenkes-ring-jantung-rsud-180",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1088,7 +1652,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/golok-day-cilegon-20261123.jpg",
+          "file": "golok-day-cilegon-20261123.jpg",
           "source_slug": "golok-day-festival-cilegon-2026",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1101,7 +1665,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/mendongeng-solo-rekor-muri-20261123.jpg",
+          "file": "mendongeng-solo-rekor-muri-20261123.jpg",
           "source_slug": "festival-mendongeng-solo-rekor-muri",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1114,7 +1678,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/igem-ui-itb-paris-20261123.jpg",
+          "file": "igem-ui-itb-paris-20261123.jpg",
           "source_slug": "tim-ui-itb-emas-igem-2026-paris",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1127,13 +1691,13 @@
       ],
       "images": [
         {
-          "file": "img/pool/kpk-eksekusi-bea-cukai-20261123.jpg",
+          "file": "kpk-eksekusi-bea-cukai-20261123.jpg",
           "source_slug": "kpk-eksekusi-tiga-eks-bea-cukai",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
         },
         {
-          "file": "img/pool/kpk-eksekusi-bea-cukai-20261124.jpg",
+          "file": "kpk-eksekusi-bea-cukai-20261124.jpg",
           "source_slug": "kpk-eksekusi-tiga-eks-bea-cukai",
           "first_used": "2026-11-24",
           "last_used": "2026-11-24"
@@ -1152,7 +1716,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/telkomsel-octa-20261123.jpg",
+          "file": "telkomsel-octa-20261123.jpg",
           "source_slug": "telkomsel-luncurkan-octa-69-model-ai",
           "first_used": "2026-11-23",
           "last_used": "2026-11-23"
@@ -1165,7 +1729,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/supermoon-rob-20261124.jpg",
+          "file": "supermoon-rob-20261124.jpg",
           "source_slug": "supermoon-24-november-banjir-rob",
           "first_used": "2026-11-24",
           "last_used": "2026-11-24"
@@ -1194,6 +1758,12 @@
           "source_slug": "diabetes-24-9-juta",
           "first_used": "2026-11-26",
           "last_used": "2026-11-26"
+        },
+        {
+          "file": "hari-diabetes-sedunia-2026.jpg",
+          "source_slug": "hari-diabetes-sedunia-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -1235,7 +1805,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/lim-ji-yeon-putus-20261125.jpg",
+          "file": "lim-ji-yeon-putus-20261125.jpg",
           "source_slug": "lim-ji-yeon-lee-do-hyun-putus",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1248,7 +1818,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/kriptografi-kuantum-pqc-20261125.jpg",
+          "file": "kriptografi-kuantum-pqc-20261125.jpg",
           "source_slug": "kriptografi-tahan-kuantum-pqc",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1261,7 +1831,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/shenzhou-24-20261125.jpg",
+          "file": "shenzhou-24-20261125.jpg",
           "source_slug": "shenzhou-24-astronaut-pakistan",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1274,7 +1844,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/festival-keris-trenggalek-20261125.jpg",
+          "file": "festival-keris-trenggalek-20261125.jpg",
           "source_slug": "festival-keris-trenggalek",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1287,7 +1857,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/toto-konser-jakarta-20261125.jpg",
+          "file": "toto-konser-jakarta-20261125.jpg",
           "source_slug": "toto-konser-jakarta",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1300,7 +1870,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/ffi-kemenbud-kritik-20261125.jpg",
+          "file": "ffi-kemenbud-kritik-20261125.jpg",
           "source_slug": "ffi-kemenbud-kritik",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1313,7 +1883,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/telkom-brin-satelit-20261125.jpg",
+          "file": "telkom-brin-satelit-20261125.jpg",
           "source_slug": "telkom-brin-satelit-ai-kuantum",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1326,7 +1896,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/pertamina-gas-jabar-20261125.jpg",
+          "file": "pertamina-gas-jabar-20261125.jpg",
           "source_slug": "pertamina-gas-jabar",
           "first_used": "2026-11-25",
           "last_used": "2026-11-25"
@@ -1455,7 +2025,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/bbm-subsidi-20261127.jpg",
+          "file": "bbm-subsidi-20261127.jpg",
           "source_slug": "prabowo-tangkap-pencuri-bbm-subsidi",
           "first_used": "2026-11-27",
           "last_used": "2026-11-27"
@@ -1468,7 +2038,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/festival-musikal-20261127.jpg",
+          "file": "festival-musikal-20261127.jpg",
           "source_slug": "festival-musikal-indonesia-2026",
           "first_used": "2026-11-27",
           "last_used": "2026-11-27"
@@ -1481,7 +2051,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/lamun-brin-20261127.jpg",
+          "file": "lamun-brin-20261127.jpg",
           "source_slug": "brin-padang-lamun-redam-gelombang-60",
           "first_used": "2026-11-27",
           "last_used": "2026-11-27"
@@ -1520,7 +2090,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/bakom-pecat-ulta-levenia-haarp-20261128.jpg",
+          "file": "bakom-pecat-ulta-levenia-haarp-20261128.jpg",
           "source_slug": "bakom-pecat-ulta-levenia-haarp",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
@@ -1533,7 +2103,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/joyland-sessions-2026-20261128.jpg",
+          "file": "joyland-sessions-2026-20261128.jpg",
           "source_slug": "joyland-sessions-2026-slowdive-caribou",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
@@ -1552,7 +2122,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/telkom-ai-media-intelligence-20261128.jpg",
+          "file": "telkom-ai-media-intelligence-20261128.jpg",
           "source_slug": "telkom-ai-media-intelligence",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
@@ -1565,7 +2135,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/kemenkes-musim-hujan-20261128.jpg",
+          "file": "kemenkes-musim-hujan-20261128.jpg",
           "source_slug": "kemenkes-4-penyakit-musim-hujan",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
@@ -1578,7 +2148,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/festival-pasca-isi-solo-20261128.jpg",
+          "file": "festival-pasca-isi-solo-20261128.jpg",
           "source_slug": "festival-pasca-3-isi-solo",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
@@ -1591,7 +2161,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/semburan-api-bangkalan-20261128.jpg",
+          "file": "semburan-api-bangkalan-20261128.jpg",
           "source_slug": "semburan-api-sumur-bor-bangkalan",
           "first_used": "2026-11-28",
           "last_used": "2026-11-28"
@@ -1656,7 +2226,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/spacex-starmind-20261129.jpg",
+          "file": "spacex-starmind-20261129.jpg",
           "source_slug": "spacex-starmind-satu-juta-satelit",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
@@ -1669,7 +2239,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/campak-2026-21101-kasus-20261129.jpg",
+          "file": "campak-2026-21101-kasus-20261129.jpg",
           "source_slug": "campak-2026-21101-kasus",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
@@ -1682,7 +2252,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/kings-of-convenience-jakarta-20261129.jpg",
+          "file": "kings-of-convenience-jakarta-20261129.jpg",
           "source_slug": "kings-of-convenience-jakarta-dua-malam",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
@@ -1695,7 +2265,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/cross-musea-surabaya-20261129.jpg",
+          "file": "cross-musea-surabaya-20261129.jpg",
           "source_slug": "cross-musea-surabaya-lathi",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
@@ -1708,7 +2278,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/red-notice-arif-kurniawan-20261130.jpg",
+          "file": "red-notice-arif-kurniawan-20261130.jpg",
           "source_slug": "kejagung-red-notice-arif-kurniawan",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
@@ -1721,7 +2291,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/km-lbn-1-terbakar-20261130.jpg",
+          "file": "km-lbn-1-terbakar-20261130.jpg",
           "source_slug": "km-lbn-1-terbakar-laut-jawa-20-abk-selamat",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
@@ -1734,7 +2304,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/prabowo-renovasi-semua-puskesmas.jpg",
+          "file": "prabowo-renovasi-semua-puskesmas.jpg",
           "source_slug": "prabowo-renovasi-semua-puskesmas-ambulans-udara",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
@@ -1890,7 +2460,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/kpk-telkom-333-miliar-20261202.jpg",
+          "file": "kpk-telkom-333-miliar-20261202.jpg",
           "source_slug": "kpk-tahan-3-tersangka-telkom-333-miliar",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
@@ -1903,7 +2473,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/samsung-humanoid-ces-20261202.jpg",
+          "file": "samsung-humanoid-ces-20261202.jpg",
           "source_slug": "samsung-robot-humanoid-ces-2027",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
@@ -1916,7 +2486,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/demo-jogja-gas-air-mata-20261202.jpg",
+          "file": "demo-jogja-gas-air-mata-20261202.jpg",
           "source_slug": "demo-mahasiswa-papua-jogja-ricuh",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
@@ -1935,7 +2505,7 @@
           "last_used": "2026-12-02"
         },
         {
-          "file": "img/pool/kpk-hgb-atr-bpn-20261202.jpg",
+          "file": "kpk-hgb-atr-bpn-20261202.jpg",
           "source_slug": "kpk-periksa-5-direktur-notaris-hgb",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
@@ -1974,7 +2544,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/hiv-kota-batu-20261202.jpg",
+          "file": "hiv-kota-batu-20261202.jpg",
           "source_slug": "hiv-kota-batu-85-kasus",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
@@ -1987,7 +2557,7 @@
       ],
       "images": [
         {
-          "file": "img/pool/festival-tumbe-20261202.jpg",
+          "file": "festival-tumbe-20261202.jpg",
           "source_slug": "festival-tumbe-banggai-laut",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
@@ -2674,6 +3244,1286 @@
           "last_used": "2026-12-03"
         }
       ]
+    },
+    "Budaya": {
+      "aliases": [
+        "budaya"
+      ],
+      "images": [
+        {
+          "file": "abah-jamhari-maestro-cilegon.jpg",
+          "source_slug": "abah-jamhari-maestro-cilegon",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "asean-panji-festival-solo-2026.jpg",
+          "source_slug": "asean-panji-festival-solo-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cross-musea-surabaya-lathi.jpg",
+          "source_slug": "cross-musea-surabaya-lathi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "dekranasda-tangsel-budaya-tempo-doeloe.jpg",
+          "source_slug": "dekranasda-tangsel-budaya-tempo-doeloe",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-candi-jago-malang.jpg",
+          "source_slug": "festival-candi-jago-malang",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-kalimantan-barat-2026-tmii.jpg",
+          "source_slug": "festival-kalimantan-barat-2026-tmii",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-keris-trenggalek.jpg",
+          "source_slug": "festival-keris-trenggalek",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-mendongeng-solo-rekor-muri.jpg",
+          "source_slug": "festival-mendongeng-solo-rekor-muri",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-musikal-indonesia-2026.jpg",
+          "source_slug": "festival-musikal-indonesia-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-panji-solo-2026.jpg",
+          "source_slug": "festival-panji-solo-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-pasca-3-isi-solo.jpg",
+          "source_slug": "festival-pasca-3-isi-solo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-pesisiran-2026-nadran-cirebon.jpg",
+          "source_slug": "festival-pesisiran-2026-nadran-cirebon",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-seni-budaya-kan-pauh-ix-minangkabau.jpg",
+          "source_slug": "festival-seni-budaya-kan-pauh-ix-minangkabau",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "festival-tumbe-banggai-laut.jpg",
+          "source_slug": "festival-tumbe-banggai-laut",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ffi-kemenbud-kritik.jpg",
+          "source_slug": "ffi-kemenbud-kritik",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "fksm-ambon-2026.jpg",
+          "source_slug": "fksm-ambon-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "golok-day-festival-cilegon-2026.jpg",
+          "source_slug": "golok-day-festival-cilegon-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "lamsel-fest-2026.jpg",
+          "source_slug": "lamsel-fest-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "museum-ntt-pameran-alat-musik.jpg",
+          "source_slug": "museum-ntt-pameran-alat-musik",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pameran-wayang-kulit-banjar.jpg",
+          "source_slug": "pameran-wayang-kulit-banjar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pesta-budaya-melayu-deli-serdang.jpg",
+          "source_slug": "pesta-budaya-melayu-deli-serdang",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "rekor-muri-congklak-1200-peserta.jpg",
+          "source_slug": "rekor-muri-congklak-1200-peserta",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "tumpek-landep-bali.jpg",
+          "source_slug": "tumpek-landep-bali",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "wesvae-2026-padang.jpg",
+          "source_slug": "wesvae-2026-padang",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Ekonomi": {
+      "aliases": [
+        "ekonomi"
+      ],
+      "images": [
+        {
+          "file": "airlangga-subsidi-bbm-aman-hingga-akhir-2026.jpg",
+          "source_slug": "airlangga-subsidi-bbm-aman-hingga-akhir-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "apbn-2026.jpg",
+          "source_slug": "apbn-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "asean-teken-defa-manila.jpg",
+          "source_slug": "asean-teken-defa-manila",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bei-transaksi.jpg",
+          "source_slug": "bei-transaksi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bkpm-126-proyek-investasi-mangkrak-perizinan-lahan.jpg",
+          "source_slug": "bkpm-126-proyek-investasi-mangkrak-perizinan-lahan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "eko-tumbuh.jpg",
+          "source_slug": "eko-tumbuh",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "growth-pmi.jpg",
+          "source_slug": "growth-pmi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pajak-514.jpg",
+          "source_slug": "pajak-514",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pnbp-rp5518-triliun-tembus-120-persen-target-apbn.jpg",
+          "source_slug": "pnbp-rp5518-triliun-tembus-120-persen-target-apbn",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-tangkap-pencuri-bbm-subsidi.jpg",
+          "source_slug": "prabowo-tangkap-pencuri-bbm-subsidi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "saham-rans-anjlok-53-persen.jpg",
+          "source_slug": "saham-rans-anjlok-53-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Politik": {
+      "aliases": [
+        "politik"
+      ],
+      "images": [
+        {
+          "file": "aksi-proklamasi-rakyat-tugu-proklamasi.jpg",
+          "source_slug": "aksi-proklamasi-rakyat-tugu-proklamasi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bakom-pecat-ulta-levenia-haarp.jpg",
+          "source_slug": "bakom-pecat-ulta-levenia-haarp",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "dasco-diusung-wapres-pengganti-gibran.jpg",
+          "source_slug": "dasco-diusung-wapres-pengganti-gibran",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "dasco-terkuat-jadi-wapres.jpg",
+          "source_slug": "dasco-terkuat-jadi-wapres",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "demo-anti-trump-bentrok-manila.jpg",
+          "source_slug": "demo-anti-trump-bentrok-manila",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "haedar-oligarki-muktamar-medan-2027.jpg",
+          "source_slug": "haedar-oligarki-muktamar-medan-2027",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "koalisi-prabowo.jpg",
+          "source_slug": "koalisi-prabowo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "koalisi-serahkan-wapres-gerindra.jpg",
+          "source_slug": "koalisi-serahkan-wapres-gerindra",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pkb-cawapres.jpg",
+          "source_slug": "pkb-cawapres",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-desak-coc-lcs.jpg",
+          "source_slug": "prabowo-desak-coc-lcs",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-ktt-asean-pangan-energi-air.jpg",
+          "source_slug": "prabowo-ktt-asean-pangan-energi-air",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-manila-ktt-asean.jpg",
+          "source_slug": "prabowo-manila-ktt-asean",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-markup-apbn-us21-miliar.jpg",
+          "source_slug": "prabowo-markup-apbn-us21-miliar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-minta-maaf-karhutla-ktt-asean.jpg",
+          "source_slug": "prabowo-minta-maaf-karhutla-ktt-asean",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-naik-tricycle-viral.jpg",
+          "source_slug": "prabowo-naik-tricycle-viral",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-semikonduktor-asean-korsel.jpg",
+          "source_slug": "prabowo-semikonduktor-asean-korsel",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-tanwir-palu-puluhan-triliun.jpg",
+          "source_slug": "prabowo-tanwir-palu-puluhan-triliun",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sri-sultan-diusung-wapres.jpg",
+          "source_slug": "sri-sultan-diusung-wapres",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sudaryono-bursa.jpg",
+          "source_slug": "sudaryono-bursa",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-hadir-ktt-asean-as-17-nov.jpg",
+          "source_slug": "trump-hadir-ktt-asean-as-17-nov",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-minta-asean-pasok-magnet.jpg",
+          "source_slug": "trump-minta-asean-pasok-magnet",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-puji-prabowo.jpg",
+          "source_slug": "trump-puji-prabowo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-tiba-di-manila.jpg",
+          "source_slug": "trump-tiba-di-manila",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-tiba-manila-demo-ditangkap.jpg",
+          "source_slug": "trump-tiba-manila-demo-ditangkap",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-tiba-manila-malam-ini.jpg",
+          "source_slug": "trump-tiba-manila-malam-ini",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "wapres.jpg",
+          "source_slug": "wapres",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "wapres-diundur-9-desember.jpg",
+          "source_slug": "wapres-diundur-9-desember",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "wapres-nama-25-november.jpg",
+          "source_slug": "wapres-nama-25-november",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "xi-putin-kecam-proteksionisme.jpg",
+          "source_slug": "xi-putin-kecam-proteksionisme",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "zulhas-tenggat.jpg",
+          "source_slug": "zulhas-tenggat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Olahraga": {
+      "aliases": [
+        "olahraga"
+      ],
+      "images": [
+        {
+          "file": "alwi-farhan-kalah-semifinal-kumamoto-masters-2026.jpg",
+          "source_slug": "alwi-farhan-kalah-semifinal-kumamoto-masters-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "arema-kalahkan-persebaya-1-0.jpg",
+          "source_slug": "arema-kalahkan-persebaya-1-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "arsenal-imbang-man-city-2-2.jpg",
+          "source_slug": "arsenal-imbang-man-city-2-2",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "erick-thohir-surat-malaysia-cabor-dicoret-sea-games-2027.jpg",
+          "source_slug": "erick-thohir-surat-malaysia-cabor-dicoret-sea-games-2027",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "mu-dibantai-brentford-0-4.jpg",
+          "source_slug": "mu-dibantai-brentford-0-4",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "persebaya-u-18-taklukkan-psm-makassar-2-0.jpg",
+          "source_slug": "persebaya-u-18-taklukkan-psm-makassar-2-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "persebaya-u16-psm.jpg",
+          "source_slug": "persebaya-u16-psm",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "rugby-porprov-jabar.jpg",
+          "source_slug": "rugby-porprov-jabar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "taekwondo-ciracas.jpg",
+          "source_slug": "taekwondo-ciracas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "yogyakarta-international-challenge-2026.jpg",
+          "source_slug": "yogyakarta-international-challenge-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Nuklir": {
+      "aliases": [
+        "nuklir",
+        "smr",
+        "reaktor"
+      ],
+      "images": [
+        {
+          "file": "as-dukung-indonesia-pusat-reaktor-nuklir-smr.jpg",
+          "source_slug": "as-dukung-indonesia-pusat-reaktor-nuklir-smr",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Sains": {
+      "aliases": [
+        "sains"
+      ],
+      "images": [
+        {
+          "file": "badak-jawa-tersisa-kurang-50-ekor.jpg",
+          "source_slug": "badak-jawa-tersisa-kurang-50-ekor",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "bintang-runtuh-lubang-hitam.jpg",
+          "source_slug": "bintang-runtuh-lubang-hitam",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "brin-luncurkan-care-i.jpg",
+          "source_slug": "brin-luncurkan-care-i",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "brin-prioritaskan-riset-satelit.jpg",
+          "source_slug": "brin-prioritaskan-riset-satelit",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "brin-ugm-ekspedisi-antartika.jpg",
+          "source_slug": "brin-ugm-ekspedisi-antartika",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "dua-peneliti-ugm-ke-antarktika.jpg",
+          "source_slug": "dua-peneliti-ugm-ke-antarktika",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ekspedisi-antartika-brin-ugm.jpg",
+          "source_slug": "ekspedisi-antartika-brin-ugm",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "geminid-supermoon-desember-2026.jpg",
+          "source_slug": "geminid-supermoon-desember-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kajian-kelayakan-beton-instan-bisa.jpg",
+          "source_slug": "kajian-kelayakan-beton-instan-bisa",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kppti-ksti-2026-usai-cetak-biru-kampus.jpg",
+          "source_slug": "kppti-ksti-2026-usai-cetak-biru-kampus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pelajar-palangka-wyiia.jpg",
+          "source_slug": "pelajar-palangka-wyiia",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pertamina-gas-jabar.jpg",
+          "source_slug": "pertamina-gas-jabar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "semburan-api-sumur-bor-bangkalan.jpg",
+          "source_slug": "semburan-api-sumur-bor-bangkalan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sensor-elektrokimia-unpad.jpg",
+          "source_slug": "sensor-elektrokimia-unpad",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "shenzhou-24-astronaut-pakistan.jpg",
+          "source_slug": "shenzhou-24-astronaut-pakistan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sinyal-radio-gj725a.jpg",
+          "source_slug": "sinyal-radio-gj725a",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "studi-ipb-gula-rumahan-518-persen.jpg",
+          "source_slug": "studi-ipb-gula-rumahan-518-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "supernova-sn2026ahvu.jpg",
+          "source_slug": "supernova-sn2026ahvu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ugm-peneliti-antarktika-2026.jpg",
+          "source_slug": "ugm-peneliti-antarktika-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ugm-riset-antarktika.jpg",
+          "source_slug": "ugm-riset-antarktika",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "undip-pertamina-tracer-nano-carbon.jpg",
+          "source_slug": "undip-pertamina-tracer-nano-carbon",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Siklon": {
+      "aliases": [
+        "siklon",
+        "gelombang"
+      ],
+      "images": [
+        {
+          "file": "brin-padang-lamun-redam-gelombang-60.jpg",
+          "source_slug": "brin-padang-lamun-redam-gelombang-60",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "dua-bibit-siklon-ancam-sumatra.jpg",
+          "source_slug": "dua-bibit-siklon-ancam-sumatra",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Hukum": {
+      "aliases": [
+        "hukum"
+      ],
+      "images": [
+        {
+          "file": "bupati-kupang-buka-suara.jpg",
+          "source_slug": "bupati-kupang-buka-suara",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "dua-jenderal-banding-komisi-dibentuk.jpg",
+          "source_slug": "dua-jenderal-banding-komisi-dibentuk",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "eko-hadi-dipecat-tak-hormat.jpg",
+          "source_slug": "eko-hadi-dipecat-tak-hormat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gus-alex-akui-terima-75-ribu-dolar.jpg",
+          "source_slug": "gus-alex-akui-terima-75-ribu-dolar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "jaksa-surabaya.jpg",
+          "source_slug": "jaksa-surabaya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kejagung-red-notice-arif-kurniawan.jpg",
+          "source_slug": "kejagung-red-notice-arif-kurniawan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kejari-aceh-selatan-cabut-perwalian-ayah-perkosa-anak.jpg",
+          "source_slug": "kejari-aceh-selatan-cabut-perwalian-ayah-perkosa-anak",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "komnas-ham.jpg",
+          "source_slug": "komnas-ham",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kpk-eksekusi-tiga-eks-bea-cukai.jpg",
+          "source_slug": "kpk-eksekusi-tiga-eks-bea-cukai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kpk-periksa-5-direktur-notaris-hgb.jpg",
+          "source_slug": "kpk-periksa-5-direktur-notaris-hgb",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kpk-tahan-3-tersangka-telkom-333-miliar.jpg",
+          "source_slug": "kpk-tahan-3-tersangka-telkom-333-miliar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "muak-tiga-dugaan-korupsi-lutim-batik-videotron-desa-mandiri.jpg",
+          "source_slug": "muak-tiga-dugaan-korupsi-lutim-batik-videotron-desa-mandiri",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ojol-uu.jpg",
+          "source_slug": "ojol-uu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "penembakan-konter-pulsa-padang.jpg",
+          "source_slug": "penembakan-konter-pulsa-padang",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ppa-ntt.jpg",
+          "source_slug": "ppa-ntt",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ppk-upi.jpg",
+          "source_slug": "ppk-upi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "raffi-najwa-diduga-disadap.jpg",
+          "source_slug": "raffi-najwa-diduga-disadap",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sadapan-bongkar-dalangnya.jpg",
+          "source_slug": "sadapan-bongkar-dalangnya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sadapan-brigjen-tk-diperiksa.jpg",
+          "source_slug": "sadapan-brigjen-tk-diperiksa",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "satgas-pagar.jpg",
+          "source_slug": "satgas-pagar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sidang-etik-eko-hadi.jpg",
+          "source_slug": "sidang-etik-eko-hadi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "uu-pemilu-gugat.jpg",
+          "source_slug": "uu-pemilu-gugat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "wni-scam-filipina-dipulangkan.jpg",
+          "source_slug": "wni-scam-filipina-dipulangkan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Teknologi": {
+      "aliases": [
+        "teknologi"
+      ],
+      "images": [
+        {
+          "file": "byd-titan-7-dm-gaw-2026.jpg",
+          "source_slug": "byd-titan-7-dm-gaw-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cheat-roblox-malware-pencuri-data.jpg",
+          "source_slug": "cheat-roblox-malware-pencuri-data",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "chip-ai-as-investasi-indonesia.jpg",
+          "source_slug": "chip-ai-as-investasi-indonesia",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "green-sm-bike-berhenti-beroperasi.jpg",
+          "source_slug": "green-sm-bike-berhenti-beroperasi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "harga-komputer-disdik-aceh-rp29-juta-tti-pertanyakan-selisih.jpg",
+          "source_slug": "harga-komputer-disdik-aceh-rp29-juta-tti-pertanyakan-selisih",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "indonesia-asean-segera-tandatangani-kesepakatan-ekonomi-digital.jpg",
+          "source_slug": "indonesia-asean-segera-tandatangani-kesepakatan-ekonomi-digital",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kriptografi-tahan-kuantum-pqc.jpg",
+          "source_slug": "kriptografi-tahan-kuantum-pqc",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "microsoft-365.jpg",
+          "source_slug": "microsoft-365",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "notam-ai-raih-innovation-award.jpg",
+          "source_slug": "notam-ai-raih-innovation-award",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "samsung-robot-humanoid-ces-2027.jpg",
+          "source_slug": "samsung-robot-humanoid-ces-2027",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "spacex-starmind-satu-juta-satelit.jpg",
+          "source_slug": "spacex-starmind-satu-juta-satelit",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "telkom-ai-media-intelligence.jpg",
+          "source_slug": "telkom-ai-media-intelligence",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "telkom-brin-satelit-ai-kuantum.jpg",
+          "source_slug": "telkom-brin-satelit-ai-kuantum",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "telkomsel-luncurkan-octa-69-model-ai.jpg",
+          "source_slug": "telkomsel-luncurkan-octa-69-model-ai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "tik-tumbuh.jpg",
+          "source_slug": "tik-tumbuh",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "weps-awards-2026-teknologi-inklusif-emtek-pingtar.jpg",
+          "source_slug": "weps-awards-2026-teknologi-inklusif-emtek-pingtar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "whatsapp-cabut-dukungan-ios-lawas.jpg",
+          "source_slug": "whatsapp-cabut-dukungan-ios-lawas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "whatsapp-travel-esim.jpg",
+          "source_slug": "whatsapp-travel-esim",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Kesehatan": {
+      "aliases": [
+        "kesehatan"
+      ],
+      "images": [
+        {
+          "file": "campak-2026-21101-kasus.jpg",
+          "source_slug": "campak-2026-21101-kasus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "covid-pj21-belum-di-indonesia.jpg",
+          "source_slug": "covid-pj21-belum-di-indonesia",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ebola-kongo-11376-kasus.jpg",
+          "source_slug": "ebola-kongo-11376-kasus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "hari-aids-sedunia-1-desember.jpg",
+          "source_slug": "hari-aids-sedunia-1-desember",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "hiv-kota-batu-85-kasus.jpg",
+          "source_slug": "hiv-kota-batu-85-kasus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "hkn-62-gorontalo.jpg",
+          "source_slug": "hkn-62-gorontalo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "influenza-1527-kasus-2026.jpg",
+          "source_slug": "influenza-1527-kasus-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "influenza-musim-hujan-23-persen.jpg",
+          "source_slug": "influenza-musim-hujan-23-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kemenkes-4-penyakit-musim-hujan.jpg",
+          "source_slug": "kemenkes-4-penyakit-musim-hujan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kemenkes-air-minum-e-coli.jpg",
+          "source_slug": "kemenkes-air-minum-e-coli",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kemenkes-penyakit-pengungsian-sumatera.jpg",
+          "source_slug": "kemenkes-penyakit-pengungsian-sumatera",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kemenkes-ring-jantung-rsud-180.jpg",
+          "source_slug": "kemenkes-ring-jantung-rsud-180",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "pasukan-putih-dki-586.jpg",
+          "source_slug": "pasukan-putih-dki-586",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-renovasi-semua-puskesmas-20261203.jpg",
+          "source_slug": "prabowo-renovasi-semua-puskesmas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-renovasi-semua-puskesmas-ambulans-udara.jpg",
+          "source_slug": "prabowo-renovasi-semua-puskesmas-ambulans-udara",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "studi-teh-risiko-pembuluh-darah-lebih-rendah.jpg",
+          "source_slug": "studi-teh-risiko-pembuluh-darah-lebih-rendah",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "stunting-lembata-111.jpg",
+          "source_slug": "stunting-lembata-111",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "sumenep-vaksinasi-dbd-anak.jpg",
+          "source_slug": "sumenep-vaksinasi-dbd-anak",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Nasional": {
+      "aliases": [
+        "nasional"
+      ],
+      "images": [
+        {
+          "file": "crane-kuningan-roboh-1-tewas.jpg",
+          "source_slug": "crane-kuningan-roboh-1-tewas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-beasiswa-penuh-anak-relawan-karhutla-gugur.jpg",
+          "source_slug": "prabowo-beasiswa-penuh-anak-relawan-karhutla-gugur",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "prabowo-tanwir.jpg",
+          "source_slug": "prabowo-tanwir",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "riau-hujan.jpg",
+          "source_slug": "riau-hujan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Peristiwa": {
+      "aliases": [
+        "peristiwa"
+      ],
+      "images": [
+        {
+          "file": "demo-mahasiswa-papua-jogja-ricuh.jpg",
+          "source_slug": "demo-mahasiswa-papua-jogja-ricuh",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "fortuner-tabrak-truk-tol-pandaan-gempol.jpg",
+          "source_slug": "fortuner-tabrak-truk-tol-pandaan-gempol",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "km-lbn-1-terbakar-laut-jawa-20-abk-selamat.jpg",
+          "source_slug": "km-lbn-1-terbakar-laut-jawa-20-abk-selamat",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ojol-diduga-tanduk-petugas-dishub.jpg",
+          "source_slug": "ojol-diduga-tanduk-petugas-dishub",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "tabrakan-tol-pekanbaru-dumai.jpg",
+          "source_slug": "tabrakan-tol-pekanbaru-dumai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "MBG": {
+      "aliases": [
+        "mbg",
+        "makan bergizi gratis"
+      ],
+      "images": [
+        {
+          "file": "diduga-keracunan-mbg-12-siswa-sdn-karangrejo-blitar.jpg",
+          "source_slug": "diduga-keracunan-mbg-12-siswa-sdn-karangrejo-blitar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Topeng": {
+      "aliases": [
+        "topeng"
+      ],
+      "images": [
+        {
+          "file": "festival-topeng-dunia-solo.jpg",
+          "source_slug": "festival-topeng-dunia-solo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Entertainment": {
+      "aliases": [
+        "entertainment"
+      ],
+      "images": [
+        {
+          "file": "findi-artika-disawer-tak-pantas.jpg",
+          "source_slug": "findi-artika-disawer-tak-pantas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gta-6-13-lagu-asia-soundtrack.jpg",
+          "source_slug": "gta-6-13-lagu-asia-soundtrack",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "joyland-sessions-2026-hari-kedua.jpg",
+          "source_slug": "joyland-sessions-2026-hari-kedua",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "joyland-sessions-2026-slowdive-caribou.jpg",
+          "source_slug": "joyland-sessions-2026-slowdive-caribou",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kings-of-convenience-jakarta-dua-malam.jpg",
+          "source_slug": "kings-of-convenience-jakarta-dua-malam",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "lim-ji-yeon-lee-do-hyun-putus.jpg",
+          "source_slug": "lim-ji-yeon-lee-do-hyun-putus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trailer-5cm-revolusi-hati.jpg",
+          "source_slug": "trailer-5cm-revolusi-hati",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Gunung": {
+      "aliases": [
+        "gunung",
+        "erupsi",
+        "karangetang"
+      ],
+      "images": [
+        {
+          "file": "karangetang-erupsi-dua-kali.jpg",
+          "source_slug": "karangetang-erupsi-dua-kali",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "TBC": {
+      "aliases": [
+        "tbc",
+        "tuberkulosis"
+      ],
+      "images": [
+        {
+          "file": "kelurahan-siaga-tbc-metro-100-persen.jpg",
+          "source_slug": "kelurahan-siaga-tbc-metro-100-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "DPR": {
+      "aliases": [
+        "dpr",
+        "dewan perwakilan rakyat"
+      ],
+      "images": [
+        {
+          "file": "kericuhan-demo-ugm-dpr-dorong-tgpf.jpg",
+          "source_slug": "kericuhan-demo-ugm-dpr-dorong-tgpf",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Mongolia": {
+      "aliases": [
+        "mongolia"
+      ],
+      "images": [
+        {
+          "file": "parlemen-mongolia-putuskan-hari-ini.jpg",
+          "source_slug": "parlemen-mongolia-putuskan-hari-ini",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "presiden-mongolia-resmi-mundur.jpg",
+          "source_slug": "presiden-mongolia-resmi-mundur",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Pegasus": {
+      "aliases": [
+        "pegasus"
+      ],
+      "images": [
+        {
+          "file": "pegasus.jpg",
+          "source_slug": "pegasus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Trilateral": {
+      "aliases": [
+        "trilateral",
+        "trump xi putin"
+      ],
+      "images": [
+        {
+          "file": "trilateral-deklarasi-damai.jpg",
+          "source_slug": "trilateral-deklarasi-damai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trilateral-pertama-digelar.jpg",
+          "source_slug": "trilateral-pertama-digelar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "trump-xi-putin-bertemu-hari-ini.jpg",
+          "source_slug": "trump-xi-putin-bertemu-hari-ini",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "5G": {
+      "aliases": [
+        "5g",
+        "xlsmart"
+      ],
+      "images": [
+        {
+          "file": "xlsmart-5g.jpg",
+          "source_slug": "xlsmart-5g",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -3343,9 +5193,9 @@
       "first_used": "2026-11-28"
     },
     "prabowo-renovasi-semua-puskesmas": {
-      "file": "prabowo-renovasi-semua-puskesmas.jpg",
+      "file": "prabowo-renovasi-semua-puskesmas-20261203.jpg",
       "title": "Prabowo: Renovasi Semua Puskesmas di Indonesia",
-      "first_used": "2026-11-28"
+      "first_used": "2026-12-03"
     },
     "dua-tiket-final-syed-modi": {
       "file": "dua-tiket-final-syed-modi.jpg",
@@ -3423,9 +5273,9 @@
       "first_used": "2026-11-29"
     },
     "bmkg-11-wilayah-siaga-hujan-lebat": {
-      "file": "bmkg-11-wilayah-siaga-hujan-lebat.jpg",
+      "file": "bmkg-11-wilayah-siaga-hujan-lebat-20261203.jpg",
       "title": "BMKG: 11 Wilayah Siaga Hujan Lebat, 2 Bibit Siklon Aktif",
-      "first_used": "2026-11-29"
+      "first_used": "2026-12-03"
     },
     "ransomware-ri-naik-2x-lipat": {
       "file": "ransomware-ri-naik-2x-lipat.jpg",
@@ -3700,6 +5550,1396 @@
     "chatgpt-bakal-bisa-telepon-sms": {
       "file": "chatgpt-bakal-bisa-telepon-sms.jpg",
       "title": "ChatGPT Bakal Bisa Telepon & Kirim SMS",
+      "first_used": "2026-12-03"
+    },
+    "abah-jamhari-maestro-cilegon": {
+      "file": "abah-jamhari-maestro-cilegon.jpg",
+      "title": "Pesilat Lima Negara Usulkan Abah Jamhari Sakti sebagai Maestro Kebudayaan Kota Cilegon",
+      "first_used": "2026-12-03"
+    },
+    "airlangga-subsidi-bbm-aman-hingga-akhir-2026": {
+      "file": "airlangga-subsidi-bbm-aman-hingga-akhir-2026.jpg",
+      "title": "Airlangga Pastikan Subsidi BBM Aman hingga Akhir 2026",
+      "first_used": "2026-12-03"
+    },
+    "aksi-proklamasi-rakyat-tugu-proklamasi": {
+      "file": "aksi-proklamasi-rakyat-tugu-proklamasi.jpg",
+      "title": "Aksi Rakyat Bela Indonesia Kumandangkan 'Proklamasi Rakyat' di Tugu Proklamasi",
+      "first_used": "2026-12-03"
+    },
+    "alwi-farhan-kalah-semifinal-kumamoto-masters-2026": {
+      "file": "alwi-farhan-kalah-semifinal-kumamoto-masters-2026.jpg",
+      "title": "Alwi Farhan Kalah di Semifinal Kumamoto, Indonesia Tanpa Wakil di Final",
+      "first_used": "2026-12-03"
+    },
+    "apbn-2026": {
+      "file": "apbn-2026.jpg",
+      "title": "APBN 2026 di Persimpangan Konstitusi: Mengejar Pajak, Mengawasi Belanja Negara",
+      "first_used": "2026-12-03"
+    },
+    "arema-kalahkan-persebaya-1-0": {
+      "file": "arema-kalahkan-persebaya-1-0.jpg",
+      "title": "Arema Kalahkan Persebaya 1-0, Akhiri Penantian 7 Tahun",
+      "first_used": "2026-12-03"
+    },
+    "arsenal-imbang-man-city-2-2": {
+      "file": "arsenal-imbang-man-city-2-2.jpg",
+      "title": "Arsenal Imbang 2-2 Lawan Manchester City",
+      "first_used": "2026-12-03"
+    },
+    "as-dukung-indonesia-pusat-reaktor-nuklir-smr": {
+      "file": "as-dukung-indonesia-pusat-reaktor-nuklir-smr.jpg",
+      "title": "AS Dukung Indonesia Jadi Pusat Reaktor Nuklir SMR",
+      "first_used": "2026-12-03"
+    },
+    "asean-panji-festival-solo-2026": {
+      "file": "asean-panji-festival-solo-2026.jpg",
+      "title": "ASEAN Panji Festival Dibuka di Solo, 6 Negara Rayakan Cerita Panji",
+      "first_used": "2026-12-03"
+    },
+    "asean-teken-defa-manila": {
+      "file": "asean-teken-defa-manila.jpg",
+      "title": "ASEAN Teken DEFA di Manila, Ekonomi Digital Diproyeksi US$2 Triliun",
+      "first_used": "2026-12-03"
+    },
+    "badak-jawa-tersisa-kurang-50-ekor": {
+      "file": "badak-jawa-tersisa-kurang-50-ekor.jpg",
+      "title": "Badak Jawa Tersisa Kurang dari 50 Ekor, Menteri LH Tolak Tambang di Ujung Kulon",
+      "first_used": "2026-12-03"
+    },
+    "bakom-pecat-ulta-levenia-haarp": {
+      "file": "bakom-pecat-ulta-levenia-haarp.jpg",
+      "title": "Bakom RI Pecat Ulta Levenia Buntut Pernyataan soal Proyek HAARP",
+      "first_used": "2026-12-03"
+    },
+    "banjir-aceh-21109-jiwa": {
+      "file": "banjir-aceh-21109-jiwa.jpg",
+      "title": "Banjir Aceh: 21.109 Jiwa Terdampak, Balita Tewas Tertimbun Longsor",
+      "first_used": "2026-12-03"
+    },
+    "banjir-aceh-meluas": {
+      "file": "banjir-aceh-meluas.jpg",
+      "title": "Banjir Aceh Meluas, DPR Desak Bantuan",
+      "first_used": "2026-12-03"
+    },
+    "banjir-aceh-tamiang-meluas": {
+      "file": "banjir-aceh-tamiang-meluas.jpg",
+      "title": "Banjir Aceh Tamiang Meluas, 81 Desa Terendam",
+      "first_used": "2026-12-03"
+    },
+    "banjir-gayo": {
+      "file": "banjir-gayo.jpg",
+      "title": "Banjir Gayo Lues: Menteri PU Turun Langsung Cek Jembatan Putus",
+      "first_used": "2026-12-03"
+    },
+    "banjir-longsor-terjang-8-daerah-pasaman-barat-terdampak": {
+      "file": "banjir-longsor-terjang-8-daerah-pasaman-barat-terdampak.jpg",
+      "title": "Banjir dan Longsor Terjang 8 Daerah, Pasaman Barat Paling Terdampak",
+      "first_used": "2026-12-03"
+    },
+    "banjir-putussibau-surut": {
+      "file": "banjir-putussibau-surut.jpg",
+      "title": "Banjir Putussibau Mulai Surut, Kementerian PU Kerahkan Bantuan",
+      "first_used": "2026-12-03"
+    },
+    "bei-suspensi-5-saham-free-float": {
+      "file": "bei-suspensi-5-saham-free-float.jpg",
+      "title": "BEI Suspensi 5 Saham Gara-gara Data Free Float, IHSG Menguat 1,84%",
+      "first_used": "2026-12-03"
+    },
+    "bei-transaksi": {
+      "file": "bei-transaksi.jpg",
+      "title": "BEI Catat Nilai Transaksi Harian Naik 114,64 Persen",
+      "first_used": "2026-12-03"
+    },
+    "bi-rate-naik-jadi-6-persen": {
+      "file": "bi-rate-naik-jadi-6-persen.jpg",
+      "title": "BI Rate Naik Jadi 6%, IHSG Anjlok 1,07%",
+      "first_used": "2026-12-03"
+    },
+    "bintang-runtuh-lubang-hitam": {
+      "file": "bintang-runtuh-lubang-hitam.jpg",
+      "title": "Sebagian Bintang Masif Mungkin Runtuh Diam-Diam Menjadi Lubang Hitam Tanpa Ledakan",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin": {
+      "file": "bitcoin.jpg",
+      "title": "Bitcoin Jebol di Bawah US$70.000, Pasar Kripto Terseret Arus Jual",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-bangkit-64946": {
+      "file": "bitcoin-bangkit-64946.jpg",
+      "title": "Bitcoin Bangkit ke US$64.946 Usai Sentuh US$62.006",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-gagal-tembus-65ribu": {
+      "file": "bitcoin-gagal-tembus-65ribu.jpg",
+      "title": "Bitcoin Macet di US$64 Ribu, Gagal Tembus US$65 Ribu",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-jebol-62006": {
+      "file": "bitcoin-jebol-62006.jpg",
+      "title": "Bitcoin Jebol ke US$62.006, Terendah Sejak Juli",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-jebol-ke-62526": {
+      "file": "bitcoin-jebol-ke-62526.jpg",
+      "title": "Bitcoin Jebol ke US$62.526, Terendah Sejak Juli",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-macet-64ribu": {
+      "file": "bitcoin-macet-64ribu.jpg",
+      "title": "Bitcoin Macet di US$64 Ribu, Sepekan Terkoreksi 12,6%",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-macet-takut-ekstrem": {
+      "file": "bitcoin-macet-takut-ekstrem.jpg",
+      "title": "Bitcoin Macet di US$64 Ribu, Sentimen Masuk Zona Takut Ekstrem",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-terjun-63944": {
+      "file": "bitcoin-terjun-63944.jpg",
+      "title": "Bitcoin Terjun ke US$63.944, Terendah Tiga Bulan",
+      "first_used": "2026-12-03"
+    },
+    "bitcoin-terjun-66456": {
+      "file": "bitcoin-terjun-66456.jpg",
+      "title": "Bitcoin Terjun ke US$66.456, Terendah Sejak Agustus",
+      "first_used": "2026-12-03"
+    },
+    "bkpm-126-proyek-investasi-mangkrak-perizinan-lahan": {
+      "file": "bkpm-126-proyek-investasi-mangkrak-perizinan-lahan.jpg",
+      "title": "BKPM Identifies 126 Stalled Investment Projects, with Permits and Land as Key Obstacles",
+      "first_used": "2026-12-03"
+    },
+    "bmkg": {
+      "file": "bmkg.jpg",
+      "title": "BMKG: Lima Provinsi Siaga Hujan Lebat Hari Ini",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-10-provinsi-siaga-hujan-lebat": {
+      "file": "bmkg-10-provinsi-siaga-hujan-lebat.jpg",
+      "title": "BMKG: 10 Provinsi Siaga Hujan Lebat, Jakarta Naik ke Siaga",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-11-provinsi-siaga-hujan-lebat": {
+      "file": "bmkg-11-provinsi-siaga-hujan-lebat.jpg",
+      "title": "BMKG: 11 Provinsi Siaga Hujan Lebat",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-12-provinsi-berpotensi-hujan-lebat-21-november": {
+      "file": "bmkg-12-provinsi-berpotensi-hujan-lebat-21-november.jpg",
+      "title": "BMKG: 12 Provinsi Berpotensi Hujan Lebat Hari Ini",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-34-provinsi-siaga-hujan": {
+      "file": "bmkg-34-provinsi-siaga-hujan.jpg",
+      "title": "BMKG: Hujan Lebat Ancam 34 Provinsi hingga 19 November",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-8-provinsi-siaga-hujan-lebat": {
+      "file": "bmkg-8-provinsi-siaga-hujan-lebat.jpg",
+      "title": "BMKG: 8 Provinsi Siaga Hujan Lebat–Sangat Lebat",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-9-provinsi-siaga-hujan": {
+      "file": "bmkg-9-provinsi-siaga-hujan.jpg",
+      "title": "BMKG: 9 Provinsi Siaga Hujan Lebat Hari Ini",
+      "first_used": "2026-12-03"
+    },
+    "bmkg-iklim-jaksel-paling-cocok-nyamuk-dbd": {
+      "file": "bmkg-iklim-jaksel-paling-cocok-nyamuk-dbd.jpg",
+      "title": "BMKG: Iklim Jakarta Selatan Paling Cocok untuk Nyamuk DBD",
+      "first_used": "2026-12-03"
+    },
+    "brin-luncurkan-care-i": {
+      "file": "brin-luncurkan-care-i.jpg",
+      "title": "BRIN Luncurkan CARE-I, Radar Zoonotik Cegah Pandemi Berikutnya",
+      "first_used": "2026-12-03"
+    },
+    "brin-padang-lamun-redam-gelombang-60": {
+      "file": "brin-padang-lamun-redam-gelombang-60.jpg",
+      "title": "BRIN: Padang Lamun Redam Energi Gelombang hingga 60 Persen",
+      "first_used": "2026-12-03"
+    },
+    "brin-prioritaskan-riset-satelit": {
+      "file": "brin-prioritaskan-riset-satelit.jpg",
+      "title": "BRIN Prioritaskan Riset Satelit Mitigasi Bencana",
+      "first_used": "2026-12-03"
+    },
+    "brin-ugm-ekspedisi-antartika": {
+      "file": "brin-ugm-ekspedisi-antartika.jpg",
+      "title": "BRIN–UGM Ikuti Ekspedisi Antartika, Kaji Dampak Kutub bagi Iklim Tropis",
+      "first_used": "2026-12-03"
+    },
+    "bupati-kupang-buka-suara": {
+      "file": "bupati-kupang-buka-suara.jpg",
+      "title": "Bupati Kupang Yosef Lede Buka Suara: Hormati Proses Hukum",
+      "first_used": "2026-12-03"
+    },
+    "byd-titan-7-dm-gaw-2026": {
+      "file": "byd-titan-7-dm-gaw-2026.jpg",
+      "title": "BYD Luncurkan SUV TiTAN 7 DM di GAW 2026",
+      "first_used": "2026-12-03"
+    },
+    "campak-2026-21101-kasus": {
+      "file": "campak-2026-21101-kasus.jpg",
+      "title": "Campak 2026: 21.101 Kasus di 36 Provinsi, 10 Meninggal — Mayoritas Balita",
+      "first_used": "2026-12-03"
+    },
+    "cheat-roblox-malware-pencuri-data": {
+      "file": "cheat-roblox-malware-pencuri-data.jpg",
+      "title": "Cheat Roblox Palsu Sebar Malware Pencuri Data",
+      "first_used": "2026-12-03"
+    },
+    "chip-ai-as-investasi-indonesia": {
+      "file": "chip-ai-as-investasi-indonesia.jpg",
+      "title": "AS Perketat Ekspor Chip AI, Investasi Data Center Indonesia Aman",
+      "first_used": "2026-12-03"
+    },
+    "chip-merah-putih": {
+      "file": "chip-merah-putih.jpg",
+      "title": "Indonesia Kembangkan Chip Merah Putih, Ini Detailnya",
+      "first_used": "2026-12-03"
+    },
+    "ckg-118-juta-peserta": {
+      "file": "ckg-118-juta-peserta.jpg",
+      "title": "CKG Tembus 118 Juta Peserta, Kemenkes Gelar HAI Fest 2026",
+      "first_used": "2026-12-03"
+    },
+    "ckg-pekerja-alih-daya-cirebon-percontohan-nasional": {
+      "file": "ckg-pekerja-alih-daya-cirebon-percontohan-nasional.jpg",
+      "title": "CKG Sasar Pekerja Alih Daya, Kabupaten Cirebon Jadi Percontohan Nasional",
+      "first_used": "2026-12-03"
+    },
+    "covid-pj21-belum-di-indonesia": {
+      "file": "covid-pj21-belum-di-indonesia.jpg",
+      "title": "Apa Itu Virus Covid-19 PJ.2.1? Varian Baru Dideteksi Sejumlah Negara",
+      "first_used": "2026-12-03"
+    },
+    "crane-kuningan-roboh-1-tewas": {
+      "file": "crane-kuningan-roboh-1-tewas.jpg",
+      "title": "Crane Proyek Mega Kuningan Roboh, 1 Pekerja Tewas",
+      "first_used": "2026-12-03"
+    },
+    "cross-musea-surabaya-lathi": {
+      "file": "cross-musea-surabaya-lathi.jpg",
+      "title": "\"Lathi: Ketika Kata Mengubah Sejarah\" — 6 Museum di Tugu Pahlawan",
+      "first_used": "2026-12-03"
+    },
+    "dasco-diusung-wapres-pengganti-gibran": {
+      "file": "dasco-diusung-wapres-pengganti-gibran.jpg",
+      "title": "Dasco Diusung Jadi Wapres Pengganti Gibran",
+      "first_used": "2026-12-03"
+    },
+    "dasco-terkuat-jadi-wapres": {
+      "file": "dasco-terkuat-jadi-wapres.jpg",
+      "title": "Dasco Terkuat Jadi Wapres, Dukungan Mengalir dari 20+ Provinsi",
+      "first_used": "2026-12-03"
+    },
+    "dekranasda-tangsel-budaya-tempo-doeloe": {
+      "file": "dekranasda-tangsel-budaya-tempo-doeloe.jpg",
+      "title": "Dekranasda Tangsel Angkat Budaya Tempo Doeloe dan Kriya Lokal",
+      "first_used": "2026-12-03"
+    },
+    "demo-anti-trump-bentrok-manila": {
+      "file": "demo-anti-trump-bentrok-manila.jpg",
+      "title": "Demo Anti-Trump Bentrok dengan Polisi di Manila",
+      "first_used": "2026-12-03"
+    },
+    "demo-mahasiswa-papua-jogja-ricuh": {
+      "file": "demo-mahasiswa-papua-jogja-ricuh.jpg",
+      "title": "Demo Jogja Ricuh, Gas Air Mata Kena SMPN 2",
+      "first_used": "2026-12-03"
+    },
+    "diduga-keracunan-mbg-12-siswa-sdn-karangrejo-blitar": {
+      "file": "diduga-keracunan-mbg-12-siswa-sdn-karangrejo-blitar.jpg",
+      "title": "Diduga Keracunan Usai Santap MBG, 12 Siswa SDN II Karangrejo Garum Dilarikan ke Puskesmas",
+      "first_used": "2026-12-03"
+    },
+    "dua-bibit-siklon-ancam-sumatra": {
+      "file": "dua-bibit-siklon-ancam-sumatra.jpg",
+      "title": "Dua Bibit Siklon Ancam Sumatra, Gelombang hingga 4 Meter",
+      "first_used": "2026-12-03"
+    },
+    "dua-jenderal-banding-komisi-dibentuk": {
+      "file": "dua-jenderal-banding-komisi-dibentuk.jpg",
+      "title": "Dua Jenderal Banding, Komisi Banding Dibentuk",
+      "first_used": "2026-12-03"
+    },
+    "dua-peneliti-ugm-ke-antarktika": {
+      "file": "dua-peneliti-ugm-ke-antarktika.jpg",
+      "title": "Dua Peneliti UGM Berangkat ke Antarktika Besok",
+      "first_used": "2026-12-03"
+    },
+    "ebola-kongo-11376-kasus": {
+      "file": "ebola-kongo-11376-kasus.jpg",
+      "title": "Ebola Kongo: 11.376 Kasus, 5.568 Tewas, Belum Terkendali",
+      "first_used": "2026-12-03"
+    },
+    "eko-hadi-dipecat-tak-hormat": {
+      "file": "eko-hadi-dipecat-tak-hormat.jpg",
+      "title": "Eko Hadi Dipecat Tak Hormat, Ajukan Banding",
+      "first_used": "2026-12-03"
+    },
+    "eko-tumbuh": {
+      "file": "eko-tumbuh.jpg",
+      "title": "Ekonomi Indonesia Tumbuh 5,47 Persen, Prabowo Minta Efisiensi Energi",
+      "first_used": "2026-12-03"
+    },
+    "ekspedisi-antartika-brin-ugm": {
+      "file": "ekspedisi-antartika-brin-ugm.jpg",
+      "title": "Peneliti BRIN dan UGM Ikuti Ekspedisi Antartika",
+      "first_used": "2026-12-03"
+    },
+    "ekspose-makar-kejagung": {
+      "file": "ekspose-makar-kejagung.jpg",
+      "title": "Bareskrim Ekspose Dugaan Makar di Kejagung Hari Ini",
+      "first_used": "2026-12-03"
+    },
+    "emas-antam-naik-2517000": {
+      "file": "emas-antam-naik-2517000.jpg",
+      "title": "Emas Antam Naik Rp8.000 ke Rp2.517.000 per Gram",
+      "first_used": "2026-12-03"
+    },
+    "emas-antam-naik-2522000": {
+      "file": "emas-antam-naik-2522000.jpg",
+      "title": "Emas Antam Naik Rp5.000 ke Rp2.522.000 per Gram",
+      "first_used": "2026-12-03"
+    },
+    "emas-antam-naik-rp2519000": {
+      "file": "emas-antam-naik-rp2519000.jpg",
+      "title": "Emas Antam Naik ke Rp2.519.000, Buyback Rp2.188.000",
+      "first_used": "2026-12-03"
+    },
+    "emas-antam-rp2511000": {
+      "file": "emas-antam-rp2511000.jpg",
+      "title": "Emas Antam Rp2.511.000, Buyback Anjlok Rp49.000 ke Rp2.223.000",
+      "first_used": "2026-12-03"
+    },
+    "emas-antam-turun-2515000": {
+      "file": "emas-antam-turun-2515000.jpg",
+      "title": "Emas Antam Turun Rp7.000 ke Rp2.515.000 per Gram",
+      "first_used": "2026-12-03"
+    },
+    "emas-antam-turun-rp1000": {
+      "file": "emas-antam-turun-rp1000.jpg",
+      "title": "Emas Antam Turun Rp1.000 ke Rp2.514.000 per Gram",
+      "first_used": "2026-12-03"
+    },
+    "empat-timnas-lolos-piala-asia-2027": {
+      "file": "empat-timnas-lolos-piala-asia-2027.jpg",
+      "title": "Empat Timnas Lolos Piala Asia 2027",
+      "first_used": "2026-12-03"
+    },
+    "erick-thohir-surat-malaysia-cabor-dicoret-sea-games-2027": {
+      "file": "erick-thohir-surat-malaysia-cabor-dicoret-sea-games-2027.jpg",
+      "title": "Erick Thohir Kirim Surat ke Malaysia soal Cabor Indonesia yang Dicoret dari SEA Games 2027",
+      "first_used": "2026-12-03"
+    },
+    "festival-candi-jago-malang": {
+      "file": "festival-candi-jago-malang.jpg",
+      "title": "Festival Candi Jago di Malang Hidupkan Lagi Kisah Relief Kuno",
+      "first_used": "2026-12-03"
+    },
+    "festival-kalimantan-barat-2026-tmii": {
+      "file": "festival-kalimantan-barat-2026-tmii.jpg",
+      "title": "IKKB Jabodetabek dan Pemprov Kalbar Sukses Gelar Festival Kalimantan Barat 2026 di TMII",
+      "first_used": "2026-12-03"
+    },
+    "festival-keris-trenggalek": {
+      "file": "festival-keris-trenggalek.jpg",
+      "title": "Festival Keris Trenggalek Peringati 21 Tahun Pengakuan UNESCO",
+      "first_used": "2026-12-03"
+    },
+    "festival-mendongeng-solo-rekor-muri": {
+      "file": "festival-mendongeng-solo-rekor-muri.jpg",
+      "title": "Festival Mendongeng Solo Pecahkan Rekor MURI, 4.758 Peserta",
+      "first_used": "2026-12-03"
+    },
+    "festival-musikal-indonesia-2026": {
+      "file": "festival-musikal-indonesia-2026.jpg",
+      "title": "Festival Musikal Indonesia 2026 Dibuka Rano Karno",
+      "first_used": "2026-12-03"
+    },
+    "festival-panji-solo-2026": {
+      "file": "festival-panji-solo-2026.jpg",
+      "title": "Festival Re:Write Panji 2026 di Solo, Diplomasi Budaya 6 Negara ASEAN",
+      "first_used": "2026-12-03"
+    },
+    "festival-pasca-3-isi-solo": {
+      "file": "festival-pasca-3-isi-solo.jpg",
+      "title": "Festival Pasca #3 ISI Solo Dibuka: 17 Karya Seni dari 4 Negara",
+      "first_used": "2026-12-03"
+    },
+    "festival-pesisiran-2026-nadran-cirebon": {
+      "file": "festival-pesisiran-2026-nadran-cirebon.jpg",
+      "title": "Festival Pesisiran 2026, Masyarakat Nelayan Kota Cirebon Gelar Pesta Laut Dan Nadran",
+      "first_used": "2026-12-03"
+    },
+    "festival-seni-budaya-kan-pauh-ix-minangkabau": {
+      "file": "festival-seni-budaya-kan-pauh-ix-minangkabau.jpg",
+      "title": "Rawat Adat dan Budaya Minangkabau, KAN Pauh IX Gelar Festival Seni Budaya 2026",
+      "first_used": "2026-12-03"
+    },
+    "festival-topeng-dunia-solo": {
+      "file": "festival-topeng-dunia-solo.jpg",
+      "title": "Topeng 8 Negara Berkumpul di Solo: Festival Topeng Dunia 2026 Dimulai",
+      "first_used": "2026-12-03"
+    },
+    "festival-tumbe-banggai-laut": {
+      "file": "festival-tumbe-banggai-laut.jpg",
+      "title": "Festival Tumbe 2026 Dibuka di Banggai Laut",
+      "first_used": "2026-12-03"
+    },
+    "ffi-kemenbud-kritik": {
+      "file": "ffi-kemenbud-kritik.jpg",
+      "title": "Kemenbud Tak Senang Panggung FFI Jadi Ruang Kritik; Ernest Prakasa Membalas",
+      "first_used": "2026-12-03"
+    },
+    "film-menang-untuk-kalah-tayang-bioskop": {
+      "file": "film-menang-untuk-kalah-tayang-bioskop-20261203.jpg",
+      "title": "Menang untuk Kalah, Drama Keluarga soal Judi Online Tayang",
+      "first_used": "2026-12-03"
+    },
+    "findi-artika-disawer-tak-pantas": {
+      "file": "findi-artika-disawer-tak-pantas.jpg",
+      "title": "Findi Artika Syok Disawer Tak Pantas di Kondangan Lampung Tengah",
+      "first_used": "2026-12-03"
+    },
+    "fksm-ambon-2026": {
+      "file": "fksm-ambon-2026.jpg",
+      "title": "FKSM 2026 di Ambon: 66 Seniman Ramaikan Museum Siwalima",
+      "first_used": "2026-12-03"
+    },
+    "fortuner-tabrak-truk-tol-pandaan-gempol": {
+      "file": "fortuner-tabrak-truk-tol-pandaan-gempol.jpg",
+      "title": "Fortuner Tabrak Truk Berhenti di Tol Pandaan-Gempol, 6 Tewas",
+      "first_used": "2026-12-03"
+    },
+    "gelar-perkara-makar-berjalan": {
+      "file": "gelar-perkara-makar-berjalan.jpg",
+      "title": "Gelar Perkara Dugaan Makar Berjalan, Ekspose ke Kejagung Jumat Besok",
+      "first_used": "2026-12-03"
+    },
+    "gelar-perkara-makar-hari-ini": {
+      "file": "gelar-perkara-makar-hari-ini.jpg",
+      "title": "Gelar Perkara Dugaan Makar Hari Ini, Belum Ada Tersangka",
+      "first_used": "2026-12-03"
+    },
+    "geminid-supermoon-desember-2026": {
+      "file": "geminid-supermoon-desember-2026.jpg",
+      "title": "Geminid dan Supermoon Hiasi Langit Desember",
+      "first_used": "2026-12-03"
+    },
+    "gempa-m46-sukabumi-sabtu-dini-hari": {
+      "file": "gempa-m46-sukabumi-sabtu-dini-hari.jpg",
+      "title": "Gempa M4,6 Guncang Selatan Sukabumi, Sabtu Dini Hari",
+      "first_used": "2026-12-03"
+    },
+    "gempa-m52-simeulue": {
+      "file": "gempa-m52-simeulue.jpg",
+      "title": "Gempa M5,2 Guncang Lepas Pantai Simeulue, Tanpa Ancaman Tsunami",
+      "first_used": "2026-12-03"
+    },
+    "gempa-m54-gorontalo-utara": {
+      "file": "gempa-m54-gorontalo-utara.jpg",
+      "title": "Gempa M5,4 Guncang Gorontalo Utara, Tanpa Potensi Tsunami",
+      "first_used": "2026-12-03"
+    },
+    "gempa-m58-manggarai-timur": {
+      "file": "gempa-m58-manggarai-timur.jpg",
+      "title": "Gempa M5,8 Guncang Manggarai Timur, 17 Susulan",
+      "first_used": "2026-12-03"
+    },
+    "gempa-m71-maluku-tenggara": {
+      "file": "gempa-m71-maluku-tenggara.jpg",
+      "title": "Gempa M7,1 Guncang Maluku Tenggara, BMKG: Tak Berpotensi Tsunami",
+      "first_used": "2026-12-03"
+    },
+    "gempa-maluku-tanpa-kerusakan": {
+      "file": "gempa-maluku-tanpa-kerusakan.jpg",
+      "title": "Gempa Maluku Tak Ada Kerusakan, Magnitudo Direvisi Jadi 6,8",
+      "first_used": "2026-12-03"
+    },
+    "gempa-sangihe-m52-dimutakhirkan-m49": {
+      "file": "gempa-sangihe-m52-dimutakhirkan-m49.jpg",
+      "title": "Gempa Sangihe M5,2 Dimutakhirkan Jadi M4,9; Gempa Ruteng M4,0 Pagi Ini",
+      "first_used": "2026-12-03"
+    },
+    "gempa-susulan-sumbawa-m54": {
+      "file": "gempa-susulan-sumbawa-m54.jpg",
+      "title": "Gempa Susulan Kecil Guncang Sumbawa; BMKG Koreksi Magnitudo Jadi M5,4",
+      "first_used": "2026-12-03"
+    },
+    "golok-day-festival-cilegon-2026": {
+      "file": "golok-day-festival-cilegon-2026.jpg",
+      "title": "Golok Day Festival 2026 di Cilegon, Golok Banten Dibidik ke Panggung Dunia",
+      "first_used": "2026-12-03"
+    },
+    "google-tutup-19372-kanal-youtube": {
+      "file": "google-tutup-19372-kanal-youtube.jpg",
+      "title": "Google Tutup 19.372 Kanal YouTube Pro-Pemerintah Prabowo",
+      "first_used": "2026-12-03"
+    },
+    "green-sm-bike-berhenti-beroperasi": {
+      "file": "green-sm-bike-berhenti-beroperasi.jpg",
+      "title": "Green SM Bike Berhenti Beroperasi setelah 2 Bulan",
+      "first_used": "2026-12-03"
+    },
+    "growth-pmi": {
+      "file": "growth-pmi.jpg",
+      "title": "Pertumbuhan Ekonomi Bertahan 5,47%, PMI Manufaktur Naik",
+      "first_used": "2026-12-03"
+    },
+    "gta-6-13-lagu-asia-soundtrack": {
+      "file": "gta-6-13-lagu-asia-soundtrack.jpg",
+      "title": "GTA 6: 13 Lagu Musisi Asia Masuk Soundtrack, Tanpa Artis Indonesia",
+      "first_used": "2026-12-03"
+    },
+    "gus-alex-akui-terima-75-ribu-dolar": {
+      "file": "gus-alex-akui-terima-75-ribu-dolar.jpg",
+      "title": "Gus Alex Akui Terima US$75 Ribu dari Biro Haji",
+      "first_used": "2026-12-03"
+    },
+    "haedar-oligarki-muktamar-medan-2027": {
+      "file": "haedar-oligarki-muktamar-medan-2027.jpg",
+      "title": "Haedar Nashir Ingatkan Bahaya Oligarki di Hadapan Prabowo",
+      "first_used": "2026-12-03"
+    },
+    "harga-komputer-disdik-aceh-rp29-juta-tti-pertanyakan-selisih": {
+      "file": "harga-komputer-disdik-aceh-rp29-juta-tti-pertanyakan-selisih.jpg",
+      "title": "Harga Komputer Disdik Aceh Rp29 Juta, TTI Pertanyakan Selisih Rp15 Juta",
+      "first_used": "2026-12-03"
+    },
+    "hari-aids-sedunia-1-desember": {
+      "file": "hari-aids-sedunia-1-desember.jpg",
+      "title": "Hari AIDS Sedunia 1 Desember: 557.000 ODHIV di Indonesia, Akses Jadi Kunci",
+      "first_used": "2026-12-03"
+    },
+    "hari-diabetes-sedunia-2026": {
+      "file": "hari-diabetes-sedunia-2026.jpg",
+      "title": "Hari Diabetes Sedunia 2026: Kelola Diabetes Lewat Penurunan Berat Badan Berkualitas",
+      "first_used": "2026-12-03"
+    },
+    "hiv-kota-batu-85-kasus": {
+      "file": "hiv-kota-batu-85-kasus.jpg",
+      "title": "HIV Kota Batu Tembus 85 Kasus pada 2026",
+      "first_used": "2026-12-03"
+    },
+    "hkn-62-gorontalo": {
+      "file": "hkn-62-gorontalo.jpg",
+      "title": "HKN ke-62, Pemkab Gorontalo Gaungkan Gerakan 1.000 Pemeriksaan dan 1.000 Kepedulian",
+      "first_used": "2026-12-03"
+    },
+    "icj-myanmar-genosida-rohingya": {
+      "file": "icj-myanmar-genosida-rohingya.jpg",
+      "title": "ICJ Nyatakan Myanmar Bersalah Genosida terhadap Rohingya",
+      "first_used": "2026-12-03"
+    },
+    "ihsg": {
+      "file": "ihsg.jpg",
+      "title": "IHSG Melonjak ke 5.344, Rupiah Ikut Menguat",
+      "first_used": "2026-12-03"
+    },
+    "ihsg-anjlok-lagi-ke-5194": {
+      "file": "ihsg-anjlok-lagi-ke-5194.jpg",
+      "title": "IHSG Anjlok Lagi 1,02% ke 5.194,14, Tembus Bawah 5.200",
+      "first_used": "2026-12-03"
+    },
+    "ihsg-melemah-5434": {
+      "file": "ihsg-melemah-5434.jpg",
+      "title": "IHSG Melemah 0,76% ke 5.434,58",
+      "first_used": "2026-12-03"
+    },
+    "ihsg-rawan-melemah-lagi": {
+      "file": "ihsg-rawan-melemah-lagi.jpg",
+      "title": "IHSG Rawan Melemah Lagi, Anjlok 1,07% ke 5.247,88",
+      "first_used": "2026-12-03"
+    },
+    "indonesia-asean-segera-tandatangani-kesepakatan-ekonomi-digital": {
+      "file": "indonesia-asean-segera-tandatangani-kesepakatan-ekonomi-digital.jpg",
+      "title": "Indonesia Ambil Peran Strategis, ASEAN Segera Tandatangani Kesepakatan Ekonomi Digital",
+      "first_used": "2026-12-03"
+    },
+    "influenza-1527-kasus-2026": {
+      "file": "influenza-1527-kasus-2026.jpg",
+      "title": "Kemenkes: Influenza Naik, 1.527 Kasus Positif Sepanjang 2026",
+      "first_used": "2026-12-03"
+    },
+    "influenza-musim-hujan-23-persen": {
+      "file": "influenza-musim-hujan-23-persen.jpg",
+      "title": "Influenza: Aktivitas Sedang, Positivity 23%",
+      "first_used": "2026-12-03"
+    },
+    "ipo-anthropic-rekor-dunia": {
+      "file": "ipo-anthropic-rekor-dunia.jpg",
+      "title": "IPO Anthropic US$81,3 Miliar, Terbesar Sepanjang Sejarah",
+      "first_used": "2026-12-03"
+    },
+    "jaff-21-254-film": {
+      "file": "jaff-21-254-film.jpg",
+      "title": "JAFF 21 Tayangkan 254 Film dari 34 Negara",
+      "first_used": "2026-12-03"
+    },
+    "jaksa-surabaya": {
+      "file": "jaksa-surabaya.jpg",
+      "title": "Jaksa Surabaya Dituduh Terima Rp150 Juta untuk Ringankan Hukuman Terdakwa",
+      "first_used": "2026-12-03"
+    },
+    "joyland-sessions-2026-hari-kedua": {
+      "file": "joyland-sessions-2026-hari-kedua.jpg",
+      "title": "Joyland Sessions 2026 Hari Kedua: Caribou, Ichiko Aoba, DOMi & JD Beck",
+      "first_used": "2026-12-03"
+    },
+    "joyland-sessions-2026-slowdive-caribou": {
+      "file": "joyland-sessions-2026-slowdive-caribou.jpg",
+      "title": "Joyland Sessions 2026: Slowdive & Caribou Debut di Indonesia",
+      "first_used": "2026-12-03"
+    },
+    "kai-tutup-pelintasan-liar-simalungun": {
+      "file": "kai-tutup-pelintasan-liar-simalungun.jpg",
+      "title": "KAI Tutup Pelintasan Liar Simalungun Usai Tabrakan Maut KA Siantar",
+      "first_used": "2026-12-03"
+    },
+    "kajian-kelayakan-beton-instan-bisa": {
+      "file": "kajian-kelayakan-beton-instan-bisa.jpg",
+      "title": "Dosen Fakultas Teknik Unismuh Makassar Terlibat dalam Kajian Kelayakan Beton Instan BISA",
+      "first_used": "2026-12-03"
+    },
+    "karangetang-erupsi-dua-kali": {
+      "file": "karangetang-erupsi-dua-kali.jpg",
+      "title": "Gunung Karangetang Erupsi Dua Kali, Lava Mengalir 1.000 Meter",
+      "first_used": "2026-12-03"
+    },
+    "kebakaran-21-rumah-baduy-luar-lebak": {
+      "file": "kebakaran-21-rumah-baduy-luar-lebak.jpg",
+      "title": "Kebakaran Hanguskan 21 Rumah Warga Baduy Luar",
+      "first_used": "2026-12-03"
+    },
+    "kebakaran-apms-dedai-sintang": {
+      "file": "kebakaran-apms-dedai-sintang.jpg",
+      "title": "Kebakaran di Kawasan APMS Dedai, Sintang — Pengelola Pastikan APMS Aman",
+      "first_used": "2026-12-03"
+    },
+    "kebakaran-asrama-bogor-12-rumah": {
+      "file": "kebakaran-asrama-bogor-12-rumah.jpg",
+      "title": "Kebakaran Hanguskan 12 Rumah Asrama di Bogor, 2 Warga Dirawat",
+      "first_used": "2026-12-03"
+    },
+    "kebakaran-palopo-ledakan-wna-tewas": {
+      "file": "kebakaran-palopo-ledakan-wna-tewas.jpg",
+      "title": "Ledakan Picu Kebakaran 6 Rumah di Palopo, WNA Nigeria Tewas",
+      "first_used": "2026-12-03"
+    },
+    "kejagung-red-notice-arif-kurniawan": {
+      "file": "kejagung-red-notice-arif-kurniawan.jpg",
+      "title": "Kejagung Buka Opsi Red Notice untuk Bos Nikel Arif Kurniawan",
+      "first_used": "2026-12-03"
+    },
+    "kejari-aceh-selatan-cabut-perwalian-ayah-perkosa-anak": {
+      "file": "kejari-aceh-selatan-cabut-perwalian-ayah-perkosa-anak.jpg",
+      "title": "Kejari Aceh Selatan Cabut Perwalian Ayah Perkosa Anak Kandung",
+      "first_used": "2026-12-03"
+    },
+    "kelurahan-siaga-tbc-metro-100-persen": {
+      "file": "kelurahan-siaga-tbc-metro-100-persen.jpg",
+      "title": "Metro Luncurkan Kelurahan Siaga TBC, Capai 100 Persen",
+      "first_used": "2026-12-03"
+    },
+    "kemenkes-4-penyakit-musim-hujan": {
+      "file": "kemenkes-4-penyakit-musim-hujan.jpg",
+      "title": "Kemenkes Ingatkan 4 Penyakit Musim Hujan: ISPA 17,6 Juta Kasus",
+      "first_used": "2026-12-03"
+    },
+    "kemenkes-air-minum-e-coli": {
+      "file": "kemenkes-air-minum-e-coli.jpg",
+      "title": "Kemenkes: Baru 50,58% Air Minum Rumah Tangga Bebas E.coli",
+      "first_used": "2026-12-03"
+    },
+    "kemenkes-penyakit-pengungsian-sumatera": {
+      "file": "kemenkes-penyakit-pengungsian-sumatera.jpg",
+      "title": "Kemenkes: Demam–ISPA–Diare Terbanyak di Pengungsian",
+      "first_used": "2026-12-03"
+    },
+    "kemenkes-ring-jantung-rsud-180": {
+      "file": "kemenkes-ring-jantung-rsud-180.jpg",
+      "title": "Kemenkes: RSUD yang Mampu Pasang Ring Jantung Melonjak dari 40 menjadi 180",
+      "first_used": "2026-12-03"
+    },
+    "kericuhan-demo-ugm-dpr-dorong-tgpf": {
+      "file": "kericuhan-demo-ugm-dpr-dorong-tgpf.jpg",
+      "title": "Kericuhan Demo di UGM, DPR Dorong Pembentukan TGPF",
+      "first_used": "2026-12-03"
+    },
+    "kickboxing-sumbar": {
+      "file": "kickboxing-sumbar.jpg",
+      "title": "Atlet Kickboxing Sumbar Raih 4 Emas, 6 Perak, 8 Perunggu di Kejurnas",
+      "first_used": "2026-12-03"
+    },
+    "kiff-2026-tutup-hari-ini": {
+      "file": "kiff-2026-tutup-hari-ini.jpg",
+      "title": "Korea-Indonesia Film Festival 2026 Tutup Hari Ini di 5 Kota",
+      "first_used": "2026-12-03"
+    },
+    "kings-of-convenience-jakarta-dua-malam": {
+      "file": "kings-of-convenience-jakarta-dua-malam.jpg",
+      "title": "Kings of Convenience Dua Malam di Jakarta, Malam Pertama Sold Out",
+      "first_used": "2026-12-03"
+    },
+    "km-lbn-1-terbakar-laut-jawa-20-abk-selamat": {
+      "file": "km-lbn-1-terbakar-laut-jawa-20-abk-selamat.jpg",
+      "title": "KM LBN 1 Terbakar di Laut Jawa, 20 ABK Selamat, 3 Luka Bakar",
+      "first_used": "2026-12-03"
+    },
+    "koalisi-prabowo": {
+      "file": "koalisi-prabowo.jpg",
+      "title": "Koalisi Serahkan Pilihan ke Prabowo, Bursa Wapres Kian Ramai",
+      "first_used": "2026-12-03"
+    },
+    "koalisi-serahkan-wapres-gerindra": {
+      "file": "koalisi-serahkan-wapres-gerindra.jpg",
+      "title": "Koalisi Sepakat Kursi Wapres dari Gerindra, Tiga Nama Menguat",
+      "first_used": "2026-12-03"
+    },
+    "komdigi-google-19372-kanal-youtube": {
+      "file": "komdigi-google-19372-kanal-youtube.jpg",
+      "title": "Komdigi Minta Google Jelaskan Penutupan 19.372 Kanal YouTube",
+      "first_used": "2026-12-03"
+    },
+    "komnas-ham": {
+      "file": "komnas-ham.jpg",
+      "title": "Komnas HAM Soroti Gas Air Mata yang Masuk Lingkungan UGM",
+      "first_used": "2026-12-03"
+    },
+    "konser-guns-n-roses-gbk-jakarta-2026": {
+      "file": "konser-guns-n-roses-gbk-jakarta-2026.jpg",
+      "title": "Guns N' Roses Guncang GBK Jakarta, Dibuka 9 Dewa Gitar",
+      "first_used": "2026-12-03"
+    },
+    "kpk-eksekusi-tiga-eks-bea-cukai": {
+      "file": "kpk-eksekusi-tiga-eks-bea-cukai.jpg",
+      "title": "KPK Eksekusi Tiga Eks Pejabat Bea Cukai, Rizal 9 Tahun",
+      "first_used": "2026-12-03"
+    },
+    "kpk-periksa-5-direktur-notaris-hgb": {
+      "file": "kpk-periksa-5-direktur-notaris-hgb.jpg",
+      "title": "KPK Periksa 5 Direktur & 3 Notaris Kasus Suap HGB",
+      "first_used": "2026-12-03"
+    },
+    "kpk-tahan-3-tersangka-telkom-333-miliar": {
+      "file": "kpk-tahan-3-tersangka-telkom-333-miliar.jpg",
+      "title": "KPK Tahan 3 Tersangka Korupsi Telkom, Rugi Rp333,6 M",
+      "first_used": "2026-12-03"
+    },
+    "kpk-telusuri-dugaan-kickback-pengadaan-bnpb": {
+      "file": "kpk-telusuri-dugaan-kickback-pengadaan-bnpb.jpg",
+      "title": "Dana Bencana Diduga Jadi Ladang Kickback, KPK Telusuri Pengadaan BNPB",
+      "first_used": "2026-12-03"
+    },
+    "kppti-ksti-2026-usai-cetak-biru-kampus": {
+      "file": "kppti-ksti-2026-usai-cetak-biru-kampus.jpg",
+      "title": "KPPTI dan KSTI 2026 Usai, Cetak Biru Kampus Jangan Sekadar Omon-Omon",
+      "first_used": "2026-12-03"
+    },
+    "kriptografi-tahan-kuantum-pqc": {
+      "file": "kriptografi-tahan-kuantum-pqc.jpg",
+      "title": "Pemerintah dan Telkom Siapkan Kriptografi Tahan Kuantum",
+      "first_used": "2026-12-03"
+    },
+    "kunstkring-gedung-kosong-saat-kebakaran": {
+      "file": "kunstkring-gedung-kosong-saat-kebakaran.jpg",
+      "title": "Kunstkring: Gedung Kosong saat Kebakaran, Nasib Lukisan Masih Diaudit",
+      "first_used": "2026-12-03"
+    },
+    "lamsel-fest-2026": {
+      "file": "lamsel-fest-2026.jpg",
+      "title": "Lamsel Fest 2026: Parade Budaya Lima Negara dan 2.470 Lentera Bidik Rekor MURI",
+      "first_used": "2026-12-03"
+    },
+    "lim-ji-yeon-lee-do-hyun-putus": {
+      "file": "lim-ji-yeon-lee-do-hyun-putus.jpg",
+      "title": "Lim Ji Yeon dan Lee Do Hyun Resmi Putus Setelah 3 Tahun",
+      "first_used": "2026-12-03"
+    },
+    "longsor-banjarnegara-k9-muara-serayu": {
+      "file": "longsor-banjarnegara-k9-muara-serayu.jpg",
+      "title": "Longsor Banjarnegara: K-9 Dikerahkan, Pencarian ke Muara Serayu",
+      "first_used": "2026-12-03"
+    },
+    "longsor-garut": {
+      "file": "longsor-garut.jpg",
+      "title": "Longsor Banjarwangi Garut Ancam Enam Rumah, BPBD Bahas Penguatan Tebing 50 Meter",
+      "first_used": "2026-12-03"
+    },
+    "microsoft-365": {
+      "file": "microsoft-365.jpg",
+      "title": "Microsoft Pulihkan Layanan 365 Setelah Gangguan Global",
+      "first_used": "2026-12-03"
+    },
+    "mpr-cawapres": {
+      "file": "mpr-cawapres.jpg",
+      "title": "MPR Minta Prabowo Ajukan 2 Nama Cawapres",
+      "first_used": "2026-12-03"
+    },
+    "mpr-skenario-voting-dua-putaran": {
+      "file": "mpr-skenario-voting-dua-putaran.jpg",
+      "title": "MPR Siapkan Skenario Voting Dua Putaran Pilih Wapres",
+      "first_used": "2026-12-03"
+    },
+    "mpr-verifikasi-cawapres-tim-36-orang": {
+      "file": "mpr-verifikasi-cawapres-tim-36-orang.jpg",
+      "title": "MPR Verifikasi Cawapres: Tim 36 Orang, 3 Pokja, Kerja 7 Hari",
+      "first_used": "2026-12-03"
+    },
+    "mu-dibantai-brentford-0-4": {
+      "file": "mu-dibantai-brentford-0-4.jpg",
+      "title": "MU Dibantai Brentford 0-4, Terbenam di Peringkat 19",
+      "first_used": "2026-12-03"
+    },
+    "muak-tiga-dugaan-korupsi-lutim-batik-videotron-desa-mandiri": {
+      "file": "muak-tiga-dugaan-korupsi-lutim-batik-videotron-desa-mandiri.jpg",
+      "title": "MUAK Ungkap Perkembangan Tiga Dugaan Korupsi di Lutim",
+      "first_used": "2026-12-03"
+    },
+    "museum-ntt-pameran-alat-musik": {
+      "file": "museum-ntt-pameran-alat-musik.jpg",
+      "title": "Museum NTT Gelar Pameran Alat Musik Tradisional Nusantara",
+      "first_used": "2026-12-03"
+    },
+    "notam-ai-raih-innovation-award": {
+      "file": "notam-ai-raih-innovation-award.jpg",
+      "title": "NOTAM AI Raih Indonesia Innovation Product Award di KSTI 2026",
+      "first_used": "2026-12-03"
+    },
+    "ojol-diduga-tanduk-petugas-dishub": {
+      "file": "ojol-diduga-tanduk-petugas-dishub.jpg",
+      "title": "Ojol Diduga Tanduk Petugas Dishub di Cakung, Polisi Kantongi Identitas",
+      "first_used": "2026-12-03"
+    },
+    "ojol-uu": {
+      "file": "ojol-uu.jpg",
+      "title": "UU Ketenagakerjaan Baru Belum Lindungi Driver Ojol",
+      "first_used": "2026-12-03"
+    },
+    "pajak-514": {
+      "file": "pajak-514.jpg",
+      "title": "Pajak Kurang Rp514 Triliun, Outlook pun di Bawah Target",
+      "first_used": "2026-12-03"
+    },
+    "pameran-wayang-kulit-banjar": {
+      "file": "pameran-wayang-kulit-banjar.jpg",
+      "title": "Pameran Wayang Kulit Banjar Kenalkan Warisan Banua ke Generasi Muda",
+      "first_used": "2026-12-03"
+    },
+    "parlemen-mongolia-putuskan-hari-ini": {
+      "file": "parlemen-mongolia-putuskan-hari-ini.jpg",
+      "title": "Parlemen Mongolia Putuskan Pengunduran Diri Presiden Hari Ini",
+      "first_used": "2026-12-03"
+    },
+    "pasal-makar": {
+      "file": "pasal-makar.jpg",
+      "title": "Komisi III Desak Pasal Makar Diterapkan Selektif dan Terukur",
+      "first_used": "2026-12-03"
+    },
+    "pasukan-putih-dki-586": {
+      "file": "pasukan-putih-dki-586.jpg",
+      "title": "Perkuat Layanan Kesehatan Kota Global, Pemprov DKI Siagakan 586 Pasukan Putih",
+      "first_used": "2026-12-03"
+    },
+    "pegasus": {
+      "file": "pegasus.jpg",
+      "title": "Pakar Siber Sebut Pegasus Dipakai Sadap Prabowo, Dana Judol Ikut Disorot",
+      "first_used": "2026-12-03"
+    },
+    "pelajar-palangka-wyiia": {
+      "file": "pelajar-palangka-wyiia.jpg",
+      "title": "Lima Pelajar Palangka Raya Raih Perak di WYIIA 2026 Berkat Sampo Daun Bunga Sepatu",
+      "first_used": "2026-12-03"
+    },
+    "penembakan-konter-pulsa-padang": {
+      "file": "penembakan-konter-pulsa-padang.jpg",
+      "title": "Penembakan Viral di Konter Pulsa Padang: Pelaku IA (19) Diringkus",
+      "first_used": "2026-12-03"
+    },
+    "persebaya-u-18-taklukkan-psm-makassar-2-0": {
+      "file": "persebaya-u-18-taklukkan-psm-makassar-2-0.jpg",
+      "title": "Persebaya U-18 Tampil Solid, PSM Makassar Ditaklukkan 2-0",
+      "first_used": "2026-12-03"
+    },
+    "persebaya-u16-psm": {
+      "file": "persebaya-u16-psm.jpg",
+      "title": "Dua Gol Babak Pertama Antar Persebaya U-16 Taklukkan PSM Makassar",
+      "first_used": "2026-12-03"
+    },
+    "persib-bantai-shan-united-6-0": {
+      "file": "persib-bantai-shan-united-6-0.jpg",
+      "title": "Persib Bantai Shan United 6-0 di GBLA, Sekulic Brace",
+      "first_used": "2026-12-03"
+    },
+    "pertamina-gas-jabar": {
+      "file": "pertamina-gas-jabar.jpg",
+      "title": "Pertamina EP Temukan Potensi Gas Baru di Jawa Barat, Uji Awal 4,5 MMSCFD",
+      "first_used": "2026-12-03"
+    },
+    "pesta-budaya-melayu-deli-serdang": {
+      "file": "pesta-budaya-melayu-deli-serdang.jpg",
+      "title": "Pesta Adat Budaya Melayu I Deli Serdang Dibuka: Pertama Kali Digelar di Percut",
+      "first_used": "2026-12-03"
+    },
+    "pkb-cawapres": {
+      "file": "pkb-cawapres.jpg",
+      "title": "PKB Serahkan Sepenuhnya Usulan Dua Nama Cawapres Pengganti Gibran kepada Presiden Prabowo",
+      "first_used": "2026-12-03"
+    },
+    "pleno-mpr-putuskan-cawapres-pks-rapat": {
+      "file": "pleno-mpr-putuskan-cawapres-pks-rapat.jpg",
+      "title": "Pleno MPR Hari Ini Putuskan Kelayakan Cawapres, PKS Rapat",
+      "first_used": "2026-12-03"
+    },
+    "pnbp-rp5518-triliun-tembus-120-persen-target-apbn": {
+      "file": "pnbp-rp5518-triliun-tembus-120-persen-target-apbn.jpg",
+      "title": "Performa Ngejreng 120%, Setoran PNBP Mentereng Rp551,8 T",
+      "first_used": "2026-12-03"
+    },
+    "ppa-ntt": {
+      "file": "ppa-ntt.jpg",
+      "title": "Sudah Tersangka, Mengapa Penyidikan PPA Polda NTT Berputar?",
+      "first_used": "2026-12-03"
+    },
+    "ppk-upi": {
+      "file": "ppk-upi.jpg",
+      "title": "Tersangka PPK Pembangunan CWP-03 UPI Ditahan Kejati Jabar, Rugikan Negara Rp25,98 Miliar",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-beasiswa-penuh-anak-relawan-karhutla-gugur": {
+      "file": "prabowo-beasiswa-penuh-anak-relawan-karhutla-gugur.jpg",
+      "title": "Prabowo Siapkan Beasiswa Penuh bagi Anak Relawan Karhutla yang Gugur",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-desak-coc-lcs": {
+      "file": "prabowo-desak-coc-lcs.jpg",
+      "title": "Prabowo Desak Penyelesaian CoC Laut China Selatan di KTT ASEAN-Tiongkok",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-ktt-asean-pangan-energi-air": {
+      "file": "prabowo-ktt-asean-pangan-energi-air.jpg",
+      "title": "Prabowo di KTT ASEAN: Pangan, Energi, dan Air Jadi Prioritas",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-manila-ktt-asean": {
+      "file": "prabowo-manila-ktt-asean.jpg",
+      "title": "Dari Manila, Prabowo Cari Wapres — KTT ASEAN ke-49 Dibuka Hari Ini",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-markup-apbn-us21-miliar": {
+      "file": "prabowo-markup-apbn-us21-miliar.jpg",
+      "title": "Prabowo: Mark-up Pengadaan adalah Korupsi, Kebocoran APBN Bisa US$21 Miliar",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-minta-maaf-karhutla-ktt-asean": {
+      "file": "prabowo-minta-maaf-karhutla-ktt-asean.jpg",
+      "title": "Prabowo Minta Maaf soal Karhutla di Hadapan Pemimpin ASEAN",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-naik-tricycle-viral": {
+      "file": "prabowo-naik-tricycle-viral.jpg",
+      "title": "Prabowo Naik Tricycle Hias Bareng PM Vietnam di Manila, Viral",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-renovasi-semua-puskesmas-ambulans-udara": {
+      "file": "prabowo-renovasi-semua-puskesmas-ambulans-udara.jpg",
+      "title": "Prabowo: Semua Puskesmas Direnovasi, Ambulans Udara Tiap Provinsi",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-semikonduktor-asean-korsel": {
+      "file": "prabowo-semikonduktor-asean-korsel.jpg",
+      "title": "Prabowo: ASEAN Harus Jadi Kekuatan Industri Teknologi, Bukan Sekadar Pasar",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-tangkap-pencuri-bbm-subsidi": {
+      "file": "prabowo-tangkap-pencuri-bbm-subsidi.jpg",
+      "title": "Prabowo Perintahkan Tangkap Pencuri BBM Subsidi",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-tanwir": {
+      "file": "prabowo-tanwir.jpg",
+      "title": "Prabowo Dijadwalkan Hadiri Tanwir Muhammadiyah di Palu, Lanjut ke KTT ASEAN",
+      "first_used": "2026-12-03"
+    },
+    "prabowo-tanwir-palu-puluhan-triliun": {
+      "file": "prabowo-tanwir-palu-puluhan-triliun.jpg",
+      "title": "Prabowo: Puluhan Triliun Dipakai Rusak Bangsa Lewat Hoaks",
+      "first_used": "2026-12-03"
+    },
+    "pramono-sungai": {
+      "file": "pramono-sungai.jpg",
+      "title": "Pramono Percepat Normalisasi Sungai untuk Cegah Banjir Jakarta",
+      "first_used": "2026-12-03"
+    },
+    "presiden-mongolia-resmi-mundur": {
+      "file": "presiden-mongolia-resmi-mundur.jpg",
+      "title": "Presiden Mongolia Resmi Mundur, Parlemen Sahkan dengan 92% Suara",
+      "first_used": "2026-12-03"
+    },
+    "purple-jakarta-sambut-bts": {
+      "file": "purple-jakarta-sambut-bts.jpg",
+      "title": "Purple Jakarta Sambut Konser BTS di GBK 26-29 Desember",
+      "first_used": "2026-12-03"
+    },
+    "puskesmas-kassi-kassi-jemput-bola-pemeriksaan-gratis": {
+      "file": "puskesmas-kassi-kassi-jemput-bola-pemeriksaan-gratis.jpg",
+      "title": "Puskesmas Kassi-Kassi Jemput Bola, Pemeriksaan Kesehatan Gratis",
+      "first_used": "2026-12-03"
+    },
+    "raffi-najwa-diduga-disadap": {
+      "file": "raffi-najwa-diduga-disadap.jpg",
+      "title": "Raffi Ahmad & Najwa Shihab Diduga Jadi Sasaran Sadapan Listyo Sigit",
+      "first_used": "2026-12-03"
+    },
+    "rekor-muri-congklak-1200-peserta": {
+      "file": "rekor-muri-congklak-1200-peserta.jpg",
+      "title": "1.200 Orang Main Congklak Serentak, Rekor MURI di Festival Budaya Sumut",
+      "first_used": "2026-12-03"
+    },
+    "ri-china-sepakati-718-miliar": {
+      "file": "ri-china-sepakati-718-miliar.jpg",
+      "title": "RI–China Sepakati Investasi US$71,8 Miliar, Smart City US$50 Miliar",
+      "first_used": "2026-12-03"
+    },
+    "riau-hujan": {
+      "file": "riau-hujan.jpg",
+      "title": "Waspada Cuaca Ekstrem, Hujan Lebat Berpotensi Guyur 9 Daerah di Riau",
+      "first_used": "2026-12-03"
+    },
+    "rugby-porprov-jabar": {
+      "file": "rugby-porprov-jabar.jpg",
+      "title": "12 Kontingen Bertarung di Cigugur, Rugby Porprov XV Jabar 2026 Dimulai",
+      "first_used": "2026-12-03"
+    },
+    "rupiah-rekor-terendah-18265": {
+      "file": "rupiah-rekor-terendah-18265.jpg",
+      "title": "Rupiah Sentuh Rekor Terendah Rp18.265, IHSG Melemah ke 5.320,98",
+      "first_used": "2026-12-03"
+    },
+    "sadapan-bongkar-dalangnya": {
+      "file": "sadapan-bongkar-dalangnya.jpg",
+      "title": "Sadapan: LBH Desak Bongkar Dalang, Jangan Berhenti di Listyo",
+      "first_used": "2026-12-03"
+    },
+    "sadapan-brigjen-tk-diperiksa": {
+      "file": "sadapan-brigjen-tk-diperiksa.jpg",
+      "title": "Sadapan: Brigjen TK Diperiksa Propam, GMNI Desak Pansus",
+      "first_used": "2026-12-03"
+    },
+    "saham-rans-anjlok-53-persen": {
+      "file": "saham-rans-anjlok-53-persen.jpg",
+      "title": "Saham RANS Anjlok 53% dalam 3 Bulan, 639 Ribu Investor Kabur",
+      "first_used": "2026-12-03"
+    },
+    "samsung-robot-humanoid-ces-2027": {
+      "file": "samsung-robot-humanoid-ces-2027.jpg",
+      "title": "Samsung Siapkan Robot Humanoid, Debut di CES 2027",
+      "first_used": "2026-12-03"
+    },
+    "satgas-pagar": {
+      "file": "satgas-pagar.jpg",
+      "title": "Pria Berbaju Hitam di Truk Polisi Ternyata Anggota Satgas Pagar",
+      "first_used": "2026-12-03"
+    },
+    "semburan-api-sumur-bor-bangkalan": {
+      "file": "semburan-api-sumur-bor-bangkalan.jpg",
+      "title": "Semburan Api 10-15 Meter dari Sumur Bor di Bangkalan, ESDM: Gas Aman",
+      "first_used": "2026-12-03"
+    },
+    "sensor-elektrokimia-unpad": {
+      "file": "sensor-elektrokimia-unpad.jpg",
+      "title": "Dosen Unpad Kembangkan Sensor Elektrokimia untuk Deteksi Penyakit",
+      "first_used": "2026-12-03"
+    },
+    "shenzhou-24-astronaut-pakistan": {
+      "file": "shenzhou-24-astronaut-pakistan.jpg",
+      "title": "Shenzhou-24 Meluncur, Astronaut Pakistan Tamu Asing Pertama Tiangong",
+      "first_used": "2026-12-03"
+    },
+    "sidang-etik-eko-hadi": {
+      "file": "sidang-etik-eko-hadi.jpg",
+      "title": "Irjen Eko Hadi Disidang Etik Hari Ini Terkait Sadapan Prabowo",
+      "first_used": "2026-12-03"
+    },
+    "simple-plan-konser-jakarta-2026": {
+      "file": "simple-plan-konser-jakarta-2026.jpg",
+      "title": "Simple Plan Konser di Jakarta Malam Ini",
+      "first_used": "2026-12-03"
+    },
+    "sinyal-radio-gj725a": {
+      "file": "sinyal-radio-gj725a.jpg",
+      "title": "Sinyal Radio Misterius Terdeteksi dari Bintang GJ 725A, 11,5 Tahun Cahaya dari Bumi",
+      "first_used": "2026-12-03"
+    },
+    "skrining-ckg-44-juta-berisiko-kanker-paru": {
+      "file": "skrining-ckg-44-juta-berisiko-kanker-paru.jpg",
+      "title": "Skrining CKG: 4,4 Juta Warga Berisiko Kanker Paru",
+      "first_used": "2026-12-03"
+    },
+    "spacex-starmind-satu-juta-satelit": {
+      "file": "spacex-starmind-satu-juta-satelit.jpg",
+      "title": "SpaceX Kantongi Izin FCC: 1 Juta Satelit Data Center AI di Orbit",
+      "first_used": "2026-12-03"
+    },
+    "sri-sultan-diusung-wapres": {
+      "file": "sri-sultan-diusung-wapres.jpg",
+      "title": "Sri Sultan HB X Diusung Warganet Jadi Wapres, Zulhas: Nama Ketahuan Seminggu Lagi",
+      "first_used": "2026-12-03"
+    },
+    "studi-ipb-gula-rumahan-518-persen": {
+      "file": "studi-ipb-gula-rumahan-518-persen.jpg",
+      "title": "Studi IPB: 51,8% Asupan Gula Berasal dari Makanan-Minuman Rumahan",
+      "first_used": "2026-12-03"
+    },
+    "studi-teh-risiko-pembuluh-darah-lebih-rendah": {
+      "file": "studi-teh-risiko-pembuluh-darah-lebih-rendah.jpg",
+      "title": "Studi: Rutin Minum Teh Dikaitkan Risiko Penyakit Pembuluh Darah 11% Lebih Rendah",
+      "first_used": "2026-12-03"
+    },
+    "stunting-lembata-111": {
+      "file": "stunting-lembata-111.jpg",
+      "title": "Stunting Lembata Naik Jadi 11,1 Persen, Bupati Desak 1.060 Tenaga Kesehatan Berinovasi",
+      "first_used": "2026-12-03"
+    },
+    "sudaryono-bursa": {
+      "file": "sudaryono-bursa.jpg",
+      "title": "Bursa Pengganti Gibran Menghangat, Nama Sudaryono Mulai Diperhitungkan",
+      "first_used": "2026-12-03"
+    },
+    "sulsel-angin": {
+      "file": "sulsel-angin.jpg",
+      "title": "BMKG Ingatkan Potensi Hujan dan Angin Kencang di Sulsel hingga 16 November",
+      "first_used": "2026-12-03"
+    },
+    "sumenep-vaksinasi-dbd-anak": {
+      "file": "sumenep-vaksinasi-dbd-anak.jpg",
+      "title": "Sumenep Vaksinasi DBD Anak: 1.000 Dosis untuk 500 Anak",
+      "first_used": "2026-12-03"
+    },
+    "supernova-sn2026ahvu": {
+      "file": "supernova-sn2026ahvu.jpg",
+      "title": "Supernova Muda SN 2026ahvu, Salah Satu yang Terdekat Sejak 2011",
+      "first_used": "2026-12-03"
+    },
+    "tabrakan-tol-pekanbaru-dumai": {
+      "file": "tabrakan-tol-pekanbaru-dumai.jpg",
+      "title": "Tabrakan di Tol Pekanbaru-Dumai, Tiga Penumpang Terluka",
+      "first_used": "2026-12-03"
+    },
+    "taekwondo-ciracas": {
+      "file": "taekwondo-ciracas.jpg",
+      "title": "CNN Indonesia Taekwondo Championship 3 Dibuka di GOR Ciracas",
+      "first_used": "2026-12-03"
+    },
+    "telkom-ai-media-intelligence": {
+      "file": "telkom-ai-media-intelligence.jpg",
+      "title": "Telkom Luncurkan AI Media Intelligence untuk Pantau Opini Publik",
+      "first_used": "2026-12-03"
+    },
+    "telkom-brin-satelit-ai-kuantum": {
+      "file": "telkom-brin-satelit-ai-kuantum.jpg",
+      "title": "Telkom Gandeng BRIN Kembangkan Satelit, AI, dan Komputasi Kuantum",
+      "first_used": "2026-12-03"
+    },
+    "telkomsel-luncurkan-octa-69-model-ai": {
+      "file": "telkomsel-luncurkan-octa-69-model-ai.jpg",
+      "title": "Telkomsel Luncurkan OCTA: Satu Saldo untuk Akses 69 Model AI",
+      "first_used": "2026-12-03"
+    },
+    "tik-tumbuh": {
+      "file": "tik-tumbuh.jpg",
+      "title": "Kuartal III-2026, Sektor TIK Indonesia Tumbuh 7,13%",
+      "first_used": "2026-12-03"
+    },
+    "tim-ui-itb-emas-igem-2026-paris": {
+      "file": "tim-ui-itb-emas-igem-2026-paris.jpg",
+      "title": "Tim UI–ITB Raih Emas iGEM 2026 Paris Lewat Terapi Semprot Hidung",
+      "first_used": "2026-12-03"
+    },
+    "timnas-u17-bantai-afghanistan-4-0": {
+      "file": "timnas-u17-bantai-afghanistan-4-0.jpg",
+      "title": "Timnas U-17 Bantai Afghanistan 4-0, Lolos ke Piala Asia 2027",
+      "first_used": "2026-12-03"
+    },
+    "timnas-u17-gasak-kamboja-2-0": {
+      "file": "timnas-u17-gasak-kamboja-2-0.jpg",
+      "title": "Garuda Muda Gasak Kamboja 2-0, Tempel Afghanistan di Puncak Grup A",
+      "first_used": "2026-12-03"
+    },
+    "timnas-u17-imbang-myanmar-juara-grup-a": {
+      "file": "timnas-u17-imbang-myanmar-juara-grup-a.jpg",
+      "title": "Timnas U-17 Imbang 2-2 Myanmar, Juara Grup A",
+      "first_used": "2026-12-03"
+    },
+    "timnas-u17-kamboja": {
+      "file": "timnas-u17-kamboja.jpg",
+      "title": "Timnas Indonesia U-17 vs Kamboja Sore Ini, Garuda Muda Bidik Kemenangan Kedua",
+      "first_used": "2026-12-03"
+    },
+    "timnas-u17-vs-afghanistan": {
+      "file": "timnas-u17-vs-afghanistan.jpg",
+      "title": "Timnas U-17 vs Afghanistan, Perebutan Puncak Grup A",
+      "first_used": "2026-12-03"
+    },
+    "timnas-u17-vs-afghanistan-puncak-grup": {
+      "file": "timnas-u17-vs-afghanistan-puncak-grup.jpg",
+      "title": "Timnas U-17 vs Afghanistan: Perebutan Puncak Grup A",
+      "first_used": "2026-12-03"
+    },
+    "toto-konser-jakarta": {
+      "file": "toto-konser-jakarta.jpg",
+      "title": "TOTO Gelar Konser 50 Tahun di Jakarta, Tiket Mulai Rp950 Ribu",
+      "first_used": "2026-12-03"
+    },
+    "trailer-5cm-revolusi-hati": {
+      "file": "trailer-5cm-revolusi-hati.jpg",
+      "title": "Trailer '5cm: Revolusi Hati' Rilis, Soraya Angkat Plankton Biru Banyuwangi",
+      "first_used": "2026-12-03"
+    },
+    "trilateral-deklarasi-damai": {
+      "file": "trilateral-deklarasi-damai.jpg",
+      "title": "Trilateral Trump, Xi, Putin Hasilkan Deklarasi Perdamaian",
+      "first_used": "2026-12-03"
+    },
+    "trilateral-pertama-digelar": {
+      "file": "trilateral-pertama-digelar.jpg",
+      "title": "Trilateral Trump, Xi, Putin Pertama Kali Digelar di Shenzhen",
+      "first_used": "2026-12-03"
+    },
+    "trump-hadir-ktt-asean-as-17-nov": {
+      "file": "trump-hadir-ktt-asean-as-17-nov.jpg",
+      "title": "Trump Dijadwalkan Hadir di KTT Khusus ASEAN-AS, 17 November",
+      "first_used": "2026-12-03"
+    },
+    "trump-minta-asean-pasok-magnet": {
+      "file": "trump-minta-asean-pasok-magnet.jpg",
+      "title": "Trump Minta ASEAN Pasok Magnet dan Mineral Kritis",
+      "first_used": "2026-12-03"
+    },
+    "trump-puji-prabowo": {
+      "file": "trump-puji-prabowo.jpg",
+      "title": "Trump Puji Prabowo 'Pemimpin Hebat' di KTT ASEAN-AS",
+      "first_used": "2026-12-03"
+    },
+    "trump-tiba-di-manila": {
+      "file": "trump-tiba-di-manila.jpg",
+      "title": "Trump Tiba di Manila, Quad Pertama dalam 2 Tahun Digelar Malam Ini",
+      "first_used": "2026-12-03"
+    },
+    "trump-tiba-manila-demo-ditangkap": {
+      "file": "trump-tiba-manila-demo-ditangkap.jpg",
+      "title": "Trump Tiba Besok di Manila, Demo Anti-Trump Dibubarkan",
+      "first_used": "2026-12-03"
+    },
+    "trump-tiba-manila-malam-ini": {
+      "file": "trump-tiba-manila-malam-ini.jpg",
+      "title": "Trump Tiba di Manila Malam Ini, Hadiri KTT ASEAN-AS dan Quad",
+      "first_used": "2026-12-03"
+    },
+    "trump-xi-putin-bertemu-hari-ini": {
+      "file": "trump-xi-putin-bertemu-hari-ini.jpg",
+      "title": "Trump, Xi, Putin Bertemu Hari Ini di Shenzhen, Trilateral Pertama",
+      "first_used": "2026-12-03"
+    },
+    "tumpek-landep-bali": {
+      "file": "tumpek-landep-bali.jpg",
+      "title": "Tumpek Landep: Menajamkan Pikiran, Menyelaraskan Teknologi dan Kehidupan",
+      "first_used": "2026-12-03"
+    },
+    "ugm-peneliti-antarktika-2026": {
+      "file": "ugm-peneliti-antarktika-2026.jpg",
+      "title": "Dua Peneliti UGM Berangkat ke Antarktika untuk Riset Perubahan Iklim",
+      "first_used": "2026-12-03"
+    },
+    "ugm-riset-antarktika": {
+      "file": "ugm-riset-antarktika.jpg",
+      "title": "Dua Ilmuwan UGM Jajal Riset di Antarktika",
+      "first_used": "2026-12-03"
+    },
+    "ump-jakarta-2027-tiga-opsi": {
+      "file": "ump-jakarta-2027-tiga-opsi.jpg",
+      "title": "UMP Jakarta 2027: Tiga Opsi Rp6,05–6,21 Juta, Diputuskan 21 November",
+      "first_used": "2026-12-03"
+    },
+    "undip-pertamina-tracer-nano-carbon": {
+      "file": "undip-pertamina-tracer-nano-carbon.jpg",
+      "title": "Undip dan Pertamina Kembangkan Tracer Nano Carbon untuk Dongkrak Minyak Lapangan Tua",
+      "first_used": "2026-12-03"
+    },
+    "uu-pemilu-gugat": {
+      "file": "uu-pemilu-gugat.jpg",
+      "title": "UU Pemilu Kembali Digugat, Desak Syarat Minimal SMA untuk Capres-Cawapres Dihapus",
+      "first_used": "2026-12-03"
+    },
+    "uu-perampasan-aset-disahkan": {
+      "file": "uu-perampasan-aset-disahkan.jpg",
+      "title": "UU Perampasan Aset Disahkan Setelah 18 Tahun, ICW Sebut 'UU Palsu'",
+      "first_used": "2026-12-03"
+    },
+    "wapres": {
+      "file": "wapres.jpg",
+      "title": "Prabowo Kumpulkan Ketum Parpol, Bahas Calon Wapres Pengganti Gibran",
+      "first_used": "2026-12-03"
+    },
+    "wapres-diundur-9-desember": {
+      "file": "wapres-diundur-9-desember.jpg",
+      "title": "Pemilihan Wapres Diundur ke 9 Desember 2026",
+      "first_used": "2026-12-03"
+    },
+    "wapres-nama-25-november": {
+      "file": "wapres-nama-25-november.jpg",
+      "title": "Calon Wapres: Nama Paling Lambat 25 November, Pilih 9 Desember",
+      "first_used": "2026-12-03"
+    },
+    "weps-awards-2026-teknologi-inklusif-emtek-pingtar": {
+      "file": "weps-awards-2026-teknologi-inklusif-emtek-pingtar.jpg",
+      "title": "WEPs Awards 2026 Soroti Teknologi Inklusif, EMTEK dan Pingtar Dorong Pemberdayaan Perempuan",
+      "first_used": "2026-12-03"
+    },
+    "wesvae-2026-padang": {
+      "file": "wesvae-2026-padang.jpg",
+      "title": "Fadli Zon Buka Pameran Seni Rupa WESVAE 2026 di Padang, Tribut untuk Maestro Wakidi",
+      "first_used": "2026-12-03"
+    },
+    "whatsapp-cabut-dukungan-ios-lawas": {
+      "file": "whatsapp-cabut-dukungan-ios-lawas.jpg",
+      "title": "WhatsApp Cabut Dukungan iOS Lawas Mulai 30 November",
+      "first_used": "2026-12-03"
+    },
+    "whatsapp-travel-esim": {
+      "file": "whatsapp-travel-esim.jpg",
+      "title": "WhatsApp Siapkan Travel eSIM, Beli Paket Data Langsung dari Aplikasi",
+      "first_used": "2026-12-03"
+    },
+    "wni-scam-filipina-dipulangkan": {
+      "file": "wni-scam-filipina-dipulangkan.jpg",
+      "title": "140 WNI Pelaku Penipuan Daring di Filipina Dipulangkan 25 November",
+      "first_used": "2026-12-03"
+    },
+    "xi-putin-kecam-proteksionisme": {
+      "file": "xi-putin-kecam-proteksionisme.jpg",
+      "title": "Xi-Putin Kecam Proteksionisme di KTT APEC Shenzhen",
+      "first_used": "2026-12-03"
+    },
+    "xlsmart-5g": {
+      "file": "xlsmart-5g.jpg",
+      "title": "5G XLSMART Kini Jangkau 94% Wilayah Lombok, Dukung Pariwisata dan UMKM",
+      "first_used": "2026-12-03"
+    },
+    "yogyakarta-international-challenge-2026": {
+      "file": "yogyakarta-international-challenge-2026.jpg",
+      "title": "Indonesia Juara Umum Yogyakarta International Challenge 2026",
+      "first_used": "2026-12-03"
+    },
+    "zulhas-tenggat": {
+      "file": "zulhas-tenggat.jpg",
+      "title": "Zulhas: Prabowo Beri Tenggat Satu Pekan bagi Parpol Koalisi Diskusikan Calon Pengganti Wapres Gibran",
       "first_used": "2026-12-03"
     }
   }
