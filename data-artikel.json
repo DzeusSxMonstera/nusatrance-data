@@ -24,7 +24,9 @@
         "Kebiasaan yang paling ampuh sebenarnya sederhana: jangan membagikan apa pun yang belum dibaca sampai habis. Baca dulu, periksa sumbernya, lalu tanyakan pada diri sendiri apakah kabar itu masuk akal. Kalau masih ragu, tanyakan ke orang yang lebih paham, atau cari di layanan periksa fakta yang sudah dikenal. Membagikan kabar yang salah tidak membuat kita terlihat peduli. Yang membuat kita terlihat peduli adalah memastikan kabar itu benar sebelum sampai ke orang lain. Satu kali memeriksa, sebelum satu kali membagikan, sudah cukup untuk memutus rantai hoaks di grup keluarga kita."
       ],
       "readMinutes": 3,
-      "_words": 414
+      "_words": 414,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-membaca-berita-biar-tidak-kena-hoaks.jpg",
+      "alt": "Ilustrasi Cara Membaca Berita Biar Tidak Gampang Kena Hoaks NusaTrance"
     },
     {
       "slug": "kenapa-pelajaran-baru-cepat-lupa-dan-cara-mengingatnya",
@@ -48,7 +50,9 @@
         "Lupa itu bukan musuh. Lupa adalah cara otak memberi tahu materi mana yang belum benar-benar dipahami. Setiap kali kita mengulang dengan sengaja, kita sedang memberi tahu otak bahwa materi ini penting dan layak disimpan. Mulailah dari satu pelajaran saja. Tutup bukunya, ingat kembali, ulangi besok. Dalam beberapa minggu, bedanya akan terasa sendiri."
       ],
       "readMinutes": 3,
-      "_words": 410
+      "_words": 410,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kenapa-pelajaran-baru-cepat-lupa-dan-cara-mengingatnya.jpg",
+      "alt": "Ilustrasi Kenapa Pelajaran Baru Cepat Lupa, dan Cara Mengingatnya NusaTrance"
     },
     {
       "slug": "belajar-bahasa-inggris-dari-nol-tanpa-kursus",
@@ -72,7 +76,9 @@
         "Jangan mengejar hasil cepat. Tidak ada tenggat yang masuk akal untuk menguasai bahasa dalam hitungan minggu. Yang ada adalah kebiasaan yang menumpuk. Tetapkan waktu yang sama setiap hari, misalnya sesudah makan malam, dan anggap itu janji pada diri sendiri. Kalau satu hari terlewat, jangan menggandakan esok harinya. Lanjutkan saja seperti biasa. Bahasa Inggris tidak menuntut kita sempurna. Ia hanya menuntut kita kembali lagi besok."
       ],
       "readMinutes": 3,
-      "_words": 421
+      "_words": 421,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/belajar-bahasa-inggris-dari-nol-tanpa-kursus.jpg",
+      "alt": "Ilustrasi Belajar Bahasa Inggris dari Nol Tanpa Kursus NusaTrance"
     },
     {
       "slug": "merawat-tanaman-hias-di-dalam-rumah",
@@ -96,7 +102,9 @@
         "Mulailah dari satu tanaman yang mudah dirawat, dan kenali kebiasaannya selama sebulan. Perhatikan berapa hari tanahnya kering, ke mana daunnya condong, dan bagaimana ia merespons tempat barunya. Tanaman yang sehat tidak butuh perhatian setiap jam. Ia butuh tempat yang tepat, air secukupnya, dan pemilik yang sabar menunggu. Sekali kita paham satu tanaman, tanaman kedua dan ketiga akan jauh lebih mudah."
       ],
       "readMinutes": 3,
-      "_words": 431
+      "_words": 431,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/merawat-tanaman-hias-di-dalam-rumah.jpg",
+      "alt": "Ilustrasi Merawat Tanaman Hias di Dalam Rumah Biar Tidak Gampang Mati NusaTrance"
     },
     {
       "slug": "mulai-fotografi-dengan-hp",
@@ -121,7 +129,9 @@
         "Lima latihan ini tidak akan membuat kita fotografer dalam seminggu. Yang ia lakukan adalah mengubah cara kita melihat. Setelah sebulan, kita akan menyadari jalan pulang yang sama terlihat berbeda, karena mata kita sudah belajar mencari sudut, cahaya, dan warna. Kamera boleh berganti kapan saja. Mata yang terlatih akan ikut ke mana pun kita pergi."
       ],
       "readMinutes": 3,
-      "_words": 465
+      "_words": 465,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mulai-fotografi-dengan-hp.jpg",
+      "alt": "Ilustrasi Mulai Fotografi dengan HP: Lima Latihan untuk Melatih Mata NusaTrance"
     },
     {
       "slug": "memancing-di-sungai-untuk-pemula",
@@ -145,7 +155,9 @@
         "Memancing untuk pertama kali sebaiknya tidak mengejar hasil besar. Targetkan belajar: bagaimana melempar dengan rapi, bagaimana merasakan sentakan pertama, bagaimana melepas kail tanpa melukai ikan. Ikan pertama yang berhasil ditangkap, sekecil apa pun, akan terasa lebih berkesan daripada pulang dengan tangan kosong tapi alat lengkap. Nikmati duduk di tepi sungai, dengarkan airnya, dan biarkan kesabaran bekerja. Itulah yang membuat orang kembali memancing lagi minggu depan."
       ],
       "readMinutes": 3,
-      "_words": 479
+      "_words": 479,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/memancing-di-sungai-untuk-pemula.jpg",
+      "alt": "Ilustrasi Memancing di Sungai untuk Pemula: Persiapan Dasar sebelum Berangkat NusaTrance"
     },
     {
       "slug": "cara-membuat-jadwal-belajar-yang-benar-benar-dijalani",
@@ -169,7 +181,9 @@
         "Terakhir, tinjau jadwal itu setiap akhir minggu. Tanyakan tiga hal: sesi mana yang benar-benar dijalani, sesi mana yang selalu terlewat, dan apa penyebabnya. Kalau sesi malam selalu terlewat karena mengantuk, pindahkan ke pagi. Kalau satu pelajaran selalu molor, pecah jadi dua sesi yang lebih pendek. Jadwal yang baik bukan jadwal yang paling rapi di hari pertama. Jadwal yang baik adalah jadwal yang masih dipakai di minggu keempat, karena sudah disesuaikan dengan kehidupan yang menjalaninya."
       ],
       "_words": 443,
-      "readMinutes": 3
+      "readMinutes": 3,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-membuat-jadwal-belajar-yang-benar-benar-dijalani.jpg",
+      "alt": "Ilustrasi Cara Membuat Jadwal Belajar yang Benar-Benar Dijalani NusaTrance"
     },
     {
       "slug": "persiapan-sebelum-memainkan-gta-6-untuk-pertama-kali",
@@ -193,7 +207,9 @@
         "Terakhir, ingat bahwa ini game untuk pemain dewasa. Orang tua yang membelikan untuk anak perlu memeriksa dulu rating usianya dan mendampingi saat anak bermain. GTA 6 bukan game yang cocok untuk semua umur, dan keputusan ada di tangan orang tua. Persiapan yang baik tidak membuat permainan jadi kurang seru. Ia membuat sesi pertama terasa nyaman, tanpa gangguan, dan tanpa penyesalan sesudahnya."
       ],
       "_words": 409,
-      "readMinutes": 3
+      "readMinutes": 3,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persiapan-sebelum-memainkan-gta-6-untuk-pertama-kali.jpg",
+      "alt": "Ilustrasi Persiapan Sebelum Memainkan GTA 6 untuk Pertama Kali NusaTrance"
     },
     {
       "slug": "gta-6-semua-yang-perlu-diketahui-sebelum-main",
@@ -221,7 +237,9 @@
         "Jadi, sebelum membeli, periksa tiga hal: konsol yang dimiliki, ruang kosong di penyimpanan, dan edisi yang sesuai anggaran. Kalau ketiganya sudah beres, Leonida sudah menunggu."
       ],
       "readMinutes": 3,
-      "_words": 454
+      "_words": 454,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gta-6-semua-yang-perlu-diketahui-sebelum-main.jpg",
+      "alt": "Ilustrasi GTA 6: Semua yang Perlu Diketahui Sebelum Main NusaTrance"
     },
     {
       "slug": "fitur-baru-gta-6-yang-paling-menarik",
@@ -250,7 +268,9 @@
         "Yang menyatukan semua fitur itu adalah satu prinsip: dunia Leonida mengingat apa yang pemain lakukan. Keputusan kecil di satu sudut kota bisa terbawa sampai jauh ke permainan. Itu yang membuat GTA 6 terasa berbeda, bukan sekadar lebih indah dilihat."
       ],
       "readMinutes": 3,
-      "_words": 479
+      "_words": 479,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/fitur-baru-gta-6-yang-paling-menarik.jpg",
+      "alt": "Ilustrasi Fitur-Fitur Baru GTA 6 yang Paling Menarik NusaTrance"
     },
     {
       "slug": "gta-6-vs-gta-5-apa-saja-yang-berbeda",
@@ -278,7 +298,9 @@
         "Singkatnya, GTA 5 memberi tiga sudut pandang di satu kota, sedangkan GTA 6 memberi satu hubungan di satu negara bagian. Bagi yang suka kebebasan ganti tokoh dan kekacauan GTA Online, GTA 5 masih punya tempatnya. Bagi yang penasaran dengan dunia yang mengingat perbuatan pemain, GTA 6 adalah lompatan yang paling terasa."
       ],
       "readMinutes": 3,
-      "_words": 526
+      "_words": 526,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gta-6-vs-gta-5-apa-saja-yang-berbeda.jpg",
+      "alt": "Ilustrasi GTA 6 vs GTA 5: Apa Saja yang Berbeda NusaTrance"
     },
     {
       "slug": "cara-menghindari-polisi-di-gta-6",
@@ -306,7 +328,9 @@
         "Intinya, polisi GTA 6 tidak mengejar angka di layar, melainkan orang yang cocok dengan deskripsi. Kabur dari kejaran hanya separuh pekerjaan. Separuh lainnya adalah membuat deskripsi itu tidak lagi cocok dengan pemain."
       ],
       "readMinutes": 3,
-      "_words": 538
+      "_words": 538,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menghindari-polisi-di-gta-6.jpg",
+      "alt": "Ilustrasi Cara Menghindari Polisi di GTA 6 NusaTrance"
     },
     {
       "slug": "senjata-di-gta-6-gudang-senjata-bagasi-mobil",
@@ -332,7 +356,9 @@
         "Ada satu trik yang berguna saat dikejar polisi. Senjata yang dibuang bisa diambil lagi nanti dari loker atau bagasi, jadi membuang senjata untuk kabur bukan kerugian permanen. Intinya, bagasi mobil adalah gudang berjalan. Rawat mobil pribadimu seperti merawat gudang, karena di GTA 6, persenjataanmu tinggal di sana."
       ],
       "readMinutes": 3,
-      "_words": 414
+      "_words": 414,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/senjata-di-gta-6-gudang-senjata-bagasi-mobil.jpg",
+      "alt": "Ilustrasi Senjata di GTA 6: Cara Kerja Gudang Senjata di Bagasi Mobil NusaTrance"
     },
     {
       "slug": "kendaraan-di-gta-6-cara-mendapatkan-menyimpan-menjual",
@@ -359,7 +385,9 @@
         "Edisi Ultimate memberi beberapa kendaraan sejak awal, antara lain Grotti Cheetah 95, buggy Vapid Dominator 67, dan perahu Shitzu Squalo. Sisanya dicari sendiri di jalan, di air, dan di udara. Aturannya ringkas: pindai dulu, curi dengan alat yang tepat, daftarkan supaya tidak hilang, dan isi bensin sebelum tangki kosong."
       ],
       "readMinutes": 3,
-      "_words": 438
+      "_words": 438,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kendaraan-di-gta-6-cara-mendapatkan-menyimpan-menjual.jpg",
+      "alt": "Ilustrasi Kendaraan di GTA 6: Cara Mendapatkan, Menyimpan, dan Menjual Mobil NusaTrance"
     },
     {
       "slug": "belajar-sambil-bekerja-cara-membagi-waktu-tanpa-kehabisan-tenaga",
@@ -384,7 +412,9 @@
         "Kalau satu minggu terasa berat, kecilkan porsinya, jangan berhenti total. Belajar lima belas menit tetap menjaga kebiasaan, sementara berhenti seminggu penuh membuat memulai lagi terasa berat. Catat di akhir minggu apa yang sudah dipelajari dan apa yang membuat harimu macet. Catatan singkat ini cukup untuk memperbaiki jadwal minggu depan tanpa menebak-nebak."
       ],
       "readMinutes": 3,
-      "_words": 409
+      "_words": 409,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/belajar-sambil-bekerja-cara-membagi-waktu-tanpa-kehabisan-tenaga.jpg",
+      "alt": "Ilustrasi Belajar Sambil Bekerja: Cara Membagi Waktu Tanpa Kehabisan Tenaga NusaTrance"
     },
     {
       "slug": "cara-memilih-pot-yang-tepat-untuk-tanaman-di-rumah",
@@ -409,7 +439,9 @@
         "Tanda pot sudah tidak cocok biasanya terlihat sebelum tanaman benar-benar rusak. Akar keluar dari lubang bawah, tanah cepat sekali kering meski baru disiram, atau tanaman berhenti tumbuh padahal cahaya dan airnya cukup. Saat itu terjadi, pindahkan tanaman ke pot yang satu ukuran lebih besar, dan jangan menunda terlalu lama. Pot yang tepat tidak membuat tanaman tumbuh dengan sendirinya, tapi ia menghilangkan satu masalah besar dari daftar yang harus kita urus."
       ],
       "readMinutes": 3,
-      "_words": 453
+      "_words": 453,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-memilih-pot-yang-tepat-untuk-tanaman-di-rumah.jpg",
+      "alt": "Ilustrasi Cara Memilih Pot yang Tepat untuk Tanaman di Rumah NusaTrance"
     },
     {
       "slug": "aktivitas-sampingan-di-gta-6",
@@ -436,7 +468,9 @@
         "Rob Nelson dari Rockstar North pernah bilang ke IGN bahwa aktivitas santai seperti main biliar, mini golf, atau kayak memberi dampak positif pada ikatan Jason dan Lucia. Jadi aktivitas sampingan bukan sekadar selingan. Cara menikmatinya paling gampang: pilih satu atau dua yang paling disukai, kejar target 100 persennya pelan-pelan, dan biarkan sisanya ditemukan sambil menjelajah."
       ],
       "readMinutes": 3,
-      "_words": 406
+      "_words": 406,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/aktivitas-sampingan-di-gta-6.jpg",
+      "alt": "Ilustrasi Aktivitas Sampingan di GTA 6: Dari Memancing Sampai Main Basket NusaTrance"
     },
     {
       "slug": "musik-dan-radio-di-gta-6",
@@ -463,7 +497,9 @@
         "Cara menikmatinya gampang: ganti stasiun sesuai suasana. Country untuk jalan panjang di Grassrivers, latin untuk malam di Vice City, metal untuk kejar-kejaran. Radio di GTA 6 bukan sekadar latar. Ia bagian dari dunia Leonida yang sama nyatanya dengan jalan dan pantainya."
       ],
       "readMinutes": 3,
-      "_words": 413
+      "_words": 413,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/musik-dan-radio-di-gta-6.jpg",
+      "alt": "Ilustrasi Musik dan Radio di GTA 6: 23 Stasiun dan Album Orisinalnya NusaTrance"
     },
     {
       "slug": "mode-foto-di-gta-6-photo-studio",
@@ -490,7 +526,9 @@
         "Selain Photo Studio, ada kamera ponsel. Aplikasi Camera di ponsel Jason dan Lucia bisa memotret dan selfie, lengkap dengan pilihan pose dan ekspresi. Aplikasi Snapmatic di ponsel yang sama dipakai untuk melihat foto pemain lain dan menandai lokasinya di peta. Mode foto tidak mengubah permainan, tapi mengubah cara melihatnya."
       ],
       "readMinutes": 3,
-      "_words": 409
+      "_words": 409,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mode-foto-di-gta-6-photo-studio.jpg",
+      "alt": "Ilustrasi Mode Foto di GTA 6: Cara Memakai Photo Studio NusaTrance"
     },
     {
       "slug": "kenapa-belajar-sambil-mendengarkan-musik-tidak-selalu-membantu",
@@ -515,7 +553,9 @@
         "Musik bukan musuh belajar, tapi juga bukan jalan pintas. Ia membantu saat tugasnya ringan dan musiknya sudah dikenal. Ia mengganggu saat tugasnya berat dan musiknya menuntut didengarkan. Coba dua cara itu, catat hasilnya, lalu pakai cara yang membuat materi benar-benar menempel."
       ],
       "readMinutes": 3,
-      "_words": 436
+      "_words": 436,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kenapa-belajar-sambil-mendengarkan-musik-tidak-selalu-membantu.jpg",
+      "alt": "Ilustrasi Kenapa Belajar Sambil Mendengarkan Musik Tidak Selalu Membantu NusaTrance"
     },
     {
       "slug": "cara-menyiapkan-anggaran-untuk-membeli-gta-6-dan-konsolnya",
@@ -539,7 +579,9 @@
         "Terakhir, beri jeda sebelum membayar. Tulis rencana anggarannya hari ini, lalu biarkan satu atau dua malam sebelum memutuskan. Kalau setelah jeda itu anggarannya masih masuk akal dan uangnya memang sudah ada, beli dengan tenang. Kalau ragu, jeda itu sudah menyelamatkan dompet dari pembelian yang akan disesali. Game seperti GTA 6, dengan cerita Lucia dan Jason di Vice City, tetap ada besok dan lusa. Yang tidak kembali adalah uang yang sudah telanjur keluar."
       ],
       "readMinutes": 3,
-      "_words": 446
+      "_words": 446,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menyiapkan-anggaran-untuk-membeli-gta-6-dan-konsolnya.jpg",
+      "alt": "Ilustrasi Cara Menyiapkan Anggaran untuk Membeli GTA 6 dan Konsolnya NusaTrance"
     },
     {
       "slug": "cara-menghasilkan-uang-di-awal-permainan-gta-6",
@@ -566,7 +608,9 @@
         "Barang jarahan seperti narkotika, perhiasan, dan uang bertanda dijual ke penadah, bukan ke toko biasa. Bandingkan harga tiap penadah sebelum menjual, karena tarifnya berbeda. Yang tidak ada dan tidak perlu dicari adalah cheat uang tak terbatas: tidak ada yang terkonfirmasi. Uang di GTA 6 didapat dengan bekerja, dan cara tercepat adalah membersihkan operasi ilegal, menjual mobil yang tepat, dan menyimpan hasilnya sebelum mati."
       ],
       "readMinutes": 3,
-      "_words": 429
+      "_words": 429,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menghasilkan-uang-di-awal-permainan-gta-6.jpg",
+      "alt": "Ilustrasi Cara Menghasilkan Uang di Awal Permainan GTA 6 NusaTrance"
     },
     {
       "slug": "update-pertama-gta-6-perbaikan-penting",
@@ -595,7 +639,9 @@
         "Sebagai konteks, Rockstar sudah merilis satu update sebelum peluncuran, yaitu 1.002.000 pada 13 November 2026, berukuran sekitar 1 GB dan wajib diunduh sebelum bermain. Polanya jelas: studio ini memperbaiki game dengan cepat di minggu pertama. Pasang update 23 November, periksa autosave-mu, dan lanjutkan perjalanan Lucia dan Jason tanpa takut progres hilang."
       ],
       "readMinutes": 3,
-      "_words": 459
+      "_words": 459,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/update-pertama-gta-6-perbaikan-penting.jpg",
+      "alt": "Ilustrasi Update Pertama GTA 6: 7 Perbaikan Penting dan Cara Mengunduhnya NusaTrance"
     },
     {
       "slug": "mode-focus-di-gta-6-bertarung-menjelajah",
@@ -623,7 +669,9 @@
         "Latih Focus lewat aktivitas santai sebelum misi berat. Mainkan satu-dua ronde biliar, pergi memancing sebentar, atau selesaikan tantangan menembak. Begitu masuk misi yang sulit, kamu sudah punya cadangan Focus yang cukup. Jangan simpan kemampuan ini untuk \"nanti\" terus-menerus. Pakai saat perlu, isi ulang lewat aktivitas, dan Leonida terasa jauh lebih mudah dijelajahi."
       ],
       "readMinutes": 3,
-      "_words": 417
+      "_words": 417,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mode-focus-di-gta-6-bertarung-menjelajah.jpg",
+      "alt": "Ilustrasi Mode Focus di GTA 6: Cara Memakainya untuk Bertarung dan Menjelajah NusaTrance"
     },
     {
       "slug": "cara-membaca-buku-tebal-sampai-habis-tanpa-bosan-di-tengah-jalan",
@@ -649,7 +697,9 @@
         "Terakhir, terima bahwa tidak semua buku harus selesai. Buku yang sudah dibaca seratus halaman dan tetap tidak menarik boleh ditutup tanpa rasa bersalah. Waktu membaca terlalu berharga untuk dihabiskan pada buku yang salah. Tapi bedakan dua hal: bosan karena lelah berbeda dengan bosan karena bukunya memang tidak cocok. Istirahat sehari, lalu coba lagi. Kalau tetap tidak jalan, ganti buku, bukan berhenti membaca."
       ],
       "readMinutes": 3,
-      "_words": 417
+      "_words": 417,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-membaca-buku-tebal-sampai-habis-tanpa-bosan-di-tengah-jalan.jpg",
+      "alt": "Ilustrasi Cara Membaca Buku Tebal Sampai Habis Tanpa Bosan di Tengah Jalan NusaTrance"
     },
     {
       "slug": "kenapa-daun-tanaman-menguning-dan-cara-membacanya",
@@ -675,7 +725,9 @@
         "Yang terakhir, buang daun yang sudah menguning. Daun kuning tidak akan hijau lagi, dan membiarkannya menempel hanya mengundang hama dan jamur. Potong di pangkal tangkai dengan gunting bersih. Setelah itu, amati seminggu. Kalau tidak ada daun baru yang menguning, penyebabnya sudah ketemu. Kalau kuningnya menyebar, ulangi pemeriksaan dari awal: tanah, cahaya, lalu nutrisi. Tanaman yang dirawat dengan pengamatan rutin jarang memberi kejutan buruk."
       ],
       "readMinutes": 3,
-      "_words": 449
+      "_words": 449,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kenapa-daun-tanaman-menguning-dan-cara-membacanya.jpg",
+      "alt": "Ilustrasi Kenapa Daun Tanaman Menguning dan Cara Membacanya NusaTrance"
     },
     {
       "slug": "panduan-ponsel-di-gta-6-aplikasi-dan-cara-memakai",
@@ -703,7 +755,9 @@
         "Biasakan membuka ponsel di tempat yang aman dulu, bukan di tengah baku tembak, karena karaktermu tetap terlihat memegang ponsel saat aplikasi terbuka. Simpan uang tunai ke bank sebelum misi yang berisiko, pindai mobil sebelum mencurinya, dan balas pesan pasanganmu sebelum lanjut ke misi berikutnya. Tiga kebiasaan kecil itu membuat ponsel di GTA 6 terasa seperti alat bantu sungguhan, bukan sekadar hiasan di saku."
       ],
       "readMinutes": 3,
-      "_words": 583
+      "_words": 583,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/panduan-ponsel-di-gta-6-aplikasi-dan-cara-memakai.jpg",
+      "alt": "Ilustrasi Panduan Ponsel di GTA 6: Semua Aplikasi dan Cara Memakainya NusaTrance"
     },
     {
       "slug": "cara-menjaga-kesehatan-mata-dan-badan-saat-main-gta-6",
@@ -729,7 +783,9 @@
         "Leonida tidak akan ke mana-mana. Cerita Lucia dan Jason tetap menunggu besok, dan peta yang sama tetap bisa dijelajahi dengan mata yang segar. Istirahat bukan tanda kalah dari game. Itu cara supaya sesi berikutnya tetap menyenangkan, bukan dibayar dengan badan yang sakit."
       ],
       "readMinutes": 3,
-      "_words": 498
+      "_words": 498,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menjaga-kesehatan-mata-dan-badan-saat-main-gta-6.jpg",
+      "alt": "Ilustrasi Cara Menjaga Kesehatan Mata dan Badan Saat Bermain GTA 6 Berjam-Jam NusaTrance"
     },
     {
       "slug": "cara-mengenal-peta-leonida-tanpa-tersesat",
@@ -808,7 +864,9 @@
         "Pemula yang paling cepat menikmati GTA 6 bukan yang paling cepat menyelesaikan cerita. Ia yang paling sabar di jam-jam pertama: memeriksa sebelum membeli, mengenal peta sebelum mengejar misi, beristirahat sebelum badan protes, dan menjaga ceritanya tetap utuh sampai ia sendiri yang memainkannya."
       ],
       "readMinutes": 3,
-      "_words": 498
+      "_words": 498,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kesalahan-umum-pemula-saat-pertama-kali-bermain-gta-6.jpg",
+      "alt": "Ilustrasi Kesalahan Umum Pemula Saat Pertama Kali Bermain GTA 6 NusaTrance"
     },
     {
       "slug": "cara-mengatur-pengaturan-awal-gta-6",
@@ -836,7 +894,9 @@
         "Prinsipnya sederhana. Ubah satu hal, mainkan beberapa menit, lalu nilai. Kalau ada yang terasa janggal, kembalikan dari menu yang sama, karena setiap tab punya pilihan untuk mengembalikan pengaturan ke bawaan. Pengaturan awal yang nyaman bukan soal mengikuti angka orang lain, melainkan menyesuaikan game dengan mata, tangan, dan TV kita sendiri."
       ],
       "readMinutes": 3,
-      "_words": 586
+      "_words": 586,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-mengatur-pengaturan-awal-gta-6.jpg",
+      "alt": "Ilustrasi Cara Mengatur Pengaturan Awal GTA 6 Supaya Nyaman Dimainkan NusaTrance"
     },
     {
       "slug": "cara-memilih-konsol-untuk-bermain-gta-6",
@@ -863,7 +923,9 @@
         "Ringkasnya, pilih berdasarkan situasi. Sudah punya PS5 atau Series X, main saja di situ. Mau gambar paling tajam dan frame paling stabil, PS5 Pro jawabannya. Sudah di Xbox dan bujet pas, Series S sudah cukup. Jangan membeli konsol baru hanya demi satu game kalau konsol yang dimiliki sekarang masih sehat dan memainkan game yang sama."
       ],
       "readMinutes": 3,
-      "_words": 465
+      "_words": 465,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-memilih-konsol-untuk-bermain-gta-6.jpg",
+      "alt": "Ilustrasi Cara Memilih Konsol untuk Bermain GTA 6: PS5, PS5 Pro, atau Xbox Series X|S NusaTrance"
     },
     {
       "slug": "hal-yang-perlu-diketahui-orang-tua-sebelum-anak-memainkan-gta-6",
@@ -891,7 +953,9 @@
         "Selain pengaturan teknis, ada baiknya orang tua menonton cuplikan gameplay asli sebelum memutuskan, lalu membicarakan isi game dengan anak. Jelaskan kenapa rating 17+ ada di sana, bukan sekadar melarang tanpa alasan. Kalau anak sudah berusia 17 tahun ke atas dan diizinkan bermain, tetap tetapkan batas waktu bermain dan aturan belanja, karena harga game edisi Standard 79,99 dolar AS dan pembelian di dalam game bisa menambah biaya. Keputusan akhirnya ada di tangan orang tua, tetapi keputusan yang diambil setelah memahami isi game selalu lebih baik daripada keputusan yang diambil dari rasa penasaran semata."
       ],
       "readMinutes": 3,
-      "_words": 524
+      "_words": 524,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hal-yang-perlu-diketahui-orang-tua-sebelum-anak-memainkan-gta-6.jpg",
+      "alt": "Ilustrasi Hal yang Perlu Diketahui Orang Tua Sebelum Anak Memainkan GTA 6 NusaTrance"
     },
     {
       "slug": "belajar-kelompok-yang-efektif-kapan-membantu-kapan-malah-mengganggu",
@@ -916,7 +980,9 @@
         "Sebelum bubar, tulis tiga hal: apa yang sudah jelas, apa yang masih mengganjal, dan apa yang jadi tugas masing-masing sampai pertemuan berikut. Kalau daftar ini kosong, sesi tadi kemungkinan besar cuma kumpul-kumpul. Belajar kelompok yang baik terasa dari hasil akhirnya: tiap orang pulang dengan pemahaman yang lebih rapi daripada saat ia datang. Sesi berikutnya bisa langsung mulai dari daftar itu, tanpa mengulang dari nol."
       ],
       "readMinutes": 3,
-      "_words": 407
+      "_words": 407,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/belajar-kelompok-yang-efektif-kapan-membantu-kapan-malah-mengganggu.jpg",
+      "alt": "Ilustrasi Belajar Kelompok yang Efektif: Kapan Membantu, Kapan Malah Mengganggu NusaTrance"
     },
     {
       "slug": "cara-membuat-pupuk-cair-dari-sisa-dapur",
@@ -941,7 +1007,9 @@
         "Mulailah dari yang kecil. Satu botol air cucian beras untuk satu pot tanaman sudah cukup sebagai percobaan pertama. Kalau tanaman merespons baik, baru buat dalam jumlah lebih besar. Pupuk cair dari sisa dapur tidak menggantikan pupuk lengkap, tapi ia mengurangi sampah dapur dan memberi tanaman tambahan nutrisi dari bahan yang tadinya terbuang. Itu sudah cukup sebagai alasan untuk mencoba."
       ],
       "readMinutes": 3,
-      "_words": 410
+      "_words": 410,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-membuat-pupuk-cair-dari-sisa-dapur.jpg",
+      "alt": "Ilustrasi Cara Membuat Pupuk Cair dari Sisa Dapur NusaTrance"
     },
     {
       "slug": "cara-memutuskan-apakah-gta-6-cocok-untuk-kita-sebelum-membeli",
@@ -970,7 +1038,9 @@
         "Keputusan membeli game semahal ini sebaiknya tidak diambil karena takut ketinggalan. Cek konsol, cek harga edisi, cek rating usia, cek selera, lalu cek waktu dan penyimpanan. Kalau kelimanya cocok, silakan beli dengan tenang. Kalau ada satu saja yang tidak cocok, menunda bukan kerugian. Harga game tidak naik karena menunggu, dan pengalaman bermain justru lebih enak saat kita membelinya di waktu yang tepat."
       ],
       "readMinutes": 3,
-      "_words": 527
+      "_words": 527,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-memutuskan-apakah-gta-6-cocok-untuk-kita-sebelum-membeli.jpg",
+      "alt": "Ilustrasi Cara Memutuskan Apakah GTA 6 Cocok untuk Kita Sebelum Membeli NusaTrance"
     },
     {
       "slug": "cara-menikmati-cerita-gta-6-tanpa-terburu-buru",
@@ -997,7 +1067,9 @@
         "Terakhir, ingat bahwa mode online belum tersedia saat rilis, jadi yang kita mainkan sekarang adalah cerita dan dunia Leonida untuk dimainkan sendiri. Tidak ada teman yang menunggu di ujung misi, tidak ada tenggat yang mengejar. Mainlah dengan tempo yang membuat kita senang membukanya lagi besok. Game sepanjang ini paling enak dinikmati pelan-pelan, satu wilayah dan satu misi dalam satu waktu."
       ],
       "readMinutes": 3,
-      "_words": 434
+      "_words": 434,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menikmati-cerita-gta-6-tanpa-terburu-buru.jpg",
+      "alt": "Ilustrasi Cara Menikmati Cerita GTA 6 Tanpa Terburu-Buru Menyelesaikannya NusaTrance"
     },
     {
       "slug": "cara-mencatat-saat-mendengarkan-penjelasan-guru-atau-dosen",
@@ -1077,7 +1149,9 @@
         "Terakhir, ingat bahwa tidak ada filter yang sempurna. Kata kunci tidak bisa menyaring spoiler yang disampaikan lewat gambar tanpa teks atau lewat ucapan di dalam video. Karena itu, kombinasikan semua cara di atas dan kurangi waktu berselancar di linimasa selama kita masih memainkan cerita. Begitu misi terakhir selesai, semua filter itu bisa dimatikan lagi dan kita bisa ikut membahas cerita dengan bebas tanpa takut."
       ],
       "readMinutes": 3,
-      "_words": 534
+      "_words": 534,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menghindari-spoiler-cerita-gta-6-di-media-sosial.jpg",
+      "alt": "Ilustrasi Cara Menghindari Spoiler Cerita GTA 6 di Media Sosial NusaTrance"
     },
     {
       "slug": "cara-menarik-penonton-saat-streaming-gta-6",
@@ -1104,7 +1178,9 @@
         "Terakhir, manfaatkan klip. Setelah siaran selesai, potong satu atau dua momen terbaik menjadi klip pendek dan bagikan di media sosial dengan judul yang sama jelasnya dengan judul siaran. Klip adalah cara termurah untuk memperkenalkan kanal kita kepada orang yang belum pernah menonton. Satu klip yang menarik bisa membawa penonton baru ke siaran berikutnya, dan penonton baru itu adalah awal dari komunitas kecil yang tumbuh dari siaran kita."
       ],
       "readMinutes": 3,
-      "_words": 547
+      "_words": 547,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menarik-penonton-saat-streaming-gta-6.jpg",
+      "alt": "Ilustrasi Cara Menarik Penonton Saat Streaming GTA 6 NusaTrance"
     },
     {
       "slug": "jadwal-streaming-gta-6-konsisten-tanpa-kelelahan",
@@ -1131,7 +1207,9 @@
         "Pada akhirnya, penonton setia GTA 6 tidak dicari dalam seminggu. Mereka datang karena tahu kapan kita siaran, apa yang mereka dapatkan di sana, dan karena kita masih ada bulan depan. Bangun jadwal yang melindungi waktu istirahat sama seriusnya dengan melindungi jam siaran, dan kanal kita akan bertahan lebih lama daripada hype peluncuran."
       ],
       "readMinutes": 3,
-      "_words": 519
+      "_words": 519,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jadwal-streaming-gta-6-konsisten-tanpa-kelelahan.jpg",
+      "alt": "Ilustrasi Jadwal Streaming GTA 6 yang Konsisten Tanpa Kelelahan NusaTrance"
     },
     {
       "slug": "cara-fokus-belajar-di-rumah-yang-ramai",
@@ -1158,7 +1236,9 @@
         "Rumah yang ramai tidak akan berubah sepi hanya karena kita butuh belajar. Yang bisa berubah adalah cara kita memilih waktu, menata tempat, mengatur suara, dan memotong sesi menjadi bagian yang bisa dijalani. Mulai dari satu perubahan saja besok, misalnya belajar setengah jam lebih pagi, dan rasakan bedanya sebelum menambah perubahan lain."
       ],
       "_words": 496,
-      "readMinutes": 3
+      "readMinutes": 3,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-fokus-belajar-di-rumah-yang-ramai.jpg",
+      "alt": "Ilustrasi Cara Fokus Belajar di Rumah yang Ramai NusaTrance"
     },
     {
       "slug": "merawat-tanaman-di-teras-antara-hujan-panas-dan-angin",
@@ -1349,7 +1429,9 @@
         "Tidak ada satupun kesalahan di atas yang sulit diperbaiki. Pilih satu dulu, misalnya menguji suara sebelum siaran atau mengumumkan jadwal tetap, lalu jalankan konsisten selama seminggu. Penonton pergi bukan karena kita pemula, melainkan karena kebiasaan yang membuat mereka tidak nyaman. Perbaiki kebiasaannya, dan penonton punya alasan untuk kembali besok."
       ],
       "readMinutes": 3,
-      "_words": 600
+      "_words": 600,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kesalahan-streamer-pemula-gta-6-yang-membuat-penonton-pergi.jpg",
+      "alt": "Ilustrasi Kesalahan Streamer Pemula GTA 6 yang Membuat Penonton Pergi NusaTrance"
     },
     {
       "slug": "cara-menghafal-tanpa-menghafal-kata-per-kata",
@@ -1375,7 +1457,9 @@
         "Terakhir, ajarkan kembali materi itu. Jelaskan kepada teman, adik, atau bahkan kepada dirimu sendiri di depan cermin. Saat menjelaskan, kamu langsung tahu bagian mana yang masih bolong. Bagian yang bolong itulah yang perlu dipelajari ulang. Menghafal kata per kata membuatmu tergantung pada urutan kalimat, sedangkan memahami dan mengulang dari ingatan membuatmu bisa menjelaskan dengan bahasamu sendiri kapan pun."
       ],
       "readMinutes": 3,
-      "_words": 423
+      "_words": 423,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menghafal-tanpa-menghafal-kata-per-kata.jpg",
+      "alt": "Ilustrasi Cara Menghafal Tanpa Menghafal Kata Per Kata NusaTrance"
     },
     {
       "slug": "cara-memilih-momen-terbaik-untuk-streaming-gta-6",
@@ -1402,7 +1486,9 @@
         "Terakhir, jaga dirimu sendiri. Momen terbaik adalah momen ketika kamu juga dalam kondisi segar. Siaran larut malam setiap hari demi mengejar jam ramai akan menguras tenaga dan membuat siaranmu makin datar. Pilih jam yang bisa kamu jalani berulang kali tanpa mengorbankan tidur dan aktivitas lain. Penonton datang karena streamernya hidup dan menikmati permainan, bukan karena jam di layar."
       ],
       "readMinutes": 3,
-      "_words": 446
+      "_words": 446,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-memilih-momen-terbaik-untuk-streaming-gta-6.jpg",
+      "alt": "Ilustrasi Cara Memilih Momen Terbaik untuk Streaming GTA 6 NusaTrance"
     },
     {
       "slug": "cara-membaca-pengumuman-formasi-cpns-tanpa-salah-paham",
@@ -1429,7 +1515,9 @@
         "Satu pelamar hanya boleh mendaftar ke satu instansi dan satu jabatan, dan pendaftaran CPNS tidak dipungut biaya. Karena pilihannya mengikat, luangkan waktu membaca pengumuman formasi sampai tuntas sebelum menekan tombol daftar. Formasi yang tepat bukan yang namanya paling menarik, melainkan yang kualifikasinya cocok dengan ijazah, lokasinya sanggup dijalani, dan syarat khususnya terpenuhi."
       ],
       "readMinutes": 3,
-      "_words": 511
+      "_words": 511,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-membaca-pengumuman-formasi-cpns-tanpa-salah-paham.jpg",
+      "alt": "Ilustrasi Cara Membaca Pengumuman Formasi CPNS Tanpa Salah Paham NusaTrance"
     },
     {
       "slug": "etika-streamer-gta-6-hal-yang-tidak-boleh-ditampilkan-di-siaran",
@@ -1458,7 +1546,9 @@
         "Etika streaming bukan daftar larangan yang menakutkan, melainkan kebiasaan menjaga diri dan orang lain. Periksa layar sebelum siaran, beri peringatan spoiler, dan perlakukan penonton sebagaimana kita ingin diperlakukan. Kanal yang tumbuh dengan cara yang rapi memang tidak selalu paling cepat ramai, tetapi penontonnya bertahan lebih lama, dan itu yang membuat kanal bisa terus berjalan."
       ],
       "readMinutes": 3,
-      "_words": 578
+      "_words": 578,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/etika-streamer-gta-6-hal-yang-tidak-boleh-ditampilkan-di-siaran.jpg",
+      "alt": "Ilustrasi Etika Streamer GTA 6: Hal yang Tidak Boleh Ditampilkan di Siaran NusaTrance"
     },
     {
       "slug": "cara-memilih-formasi-cpns-yang-peluangnya-paling-masuk-akal",
@@ -1484,7 +1574,9 @@
         "Sebelum mengunci pilihan, bandingkan dua atau tiga formasi incaran dalam satu catatan sederhana: kualifikasinya cocok atau tidak, rasionya berapa, lokasinya sanggup dijalani atau tidak, dan ambangnya terjangkau oleh skor tryout-mu atau tidak. Formasi yang tepat bukan yang paling banyak dilamar orang lain, melainkan yang paling masuk akal untuk ijazah, skor, dan kesiapanmu sendiri. Pendaftaran CPNS tidak dipungut biaya dan hanya lewat SSCASN, jadi abaikan pihak mana pun yang menawarkan jalan pintas berbayar."
       ],
       "readMinutes": 3,
-      "_words": 530
+      "_words": 530,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-memilih-formasi-cpns-yang-peluangnya-paling-masuk-akal.jpg",
+      "alt": "Ilustrasi Cara Memilih Formasi CPNS yang Peluangnya Paling Masuk Akal NusaTrance"
     },
     {
       "slug": "cara-mengatur-waktu-bermain-gta-6-supaya-tidak-mengganggu-aktivitas",
@@ -1511,7 +1603,9 @@
         "Mengatur waktu bermain bukan soal membatasi kesenangan, melainkan soal menjaga supaya kesenangan itu tidak mengambil jatah hal lain yang juga penting. Tentukan batas sebelum bermain, selesaikan kewajiban dulu, dan berhenti di titik yang sudah direncanakan. Dengan begitu, GTA 6 tetap menyenangkan setiap hari, tanpa membuat kerja, belajar, atau istirahat ikut terganggu."
       ],
       "readMinutes": 3,
-      "_words": 484
+      "_words": 484,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-mengatur-waktu-bermain-gta-6-supaya-tidak-mengganggu-aktivitas.jpg",
+      "alt": "Ilustrasi Cara Mengatur Waktu Bermain GTA 6 Supaya Tidak Mengganggu Aktivitas NusaTrance"
     },
     {
       "slug": "satu-instansi-satu-jabatan-aturan-yang-tidak-boleh-dilanggar",
@@ -1537,7 +1631,9 @@
         "Untuk pengadaan 2026, pemerintah membuka 154.052 formasi CPNS dan pendaftaran berjalan lewat SSCASN. Jumlahnya besar, tapi jatahmu tetap satu. Satu instansi, satu jabatan, satu jenis pengadaan. Pilih dengan data, kirim sekali, dan pastikan pilihan itu memang yang kamu mau jalani bertahun-tahun."
       ],
       "readMinutes": 3,
-      "_words": 409
+      "_words": 409,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/satu-instansi-satu-jabatan-aturan-yang-tidak-boleh-dilanggar.jpg",
+      "alt": "Ilustrasi Satu Instansi Satu Jabatan: Aturan yang Tidak Boleh Dilanggar NusaTrance"
     },
     {
       "slug": "cara-menjaga-konsol-tetap-dingin-saat-bermain-gta-6-berjam-jam",
@@ -1618,7 +1714,9 @@
         "Cabai biasanya mulai berbuah setelah dua sampai tiga bulan sejak ditanam. Petik buah yang sudah merah dan matang, jangan dibiarkan terlalu lama menempel di tanaman, supaya tanaman terdorong menghasilkan buah baru. Panen sedikit demi sedikit lebih baik daripada menunggu semua buah matang sekaligus. Dengan pot, tanah, dan matahari yang tepat, satu tanaman cabai bisa menemani dapurmu berbulan-bulan."
       ],
       "readMinutes": 3,
-      "_words": 402
+      "_words": 402,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menanam-cabai-di-pot-untuk-pemula.jpg",
+      "alt": "Ilustrasi Cara Menanam Cabai di Pot untuk Pemula NusaTrance"
     },
     {
       "slug": "akun-sscasn-cara-membuat-dan-hal-yang-sering-gagal",
@@ -1646,7 +1744,9 @@
         "Buat akun jauh sebelum pendaftaran formasi dibuka, supaya ada waktu membereskan masalah data tanpa dikejar tenggat. Simpan kata sandi, jawaban pertanyaan pengaman, dan kartu informasi akun di tempat yang aman. Satu NIK hanya untuk satu akun, dan satu akun itu yang dipakai dari melengkapi profil sampai mengunggah dokumen. Urus dari sekarang, supaya saat pendaftaran dibuka, kamu tinggal memilih formasi."
       ],
       "readMinutes": 3,
-      "_words": 523
+      "_words": 523,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/akun-sscasn-cara-membuat-dan-hal-yang-sering-gagal.jpg",
+      "alt": "Ilustrasi Akun SSCASN: Cara Membuat dan Hal yang Sering Gagal NusaTrance"
     },
     {
       "slug": "cara-menghemat-ruang-penyimpanan-konsol-untuk-gta-6",
@@ -1674,7 +1774,9 @@
         "Menghemat ruang untuk GTA 6 sebenarnya hanya soal tiga kebiasaan: hapus game yang tidak dimainkan, pindahkan yang bisa dipindah, dan sisakan ruang untuk pembaruan. Dengan begitu, 212 GB yang dibutuhkan game ini tidak lagi terasa menakutkan, dan petualangan di Leonida bisa dimulai tanpa drama unduhan yang gagal."
       ],
       "_words": 456,
-      "readMinutes": 3
+      "readMinutes": 3,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-menghemat-ruang-penyimpanan-konsol-untuk-gta-6.jpg",
+      "alt": "Ilustrasi Cara Menghemat Ruang Penyimpanan Konsol untuk GTA 6 NusaTrance"
     },
     {
       "slug": "jadwal-seleksi-cpns-cara-memantau-pengumuman-resmi",
@@ -1702,7 +1804,9 @@
         "Biasakan memeriksa portal dan situs instansi secara berkala, terutama menjelang tiap pengumuman. Simpan tiga alamat resmi itu di bookmark, ikuti akun resmi BKN dan KemenPANRB, dan abaikan jadwal yang hanya beredar sebagai gambar. Seleksi CPNS menuntut ketelitian sejak hari pertama, dan ketelitian itu dimulai dari mengecek sumber yang benar."
       ],
       "readMinutes": 3,
-      "_words": 542
+      "_words": 542,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jadwal-seleksi-cpns-cara-memantau-pengumuman-resmi.jpg",
+      "alt": "Ilustrasi Jadwal Seleksi CPNS: Cara Memantau Pengumuman Resmi NusaTrance"
     },
     {
       "slug": "cara-menyimpan-progres-gta-6-save-manual-autosave-slot",
@@ -1896,7 +2000,9 @@
         "Dua perubahan tersembunyi ini menunjukkan satu hal yang berguna: catatan resmi bukan satu-satunya sumber kabar sesudah update. Komunitas pemain sering menemukan duluan hal-hal kecil yang luput dari daftar perbaikan. Jadi sesudah memasang update apa pun, selain membaca catatan resminya, ada baiknya meluangkan beberapa menit mencoba sendiri fitur yang sering dipakai. Kadang perbaikan yang paling terasa justru yang tidak pernah ditulis."
       ],
       "readMinutes": 3,
-      "_words": 429
+      "_words": 429,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perubahan-tersembunyi-update-kedua-gta-6.jpg",
+      "alt": "Ilustrasi Perubahan Tersembunyi di Update Kedua GTA 6 yang Tidak Ada di Catatan Resmi NusaTrance"
     },
     {
       "slug": "twk-cpns-materi-yang-diuji-dan-cara-mempelajarinya",
@@ -1924,7 +2030,9 @@
         "Terakhir, ingat targetnya. Tiga belas jawaban benar dari 30 soal sudah cukup melewati ambang TWK. Target ini membuat belajar lebih terarah. Bukan semua materi harus dikuasai sempurna, melainkan lima bidang di atas harus dipahami cukup baik untuk menjawab 13 soal dengan benar, sambil menjaga TIU dan TKP tetap di atas ambangnya masing-masing."
       ],
       "readMinutes": 3,
-      "_words": 589
+      "_words": 589,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/twk-cpns-materi-yang-diuji-dan-cara-mempelajarinya.jpg",
+      "alt": "Ilustrasi TWK CPNS: Materi yang Diuji dan Cara Mempelajarinya NusaTrance"
     },
     {
       "slug": "menjelajahi-enam-wilayah-leonida-di-gta-6",
@@ -1953,7 +2061,9 @@
         "Cara terbaik menikmati keenam wilayah ini adalah dengan tidak terburu-buru. Luangkan satu sesi bermain hanya untuk satu wilayah: kelilingi jalannya, mampir ke tempat yang menarik, dan simpan progres sebelum pulang. Leonida dirancang untuk dijelajahi, bukan sekadar dilewati. Dan karena Rockstar masih terus memperbarui GTA 6 sesudah rilis, ada baiknya memeriksa lagi peta dan catatan update sebelum perjalanan berikutnya, siapa tahu ada sudut baru yang layak dikunjungi."
       ],
       "readMinutes": 3,
-      "_words": 549
+      "_words": 549,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/menjelajahi-enam-wilayah-leonida-di-gta-6.jpg",
+      "alt": "Ilustrasi Menjelajahi Enam Wilayah Leonida di GTA 6: Dari Vice City sampai Mount Kalaga NusaTrance"
     },
     {
       "slug": "pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal",
@@ -1982,7 +2092,9 @@
         "Terakhir, letakkan Pancasila pada porsinya. TWK 2026 mencakup lima hal: nasionalisme, integritas, bela negara, empat konsensus kebangsaan, dan Bahasa Indonesia. Pancasila adalah satu bagian dari empat konsensus itu. Pahami kelima sila lewat contoh nyata seperti di atas, lalu latih dengan soal situasi. Targetnya tetap sama: 13 jawaban benar dari 30 soal sudah cukup melewati ambang TWK."
       ],
       "readMinutes": 3,
-      "_words": 505
+      "_words": 505,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal.jpg",
+      "alt": "Ilustrasi Pancasila dalam Soal TWK: Cara Memahami, Bukan Menghafal NusaTrance"
     },
     {
       "slug": "cara-mengatasi-mabuk-gerak-saat-bermain-gta-6",
