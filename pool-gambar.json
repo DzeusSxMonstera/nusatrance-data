@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T21:52:10",
+  "generated": "2026-12-03T02:39:14",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1131,6 +1131,12 @@
           "source_slug": "kpk-eksekusi-tiga-eks-bea-cukai",
           "first_used": "2026-11-24",
           "last_used": "2026-11-24"
+        },
+        {
+          "file": "eks-pejabat-bea-cukai-divonis-4-tahun.jpg",
+          "source_slug": "eks-pejabat-bea-cukai-divonis-4-tahun",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -1997,6 +2003,648 @@
         {
           "file": "geminid-supermoon-20261203.jpg",
           "source_slug": "geminid-supermoon-desember-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Polhut": {
+      "aliases": [
+        "polhut"
+      ],
+      "images": [
+        {
+          "file": "70-ribu-polhut-satu-polhut-awasi-50-ribu-hektare.jpg",
+          "source_slug": "70-ribu-polhut-satu-polhut-awasi-50-ribu-hektare",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Dasco": {
+      "aliases": [
+        "dasco"
+      ],
+      "images": [
+        {
+          "file": "dasco-belum-tahu-prabowo-bertemu-jokowi.jpg",
+          "source_slug": "dasco-belum-tahu-prabowo-bertemu-jokowi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Chromebook": {
+      "aliases": [
+        "chromebook"
+      ],
+      "images": [
+        {
+          "file": "ma-tolak-kasasi-ibam-vonis-chromebook-tetap.jpg",
+          "source_slug": "ma-tolak-kasasi-ibam-vonis-chromebook-tetap",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Audi": {
+      "aliases": [
+        "audi"
+      ],
+      "images": [
+        {
+          "file": "audi-marissa-batal-rujuk-cerai-berlanjut.jpg",
+          "source_slug": "audi-marissa-batal-rujuk-cerai-berlanjut",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Hipertensi": {
+      "aliases": [
+        "hipertensi"
+      ],
+      "images": [
+        {
+          "file": "62-7-juta-dewasa-ri-hipertensi.jpg",
+          "source_slug": "62-7-juta-dewasa-ri-hipertensi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Pariaman": {
+      "aliases": [
+        "pariaman"
+      ],
+      "images": [
+        {
+          "file": "gempa-m5-5-guncang-pariaman.jpg",
+          "source_slug": "gempa-m5-5-guncang-pariaman",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Timika": {
+      "aliases": [
+        "timika"
+      ],
+      "images": [
+        {
+          "file": "aksi-protes-papua-berlanjut-ke-timika.jpg",
+          "source_slug": "aksi-protes-papua-berlanjut-ke-timika",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Persita": {
+      "aliases": [
+        "persita"
+      ],
+      "images": [
+        {
+          "file": "persita-hajar-persiraja-4-0.jpg",
+          "source_slug": "persita-hajar-persiraja-4-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Murdjani": {
+      "aliases": [
+        "murdjani"
+      ],
+      "images": [
+        {
+          "file": "murdjani-banjarbaru-festival-2026.jpg",
+          "source_slug": "murdjani-banjarbaru-festival-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "berita hoaks": {
+      "aliases": [
+        "berita hoaks"
+      ],
+      "images": [
+        {
+          "file": "cara-membaca-berita-biar-tidak-kena-hoaks.jpg",
+          "source_slug": "cara-membaca-berita-biar-tidak-kena-hoaks",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "mengingat pelajaran": {
+      "aliases": [
+        "mengingat pelajaran"
+      ],
+      "images": [
+        {
+          "file": "kenapa-pelajaran-baru-cepat-lupa-dan-cara-mengingatnya.jpg",
+          "source_slug": "kenapa-pelajaran-baru-cepat-lupa-dan-cara-mengingatnya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "bahasa Inggris": {
+      "aliases": [
+        "bahasa inggris"
+      ],
+      "images": [
+        {
+          "file": "belajar-bahasa-inggris-dari-nol-tanpa-kursus.jpg",
+          "source_slug": "belajar-bahasa-inggris-dari-nol-tanpa-kursus",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "tanaman hias": {
+      "aliases": [
+        "tanaman hias"
+      ],
+      "images": [
+        {
+          "file": "merawat-tanaman-hias-di-dalam-rumah.jpg",
+          "source_slug": "merawat-tanaman-hias-di-dalam-rumah",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "fotografi HP": {
+      "aliases": [
+        "fotografi hp"
+      ],
+      "images": [
+        {
+          "file": "mulai-fotografi-dengan-hp.jpg",
+          "source_slug": "mulai-fotografi-dengan-hp",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "memancing": {
+      "aliases": [
+        "memancing"
+      ],
+      "images": [
+        {
+          "file": "memancing-di-sungai-untuk-pemula.jpg",
+          "source_slug": "memancing-di-sungai-untuk-pemula",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "jadwal belajar": {
+      "aliases": [
+        "jadwal belajar"
+      ],
+      "images": [
+        {
+          "file": "cara-membuat-jadwal-belajar-yang-benar-benar-dijalani.jpg",
+          "source_slug": "cara-membuat-jadwal-belajar-yang-benar-benar-dijalani",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "GTA 6": {
+      "aliases": [
+        "gta 6"
+      ],
+      "images": [
+        {
+          "file": "persiapan-sebelum-memainkan-gta-6-untuk-pertama-kali.jpg",
+          "source_slug": "persiapan-sebelum-memainkan-gta-6-untuk-pertama-kali",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gta-6-semua-yang-perlu-diketahui-sebelum-main.jpg",
+          "source_slug": "gta-6-semua-yang-perlu-diketahui-sebelum-main",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "fitur-baru-gta-6-yang-paling-menarik.jpg",
+          "source_slug": "fitur-baru-gta-6-yang-paling-menarik",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "gta-6-vs-gta-5-apa-saja-yang-berbeda.jpg",
+          "source_slug": "gta-6-vs-gta-5-apa-saja-yang-berbeda",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menghindari-polisi-di-gta-6.jpg",
+          "source_slug": "cara-menghindari-polisi-di-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "senjata-di-gta-6-gudang-senjata-bagasi-mobil.jpg",
+          "source_slug": "senjata-di-gta-6-gudang-senjata-bagasi-mobil",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kendaraan-di-gta-6-cara-mendapatkan-menyimpan-menjual.jpg",
+          "source_slug": "kendaraan-di-gta-6-cara-mendapatkan-menyimpan-menjual",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "aktivitas-sampingan-di-gta-6.jpg",
+          "source_slug": "aktivitas-sampingan-di-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "musik-dan-radio-di-gta-6.jpg",
+          "source_slug": "musik-dan-radio-di-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "mode-foto-di-gta-6-photo-studio.jpg",
+          "source_slug": "mode-foto-di-gta-6-photo-studio",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menyiapkan-anggaran-untuk-membeli-gta-6-dan-konsolnya.jpg",
+          "source_slug": "cara-menyiapkan-anggaran-untuk-membeli-gta-6-dan-konsolnya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menghasilkan-uang-di-awal-permainan-gta-6.jpg",
+          "source_slug": "cara-menghasilkan-uang-di-awal-permainan-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "update-pertama-gta-6-perbaikan-penting.jpg",
+          "source_slug": "update-pertama-gta-6-perbaikan-penting",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "mode-focus-di-gta-6-bertarung-menjelajah.jpg",
+          "source_slug": "mode-focus-di-gta-6-bertarung-menjelajah",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "panduan-ponsel-di-gta-6-aplikasi-dan-cara-memakai.jpg",
+          "source_slug": "panduan-ponsel-di-gta-6-aplikasi-dan-cara-memakai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menjaga-kesehatan-mata-dan-badan-saat-main-gta-6.jpg",
+          "source_slug": "cara-menjaga-kesehatan-mata-dan-badan-saat-main-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kesalahan-umum-pemula-saat-pertama-kali-bermain-gta-6.jpg",
+          "source_slug": "kesalahan-umum-pemula-saat-pertama-kali-bermain-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-mengatur-pengaturan-awal-gta-6.jpg",
+          "source_slug": "cara-mengatur-pengaturan-awal-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "hal-yang-perlu-diketahui-orang-tua-sebelum-anak-memainkan-gta-6.jpg",
+          "source_slug": "hal-yang-perlu-diketahui-orang-tua-sebelum-anak-memainkan-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-memutuskan-apakah-gta-6-cocok-untuk-kita-sebelum-membeli.jpg",
+          "source_slug": "cara-memutuskan-apakah-gta-6-cocok-untuk-kita-sebelum-membeli",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menikmati-cerita-gta-6-tanpa-terburu-buru.jpg",
+          "source_slug": "cara-menikmati-cerita-gta-6-tanpa-terburu-buru",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menghindari-spoiler-cerita-gta-6-di-media-sosial.jpg",
+          "source_slug": "cara-menghindari-spoiler-cerita-gta-6-di-media-sosial",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-mengatur-waktu-bermain-gta-6-supaya-tidak-mengganggu-aktivitas.jpg",
+          "source_slug": "cara-mengatur-waktu-bermain-gta-6-supaya-tidak-mengganggu-aktivitas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "perubahan-tersembunyi-update-kedua-gta-6.jpg",
+          "source_slug": "perubahan-tersembunyi-update-kedua-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "belajar bekerja": {
+      "aliases": [
+        "belajar bekerja"
+      ],
+      "images": [
+        {
+          "file": "belajar-sambil-bekerja-cara-membagi-waktu-tanpa-kehabisan-tenaga.jpg",
+          "source_slug": "belajar-sambil-bekerja-cara-membagi-waktu-tanpa-kehabisan-tenaga",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "pot tanaman": {
+      "aliases": [
+        "pot tanaman"
+      ],
+      "images": [
+        {
+          "file": "cara-memilih-pot-yang-tepat-untuk-tanaman-di-rumah.jpg",
+          "source_slug": "cara-memilih-pot-yang-tepat-untuk-tanaman-di-rumah",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "belajar musik": {
+      "aliases": [
+        "belajar musik"
+      ],
+      "images": [
+        {
+          "file": "kenapa-belajar-sambil-mendengarkan-musik-tidak-selalu-membantu.jpg",
+          "source_slug": "kenapa-belajar-sambil-mendengarkan-musik-tidak-selalu-membantu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "membaca buku": {
+      "aliases": [
+        "membaca buku"
+      ],
+      "images": [
+        {
+          "file": "cara-membaca-buku-tebal-sampai-habis-tanpa-bosan-di-tengah-jalan.jpg",
+          "source_slug": "cara-membaca-buku-tebal-sampai-habis-tanpa-bosan-di-tengah-jalan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "tanaman": {
+      "aliases": [
+        "tanaman"
+      ],
+      "images": [
+        {
+          "file": "kenapa-daun-tanaman-menguning-dan-cara-membacanya.jpg",
+          "source_slug": "kenapa-daun-tanaman-menguning-dan-cara-membacanya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "konsol game": {
+      "aliases": [
+        "konsol game"
+      ],
+      "images": [
+        {
+          "file": "cara-memilih-konsol-untuk-bermain-gta-6.jpg",
+          "source_slug": "cara-memilih-konsol-untuk-bermain-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-menghemat-ruang-penyimpanan-konsol-untuk-gta-6.jpg",
+          "source_slug": "cara-menghemat-ruang-penyimpanan-konsol-untuk-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "belajar kelompok": {
+      "aliases": [
+        "belajar kelompok"
+      ],
+      "images": [
+        {
+          "file": "belajar-kelompok-yang-efektif-kapan-membantu-kapan-malah-mengganggu.jpg",
+          "source_slug": "belajar-kelompok-yang-efektif-kapan-membantu-kapan-malah-mengganggu",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "pupuk cair": {
+      "aliases": [
+        "pupuk cair"
+      ],
+      "images": [
+        {
+          "file": "cara-membuat-pupuk-cair-dari-sisa-dapur.jpg",
+          "source_slug": "cara-membuat-pupuk-cair-dari-sisa-dapur",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "streaming GTA 6": {
+      "aliases": [
+        "streaming gta 6"
+      ],
+      "images": [
+        {
+          "file": "cara-menarik-penonton-saat-streaming-gta-6.jpg",
+          "source_slug": "cara-menarik-penonton-saat-streaming-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "jadwal-streaming-gta-6-konsisten-tanpa-kelelahan.jpg",
+          "source_slug": "jadwal-streaming-gta-6-konsisten-tanpa-kelelahan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "kesalahan-streamer-pemula-gta-6-yang-membuat-penonton-pergi.jpg",
+          "source_slug": "kesalahan-streamer-pemula-gta-6-yang-membuat-penonton-pergi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-memilih-momen-terbaik-untuk-streaming-gta-6.jpg",
+          "source_slug": "cara-memilih-momen-terbaik-untuk-streaming-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "etika-streamer-gta-6-hal-yang-tidak-boleh-ditampilkan-di-siaran.jpg",
+          "source_slug": "etika-streamer-gta-6-hal-yang-tidak-boleh-ditampilkan-di-siaran",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "fokus belajar": {
+      "aliases": [
+        "fokus belajar"
+      ],
+      "images": [
+        {
+          "file": "cara-fokus-belajar-di-rumah-yang-ramai.jpg",
+          "source_slug": "cara-fokus-belajar-di-rumah-yang-ramai",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "menghafal": {
+      "aliases": [
+        "menghafal"
+      ],
+      "images": [
+        {
+          "file": "cara-menghafal-tanpa-menghafal-kata-per-kata.jpg",
+          "source_slug": "cara-menghafal-tanpa-menghafal-kata-per-kata",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "formasi CPNS": {
+      "aliases": [
+        "formasi cpns"
+      ],
+      "images": [
+        {
+          "file": "cara-membaca-pengumuman-formasi-cpns-tanpa-salah-paham.jpg",
+          "source_slug": "cara-membaca-pengumuman-formasi-cpns-tanpa-salah-paham",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "cara-memilih-formasi-cpns-yang-peluangnya-paling-masuk-akal.jpg",
+          "source_slug": "cara-memilih-formasi-cpns-yang-peluangnya-paling-masuk-akal",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "CPNS": {
+      "aliases": [
+        "cpns"
+      ],
+      "images": [
+        {
+          "file": "satu-instansi-satu-jabatan-aturan-yang-tidak-boleh-dilanggar.jpg",
+          "source_slug": "satu-instansi-satu-jabatan-aturan-yang-tidak-boleh-dilanggar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "cabai pot": {
+      "aliases": [
+        "cabai pot"
+      ],
+      "images": [
+        {
+          "file": "cara-menanam-cabai-di-pot-untuk-pemula.jpg",
+          "source_slug": "cara-menanam-cabai-di-pot-untuk-pemula",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "SSCAS": {
+      "aliases": [
+        "sscas"
+      ],
+      "images": [
+        {
+          "file": "akun-sscasn-cara-membuat-dan-hal-yang-sering-gagal.jpg",
+          "source_slug": "akun-sscasn-cara-membuat-dan-hal-yang-sering-gagal",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "jadwal CPNS": {
+      "aliases": [
+        "jadwal cpns"
+      ],
+      "images": [
+        {
+          "file": "jadwal-seleksi-cpns-cara-memantau-pengumuman-resmi.jpg",
+          "source_slug": "jadwal-seleksi-cpns-cara-memantau-pengumuman-resmi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "TWK CPNS": {
+      "aliases": [
+        "twk cpns"
+      ],
+      "images": [
+        {
+          "file": "twk-cpns-materi-yang-diuji-dan-cara-mempelajarinya.jpg",
+          "source_slug": "twk-cpns-materi-yang-diuji-dan-cara-mempelajarinya",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Leonida": {
+      "aliases": [
+        "leonida"
+      ],
+      "images": [
+        {
+          "file": "menjelajahi-enam-wilayah-leonida-di-gta-6.jpg",
+          "source_slug": "menjelajahi-enam-wilayah-leonida-di-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Pancasila": {
+      "aliases": [
+        "pancasila"
+      ],
+      "images": [
+        {
+          "file": "pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal.jpg",
+          "source_slug": "pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
