@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:03:25",
+  "generated": "2026-12-03T08:01:12",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -4693,6 +4693,19 @@
         {
           "file": "cara-membandingkan-dua-media-yang-memberitakan-hal-yang-sama.jpg",
           "source_slug": "cara-membandingkan-dua-media-yang-memberitakan-hal-yang-sama",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "bhinneka tunggal ika wawasan nusantara": {
+      "aliases": [
+        "bhinneka tunggal ika wawasan nusantara"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/bhinneka-tunggal-ika-dan-wawasan-nusantara-dalam-soal-twk.jpg",
+          "source_slug": "bhinneka-tunggal-ika-dan-wawasan-nusantara-dalam-soal-twk",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
