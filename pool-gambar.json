@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:45:17",
+  "generated": "2026-12-03T16:01:08",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -4887,6 +4887,19 @@
           "source_slug": "gta-6-pecahkan-rekor-penjualan-minggu-pertama",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "sejarah": {
+      "aliases": [
+        "sejarah"
+      ],
+      "images": [
+        {
+          "file": "img/pool/sejarah-perjuangan-bangsa-dalam-twk-yang-perlu-diingat.jpg",
+          "source_slug": "sejarah-perjuangan-bangsa-dalam-twk-yang-perlu-diingat",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     }

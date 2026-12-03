@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T20:45:00+08:00",
+  "updated": "2026-12-04",
   "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
   "articles": [
     {
@@ -2327,6 +2327,34 @@
       "_words": 400,
       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gta-6-pecahkan-rekor-penjualan-minggu-pertama.jpg",
       "alt": "Ilustrasi GTA 6 Pecahkan Rekor: Penjualan Minggu Pertama dan Angka di Baliknya NusaTrance"
+    },
+    {
+      "slug": "sejarah-perjuangan-bangsa-dalam-twk-yang-perlu-diingat",
+      "title": "Sejarah Perjuangan Bangsa dalam TWK: Yang Perlu Diingat",
+      "excerpt": "Soal TWK tentang sejarah perjuangan bangsa jarang menanyakan tanggal mentah. Yang lebih sering diuji adalah arti sebuah peristiwa dan sikap apa yang lahir darinya.",
+      "category": "CPNS",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-04",
+      "dateLabel": "4 Desember 2026",
+      "tags": [
+        "cpns",
+        "twk",
+        "sejarah",
+        "perjuangan-bangsa"
+      ],
+      "body": [
+        "Soal TWK tentang sejarah perjuangan bangsa jarang menanyakan tanggal mentah. Yang lebih sering diuji adalah arti sebuah peristiwa dan sikap apa yang lahir darinya. Peserta yang hanya menghafal tahun akan kesulitan ketika soalnya menyajikan situasi dan menanyakan sikap yang paling sesuai dengan nilai perjuangan. Karena itu belajar sejarah untuk TWK sebaiknya dimulai dari cerita, bukan dari daftar tanggal.",
+        "Babak pertama adalah kebangkitan kesadaran berbangsa. Budi Utomo berdiri pada 20 Mei 1908 dan tanggal itu kemudian diperingati sebagai Hari Kebangkitan Nasional. Organisasi ini menandai perubahan cara berjuang, dari perlawanan bersenjata yang terpisah-pisah menjadi gerakan yang terorganisasi lewat pendidikan dan pers. Dua puluh tahun kemudian, Sumpah Pemuda pada 28 Oktober 1928 merumuskan ikrar satu tanah air, satu bangsa, dan satu bahasa. Dua peristiwa ini sering muncul berpasangan dalam soal karena keduanya menjawab pertanyaan yang sama, yaitu kapan kesadaran sebagai satu bangsa mulai terbentuk.",
+        "Babak kedua adalah persiapan dan proklamasi kemerdekaan. Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) dibentuk pada 1945 untuk merumuskan dasar negara, lalu Panitia Persiapan Kemerdekaan Indonesia (PPKI) melanjutkan tugas persiapan sampai kemerdekaan diproklamasikan pada 17 Agustus 1945 oleh Soekarno dan Mohammad Hatta. Yang perlu diingat dari babak ini bukan hanya urutannya, melainkan logikanya. BPUPKI merumuskan, PPKI menyiapkan, dan proklamasi menyatakan. Bila soal menanyakan peran masing-masing badan, jawaban yang benar mengikuti logika urutan itu.",
+        "Babak ketiga adalah mempertahankan kemerdekaan, dan di sinilah paling banyak tanggal yang mirip sehingga mudah tertukar. Setelah proklamasi, Belanda berusaha kembali dan Indonesia berjuang lewat dua jalur sekaligus, yaitu pertempuran dan diplomasi. Jalur diplomasi melahirkan Perjanjian Linggarjati pada 1947 dan Perjanjian Renville pada 1948, lalu Perjanjian Roem-Royen pada 7 Mei 1949. Di antara perundingan itu terjadi Agresi Militer Belanda, dan perlawanan bersenjata mencapai puncaknya pada Serangan Umum 1 Maret 1949 di Yogyakarta. Rangkaian ini ditutup Konferensi Meja Bundar yang berlangsung 23 Agustus sampai 2 November 1949, dan Belanda menyerahkan kedaulatan pada 27 Desember 1949.",
+        "Cara soal TWK menguji babak ini biasanya menyembunyikan tanggal di balik pertanyaan tentang nilai. Misalnya soal menceritakan rakyat yang tetap bertahan walau ibu kota diduduki, lalu menanyakan nilai apa yang ditunjukkan peristiwa itu. Jawabannya mengarah ke rela berkorban dan pantang menyerah, bukan ke nama perjanjian. Jebakan yang sering muncul adalah pilihan yang menukar sebab dan akibat, misalnya menyatakan Konferensi Meja Bundar terjadi sebelum Serangan Umum 1 Maret, padahal urutannya terbalik. Peserta yang hafal garis waktu akan langsung melihat kesalahan itu.",
+        "Cara belajar yang paling hemat adalah membagi sejarah menjadi tiga babak di atas, lalu menempelkan satu kata kunci pada tiap peristiwa. Budi Utomo berarti organisasi, Sumpah Pemuda berarti ikrar, proklamasi berarti pernyataan merdeka, dan Konferensi Meja Bundar berarti pengakuan kedaulatan. Setelah kata kunci itu melekat, berlatihlah dengan soal situasi dan tanyakan pada tiap jawaban, apakah sikap ini sesuai dengan nilai perjuangan yang ditunjukkan peristiwa itu. Bila jawabannya ya, kemungkinan besar itu yang dicari soal.",
+        "Materi ini masuk TWK, yang berisi 30 soal dengan ambang batas formasi umum 65, sama dengan 13 jawaban benar. Kisi-kisi TWK ditetapkan lewat KepmenPANRB Nomor 674 Tahun 2026. Sejarah perjuangan hanya satu dari beberapa materi TWK, tetapi bobotnya besar karena hampir setiap seleksi menyertakan soal tentang peristiwa yang membentuk bangsa ini."
+      ],
+      "readMinutes": 3,
+      "_words": 513,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sejarah-perjuangan-bangsa-dalam-twk-yang-perlu-diingat.jpg",
+      "alt": "Ilustrasi Sejarah Perjuangan Bangsa dalam TWK NusaTrance"
     }
   ]
 }
