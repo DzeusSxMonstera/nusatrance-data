@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T08:01:12",
+  "generated": "2026-12-03T10:16:47",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -114,6 +114,12 @@
         {
           "file": "pasal-makar.jpg",
           "source_slug": "pasal-makar",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "ajudan-jokowi-tak-tahu-makar.jpg",
+          "source_slug": "ajudan-jokowi-tak-tahu-makar",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
@@ -586,6 +592,12 @@
           "source_slug": "webb-rekam-bintang-raksasa-telan-pendamping-andromeda",
           "first_used": "2026-11-21",
           "last_used": "2026-11-24"
+        },
+        {
+          "file": "img/pool/webb-galaksi-primitif-lap1-b.jpg",
+          "source_slug": "webb-galaksi-primitif-lap1-b",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -738,6 +750,12 @@
           "source_slug": "pramono-sungai",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-sumatera-770-tewas.jpg",
+          "source_slug": "banjir-sumatera-770-tewas",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -823,6 +841,12 @@
           "source_slug": "sulsel-angin",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "img/pool/bmkg-musim-hujan-20261203.jpg",
+          "source_slug": "bmkg-musim-hujan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -897,6 +921,12 @@
         {
           "file": "persib-bantai-shan-united-6-0.jpg",
           "source_slug": "persib-bantai-shan-united-6-0",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "persib-sapu-bersih-grup-e.jpg",
+          "source_slug": "persib-sapu-bersih-grup-e",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
@@ -2001,6 +2031,12 @@
         {
           "file": "influenza-musim-hujan-20261203.jpg",
           "source_slug": "influenza-musim-hujan-23-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "img/pool/influenza-musim-hujan-20261203.jpg",
+          "source_slug": "influenza-musim-hujan",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
@@ -4710,6 +4746,136 @@
           "last_used": "2026-12-03"
         }
       ]
+    },
+    "Ergo": {
+      "aliases": [
+        "ergo"
+      ],
+      "images": [
+        {
+          "file": "img/pool/amazon-ergo-20261203.jpg",
+          "source_slug": "amazon-ergo",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Bencana Nasional": {
+      "aliases": [
+        "bencana nasional"
+      ],
+      "images": [
+        {
+          "file": "img/pool/desakan-bencana-nasional.jpg",
+          "source_slug": "desakan-bencana-nasional",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Djarum": {
+      "aliases": [
+        "djarum"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kpk-dalami-djarum.jpg",
+          "source_slug": "kpk-dalami-djarum",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Malang": {
+      "aliases": [
+        "malang"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kericuhan-malang-346-diamankan.jpg",
+          "source_slug": "kericuhan-malang-346-diamankan",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "DDoS": {
+      "aliases": [
+        "ddos"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ddos-perbankan-ri.jpg",
+          "source_slug": "ddos-perbankan-ri",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Nicole Rossi": {
+      "aliases": [
+        "nicole rossi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/birds-call-your-name-nicole-rossi.jpg",
+          "source_slug": "birds-call-your-name-nicole-rossi",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Harga Teman": {
+      "aliases": [
+        "harga teman"
+      ],
+      "images": [
+        {
+          "file": "img/pool/harga-teman-jaff-2026.jpg",
+          "source_slug": "harga-teman-jaff-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Sembalun": {
+      "aliases": [
+        "sembalun"
+      ],
+      "images": [
+        {
+          "file": "img/pool/prabowo-dicium-balita-sembalun.jpg",
+          "source_slug": "prabowo-dicium-balita-sembalun",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Aceh Tengah": {
+      "aliases": [
+        "aceh tengah"
+      ],
+      "images": [
+        {
+          "file": "img/pool/banjir-longsor-aceh-tengah.jpg",
+          "source_slug": "banjir-longsor-aceh-tengah",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Chronos": {
+      "aliases": [
+        "chronos"
+      ],
+      "images": [
+        {
+          "file": "img/pool/rinaldy-yunardi-chronos-2026.jpg",
+          "source_slug": "rinaldy-yunardi-chronos-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -7126,6 +7292,46 @@
     "zulhas-tenggat": {
       "file": "zulhas-tenggat.jpg",
       "title": "Zulhas: Prabowo Beri Tenggat Satu Pekan bagi Parpol Koalisi Diskusikan Calon Pengganti Wapres Gibran",
+      "first_used": "2026-12-03"
+    },
+    "banjir-sumatera-770-tewas": {
+      "file": "banjir-sumatera-770-tewas.jpg",
+      "title": "Banjir Sumatera: 770 Tewas, 463 Hilang",
+      "first_used": "2026-12-03"
+    },
+    "rusuh-papua-10-tewas-hoaks": {
+      "file": "rusuh-papua-10-tewas-hoaks.jpg",
+      "title": "Rusuh Papua: 10 Tewas, Hoaks Diduga Pemicu",
+      "first_used": "2026-12-03"
+    },
+    "amran-nomor-1-sugiono-nomor-2": {
+      "file": "amran-nomor-1-sugiono-nomor-2.jpg",
+      "title": "Amran Nomor 1, Sugiono Nomor 2",
+      "first_used": "2026-12-03"
+    },
+    "ajudan-jokowi-tak-tahu-makar": {
+      "file": "ajudan-jokowi-tak-tahu-makar.jpg",
+      "title": "Ajudan: Jokowi Tak Tahu soal Makar",
+      "first_used": "2026-12-03"
+    },
+    "rupiah-rp18419-terlemah": {
+      "file": "rupiah-rp18419-terlemah.jpg",
+      "title": "Rupiah Rp18.419, Terlemah Sepanjang Sejarah",
+      "first_used": "2026-12-03"
+    },
+    "persib-sapu-bersih-grup-e": {
+      "file": "persib-sapu-bersih-grup-e.jpg",
+      "title": "Persib Sapu Bersih Grup E ACL Two",
+      "first_used": "2026-12-03"
+    },
+    "spotify-wrapped-live-malam-ini": {
+      "file": "spotify-wrapped-live-malam-ini.jpg",
+      "title": "Spotify Wrapped Live Malam Ini di RCTI",
+      "first_used": "2026-12-03"
+    },
+    "tempe-perajin-ancam-mogok": {
+      "file": "tempe-perajin-ancam-mogok.jpg",
+      "title": "Tempe Diakui UNESCO, Perajin Ancam Mogok",
       "first_used": "2026-12-03"
     }
   }
