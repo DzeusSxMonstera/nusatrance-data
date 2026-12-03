@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:12:48",
+  "generated": "2026-12-03T04:47:33",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -2944,6 +2944,12 @@
         {
           "file": "perubahan-tersembunyi-update-kedua-gta-6.jpg",
           "source_slug": "perubahan-tersembunyi-update-kedua-gta-6",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "istilah-penting-di-gta-6-yang-perlu-diketahui-pemula.jpg",
+          "source_slug": "istilah-penting-di-gta-6-yang-perlu-diketahui-pemula",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
