@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:00:00+08:00",
+  "updated": "2026-12-03T20:45:00+08:00",
   "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
   "articles": [
     {
@@ -2299,6 +2299,34 @@
       "_words": 538,
       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bhinneka-tunggal-ika-dan-wawasan-nusantara-dalam-soal-twk.jpg",
       "alt": "Ilustrasi Bhinneka Tunggal Ika dan Wawasan Nusantara dalam Soal TWK NusaTrance"
+    },
+    {
+      "slug": "gta-6-pecahkan-rekor-penjualan-minggu-pertama",
+      "title": "GTA 6 Pecahkan Rekor: Penjualan Minggu Pertama dan Angka di Baliknya",
+      "excerpt": "Grand Theft Auto VI rilis pada 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S, dan angka penjualannya langsung memecahkan rekor. Take-Two Interactive mengumumkan sekitar 3,79 miliar dolar AS dari penjualan ritel di hari pertama.",
+      "category": "Hobi",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-03",
+      "dateLabel": "3 Desember 2026",
+      "tags": [
+        "GTA 6",
+        "Grand Theft Auto VI",
+        "penjualan",
+        "rekor",
+        "Take-Two"
+      ],
+      "body": [
+        "Grand Theft Auto VI rilis pada 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S, dan angka penjualannya langsung memecahkan rekor. Take-Two Interactive, induk perusahaan Rockstar Games, mengumumkan bahwa game ini menghasilkan sekitar 3,79 miliar dolar Amerika Serikat dari penjualan ritel di seluruh dunia pada hari pertama. Take-Two menyebut capaian itu sebagai peluncuran hiburan terbesar dalam sejarah, melampaui film dan musik.",
+        "Angka resmi lain yang diumumkan Take-Two pada 20 November adalah 32,5 juta kopi yang sudah terjual sebelum game sampai ke toko. Angka itu mencakup seluruh pre-order dan penjualan pra-rilis di semua platform. Dalam pengumuman yang sama, Take-Two juga menyebut GTA 6 meraih skor 99 di Metacritic, nilai yang menempatkannya di antara game dengan ulasan kritikus tertinggi.",
+        "Setelah minggu pertama berlalu, firma riset pasar Alinea Analytics merilis estimasi pada 27 November: sekitar 53 juta kopi terjual dalam minggu pertama, dengan pendapatan sekitar 4,7 miliar dolar Amerika Serikat. Angka ini adalah estimasi pihak ketiga, bukan angka resmi Rockstar atau Take-Two, sehingga masih bisa berubah ketika laporan resmi berikutnya keluar. Estimasi yang sama menyebut PlayStation 5 menyumbang sekitar 75,7 persen penjualan, atau sekitar 40 juta kopi, sementara Xbox Series X|S sekitar 24,3 persen, atau sekitar 13 juta kopi.",
+        "Rekor tidak berhenti di penjualan. Firma Streams Charts mencatat sekitar 7,9 juta penonton bersamaan di semua platform streaming dalam 24 jam pertama, dengan total 125,47 juta jam ditonton pada hari pertama. Di sisi lain, DE-CIX, pengelola pertukaran internet, mencatat lalu lintas gabungan tertinggi yang pernah mereka ukur, yaitu 33,03 terabit per detik, pada malam 18 November, tepat sebelum peluncuran.",
+        "Apa arti angka-angka ini bagi pemain? Pertama, peluncuran sebesar ini menjelaskan antrean unduhan dan beban server yang padat pada hari-hari pertama, karena puluhan juta pemain mengunduh dan memainkan game yang sama dalam waktu bersamaan. Kedua, perbandingan antar platform menunjukkan sebagian besar pemain minggu pertama bermain di PlayStation 5. Ketiga, angka estimasi pihak ketiga perlu dibaca dengan hati-hati: angka resmi hari pertama dari Take-Two tetap menjadi patokan yang paling bisa dipegang sampai ada pengumuman resmi berikutnya.",
+        "Bagi yang belum membeli, rekor ini tidak mengubah isi gamenya. GTA 6 tetap dibanderol 79,99 dolar Amerika Serikat untuk edisi standar dan tersedia di PlayStation 5 dan Xbox Series X|S, dengan cerita Lucia Caminos dan Jason Duval di negara bagian Leonida. Yang berubah adalah konteksnya: menurut Take-Two, game ini kini tercatat sebagai peluncuran hiburan terbesar sepanjang sejarah, dan minggu pertamanya menjadi tolok ukur baru yang harus dikejar industri game."
+      ],
+      "readMinutes": 2,
+      "_words": 400,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gta-6-pecahkan-rekor-penjualan-minggu-pertama.jpg",
+      "alt": "Ilustrasi GTA 6 Pecahkan Rekor: Penjualan Minggu Pertama dan Angka di Baliknya NusaTrance"
     }
   ]
 }

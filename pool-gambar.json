@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T10:16:47",
+  "generated": "2026-12-03T12:45:17",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -4872,6 +4872,19 @@
         {
           "file": "img/pool/rinaldy-yunardi-chronos-2026.jpg",
           "source_slug": "rinaldy-yunardi-chronos-2026",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "gta-6-penjualan-rekor": {
+      "aliases": [
+        "gta-6-penjualan-rekor"
+      ],
+      "images": [
+        {
+          "file": "gta-6-pecahkan-rekor-penjualan-minggu-pertama.jpg",
+          "source_slug": "gta-6-pecahkan-rekor-penjualan-minggu-pertama",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
