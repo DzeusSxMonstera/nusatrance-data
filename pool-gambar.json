@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T02:39:14",
+  "generated": "2026-12-03T02:44:29",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -670,6 +670,12 @@
           "file": "film-20261121.jpg",
           "source_slug": "film-menang-untuk-kalah-tayang-bioskop",
           "first_used": "2026-11-21",
+          "last_used": "2026-12-03"
+        },
+        {
+          "file": "jaff-21-festival-film-20261203.jpg",
+          "source_slug": "jaff-21-254-film",
+          "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
       ]
@@ -1421,6 +1427,12 @@
           "source_slug": "influenza-1527-kasus-2026",
           "first_used": "2026-11-29",
           "last_used": "2026-11-29"
+        },
+        {
+          "file": "influenza-musim-hujan-20261203.jpg",
+          "source_slug": "influenza-musim-hujan-23-persen",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
         }
       ]
     },
@@ -2645,6 +2657,19 @@
         {
           "file": "pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal.jpg",
           "source_slug": "pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal",
+          "first_used": "2026-12-03",
+          "last_used": "2026-12-03"
+        }
+      ]
+    },
+    "Longsor": {
+      "aliases": [
+        "longsor"
+      ],
+      "images": [
+        {
+          "file": "longsor-banjarnegara-k9-20261203.jpg",
+          "source_slug": "longsor-banjarnegara-k9-muara-serayu",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
         }
