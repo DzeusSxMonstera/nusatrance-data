@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:13:21",
+  "generated": "2026-12-04T16:03:40",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5409,6 +5409,19 @@
           "source_slug": "tottenham-imbang-fulham-1-1",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "contoh soal latihan twk": {
+      "aliases": [
+        "contoh soal latihan twk"
+      ],
+      "images": [
+        {
+          "file": "contoh-soal-latihan-twk-cpns-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-twk-cpns-dan-pembahasannya",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     }
