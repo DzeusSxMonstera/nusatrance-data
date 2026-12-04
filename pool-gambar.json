@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:46:40",
+  "generated": "2026-12-04T21:18:35",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5433,6 +5433,49 @@
         {
           "file": "img/pool/mengenal-lucia-dan-jason-dua-protagonis-gta-6.jpg",
           "source_slug": "mengenal-lucia-dan-jason-dua-protagonis-gta-6",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "cpns2026": {
+      "aliases": [
+        "cpns2026"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cpns2026-formasi.jpg",
+          "source_slug": "cpns2026-formasi",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/cpns2026-target.jpg",
+          "source_slug": "cpns2026-target",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/cpns2026-gaji.jpg",
+          "source_slug": "cpns2026-gaji",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/cpns2026-jadwal.jpg",
+          "source_slug": "cpns2026-jadwal",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/cpns2026-dokumen.jpg",
+          "source_slug": "cpns2026-dokumen",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/cpns2026-sscasn.jpg",
+          "source_slug": "cpns2026-sscasn",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
