@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T00:05:55",
+  "generated": "2026-12-04T00:09:36",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -3107,6 +3107,12 @@
           "source_slug": "cara-menyiram-tanaman-saat-kita-pergi-liburan",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "img/pool/tanaman-yang-cocok-untuk-kamar-yang-minim-cahaya.jpg",
+          "source_slug": "tanaman-yang-cocok-untuk-kamar-yang-minim-cahaya",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     },
@@ -5215,6 +5221,19 @@
         {
           "file": "img/pool/cara-menjawab-soal-twk-yang-jawabannya-mirip-semua.jpg",
           "source_slug": "cara-menjawab-soal-twk-yang-jawabannya-mirip-semua",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "clickbait": {
+      "aliases": [
+        "clickbait"
+      ],
+      "images": [
+        {
+          "file": "img/pool/apa-itu-clickbait-dan-cara-mengenalinya-dari-judul.jpg",
+          "source_slug": "apa-itu-clickbait-dan-cara-mengenalinya-dari-judul",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
