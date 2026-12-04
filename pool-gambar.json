@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T10:35:10",
+  "generated": "2026-12-04T12:54:19",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5259,6 +5259,19 @@
         {
           "file": "img/pool/cara-mengatasi-gangguan-saat-mengunduh-update-gta-6.jpg",
           "source_slug": "cara-mengatasi-gangguan-saat-mengunduh-update-gta-6",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "gta-6-edisi": {
+      "aliases": [
+        "gta-6-edisi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-edisi-standard-vs-ultimate-mana-yang-layak-dibeli.jpg",
+          "source_slug": "gta-6-edisi-standard-vs-ultimate-mana-yang-layak-dibeli",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
