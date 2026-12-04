@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T08:01:10",
+  "generated": "2026-12-04T10:35:10",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -197,7 +197,7 @@
           "file": "bei-suspensi-5-saham-free-float.jpg",
           "source_slug": "bei-suspensi-5-saham-free-float",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-04"
         },
         {
           "file": "bi-rate-naik-jadi-6-persen.jpg",
@@ -1377,6 +1377,12 @@
           "source_slug": "pleno-mpr-putuskan-cawapres-pks-rapat",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "mpr-mufakat-voting-cadangan.jpg",
+          "source_slug": "mpr-mufakat-voting-cadangan",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     },
@@ -7753,6 +7759,46 @@
     "gaia-dr4-peta-28-miliar-bintang": {
       "file": "gaia-dr4-peta-28-miliar-bintang.jpg",
       "title": "Gaia: Peta 2,8 Miliar Bintang",
+      "first_used": "2026-12-04"
+    },
+    "papua-64-tewas-11111-mengungsi": {
+      "file": "papua-64-tewas-11111-mengungsi.jpg",
+      "title": "Papua: 64 Tewas, 11.111 Mengungsi",
+      "first_used": "2026-12-04"
+    },
+    "mapolres-bengkayang-dibakar-massa": {
+      "file": "mapolres-bengkayang-dibakar-massa.jpg",
+      "title": "Mapolres Bengkayang Dibakar Massa",
+      "first_used": "2026-12-04"
+    },
+    "avengers-doomsday-war-tiket": {
+      "file": "avengers-doomsday-war-tiket.jpg",
+      "title": "Avengers: Doomsday, War Tiket Dimulai",
+      "first_used": "2026-12-04"
+    },
+    "mpr-mufakat-voting-cadangan": {
+      "file": "mpr-mufakat-voting-cadangan.jpg",
+      "title": "MPR: Mufakat Dulu, Voting Cadangan",
+      "first_used": "2026-12-04"
+    },
+    "batita-cipete-dugaan-tppo": {
+      "file": "batita-cipete-dugaan-tppo.jpg",
+      "title": "13 Batita Cipete: Dugaan TPPO",
+      "first_used": "2026-12-04"
+    },
+    "sopir-jaklingko-dipecat-permanen": {
+      "file": "sopir-jaklingko-dipecat-permanen.jpg",
+      "title": "Sopir JakLingko Dipecat Permanen",
+      "first_used": "2026-12-04"
+    },
+    "planet-x2-luar-neptunus": {
+      "file": "planet-x2-luar-neptunus.jpg",
+      "title": "Planet X2 di Luar Neptunus",
+      "first_used": "2026-12-04"
+    },
+    "gemini-4-live-039-detik": {
+      "file": "gemini-4-live-039-detik.jpg",
+      "title": "Gemini 4 Live: Suara 0,39 Detik",
       "first_used": "2026-12-04"
     }
   }

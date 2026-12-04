@@ -1,150 +1,167 @@
 {
   "edition": {
     "date": "Jumat, 4 Desember 2026",
-    "label": "Edisi Pagi"
+    "label": "Edisi Malam"
   },
   "ticker": [
-    "Kerusuhan Wamena: 36 Tewas, 8.058 Mengungsi",
-    "Banjir Sumatera: 770 Tewas, 463 Hilang",
-    "Prabowo Pecat Jenderal Bintang 4",
-    "Newcastle Bungkam MU 2-1",
-    "Chip Nvidia Diselundupkan ke China",
-    "L'Arc-en-Ciel Kembali ke Jakarta",
-    "Pidana Mati: Eksekusi Maks 30 Hari",
-    "Gaia: Peta 2,8 Miliar Bintang"
+    "Papua: 64 Tewas, 11.111 Mengungsi",
+    "Mapolres Bengkayang Dibakar Massa",
+    "Avengers: Doomsday, War Tiket Dimulai",
+    "MPR: Mufakat Dulu, Voting Cadangan",
+    "13 Batita Cipete: Dugaan TPPO",
+    "Sopir JakLingko Dipecat Permanen",
+    "Planet X2 di Luar Neptunus",
+    "Gemini 4 Live: Suara 0,39 Detik"
   ],
   "headlines": [
     {
-      "slug": "kerusuhan-wamena-36-tewas",
+      "slug": "papua-64-tewas-11111-mengungsi",
       "cat": "Peristiwa",
-      "title": "Kerusuhan Wamena: 36 Tewas, 8.058 Mengungsi",
-      "excerpt": "36 tewas, 8.058 mengungsi; pemerintah sebut 38, media lokal sebut 53.",
+      "title": "Papua: 64 Tewas, 11.111 Mengungsi",
+      "excerpt": "62 di Papua + 2 di Kendari; Wamena terbanyak 39.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kerusuhan-wamena-36-tewas.jpg",
-      "alt": "Jalan kota dataran tinggi Papua dengan asap tipis dari ruko terbakar di kejauhan, perbukitan hijau dan langit biru cerah",
-      "score": 9,
-      "body": [
-        "Data Kepolisian Resor Jayawijaya dan Rumah Sakit Umum Daerah (RSUD) Wamena mencatat sedikitnya 36 orang tewas dalam kerusuhan di Wamena, Kabupaten Jayawijaya, Papua Pegunungan. Kerusuhan pecah pada Selasa, 1 Desember 2026, sekitar pukul 10.00 hingga 15.00 WIT. Menurut Kompas TV, ke-36 korban terdiri atas 28 laki-laki dan delapan perempuan, termasuk dua balita. Jurnalis BBC News Indonesia di Wamena, Stefanus Tarsi, yang menghitung sendiri jumlah korban di RSUD Wamena, menyebut mayoritas korban meninggal akibat luka bacok senjata tajam.",
-        "Sebanyak 8.058 warga mengungsi akibat memburuknya situasi keamanan di Wamena, menurut Detik.com. Mereka tersebar di Mapolres, Kodim, masjid, dan gereja. Di antara korban terdapat satu keluarga perantau asal Probolinggo, Jawa Timur, Agus Wahyudi dan Rosida, yang tewas akibat luka senjata tajam; kedua anak mereka, usia empat dan tujuh tahun, sempat terpisah sebelum ditemukan selamat. Ikatan Keluarga Minang juga melaporkan tiga anggotanya tewas, termasuk seorang bayi berusia enam bulan.",
-        "Hingga Kamis malam, 3 Desember, belum ada angka resmi tunggal untuk total korban tewas di seluruh Papua. Kantor Kementerian Koordinator Bidang Politik dan Keamanan (Kemenko Polkam) menyampaikan kepada Amnesty International bahwa sedikitnya 38 orang tewas hingga Rabu malam, termasuk satu orang di Kendari, dengan 80 orang luka-luka dan 9.172 orang mengungsi. Komnas HAM perwakilan Papua memperkirakan sekitar 40 tewas di sedikitnya enam wilayah, sementara sejumlah media lokal menyebut sedikitnya 53 tewas, delapan di antaranya anak-anak. Angka media lokal itu belum terverifikasi secara independen.",
-        "Dugaan pemicu kerusuhan adalah hoaks bahwa 18 mahasiswa Papua tewas di Kendari, Sulawesi Tenggara. Menko Polkam Dudung Abdurachman menyatakan penyebaran hoaks itu diduga kuat memicu meluasnya kekerasan, padahal korban tewas di Kendari sebelum mahasiswa Muhammad Nachwareza meninggal Kamis pagi setelah dirawat, hanya satu orang, Novison Pigai. Presiden Prabowo Subianto memerintahkan aparat memulihkan ketertiban dan mengusut tuntas kekerasan itu. Kapolri Jenderal Suyudi Ario Seto, Panglima TNI Jenderal Agus Subiyanto, dan Kepala BIN Muhammad Herindra meninjau Wamena pada Kamis pagi, dan Polri mengerahkan 300 personel tambahan ke Papua."
-      ]
-    },
-    {
-      "slug": "banjir-sumatera-770-tewas-pagi",
-      "cat": "Bencana",
-      "title": "Banjir Sumatera: 770 Tewas, 463 Hilang",
-      "excerpt": "BNPB koreksi dashboard 810 jadi 770 tervalidasi; 463 hilang.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-770-tewas-pagi.jpg",
-      "alt": "Tim SAR dengan perahu oranye menyusuri jalan banjir di kota Sumatera setelah hujan reda, langit cerah",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/papua-64-tewas-11111-mengungsi.jpg",
+      "alt": "Kota dataran tinggi Papua dari udara dengan perbukitan hijau dan kolom asap tipis di kejauhan, langit biru cerah",
       "score": 10,
       "body": [
-        "Badan Nasional Penanggulangan Bencana (BNPB) mengoreksi angka korban banjir bandang dan longsor di Aceh, Sumatera Utara, dan Sumatera Barat menjadi 770 orang meninggal dunia dan 463 orang masih hilang. Koreksi itu diumumkan Kepala Pusat Data, Informasi dan Komunikasi Kebencanaan BNPB Abdul Muhari dalam konferensi pers pada Kamis sore, 3 Desember 2026, setelah dashboard daring BNPB sempat menampilkan 810 korban meninggal. Muhari menegaskan angka 810 itu merupakan data yang sudah masuk secara daring dan belum melewati validasi.",
-        "Rincian angka tervalidasi menurut provinsi adalah Aceh 277 meninggal dan 193 hilang, Sumatera Utara 299 meninggal dan 159 hilang, serta Sumatera Barat 194 meninggal dan 111 hilang. Angka itu berbeda dari data yang beredar pada Kamis pagi, ketika dashboard Pusat Data, Informasi dan Komunikasi Bencana (Pusdatin) masih mencatat 753 orang meninggal dan 650 orang hilang. Sepanjang hari angka di dashboard bergerak naik hingga sempat menyentuh 810, sebelum posko terpadu di tiga provinsi memvalidasinya menjadi 770 meninggal dan 463 hilang.",
-        "Selain korban jiwa, bencana ini berdampak luas. Sekitar 3,3 juta jiwa terdampak dan 1,1 juta orang mengungsi di tiga provinsi. Sebanyak 9.400 rumah dilaporkan rusak, dengan rincian 3.600 rusak berat, 2.100 rusak sedang, dan 3.700 rusak ringan. Lembaga Celios memperkirakan kerugian ekonomi akibat bencana ini mencapai Rp68,67 triliun. Bencana dipicu hujan dengan intensitas sangat tinggi sejak 22 November 2026 akibat Siklon Senyar yang terbentuk di Selat Malaka.",
-        "Hingga Kamis malam, pemerintah pusat belum menetapkan banjir dan longsor di Sumatera sebagai bencana nasional, meski desakan dari berbagai pihak terus menguat. Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (PMK) Pratikno menyatakan penanganan sudah dilakukan secara nasional atas perintah Presiden Prabowo Subianto, dengan seluruh kementerian dan lembaga diperintahkan mengerahkan sumber daya secara maksimal. BNPB menyatakan pencarian korban hilang masih berjalan dan data masih dapat berubah seiring pencarian serta pembukaan akses ke wilayah yang sebelumnya terisolasi."
+        "Polri memutakhirkan jumlah korban kerusuhan di Papua menjadi 64 orang tewas, terdiri dari 62 orang di Papua dan 2 orang di Kendari, Sulawesi Tenggara. Data terbaru itu disampaikan Kepala Divisi Humas Polri Irjen Johnny Eddizon Isir dalam konferensi pers di Mapolda Papua pada Jumat 4 Desember 2026 pukul 13.50 WIT. Angka ini naik tajam dari data yang dipakai edisi pagi, yakni 36 orang tewas di Wamena, dan menjadi perkembangan paling besar dari cerita yang sama dalam satu hari.",
+        "Rincian korban menurut data Polri: Wamena mencatat 39 orang tewas, jumlah terbanyak di antara wilayah lain. Sebanyak 69 orang luka-luka, terdiri dari 54 warga sipil, 2 anggota TNI, dan 13 anggota Polri. Sebanyak 11.111 warga mengungsi, dengan rincian Wamena 8.722 orang, Nabire 1.170 orang, Oksibil 771 orang, dan Kenyam 448 orang. Sebanyak 277 bangunan rusak, ditambah 95 sepeda motor dan 23 mobil rusak. Penyidik menangani 14 tempat kejadian perkara di Wamena.",
+        "Pemicu kerusuhan diduga hoaks yang menyebut 18 mahasiswa Papua tewas di Kendari, kabar yang sudah dibantah polisi dan Kementerian Komunikasi dan Digital. Bareskrim menangkap dua terduga penyebar hoaks itu, satu dari Papua dan satu dari Jakarta, menurut konfirmasi Kapolresta Kendari Kombes Safi'i Nafsikin. Ketua Komisi III DPR Habiburokhman menduga ada kepentingan di balik bentrokan, misalnya tambang ilegal, tetapi dugaan itu belum menjadi kesimpulan resmi dan masih harus dibuktikan.",
+        "Ada perselisihan angka yang perlu dicatat. Media CNA pada 4 Desember pukul 10.47 masih menulis 47 orang tewas, tetapi angka itu lebih lama dari konferensi pers Polri pukul 13.50 WIT yang dipakai media lain, sehingga angka 64 yang dipakai. Presiden Prabowo memerintahkan Kapolri, Panglima TNI, dan aparat memulihkan keamanan secara tegas dan terukur. Sekitar 1.900 personel bantuan dikirim bertahap sejak 2 Desember, dan data korban masih bersifat sementara serta dapat berubah seiring terbukanya akses ke lapangan."
       ]
     },
     {
-      "slug": "prabowo-pecat-jenderal-bintang-4",
-      "cat": "Politik",
-      "title": "Prabowo Pecat Jenderal Bintang 4",
-      "excerpt": "Sinyal 6-9 jenderal lagi menyusul; menteri sudah diserahkan ke Kejagung.",
+      "slug": "mapolres-bengkayang-dibakar-massa",
+      "cat": "Peristiwa",
+      "title": "Mapolres Bengkayang Dibakar Massa",
+      "excerpt": "Pemicu tangkap dua bos tambang emas ilegal; 7 aparat luka.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-pecat-jenderal-bintang-4.jpg",
-      "alt": "Panggung forum internasional di Bali dengan bendera merah putih dan podium kosong, dinding kaca menghadap taman tropis",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mapolres-bengkayang-dibakar-massa.jpg",
+      "alt": "Kantor polisi kecil dengan kerusakan akibat kebakaran dan selang pemadam di tanah, langit biru cerah",
       "score": 9,
       "body": [
-        "Presiden Prabowo Subianto mengungkapkan telah memecat seorang jenderal polisi bintang empat. Pernyataan itu disampaikan dalam pidatonya di New Asia Forum 2026 di Nusa Dua, Bali, pada Kamis, 3 Desember 2026. Prabowo berkata, saya telah memecat seorang jenderal polisi bintang empat, saya tidak tahu berapa banyak lagi yang akan menyusul, mungkin enam atau sembilan orang atau lebih, bahkan jenderal militer pun telah saya pecat.",
-        "Pernyataan itu disampaikan setelah mantan Kapolri Listyo Sigit Prabowo dijatuhi pemecatan tidak dengan hormat lewat sidang Komisi Kode Etik Polri pada 30 November 2026. Pengakuan Prabowo di forum internasional itu menjadi perkembangan baru, bukan pengulangan berita pemecatan Listyo Sigit. Forum New Asia Forum 2026 digelar oleh Danantara Indonesia pada 3 sampai 4 Desember 2026 dan dihadiri tokoh dari berbagai negara.",
-        "Dalam pidato yang sama, Prabowo juga menyebut telah menyerahkan sejumlah pejabat publik, termasuk para menteri, ke Kejaksaan Agung dan pengadilan. Ia berkata, saya telah mengirim mereka ke jaksa agung, saya telah mengirim mereka ke pengadilan, para menteri. Pernyataan itu menegaskan sikap pemerintah yang menyatakan pemberantasan korupsi dilakukan tanpa pandang bulu, termasuk terhadap pejabat yang dekat dengan lingkaran kekuasaan.",
-        "Prabowo juga menyinggung dugaan korupsi di lembaga pelaksana program Makan Bergizi Gratis. Dua pejabat yang diduga terlibat disebut merupakan mantan anggota tim kampanyenya. Sehari sebelum forum, Kejaksaan Agung memastikan berkas perkara dugaan korupsi tata kelola program itu yang menjerat mantan Kepala Badan Gizi Nasional Dadan Hindayana akan segera dilimpahkan ke pengadilan. Perkembangan ini menunjukkan rangkaian penindakan terhadap pejabat tinggi masih berlanjut dan diperkirakan menjadi sorotan publik dalam beberapa pekan ke depan."
+        "Ratusan warga menyerbu dan membakar Mapolres Bengkayang, Kalimantan Barat, pada Kamis 3 Desember 2026 sekitar pukul 18.10 sampai 18.30 WIB. Aksi itu terjadi setelah tim Direktorat Tindak Pidana Tertentu Bareskrim Polri menangkap Marsel, yang bernama lengkap Marselinus, dan Michael, dua orang yang diduga bos tambang emas ilegal. Penangkapan itu memicu kemarahan massa yang kemudian menyerang markas kepolisian setempat.",
+        "Tujuh aparat luka-luka akibat pemukulan dalam peristiwa itu, terdiri dari 6 anggota Polri dan 1 anggota TNI. Di antara korban luka ada Kompol Sri Handoko yang menerima 5 jahitan di kepala, serta Iptu Oman Kurniawan, Iptu Dwi Bhanu, Bripka Gideon, dan Briptu Debi Sinaga. Sejumlah ruangan rusak, yakni ruang Wakapolres, Satlantas, Intelkam, Binmas, perencanaan, sekretariat, dan bagian umum. Puluhan kaca, komputer, printer, pendingin ruangan, dan kamera pengawas ikut rusak.",
+        "Kapolres Bengkayang AKBP Syahirul Awab sempat berdialog dengan massa dan mengaku tim Bareskrim tidak berkoordinasi dulu dengan Polres sebelum melakukan penangkapan. Kapolda Kalimantan Barat Irjen Albert Teddy Benhard Sianipar menegaskan kekerasan dan perusakan tidak dapat dibenarkan, apa pun latar belakangnya. Polisi masih mendata kerugian dan menangani para pelaku perusakan.",
+        "Penangkapan Marsel dan Michael terkait pertambangan emas tanpa izin dan dugaan perdagangan emas ilegal ke luar negeri. Michael sebelumnya terlibat kericuhan dan penyanderaan lima pegawai Bea Cukai di Pos Lintas Batas Negara Aruk, Sambas, pada 2 November 2026. Klaim yang menyebut kantor Polres kini rata dengan tanah ditolak, karena bertentangan dengan pendataan Polda Kalimantan Barat yang mencatat kerusakan sejumlah ruangan, bukan bangunan yang rata dengan tanah."
       ]
     },
     {
-      "slug": "newcastle-bungkam-mu-2-1",
-      "cat": "Olahraga",
-      "title": "Newcastle Bungkam MU 2-1",
-      "excerpt": "Harvey Barnes borong dua gol; MU 11 laga tanpa kemenangan.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/newcastle-bungkam-mu-2-1.jpg",
-      "alt": "Stadion sepak bola dengan rumput hijau dan bola di titik penalti, tribun garis hitam-putih",
-      "score": 9,
-      "body": [
-        "Newcastle United membungkam Manchester United 2-1 di St James' Park, Newcastle, pada Kamis dini hari, 3 Desember 2026. Laga pekan ke-13 Premier League 2026/2027 itu dimenangi tuan rumah lewat dua gol Harvey Barnes pada menit ke-30 dan menit ke-85. Manchester United hanya mampu memperkecil ketertinggalan lewat sundulan Luke Shaw pada menit ke-88, menyambut umpan silang Bryan Mbeumo.",
-        "Kekalahan ini memperpanjang rekor tanpa kemenangan Manchester United menjadi 11 pertandingan di semua ajang. Hasil itu juga menjadi kekalahan ketiga beruntun Setan Merah di Liga Inggris. Menurut Reuters, manajer Mauricio Pochettino mencatatkan start terburuk bagi manajer mana pun dalam sejarah modern klub, dan pembicaraan soal ancaman degradasi mulai muncul di kalangan pengamat dan pendukung.",
-        "Newcastle tampil efektif di hadapan pendukungnya sendiri. Dua gol Barnes memastikan tiga poin penting bagi The Magpies di tengah persaingan papan tengah dan atas klasemen. Bagi Manchester United, kekalahan ini menambah tekanan besar pada Pochettino dan skuadnya, yang sebelumnya juga menelan kekalahan telak 0-4 dari Brentford pada laga lain musim ini.",
-        "Manchester United dijadwalkan menjamu Coventry City pada Sabtu, 5 Desember 2026. Laga itu menjadi kesempatan bagi Pochettino untuk memutus rangkaian hasil buruk dan meredam sorotan terhadap posisinya. Sementara itu, Newcastle akan berupaya menjaga momentum kemenangan saat melanjutkan perjuangan di Liga Inggris pekan berikutnya."
-      ]
-    },
-    {
-      "slug": "chip-nvidia-diselundupkan-china",
-      "cat": "Teknologi",
-      "title": "Chip Nvidia Diselundupkan ke China",
-      "excerpt": "Di bawah sumpah di Senat AS; Megaspeed diduga alihkan chip US$4,6 miliar.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chip-nvidia-diselundupkan-china.jpg",
-      "alt": "Close-up makro chip prosesor komputer modern dengan sirkuit bercahaya di atas meja terang",
-      "score": 9,
-      "body": [
-        "CEO Nvidia Jensen Huang mengakui di bawah sumpah di hadapan Komite Perbankan Senat Amerika Serikat pada Kamis, 3 Desember 2026, bahwa chip kecerdasan buatan (AI) perusahaannya diselundupkan ke China. Sidang yang berlangsung sekitar tiga jam itu menjadi titik balik, karena Huang selama bertahun-tahun membantah adanya pengalihan chip Nvidia ke China. Ia berkata, dengan menyesal, saya percaya bahwa komputer-komputer yang berisi chip kami sedang diselundupkan.",
-        "Senator Elizabeth Warren menuding Huang berbohong kepada publik, pemerintah, dan investor. Warren mengingatkan Huang pernah berkata tidak ada bukti pengalihan chip pada Mei 2025, dan menyatakan sudah menelusuri semua kekhawatiran dalam sebuah wawancara pada November 2025. Senator dari dua partai ikut menyoroti kesaksian itu, dan Senat meminta Nvidia mengawetkan semua catatan sejak 1 Januari 2023 serta memberikan konfirmasi tertulis paling lambat 10 Desember 2026.",
-        "Sorotan utama tertuju pada Megaspeed, perusahaan komputasi awan asal Singapura yang menjadi pelanggan Nvidia. Menurut Warren, Megaspeed membeli chip Nvidia senilai lebih dari 4,6 miliar dolar Amerika Serikat dan diduga mengalihkannya ke China. Huang mengaku tahu ada penyelidikan pemerintah Amerika Serikat soal Megaspeed sejak 2024. Ia juga mengaku memiliki hubungan pribadi pada 2024 hingga awal 2026 dengan Alice Huang, mantan eksekutif Megaspeed yang menurut pejabat Amerika Serikat pernah berhubungan dengan dinas intelijen China.",
-        "Sebagai tanggapan, Nvidia membentuk tiga jabatan baru, yaitu chief compliance officer, chief security officer, dan wakil presiden intelijen global, serta mengembangkan teknologi bernama Fleet Intelligence untuk melacak chip. Isu ini ikut menekan perdagangan saham-saham AI pada 3 Desember, termasuk saham Nvidia sendiri. Ada pula seruan agar Senat memanggil dewan direksi Nvidia untuk dimintai keterangan lebih lanjut."
-      ]
-    },
-    {
-      "slug": "larc-en-ciel-kembali-jakarta",
+      "slug": "avengers-doomsday-war-tiket",
       "cat": "Entertainment",
-      "title": "L'Arc-en-Ciel Kembali ke Jakarta",
-      "excerpt": "Tur 35 tahun di Stadion Madya GBK, 27 Maret 2027; tiket mulai 12 Desember.",
+      "title": "Avengers: Doomsday, War Tiket Dimulai",
+      "excerpt": "Presale dibuka hari ini; tayang 24 jam mulai 16 Desember.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/larc-en-ciel-kembali-jakarta.jpg",
-      "alt": "Panggung konser stadion terbuka dengan lampu panggung warna-warni dan langit biru cerah",
-      "score": 8,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/avengers-doomsday-war-tiket.jpg",
+      "alt": "Antrean penonton bioskop di atrium modern dengan poster film superhero bercahaya",
+      "score": 9,
       "body": [
-        "Band rock legendaris Jepang L'Arc-en-Ciel kembali konser di Jakarta pada Sabtu, 27 Maret 2027. Konser bertajuk 35th L'Anniversary TOUR -BEYOND- in JAKARTA itu akan digelar di Stadion Madya, Gelora Bung Karno, Jakarta, mulai pukul 20.00 WIB. Pengumuman disampaikan promotor Live Nation dan TEM Presents pada Kamis, 3 Desember 2026.",
-        "Kunjungan ini menjadi yang pertama setelah 15 tahun. Terakhir kali L'Arc-en-Ciel tampil di Jakarta adalah pada 2012, lewat WORLD TOUR 2012 pada 2 Mei 2012 di Lapangan D Senayan, yang dihadiri sekitar 10.000 penonton. Kembalinya band itu ke Indonesia menjadi bagian dari tur perayaan 35 tahun karier mereka, yang juga menyambangi Taipei, Taipei Arena, pada 6 sampai 7 Maret 2027.",
-        "Formasi L'Arc-en-Ciel masih diisi Hyde sebagai vokalis, Ken sebagai gitaris, Tetsuya sebagai bassis, dan Yukihiro sebagai drummer. Band yang terbentuk pada 1991 itu dikenal luas di Asia lewat lagu-lagu rock dan balada mereka, dan memiliki basis penggemar besar di Indonesia sejak era 2000-an. Pengumuman konser Jakarta langsung ramai dibicarakan penggemar di media sosial.",
-        "Tiket konser mulai dijual untuk umum pada Sabtu, 12 Desember 2026, pukul 14.00 WIB melalui situs LArc-en-Ciel-Jakarta.com. Promotor belum merinci kategori dan harga tiket pada pengumuman awal. Penggemar yang ingin menyaksikan konser ini diimbau memantau kanal resmi promotor agar tidak tertipu calo dan tautan penjualan palsu."
+        "Presale film Avengers: Doomsday dibuka pada Jumat 4 Desember 2026 untuk penayangan 16 sampai 22 Desember. Film ini tayang di Indonesia pada 16 Desember 2026, dua hari lebih cepat dari Amerika Serikat yang dijadwalkan tayang pada 18 Desember. Pembukaan penjualan tiket langsung disambut antusiasme penggemar, dan sejumlah sesi awal dilaporkan habis dalam waktu singkat.",
+        "CGV menyiapkan pemutaran 24 jam di 12 lokasi pada hari pertama, antara lain Grand Indonesia, FX Sudirman, Pacific Place, Central Park, dan Paris Van Java. Cinepolis menyiapkan pemutaran 24 jam di 9 lokasi. Format yang tersedia meliputi Regular 2D, 4DX, 4DX 3D, ScreenX, dan IMAX, sehingga penonton bisa memilih pengalaman menonton sesuai keinginan dan anggaran.",
+        "Kursi Infinity Vision di The Premiere XXI seharga Rp550.000 menjadi yang paling diburu. Sesi pukul 08.00 sampai 10.00 dan pukul 12.00 sampai 14.00 pada 16 Desember langsung ludes. Film ini disutradarai Anthony dan Joe Russo, dengan Robert Downey Jr. yang tampil sebagai Doctor Doom, tokoh yang selama ini dikenal penggemar sebagai penjahat besar dalam semesta Marvel.",
+        "Daftar lokasi yang menayangkan film ini selama 24 jam masih bisa bertambah menurut pengumuman resmi dari pihak bioskop, sehingga penggemar diimbau memantau kanal resmi CGV dan Cinepolis. Tingginya permintaan pada hari pertama presale menunjukkan film ini menjadi salah satu tontonan yang paling ditunggu pada akhir tahun 2026, setelah penantian panjang penggemar sejak film Avengers terakhir."
       ]
     },
     {
-      "slug": "ruu-pidana-mati-eksekusi-30-hari",
+      "slug": "mpr-mufakat-voting-cadangan",
+      "cat": "Politik",
+      "title": "MPR: Mufakat Dulu, Voting Cadangan",
+      "excerpt": "Pleno 7 Desember, paripurna 11 Desember; Amran 1, Sugiono 2.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-mufakat-voting-cadangan.jpg",
+      "alt": "Gedung parlemen Indonesia dengan bendera merah putih, langit biru cerah",
+      "score": 8,
+      "body": [
+        "Panitia Ad Hoc MPR menyepakati musyawarah mufakat sebagai jalur utama pemilihan wakil presiden pengganti Gibran Rakabuming Raka, dengan pemungutan suara atau voting sebagai cadangan bila mufakat tidak tercapai. Kesepakatan itu diambil dalam rapat panitia dan laporannya dibawa ke rapat gabungan pada Senin 7 Desember 2026, sebelum diputuskan dalam Sidang Paripurna Istimewa pada Jumat 11 Desember 2026.",
+        "Dua calon wakil presiden yang akan dipilih adalah Andi Amran Sulaiman, yang ditetapkan sebagai calon nomor urut 1, dan Sugiono, calon nomor urut 2. Keduanya diusulkan Presiden Prabowo pada 23 November 2026 dan dinyatakan memenuhi syarat pada 1 Desember 2026. Gibran sendiri menyerahkan surat pengunduran diri pada 12 November 2026, sehingga kursi wakil presiden harus segera diisi melalui mekanisme MPR.",
+        "Musyawarah mufakat harus bulat, melibatkan 8 fraksi dan kelompok DPD. Bila mufakat buntu, voting menjadi jalan keluar dengan prinsip satu anggota satu suara, langsung, bebas, dan rahasia. Tiap calon diberi waktu paling lama 10 menit untuk memaparkan visi dan programnya tanpa tanya jawab, dan seluruh proses pemilihan disiarkan televisi agar bisa disaksikan publik.",
+        "Ada perselisihan yang masih terbuka soal mekanisme ini. Fraksi PDIP melalui Ahmad Basarah menolak musyawarah dan menuntut voting, sementara Gerindra dan Demokrat justru mengusulkan voting. Kesepakatan panitia yang mengutamakan mufakat adalah jalan tengah yang masih bisa diperdebatkan dalam rapat gabungan 7 Desember, sehingga mekanisme final baru dipastikan setelah rapat pleno MPR hari itu."
+      ]
+    },
+    {
+      "slug": "batita-cipete-dugaan-tppo",
       "cat": "Hukum",
-      "title": "Pidana Mati: Eksekusi Maks 30 Hari",
-      "excerpt": "Tolok ukur kelakuan baik disepakati; nasib 683 terpidana mati jadi sorotan.",
+      "title": "13 Batita Cipete: Dugaan TPPO",
+      "excerpt": "Dievakuasi sehat; polisi selidiki asal-usul mereka.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ruu-pidana-mati-eksekusi-30-hari.jpg",
-      "alt": "Gedung pengadilan Indonesia dengan kolom tinggi dan patung timbangan keadilan di depannya, langit biru cerah",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/batita-cipete-dugaan-tppo.jpg",
+      "alt": "Jalan perumahan tenang di Jakarta Selatan dengan rumah dua lantai dan taman bermain kecil",
       "score": 8,
       "body": [
-        "Pemerintah menyetujui tolok ukur kelakuan baik bagi terpidana mati dalam rapat kerja Komisi III DPR di Senayan, Jakarta, pada Kamis, 3 Desember 2026. Kesepakatan itu dibahas dalam pembahasan Rancangan Undang-Undang tentang Tata Cara Pelaksanaan Pidana Mati, yang merupakan amanat Pasal 102 Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana.",
-        "Tolok ukur yang disepakati adalah selama masa percobaan 10 tahun, terpidana mati tidak melakukan tindak pidana baru yang diancam pidana penjara minimal lima tahun. Hal itu disampaikan Wakil Menteri Hukum Edward Omar Sharif Hiariej, yang akrab disapa Eddy Hiariej, dalam rapat kerja bersama DPR. Usulan Pasal 6a yang memuat parameter itu berasal dari Ketua Komisi III DPR Habiburokhman.",
-        "Pemerintah juga mengusulkan eksekusi dilaksanakan paling lama 30 hari setelah terpidana menerima pemberitahuan. Namun rumusan akhirnya belum diputuskan, karena dalam rapat pada 24 November lalu, Eddy menyebut hitungan 30 hari sejak Jaksa Agung menetapkan pelaksanaan putusan. Dua titik awal yang berbeda itu masih dibahas Panitia Kerja. Anggota Komisi III DPR Soedeson Tandra meminta RUU juga mengatur pendampingan dan hak terpidana, termasuk pembiayaan pendampingan dan pemberitahuan eksekusi 7 sampai 14 hari sebelumnya.",
-        "Pembahasan ini menyoroti nasib 683 terpidana mati yang tercatat di Indonesia per 6 Oktober 2026, berdasarkan Sistem Database Pemasyarakatan yang dikutip YLBHI. Dari jumlah itu, 133 orang telah menunggu lebih dari 10 tahun per 31 Desember 2025, menurut ICJR yang dikutip YLBHI. Nasib mereka akan sangat ditentukan oleh rumusan akhir RUU ini, terutama aturan masa percobaan 10 tahun dan mekanisme perubahan pidana mati menjadi pidana penjara seumur hidup bagi terpidana yang dinilai berkelakuan baik."
+        "Sebanyak 13 bayi di bawah tiga tahun ditemukan di sebuah yayasan di Cipete, Jakarta Selatan, dan Polda Metro Jaya menyelidiki dugaan perdagangan orang serta asal-usul mereka. Temuan ini bermula dari laporan masyarakat yang masuk pada 3 November 2026, lalu penyelidikan oleh Direktorat Reserse PPA dan PPO Polda Metro Jaya berjalan sejak 5 November 2026.",
+        "Ke-13 batita itu sudah dievakuasi ke Yayasan Sayap Ibu dalam kondisi sehat. Hal itu disampaikan Kepala Bidang Humas Polda Metro Jaya Kombes Budi Hermanto pada Kamis 3 Desember 2026. Penyidik kini mendalami pihak yang menitipkan anak-anak itu dan asal-usul mereka, termasuk siapa saja yang terlibat dalam pengelolaan yayasan tersebut.",
+        "Penyidik sudah meminta klarifikasi terhadap seorang perempuan berinisial DW sebanyak satu kali, dan pemeriksaan saksi lain dijadwalkan, termasuk bidan pengelola tempat vaksinasi yang terkait dengan anak-anak itu. Komisi Perlindungan Anak Indonesia dan UPT P2TP2A ikut terlibat dalam penanganan kasus ini, terutama untuk memastikan perlindungan dan pendampingan bagi ke-13 anak tersebut.",
+        "Anggota Komisi VIII DPR Matindas J. Rumambi mendesak pengusutan tuntas dan menyebut adanya indikasi sindikat atau adopsi ilegal, tetapi tuduhan perdagangan orang itu masih berstatus dugaan. Belum ada tersangka atau penetapan dalam kasus ini, dan yayasan tidak boleh disebut sebagai pelaku sebelum ada penetapan resmi dari penyidik."
       ]
     },
     {
-      "slug": "gaia-dr4-peta-28-miliar-bintang",
-      "cat": "Sains",
-      "title": "Gaia: Peta 2,8 Miliar Bintang",
-      "excerpt": "1,5 triliun pengamatan, 400 TB data; 550 planet raksasa baru.",
+      "slug": "sopir-jaklingko-dipecat-permanen",
+      "cat": "Peristiwa",
+      "title": "Sopir JakLingko Dipecat Permanen",
+      "excerpt": "Diduga main judi slot sambil nyetir; video viral.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gaia-dr4-peta-28-miliar-bintang.jpg",
-      "alt": "Kubah observatorium di pegunungan di bawah langit biru cerah dengan bintang samar terlihat",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sopir-jaklingko-dipecat-permanen.jpg",
+      "alt": "Minibus biru angkutan umum di jalan Jakarta, sopir terlihat dari belakang",
       "score": 8,
       "body": [
-        "Badan Antariksa Eropa (ESA) merilis Gaia Data Release 4 atau Gaia DR4 pada Rabu, 2 Desember 2026. Rilis ini disebut ESA sebagai rilis data utama pertama Gaia, dan ilmuwan proyek Johannes Sahlmann menyebutnya sebagai rilis yang menjadi alasan Gaia dibangun. Gaia DR4 memuat lebih dari 400 terabyte data hasil 66 bulan pengamatan, dari 25 Juli 2014 hingga 20 Januari 2020, dengan 1,5 triliun pengamatan atas 2,8 miliar bintang dan objek langit.",
-        "Volume data DR4 sekitar 40 kali lebih besar dari Data Release 3 yang hanya sekitar 10 terabyte. Rilis ini mengungkap sekitar 550 planet raksasa baru yang disebut hampir terkonfirmasi, sekitar 10.000 kandidat eksoplanet baru, dan katalog lubang hitam dorman yang bertambah menjadi 26 objek. Untuk pertama kalinya, data pengukuran individual atau epoch ikut dibuka, sehingga para astronom dapat menelusuri perubahan posisi dan kecerlangan objek dari waktu ke waktu.",
-        "Teleskop antariksa Gaia diluncurkan pada 19 Desember 2013 dan menyelesaikan fase pemindaian langit pada Januari 2025. Lebih dari 17.000 makalah ilmiah sudah memakai data Gaia hingga September 2026. Para ilmuwan memperkirakan DR4 akan memicu gelombang penemuan baru, mulai dari struktur Bima Sakti, sejarah tabrakan antargalaksi, hingga pencarian planet dan lubang hitam yang selama ini tersembunyi.",
-        "Rilis data final Gaia, DR5, yang mencakup seluruh 11 tahun misi, diperkirakan terbit pada 2030. Hingga saat itu, DR4 menjadi katalog langit terbesar dan terlengkap yang pernah dibuat manusia, dan tersedia terbuka bagi para peneliti di seluruh dunia, termasuk Indonesia. Para astronom Indonesia yang mempelajari galaksi dan eksoplanet dapat memanfaatkan data ini tanpa harus menunggu akses teleskop besar."
+        "Video seorang pramudi Mikrotrans JAK33 yang diduga bermain game mirip judi slot sambil mengemudi viral di Instagram pada Jumat 4 Desember 2026. Video itu direkam pada Kamis 3 Desember, menurut Kepala Departemen Humas dan CSR Transjakarta Ayu Wardhani. Rekaman itu langsung menuai kecaman karena pramudi terlihat tidak fokus pada jalan saat mengangkut penumpang.",
+        "Dalam video tersebut, ponsel diletakkan di balik setir dan layarnya menampilkan permainan yang diduga judi slot, sementara pramudi mengemudikan Mikrotrans rute Pulogadung sampai Kota, tepatnya Stasiun Kota. Aksi itu dinilai membahayakan keselamatan penumpang dan pengguna jalan lain, karena perhatian pengemudi terbelah antara jalan dan layar ponsel.",
+        "Transjakarta mengambil tindakan tegas dengan memberhentikan pramudi itu secara permanen dan memblokirnya dari seluruh ekosistem Transjakarta. Mitra operator terkait juga diblokir. Transjakarta menegaskan nol toleransi terhadap pelanggaran yang membahayakan keselamatan penumpang, dan sanksi ini diharapkan menjadi peringatan bagi seluruh pramudi di bawah naungannya.",
+        "Yang terverifikasi dalam kasus ini adalah pemecatan permanen dan pernyataan resmi Transjakarta. Jenis permainan yang tampil di layar ponsel masih berstatus diduga, karena belum ada keterangan resmi yang memastikan permainan itu adalah judi slot. Karena itu, pemberitaan wajib memakai kata diduga untuk permainan tersebut, sementara sanksi terhadap pramudi sudah pasti dan resmi."
+      ]
+    },
+    {
+      "slug": "planet-x2-luar-neptunus",
+      "cat": "Sains",
+      "title": "Planet X2 di Luar Neptunus",
+      "excerpt": "Kandidat planet 1,5-2 massa Bumi; masih hipotesis.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/planet-x2-luar-neptunus.jpg",
+      "alt": "Planet biru kecil bercahaya di tepi tata surya dengan nebula biru dan batuan es",
+      "score": 8,
+      "body": [
+        "Para astronom mengajukan kandidat planet baru di tepi tata surya yang disebut Planet X2, dengan massa 1,5 sampai 2 kali massa Bumi. Planet ini diduga bersembunyi di luar Neptunus dan belum pernah teramati oleh teleskop mana pun. Temuan ini penting karena bisa menjelaskan orbit aneh benda-benda es yang bergerak di wilayah jauh tata surya.",
+        "Penelitian ini dipimpin Patryk Sofia Lykawka dari University of Southern Queensland yang berbasis di Kindai University, Jepang, dan terbit di jurnal Monthly Notices of the Royal Astronomical Society pada 23 November 2026. Tim peneliti menjalankan simulasi yang mencakup 4,5 miliar tahun evolusi tata surya untuk menguji apakah planet hipotetis itu bisa menghasilkan pola orbit yang terlihat saat ini.",
+        "Menurut model tersebut, Planet X2 bergerak pada orbit elips dengan sumbu semi-mayor sekitar 350 sampai 500 satuan astronomi, dan tidak pernah lebih dekat dari 200 satuan astronomi dari Matahari. Satu satuan astronomi adalah jarak Bumi ke Matahari, sehingga planet ini berada sangat jauh dan sangat redup untuk diamati dengan teleskop yang ada saat ini.",
+        "Planet X2 berbeda dari Planet Nine yang lebih dulu diusulkan, karena Planet Nine diperkirakan bermassa 5 sampai 10 kali Bumi. Rekan penulis Jonti Horner menyebut bisa jadi ada keduanya, salah satu, atau tidak ada sama sekali. Pengujian model ini menanti survei Observatorium Vera C. Rubin. Perlu ditegaskan, Planet X2 adalah hipotesis, bukan penemuan, dan tim sendiri mengakui modelnya belum sepenuhnya cocok dengan pengamatan."
+      ]
+    },
+    {
+      "slug": "gemini-4-live-039-detik",
+      "cat": "Teknologi",
+      "title": "Gemini 4 Live: Suara 0,39 Detik",
+      "excerpt": "Terjemahan 1,83 detik, lebih dari 70 bahasa.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gemini-4-live-039-detik.jpg",
+      "alt": "Tangan memegang ponsel dengan gelombang asisten suara berwarna di layar, kantor modern Jakarta",
+      "score": 8,
+      "body": [
+        "Google mengumumkan Gemini 4 Live dan Gemini 4 Live Translate pada Kamis 3 Desember 2026. Keduanya merupakan penerus Gemini 3.8 Live dan 3.5 Live Translate, dengan peningkatan besar pada kecepatan respons suara dan terjemahan. Pengumuman ini menjadi salah satu kabar teknologi paling menonjol pada pekan ini.",
+        "Gemini 4 Live memangkas waktu tunggu suara pertama dari lebih dari 1 detik menjadi 0,39 detik, atau lebih dari tiga kali lebih cepat. Fitur ini juga dilengkapi pengaturan thinking level, yang memungkinkan pengguna mengatur seberapa dalam model berpikir, serta fitur proactive video, yaitu model yang bersuara sendiri saat adegan kamera atau layar berubah.",
+        "Gemini 4 Live Translate memangkas jeda awal terjemahan dari 3,20 detik menjadi 1,83 detik dan mendukung lebih dari 70 bahasa. Fitur ini tersedia di aplikasi Gemini, lalu menyusul di Search Live. Terjemahan global juga tersedia di Google Translate untuk Android dan iOS serta Google Meet bagi pelanggan Google AI, sehingga percakapan lintas bahasa bisa berjalan lebih alami.",
+        "Teknologi ini juga hadir di Samsung Intelligent Eyewear, kacamata pintar Samsung yang dijual pada 10 Desember 2026 di Amerika Serikat dan Korea Selatan. Sementara itu, Google AI Studio menyediakan lebih dari 2.000 suara bawaan yang bisa dipakai pengembang untuk membangun aplikasi berbasis suara dengan Gemini 4 Live."
       ]
     }
   ],
   "categories": {
     "Politik": [
+      {
+        "slug": "mpr-mufakat-voting-cadangan",
+        "title": "MPR: Mufakat Dulu, Voting Cadangan",
+        "summary": "Panitia Ad Hoc MPR menyepakati musyawarah mufakat sebagai jalur utama, voting jadi cadangan, dan laporannya dibawa ke rapat gabungan Senin 7 Desember.",
+        "source": "Investor Daily",
+        "sourceUrl": "https://investor.id/national/464508/mpr-putuskan-mekanisme-pemilihan-wapres-pengganti-gibran-senin-depan",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-mufakat-voting-cadangan.jpg",
+        "body": [
+          "Panitia Ad Hoc MPR menyepakati musyawarah mufakat sebagai jalur utama pemilihan wakil presiden pengganti Gibran Rakabuming Raka, dengan pemungutan suara atau voting sebagai cadangan bila mufakat tidak tercapai. Kesepakatan itu diambil dalam rapat panitia dan laporannya dibawa ke rapat gabungan pada Senin 7 Desember 2026, sebelum diputuskan dalam Sidang Paripurna Istimewa pada Jumat 11 Desember 2026.",
+          "Dua calon wakil presiden yang akan dipilih adalah Andi Amran Sulaiman, yang ditetapkan sebagai calon nomor urut 1, dan Sugiono, calon nomor urut 2. Keduanya diusulkan Presiden Prabowo pada 23 November 2026 dan dinyatakan memenuhi syarat pada 1 Desember 2026. Gibran sendiri menyerahkan surat pengunduran diri pada 12 November 2026, sehingga kursi wakil presiden harus segera diisi melalui mekanisme MPR.",
+          "Musyawarah mufakat harus bulat, melibatkan 8 fraksi dan kelompok DPD. Bila mufakat buntu, voting menjadi jalan keluar dengan prinsip satu anggota satu suara, langsung, bebas, dan rahasia. Tiap calon diberi waktu paling lama 10 menit untuk memaparkan visi dan programnya tanpa tanya jawab, dan seluruh proses pemilihan disiarkan televisi agar bisa disaksikan publik.",
+          "Ada perselisihan yang masih terbuka soal mekanisme ini. Fraksi PDIP melalui Ahmad Basarah menolak musyawarah dan menuntut voting, sementara Gerindra dan Demokrat justru mengusulkan voting. Kesepakatan panitia yang mengutamakan mufakat adalah jalan tengah yang masih bisa diperdebatkan dalam rapat gabungan 7 Desember, sehingga mekanisme final baru dipastikan setelah rapat pleno MPR hari itu."
+        ]
+      },
       {
         "slug": "prabowo-pecat-jenderal-bintang-4",
         "title": "Prabowo Pecat Jenderal Bintang 4",
@@ -281,29 +298,25 @@
           "Pernyataan Prabowo mengenai dugaan niat pembunuhan muncul sehari sebelum pelaksanaan sidang Komisi Kode Etik Profesi (KKEP) Polri terhadap Listyo Sigit yang dijadwalkan pada Senin, 30 November 2026. Sidang tersebut semula dijadwalkan berlangsung pada Kamis, 26 November 2026, tetapi ditunda karena Listyo menolak hadir. Kepala Divisi Humas Polri Irjen Pol. Johnny Eddizon Isir mengatakan Listyo berpotensi kehilangan hak mengajukan banding terhadap putusan etik apabila kembali tidak menghadiri persidangan. Penyidikan perkara ini menjadi ujian bagi akuntabilitas institusi kepolisian, terutama karena melibatkan mantan pimpinan tertingginya, sehingga transparansi pembuktian menjadi semakin penting dengan tetap menjunjung asas praduga tak bersalah dan hak pembelaan para tersangka.",
           "Sumber: periskop.id, 29 November 2026. Artikel terkait di edisi ini: “Listyo Sigit Dipecat Tidak Hormat” dan “Sidang Etik Listyo In Absentia, Hak Banding Hangus”."
         ]
-      },
-      {
-        "slug": "amran-sugiono-lolos-verifikasi-mpr",
-        "title": "Amran & Sugiono Lolos Verifikasi MPR",
-        "summary": "Tim Verifikasi MPR menyatakan Andi Amran Sulaiman dan Sugiono memenuhi seluruh persyaratan sebagai calon wakil presiden pengganti Gibran Rakabuming Raka, seusai rapat pleno di Senayan, Senin 30 November. Diperiksa 15 dokumen persyaratan sesuai Pasal 227 UU Pemilu, termasuk ijazah, kesehatan, bebas narkoba, pajak, LHKPN, kewarganegaraan, dan SKCK. Laporan resmi disampaikan ke pimpinan MPR Selasa 1 Desember; paripurna pemilihan dijadwalkan Jumat 11 Desember 2026.",
-        "source": "topik.id",
-        "sourceUrl": "https://www.topik.id/amran-dan-sugiono-lolos-verifikasi-pemilihan-wapres-dijadwalkan-11-desember",
-        "time": "01 Dec 2026",
-        "read": "1 mnt baca",
-        "score": 9,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/amran-sugiono-lolos-verifikasi-mpr.jpg",
-        "body": [
-          "JAKARTA. Tim Verifikasi Majelis Permusyawaratan Rakyat (MPR) RI menyatakan Andi Amran Sulaiman dan Sugiono memenuhi seluruh persyaratan sebagai calon wakil presiden (cawapres) untuk sisa masa jabatan 2024-2029. Keputusan tersebut disampaikan Ketua Tim Verifikasi Cawapres MPR RI Habiburokhman seusai rapat pleno di Kompleks Parlemen, Senayan, Jakarta, Senin, 30 November 2026.",
-          "Kedua nama yang diusulkan Presiden Prabowo Subianto itu dinyatakan memenuhi persyaratan setelah menjalani serangkaian pemeriksaan administrasi dan faktual terhadap dokumen pencalonan sebagaimana diatur dalam Pasal 227 Undang-Undang Pemilu. Secara keseluruhan terdapat 15 dokumen persyaratan yang diperiksa tim verifikasi, mencakup dokumen pendidikan, kewarganegaraan, kepatuhan perpajakan, hingga keterangan bebas narkoba. “Intinya keseluruhannya memenuhi syarat alias lengkap,” kata Habiburokhman, Senin, 30 November 2026.",
-          "Proses verifikasi terhadap kedua cawapres dimulai setelah Presiden Prabowo Subianto menyerahkan surat pengusulan nama kandidat kepada pimpinan MPR pada Senin, 23 November 2026. MPR kemudian membentuk tiga kelompok kerja (pokja) untuk memeriksa kelengkapan dan keabsahan dokumen persyaratan masing-masing kandidat, dengan melibatkan sejumlah kementerian dan lembaga, antara lain Kementerian Dalam Negeri, Kementerian Hukum, Kementerian Keuangan, Polri, serta Komisi Pemberantasan Korupsi (KPK). Dalam pemeriksaan kewarganegaraan, Kementerian Hukum menyatakan dokumen kedua calon sah dan benar, dan Amran serta Sugiono dikonfirmasi berstatus warga negara Indonesia sejak lahir.",
-          "Berdasarkan hasil verifikasi di Mabes Polri, kedua kandidat tidak memiliki catatan kriminal, dan Surat Keterangan Catatan Kepolisian (SKCK) atas nama keduanya telah diterbitkan pada 23 November 2026. Tim verifikasi juga mendatangi KPK untuk memastikan kesesuaian dokumen Laporan Harta Kekayaan Penyelenggara Negara (LHKPN), sedangkan pemeriksaan bersama Kementerian Keuangan menunjukkan kedua kandidat tidak memiliki tunggakan pajak. Dokumen pendidikan juga mendapat perhatian: Sugiono tercatat sebagai lulusan SMA Taruna Nusantara, Magelang, pada 1997, sementara Amran merupakan lulusan SMA Negeri Lappariaja, yang kini bernama SMA Negeri 5 Bone, pada tahun ajaran 1987/1988. Dalam proses pemeriksaan, tim menemukan perbedaan penulisan nama Amran pada dokumen pendidikan dengan nama lengkap yang tercantum dalam surat pengusulan Presiden, namun Tim Verifikasi MPR memastikan perbedaan penulisan nama tersebut tidak menjadi persoalan terhadap keabsahan dokumen pendidikan Amran.",
-          "Selain pemeriksaan dokumen, kedua calon menjalani tes kesehatan di Rumah Sakit Pusat Angkatan Darat (RSPAD) Gatot Subroto, Jakarta, pada Kamis, 26 November 2026, dan hasil pemeriksaan itu telah diserahkan pihak RSPAD kepada Tim Verifikasi MPR sebagai bagian dari bahan pengambilan keputusan. Dengan hasil tersebut, Tim Verifikasi MPR menyampaikan laporan resmi kepada pimpinan MPR dalam rapat gabungan pada Selasa, 1 Desember 2026. Amran Sulaiman dan Sugiono merupakan dua kandidat yang diajukan Presiden Prabowo Subianto untuk mengisi kekosongan jabatan wakil presiden yang sebelumnya ditempati Gibran Rakabuming Raka. Amran memiliki latar belakang pemerintahan di bidang pertanian sebagai Menteri Pertanian, sedangkan Sugiono menjabat sebagai Menteri Luar Negeri.",
-          "Meski keduanya telah dinyatakan memenuhi persyaratan oleh tim verifikasi, keputusan tersebut bukan merupakan penetapan wakil presiden terpilih. Sesuai Pasal 8 ayat (2) UUD 1945, apabila terjadi kekosongan jabatan wakil presiden, MPR berwenang memilih satu dari dua calon yang diusulkan Presiden dalam waktu paling lambat 60 hari. MPR RI menjadwalkan sidang paripurna pemilihan, penetapan, dan pelantikan wakil presiden pada Jumat, 11 Desember 2026. Sebelumnya agenda tersebut direncanakan berlangsung pada 9 Desember 2026, namun MPR mengubah jadwal dengan mempertimbangkan ketentuan mengenai tenggat pengajuan nama calon wakil presiden. Setelah dinyatakan memenuhi syarat, Amran dan Sugiono selanjutnya mengikuti tahapan yang ditetapkan MPR sebelum salah satu di antara keduanya dipilih untuk mendampingi Presiden Prabowo Subianto hingga akhir masa jabatan 2029.",
-          "Sumber: topik.id, 30 November 2026. Artikel terkait di edisi ini: “Rapim MPR Terima Laporan Verifikasi, Amran-Sugiono Lolos” dan “Pleno MPR Putuskan Kelayakan Cawapres Hari Ini”."
-        ]
       }
     ],
     "Ekonomi": [
+      {
+        "slug": "ihsg-tutup-5410",
+        "title": "IHSG Tutup di 5.410, Rupiah Rp18.431",
+        "summary": "IHSG melemah tipis 0,05 persen di akhir pekan, memperpanjang tren turun tiga hari beruntun, sementara rupiah bertahan di level Rp18.431 per dolar AS.",
+        "source": "Media Kompeten",
+        "sourceUrl": "https://www.mediakompeten.co.id/ihsg-melemah-lima-saham-top-gainers",
+        "time": "04 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bei-suspensi-5-saham-free-float.jpg",
+        "body": [
+          "JAKARTA, Indeks Harga Saham Gabungan (IHSG) menutup perdagangan Jumat, 4 Desember 2026, di level 5.410,68, turun 2,44 poin atau 0,05 persen dari penutupan sebelumnya. Pelemahan tipis ini memperpanjang tren merah indeks selama tiga hari perdagangan beruntun, dengan rentang pergerakan harian di kisaran 5.382 hingga 5.440.",
+          "Nilai transaksi tercatat sekitar Rp6,58 triliun dengan volume 17,5 miliar lembar saham yang berpindah tangan. Sementara itu rupiah bertahan di level Rp18.431 per dolar Amerika Serikat menurut kurs tengah Bank Indonesia, melemah 0,15 persen dari hari sebelumnya. Dolar Amerika Serikat sendiri berada di level tertinggi dalam 21 bulan terakhir, sehingga menekan mata uang negara berkembang termasuk rupiah.",
+          "Tekanan juga datang dari investor asing yang mencatat penjualan bersih atau net sell sebesar Rp112,09 miliar pada sesi pertama perdagangan. Sentimen pasar turut dipengaruhi ekspektasi terhadap kebijakan bank sentral Amerika Serikat, The Fed. Peluang kenaikan suku bunga acuan sebesar 25 basis poin pada pertemuan 9 sampai 10 Desember mencapai sekitar 91,5 persen menurut perangkat CME FedWatch. Angka penutupan IHSG sempat diperselisihkan karena satu sumber menulis 5.394,97, tetapi angka 5.410,68 dipakai karena didukung dua sumber lain. Pelaku pasar kini menunggu keputusan The Fed pekan depan sebagai penentu arah IHSG dan rupiah."
+        ]
+      },
       {
         "slug": "prabowo-ekonomi-547-persen",
         "title": "Prabowo: Ekonomi Tumbuh 5,47% di Kuartal III",
@@ -437,26 +450,26 @@
           "Airlangga mengungkapkan telah membicarakan persoalan tersebut dengan Menteri Ketenagakerjaan Yassierli, dan meminta Wakil Menteri Ketenagakerjaan membantu proses evaluasi kebijakan. “Jadi kita khawatir nanti UMKM-nya tidak bisa berproduksi. Nah ini yang perlu kita evaluasi. Nanti Pak Wamenaker tolong dibantu. Saya sudah bicara dengan Pak Menteri Naker terkait dengan hal tersebut,” pungkas Airlangga. Menanggapi permintaan tersebut, Wakil Menteri Ketenagakerjaan Afriansyah Noor menyatakan pihaknya akan mempelajari terlebih dahulu arahan Menko Perekonomian, dan pemerintah belum memutuskan perubahan terhadap besaran kenaikan UMP di Bali maupun Jawa Barat. Afriansyah juga menegaskan evaluasi tersebut tidak berarti pemerintah langsung memerintahkan penurunan upah minimum di kedua provinsi. “Nanti kita pelajari dulu ya. (Langsung diminta turun?) Belum, belum,” ujar Afriansyah Noor, Wakil Menteri Ketenagakerjaan, kepada wartawan setelah Rakorpusad.",
           "Sumber: KilasRakyat, 1 Desember 2026 (penulis Latisha Kirana, mengutip Detik Finance)."
         ]
-      },
-      {
-        "slug": "inflasi-november-301-persen",
-        "title": "Inflasi November 3,01%, Deflasi Bulanan 0,04%",
-        "summary": "BPS mencatat inflasi tahunan November 2026 mencapai 3,01 persen, diumumkan Senin, 1 Desember, pukul 11.00 WIB. Inflasi bulanan tercatat deflasi 0,04 persen, dengan inflasi tahun kalender 2,36 persen dan inflasi inti 2,41 persen. Kelompok makanan, minuman, dan tembakau naik 4,52 persen secara tahunan. Cabai rawit, beras, dan bensin menjadi penyumbang utama. Inflasi tertinggi terjadi di Sulawesi Utara. IHSG menutup hari di kisaran 5.469–5.476, naik sekitar 1,4–1,5 persen.",
-        "source": "iNews",
-        "sourceUrl": "https://beta.inews.co.id/news/nasional/bps-ungkap-inflasi-tahunan-301-persen-per-november-2026-cabai-beras-jadi-pemicu",
-        "time": "01 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/inflasi-november-301-persen.jpg",
-        "body": [
-          "JAKARTA. Badan Pusat Statistik (BPS) mencatat inflasi tahunan atau year on year (yoy) pada November 2026 sebesar 3,01 persen. Angka ini lebih tinggi dibandingkan inflasi pada November 2025 yang tercatat sebesar 2,72 persen. Deputi Bidang Statistik Distribusi dan Jasa BPS Ateng Hartono mengatakan kenaikan inflasi tahunan tersebut sejalan dengan meningkatnya Indeks Harga Konsumen (IHK) dari 109,22 pada November 2025 menjadi 112,51 pada November 2026.",
-          "“Secara year on year pada November tahun 2026 terjadi inflasi sebesar 3,01 persen,” kata Ateng dalam rilis BPS di Jakarta, Selasa, 1 Desember 2026. Di sisi lain, BPS mencatat deflasi sebesar 0,04 persen secara bulanan atau month to month (mtm) pada November 2026. Deflasi tersebut tercermin dari penurunan IHK dari 112,56 pada Oktober 2026 menjadi 112,51 pada November 2026.",
-          "Ateng menjelaskan kelompok makanan, minuman, dan tembakau menjadi penyumbang utama deflasi bulanan dengan andil sebesar 0,10 persen. Sementara itu, kelompok transportasi mengalami inflasi 0,21 persen dengan andil sebesar 0,03 persen. Dengan demikian, meski harga secara tahunan masih naik, pergerakan harga dari Oktober ke November 2026 justru sedikit turun, terutama karena turunnya harga pada kelompok makanan, minuman, dan tembakau.",
-          "Sumber: iNews, 1 Desember 2026 (penulis Anggie Ariesta). Catatan redaksi: teks sumber yang dapat dibuka hanya memuat angka inflasi tahunan, deflasi bulanan, dan andil dua kelompok pengeluaran; rincian komoditas penyumbang dan inflasi per daerah tidak tercantum dalam teks tersebut."
-        ]
       }
     ],
     "Hukum": [
+      {
+        "slug": "batita-cipete-dugaan-tppo",
+        "title": "13 Batita Cipete: Dugaan TPPO",
+        "summary": "13 bayi di bawah tiga tahun ditemukan di sebuah yayasan di Cipete, Jakarta Selatan; Polda Metro Jaya menyelidiki dugaan perdagangan orang dan asal-usul mereka.",
+        "source": "LensaHukum",
+        "sourceUrl": "https://lensahukum.co.id/polisi-usut-tppo-batita-cipete",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/batita-cipete-dugaan-tppo.jpg",
+        "body": [
+          "Sebanyak 13 bayi di bawah tiga tahun ditemukan di sebuah yayasan di Cipete, Jakarta Selatan, dan Polda Metro Jaya menyelidiki dugaan perdagangan orang serta asal-usul mereka. Temuan ini bermula dari laporan masyarakat yang masuk pada 3 November 2026, lalu penyelidikan oleh Direktorat Reserse PPA dan PPO Polda Metro Jaya berjalan sejak 5 November 2026.",
+          "Ke-13 batita itu sudah dievakuasi ke Yayasan Sayap Ibu dalam kondisi sehat. Hal itu disampaikan Kepala Bidang Humas Polda Metro Jaya Kombes Budi Hermanto pada Kamis 3 Desember 2026. Penyidik kini mendalami pihak yang menitipkan anak-anak itu dan asal-usul mereka, termasuk siapa saja yang terlibat dalam pengelolaan yayasan tersebut.",
+          "Penyidik sudah meminta klarifikasi terhadap seorang perempuan berinisial DW sebanyak satu kali, dan pemeriksaan saksi lain dijadwalkan, termasuk bidan pengelola tempat vaksinasi yang terkait dengan anak-anak itu. Komisi Perlindungan Anak Indonesia dan UPT P2TP2A ikut terlibat dalam penanganan kasus ini, terutama untuk memastikan perlindungan dan pendampingan bagi ke-13 anak tersebut.",
+          "Anggota Komisi VIII DPR Matindas J. Rumambi mendesak pengusutan tuntas dan menyebut adanya indikasi sindikat atau adopsi ilegal, tetapi tuduhan perdagangan orang itu masih berstatus dugaan. Belum ada tersangka atau penetapan dalam kasus ini, dan yayasan tidak boleh disebut sebagai pelaku sebelum ada penetapan resmi dari penyidik."
+        ]
+      },
       {
         "slug": "ruu-pidana-mati-eksekusi-30-hari",
         "title": "Pidana Mati: Eksekusi Maks 30 Hari",
@@ -588,27 +601,26 @@
           "Trunoyudo mengatakan sidang etik terhadap Listyo Sigit berlangsung selama delapan jam, mulai pukul 09.00 WIB hingga 17.00 WIB. Dalam persidangan tersebut, majelis yang terdiri dari lima orang memeriksa delapan saksi. Salah satu saksi berinisial SU memberikan keterangan melalui sambungan Zoom Meeting, sementara tujuh saksi lainnya terdiri dari PG, J, M, serta empat orang yang keterangannya dibacakan, yakni EHS, ASN, AP, dan FSN. Sidang tersebut merupakan pemeriksaan kedua terhadap Listyo Sigit setelah persidangan sebelumnya tidak dapat dilanjutkan karena penolakan kehadirannya, dan Polri kemudian melanjutkan pemeriksaan melalui mekanisme in absentia atau tanpa kehadiran terduga pelanggar. Perkara pidananya, yakni dugaan penyadapan ilegal dan makar, tetap berjalan terpisah dari putusan etik ini.",
           "Sumber: Kompas.com, 30 November 2026. Artikel terkait di edisi ini: “Sidang Etik Listyo In Absentia, Hak Banding Hangus” dan “Prabowo: Listyo Sigit Mau Bunuh Saya”."
         ]
-      },
-      {
-        "slug": "ulta-levenia-ditangkap-bandara-soetta",
-        "title": "Ulta Levenia Ditangkap di Bandara Soetta",
-        "summary": "Direktorat Siber Polda Metro Jaya menangkap mantan Tenaga Ahli Utama Kantor Staf Presiden Ulta Levenia Nababan di Terminal 3 Bandara Soekarno-Hatta. Ulta ditangkap Jumat pagi, sesaat setelah tiba dari Jepang dengan penerbangan dari Haneda, lalu dibawa ke Polda Metro Jaya. Penangkapan dibenarkan polisi Senin ini. Ulta sudah diberhentikan dari jabatan di Badan Komunikasi Pemerintah sejak 1 November. Hingga kini polisi belum mengungkap perkara maupun pasal yang disangkakan kepadanya.",
-        "source": "TribrataNews Polri",
-        "sourceUrl": "https://tribratanews.polri.go.id/article/polisi-benarkan-penangkapan-eks-tenaga-ahli-ksp-ulta-levenia-di-bandara-soekarno-hatta",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ulta-levenia-ditangkap-bandara-soetta.jpg",
-        "body": [
-          "JAKARTA. Direktorat Siber Polda Metro Jaya menangkap mantan Tenaga Ahli Utama Kantor Staf Presiden (KSP), Ulta Levenia Nababan, di Terminal 3 Internasional Bandara Soekarno-Hatta, Tangerang, Banten, Jumat, 27 November 2026, sekitar pukul 06.10 WIB. Penangkapan tersebut dibenarkan Kapolres Bandara Soekarno-Hatta Kombes Pol. Handrio Wicaksono, yang menjelaskan Ulta diamankan sesaat setelah tiba di terminal kedatangan internasional.",
-          "“Iya, benar, bahwa saudari Ulta Levenia Nababan dilakukan penangkapan oleh Direktorat Siber Polda Metro Jaya,” kata Handrio dalam keterangannya di Jakarta, Senin, 30 November 2026. Handrio menerangkan Polres Bandara Soekarno-Hatta turut membantu proses penangkapan dengan memberikan dukungan pengamanan di lokasi, sementara pelaksanaan penangkapan menjadi kewenangan Direktorat Siber Polda Metro Jaya. “Untuk Polres Bandara, sifatnya kami hanya membantu, baik pengamanan maupun proses penangkapan tersebut,” ujar Handrio.",
-          "Dalam proses tersebut, sekitar empat personel Direktorat Siber Polda Metro Jaya dan tiga personel Polres Bandara Soekarno-Hatta dilibatkan untuk pengamanan di lapangan. Usai diamankan di Bandara Soekarno-Hatta, Ulta Levenia Nababan langsung dibawa ke Markas Polda Metro Jaya untuk menjalani proses hukum lebih lanjut.",
-          "Hingga berita ini disampaikan, polisi belum mengungkap perkara maupun pasal yang menjadi dasar penangkapan Ulta. Handrio mengaku belum mengetahui secara terperinci perkara yang menjadi dasar penangkapan itu, dan menurutnya penanganan kasus sepenuhnya berada di bawah kewenangan Polda Metro Jaya. “Terkait penangkapannya, saya masih kurang paham, karena kami hanya diminta membantu oleh Direktorat Siber Polda Metro Jaya untuk proses pengamanannya saja,” ungkap Handrio. Publik kini menunggu keterangan resmi dari Polda Metro Jaya mengenai perkara yang menjerat mantan Tenaga Ahli Utama KSP tersebut.",
-          "Sumber: TribrataNews Polri, 30 November 2026 (penulis Lina Lutfiyah). Catatan redaksi: perkara dan pasal yang disangkakan belum diungkap polisi dalam teks sumber tersebut."
-        ]
       }
     ],
     "Entertainment": [
+      {
+        "slug": "avengers-doomsday-war-tiket",
+        "title": "Avengers: Doomsday, War Tiket Dimulai",
+        "summary": "Presale dibuka Jumat 4 Desember 2026 untuk tayang 16-22 Desember; CGV dan Cinepolis siapkan pemutaran 24 jam di hari pertama.",
+        "source": "Marketing.co.id",
+        "sourceUrl": "https://marketing.co.id/presale-avengers-doomsday/",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/avengers-doomsday-war-tiket.jpg",
+        "body": [
+          "Presale film Avengers: Doomsday dibuka pada Jumat 4 Desember 2026 untuk penayangan 16 sampai 22 Desember. Film ini tayang di Indonesia pada 16 Desember 2026, dua hari lebih cepat dari Amerika Serikat yang dijadwalkan tayang pada 18 Desember. Pembukaan penjualan tiket langsung disambut antusiasme penggemar, dan sejumlah sesi awal dilaporkan habis dalam waktu singkat.",
+          "CGV menyiapkan pemutaran 24 jam di 12 lokasi pada hari pertama, antara lain Grand Indonesia, FX Sudirman, Pacific Place, Central Park, dan Paris Van Java. Cinepolis menyiapkan pemutaran 24 jam di 9 lokasi. Format yang tersedia meliputi Regular 2D, 4DX, 4DX 3D, ScreenX, dan IMAX, sehingga penonton bisa memilih pengalaman menonton sesuai keinginan dan anggaran.",
+          "Kursi Infinity Vision di The Premiere XXI seharga Rp550.000 menjadi yang paling diburu. Sesi pukul 08.00 sampai 10.00 dan pukul 12.00 sampai 14.00 pada 16 Desember langsung ludes. Film ini disutradarai Anthony dan Joe Russo, dengan Robert Downey Jr. yang tampil sebagai Doctor Doom, tokoh yang selama ini dikenal penggemar sebagai penjahat besar dalam semesta Marvel.",
+          "Daftar lokasi yang menayangkan film ini selama 24 jam masih bisa bertambah menurut pengumuman resmi dari pihak bioskop, sehingga penggemar diimbau memantau kanal resmi CGV dan Cinepolis. Tingginya permintaan pada hari pertama presale menunjukkan film ini menjadi salah satu tontonan yang paling ditunggu pada akhir tahun 2026, setelah penantian panjang penggemar sejak film Avengers terakhir."
+        ]
+      },
       {
         "slug": "larc-en-ciel-kembali-jakarta",
         "title": "L'Arc-en-Ciel Kembali ke Jakarta",
@@ -743,28 +755,26 @@
           "Debut album GTA VI di nomor satu juga mendorong sejumlah rilisan mapan turun di tangga Billboard 200. Album Olivia Rodrigo yang sebelumnya nomor satu, “You Seem Pretty Sad for a Girl So in Love”, kini menempati posisi kedua, sementara “Perfect Storm” dari TOMORROW X TOGETHER berada di posisi ketiga. “Dandelion” dari Ella Langley dan “I'm the Problem” dari Morgan Wallen melengkapi lima besar. Pencapaian ini menjadi tonggak besar lain bagi waralaba Grand Theft Auto, yang menunjukkan identitas musikalnya menemukan pendengar di luar komunitas gim.",
           "Sumber: Kiddaan, 30 November 2026 (mengutip laporan Billboard dan data Luminate). Artikel terkait di edisi ini: “GTA 6: 13 Lagu Musisi Asia Masuk Soundtrack, Tanpa Artis Indonesia”."
         ]
-      },
-      {
-        "slug": "gta-6-13-lagu-asia-soundtrack",
-        "title": "GTA 6: 13 Lagu Musisi Asia Masuk Soundtrack, Tanpa Artis Indonesia",
-        "summary": "Rockstar Games bersama Atlantic Records merilis album GTA 6 berisi 34 lagu orisinal pada 19 November 2026; versi Deluxe menambah 23 lagu. Dari daftar itu tercatat 13 musisi Asia, antara lain Jennie dan Jisoo BLACKPINK, KATSEYE, dan Rina Sawayama — tetapi tidak ada satu pun musisi Indonesia. Original Score garapan Justice dijadwalkan rilis 11 Desember 2026.",
-        "source": "Bloomberg Technoz",
-        "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129261/13-lagu-musisi-asia-jadi-soundtrack-gta-6-ada-artis-indonesia",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gta-6-13-lagu-asia-soundtrack.jpg",
-        "body": [
-          "JAKARTA. Rockstar Games bersama Atlantic Records merilis album GTA 6 berisi 34 lagu orisinal pada 19 November 2026, bertepatan dengan peluncuran permainan Grand Theft Auto VI. Album berjudul Grand Theft Auto VI: The Album itu menghadirkan musisi lintas genre, termasuk Dua Lipa, Travis Scott, SZA, Jennie BLACKPINK, Lana Del Rey, Cardi B, dan Keith Richards. Album ini terbagi dalam empat bagian, yakni Side A, Side B, Side C, dan Side D.",
-          "Menariknya, daftar soundtrack GTA 6 tidak hanya diisi musisi Barat. Sejumlah penyanyi dan grup asal Asia turut masuk dalam daftar musik yang hadir di permainan tersebut, dengan latar belakang dan genre yang berbeda, mulai dari K-pop, Cantopop, pop-rock, hip-hop, jazz fusion Jepang, elektronik, hingga musik klasik. Kehadiran para musisi itu memberikan warna tersendiri pada soundtrack GTA 6, dan musik-musik tersebut mengiringi suasana Vice City dan Leonida, dua latar tempat dalam permainan.",
-          "Dari daftar itu tercatat 13 musisi Asia beserta lagu yang tercantum dalam soundtrack GTA 6. Jennie BLACKPINK masuk melalui lagu “Power Trip”, yang menempati urutan ke-21 dari total 34 lagu dalam daftar edisi standar, sementara Jisoo BLACKPINK masuk lewat lagu “earthquake”. KATSEYE hadir dengan lagu “Gabriela”, Rina Sawayama yang berdarah Jepang dan berkarier di Inggris hadir lewat “TRDWFE” di urutan ke-27, dan George Lam menjadi perwakilan Hong Kong melalui lagu “Gan Ai Gan Zou”.",
-          "Nama-nama lain dalam daftar itu adalah Phương Thanh dari Vietnam dengan lagu “Chia Tay Trong Mưa”, grup jazz fusion Jepang Casiopea dengan lagu “Time Limit”, M.I.A dengan lagu “Give Me All Your Luvin”, duo Jepang DONGURIZU dengan “Yoppa Ratta”, Jazztronik dengan “SAMURAI (Samba House Remix)”, Rupa dengan lagu disko Bengali “Aaj Shanibar”, Olivia Rodrigo dengan “good 4 u”, serta pianis klasik asal China Yuja Wang dengan permainan piano klasik. Jisoo sendiri memulai karier solonya melalui album single ME pada 2023, yang memuat dua lagu berjudul “FLOWER” dan “All Eyes on Me”, sedangkan KATSEYE merupakan grup perempuan multinasional yang terbentuk melalui proyek The Debut: Dream Academy, hasil kerja sama HYBE dan Geffen Records.",
-          "Dari daftar 13 musisi Asia itu, tidak ada satu pun musisi Indonesia. Selain album berisi 34 lagu, Rockstar Games bersama Atlantic Records juga menyiapkan edisi Deluxe dengan 23 lagu tambahan, dan Original Score garapan Justice yang berisi 30 trek dijadwalkan rilis pada 11 Desember 2026. Rockstar juga menyiapkan festival GTA VI pada 21 November di Miami.",
-          "Sumber: Bloomberg Technoz, 30 November 2026. Catatan redaksi: teks artikel sumber yang dapat dibuka hanya menampilkan sebagian daftar, sehingga daftar lengkap 13 musisi di atas diverifikasi silang dengan dua media yang mengutip artikel yang sama (Payango dan Media Kompeten), serta daftar 34 lagu edisi standar dan jadwal Original Score Justice diverifikasi lewat GGWP."
-        ]
       }
     ],
     "Teknologi": [
+      {
+        "slug": "gemini-4-live-039-detik",
+        "title": "Gemini 4 Live: Suara 0,39 Detik",
+        "summary": "Penerus Gemini 3.8 Live dan 3.5 Live Translate itu memangkas jeda suara pertama menjadi 0,39 detik dan terjemahan suara ke 1,83 detik.",
+        "source": "Selular.ID",
+        "sourceUrl": "https://selular.id/2026/12/google-gulirkan-gemini-4-live-dan-gemini-4-live-translate/",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gemini-4-live-039-detik.jpg",
+        "body": [
+          "Google mengumumkan Gemini 4 Live dan Gemini 4 Live Translate pada Kamis 3 Desember 2026. Keduanya merupakan penerus Gemini 3.8 Live dan 3.5 Live Translate, dengan peningkatan besar pada kecepatan respons suara dan terjemahan. Pengumuman ini menjadi salah satu kabar teknologi paling menonjol pada pekan ini.",
+          "Gemini 4 Live memangkas waktu tunggu suara pertama dari lebih dari 1 detik menjadi 0,39 detik, atau lebih dari tiga kali lebih cepat. Fitur ini juga dilengkapi pengaturan thinking level, yang memungkinkan pengguna mengatur seberapa dalam model berpikir, serta fitur proactive video, yaitu model yang bersuara sendiri saat adegan kamera atau layar berubah.",
+          "Gemini 4 Live Translate memangkas jeda awal terjemahan dari 3,20 detik menjadi 1,83 detik dan mendukung lebih dari 70 bahasa. Fitur ini tersedia di aplikasi Gemini, lalu menyusul di Search Live. Terjemahan global juga tersedia di Google Translate untuk Android dan iOS serta Google Meet bagi pelanggan Google AI, sehingga percakapan lintas bahasa bisa berjalan lebih alami.",
+          "Teknologi ini juga hadir di Samsung Intelligent Eyewear, kacamata pintar Samsung yang dijual pada 10 Desember 2026 di Amerika Serikat dan Korea Selatan. Sementara itu, Google AI Studio menyediakan lebih dari 2.000 suara bawaan yang bisa dipakai pengembang untuk membangun aplikasi berbasis suara dengan Gemini 4 Live."
+        ]
+      },
       {
         "slug": "chip-nvidia-diselundupkan-china",
         "title": "Chip Nvidia Diselundupkan ke China",
@@ -894,27 +904,25 @@
           "Menurut laporan WABetaInfo, pengguna nantinya dapat menemukan opsi Travel eSIM melalui menu Akun di halaman pengaturan aplikasi. Setelah membuka menu itu, pengguna bisa mencari negara tujuan perjalanan, dengan kategori pencarian antara lain negara populer, negara tertentu, regional, dan global. Kategori regional dan global berpotensi memudahkan pengguna yang berencana mengunjungi beberapa negara dalam satu perjalanan. Setelah memilih tujuan, pengguna akan melihat daftar paket internet yang tersedia.",
           "WhatsApp menyiapkan dua jenis paket data. Pertama, paket dengan kuota tertentu yang menawarkan pilihan kapasitas data dan masa berlaku. Kedua, paket unlimited atau internet tanpa batas kuota selama periode tertentu. Harga yang terlihat pada tangkapan layar pengembangan aplikasi belum mencerminkan harga paket yang akan ditawarkan ketika layanan resmi tersedia. Setelah memilih paket, pengguna dapat memeriksa informasi mengenai negara tujuan, rincian paket data, dan total harga sebelum melanjutkan proses pembelian, lalu WhatsApp menyediakan opsi untuk memasang eSIM langsung ke perangkat. Fitur ini masih dalam pengembangan dan belum tersedia luas."
         ]
-      },
-      {
-        "slug": "cheat-roblox-malware-pencuri-data",
-        "title": "Cheat Roblox Palsu Sebar Malware Pencuri Data",
-        "summary": "Riset Cybernews mencatat lebih dari 22 juta pencarian terkait cheat Roblox selama 2018–2026. Bitdefender menemukan tiruan palsu executor Xeno yang disebar lewat forum gim dan Discord: paketnya meniru instalasi asli tetapi menjalankan stealer Java yang mencuri cookie browser, akun gim, token Discord, dan kata sandi tersimpan. Roblox mencatat 138 juta pengguna aktif harian.",
-        "source": "BSI News",
-        "sourceUrl": "https://bsinews.id/malware-cheat-palsu-roblox",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cheat-roblox-malware-pencuri-data.jpg",
-        "body": [
-          "Program cheat palsu untuk Roblox menjadi sarana penyebaran malware pencuri informasi yang mengincar pengguna, terutama anak-anak. Ancaman ini tidak hanya menyasar akun permainan, tetapi juga berpotensi membuka akses ke layanan perbankan dan email pekerjaan milik orang tua. Kasus tersebut dilansir dari Detik iNET dan dilaporkan BSI News pada 30 November 2026.",
-          "Besarnya minat terhadap perangkat curang terlihat dari penelitian Cybernews. Firma keamanan siber itu mencatat lebih dari 22 juta pencarian yang berkaitan dengan cheat Roblox selama periode 2018 hingga 2026. Angka tersebut diperoleh melalui pemantauan kata kunci di Google dan Yandex, mencakup 17 judul permainan di 184 negara, dengan pencarian dalam bahasa Inggris maupun bahasa setempat. Dari seluruh permainan yang dianalisis, Roblox menyumbang lebih dari separuh total pencarian cheat. Per 1.000 pemain, Roblox mencatat 482 pencarian cheat, di atas Valorant dengan 434, Call of Duty Warzone dengan 408, dan Minecraft dengan 74.",
-          "Tingginya minat tersebut berkaitan dengan sistem pembelian dalam permainan Roblox. Walaupun platformnya dapat diakses secara gratis, sejumlah permainan menawarkan senjata unggulan, akses VIP, dan barang langka dengan harga sekitar 5 hingga 50 dolar AS. Kondisi ini mendorong sebagian anak mencari alternatif gratis melalui skrip otomatis yang ditemukan di YouTube maupun Google. Pada kuartal ketiga 2026, Roblox mencatat rata-rata pengeluaran pemain sebesar 12,29 dolar AS, dengan jumlah 138 juta pengguna aktif harian.",
-          "Salah satu celah yang dimanfaatkan penyerang adalah kebiasaan pengguna mengabaikan peringatan Windows Defender. Ketika menjalankan program pengeksekusi skrip Roblox, sebagian pemain tetap memberikan izin administrator meskipun berkas berasal dari sumber yang belum terverifikasi. Pada Agustus lalu, Bitdefender menemukan penyebaran executor Xeno palsu melalui forum permainan dan komunitas Discord. Pelaku membuat tiruannya menyerupai perangkat lunak asli, mulai dari susunan direktori hingga nama berkas yang terlihat meyakinkan, bahkan dilengkapi skrip Lua asli agar tampilannya semakin meyakinkan.",
-          "Di balik fungsi yang tampak normal, program itu menjalankan pencurian informasi secara tersembunyi. Data yang menjadi sasaran mencakup akun Roblox, informasi peramban, dompet mata uang kripto, kata sandi tersimpan, token Discord, rekaman ketikan papan ketik, serta tangkapan kamera web. Temuan lain disampaikan SOC Prime pada Juni lalu: sebuah paket berbahaya menyamar sebagai perangkat cheat berbasis AI dan menyebarkan malware pencuri informasi Yuta serta Solara, yang dilaporkan mampu melemahkan atau menonaktifkan Windows Defender dan mempertahankan akses jarak jauh. Data curian kemudian dapat diperjualbelikan di pasar gelap; pada Maret lalu seorang pelaku menawarkan 50 juta data login Roblox yang diduga diperoleh melalui malware pencuri informasi. Cybernews menyarankan orang tua memakai akun Windows terbatas untuk anak, memantau lalu lintas jaringan dan riwayat penelusuran, serta menghubungkan akun orang tua dengan akun Roblox anak."
-        ]
       }
     ],
     "Olahraga": [
+      {
+        "slug": "tottenham-imbang-fulham-1-1",
+        "title": "Tottenham 1-1 Fulham: Bergvall Selamatkan Spurs",
+        "summary": "Rodrigo Muniz bawa Fulham unggul di menit 21, Lucas Bergvall samakan skor lewat tembakan defleksi di menit 60; Tottenham naik ke peringkat 8 klasemen Liga Inggris.",
+        "source": "Publisitas",
+        "sourceUrl": "https://publisitas.id/detail/646/tottenham-imbang-1-1-dengan-fulham-dua-gol-dianulir",
+        "time": "04 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tottenham-imbang-fulham-1-1.jpg",
+        "body": [
+          "LONDON, Tottenham Hotspur hanya bermain imbang 1-1 melawan Fulham pada laga pekan ke-13 Liga Inggris yang digelar Jumat dini hari waktu Indonesia Barat di Stadion Tottenham Hotspur. Hasil ini membuat Spurs naik ke peringkat delapan klasemen, sementara Fulham memperpanjang catatan tanpa kemenangan menjadi enam laga beruntun.",
+          "Fulham unggul lebih dulu lewat Rodrigo Muniz pada menit ke-21, memanfaatkan umpan Antonee Robinson. Gol itu menjadi gol keempat Muniz dalam empat laga beruntun. Tottenham menyamakan kedudukan pada menit ke-60 lewat Lucas Bergvall yang masuk sebagai pemain pengganti di babak kedua. Tembakan Bergvall membelok setelah mengenai Calvin Bassey dan mengecoh kiper Bernd Leno, dengan Omar Marmoush sebagai pemberi umpan. Gol tersebut menjadi gol pertama Bergvall pada musim ini.",
+          "Dua gol sempat dianulir pada babak pertama, termasuk gol Sander Berge karena offside. Tottenham kini hanya menelan satu kekalahan dalam delapan laga terakhir Liga Inggris, sedangkan Fulham mencatat empat hasil imbang dan dua kekalahan dalam enam laga terakhirnya. Laga berjalan sengit hingga akhir, tetapi tidak ada gol tambahan yang tercipta setelah skor berubah menjadi 1-1."
+        ]
+      },
       {
         "slug": "newcastle-bungkam-mu-2-1",
         "title": "Newcastle Bungkam MU 2-1",
@@ -1039,27 +1047,25 @@
           "Pada hari sebelumnya, Manchester United kembali terpuruk setelah kalah 0-4 dari Brentford di Old Trafford. Kekalahan itu menjadi yang kedua secara beruntun dengan skor serupa, setelah sebelumnya Setan Merah dibantai Liverpool di Anfield. Brentford langsung menghukum pertahanan United melalui Callum Wilson yang mencetak dua gol dalam rentang 13 menit, sebelum Kristoffer Ajer memperbesar keunggulan melalui situasi sepak pojok dan Kevin Schade menutup pesta gol lewat chip melewati kiper Senne Lammens.",
           "Kekalahan tersebut membuat Manchester United semakin terancam di zona degradasi dengan catatan satu kemenangan sepanjang musim. United juga telah kebobolan 15 gol dalam enam laga kandang Liga Inggris, menjadi jumlah terbanyak pada periode tersebut sejak musim 1930/1931, ketika mereka kebobolan 21 gol. Sementara itu hasil imbang di Emirates menjaga jarak Arsenal di puncak klasemen, dan City harus puas pulang dari London dengan satu poin meski dua kali sempat memimpin."
         ]
-      },
-      {
-        "slug": "arema-kalahkan-persebaya-1-0",
-        "title": "Arema Kalahkan Persebaya 1-0, Akhiri Penantian 7 Tahun",
-        "summary": "Arema FC menaklukkan Persebaya Surabaya 1-0 dalam Derbi Jawa Timur di Stadion Kapten I Wayan Dipta, Gianyar, Minggu sore. Gol tunggal dicetak Johan Ahmad Farizi lewat sundulan pada menit ke-11. Persebaya sempat mendapat penalti di masa tambahan waktu, tetapi wasit menganulirnya setelah meninjau VAR. Kemenangan ini mengakhiri tujuh tahun Arema tanpa kemenangan atas Persebaya.",
-        "source": "RCTI+",
-        "sourceUrl": "https://www.rctiplus.com/news/detail/olahraga/5528058/arema-fc-akhirnya-kalahkan-persebaya-setelah-7-tahun--andre-caldas-persembahkan-untuk-aremania",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/arema-kalahkan-persebaya-1-0.jpg",
-        "body": [
-          "Arema FC akhirnya mengakhiri penantian tujuh tahun tanpa kemenangan atas Persebaya Surabaya di Derbi Jawa Timur. Arema menaklukkan Persebaya dengan skor 1-0 pada pekan ke-11 Super League 2026-2027. Pertandingan yang berlangsung di Stadion Kapten I Wayan Dipta, Gianyar, Bali, pada Minggu, 29 November 2026, berakhir dengan kemenangan tipis Singo Edan.",
-          "Gol semata wayang Arema FC dicetak Johan Ahmad Farizi pada menit ke-11. Gol tersebut menjadi penentu kemenangan sekaligus mengakhiri catatan panjang tanpa kemenangan Arema atas Bajul Ijo dalam Derbi Jawa Timur sejak 2019. Hasil ini disambut dengan kebahagiaan besar oleh pelatih Andre Caldas, yang langsung mempersembahkan hasil bersejarah tersebut untuk masyarakat Kota Malang dan Aremania yang telah lama menantikan kemenangan atas rival bebuyutan mereka.",
-          "Pelatih berusia 39 tahun itu mengakui kemenangan atas Persebaya memiliki nilai lebih dibandingkan tiga poin biasa karena rivalitas kedua tim sudah berlangsung lama. Caldas berkata, \"Kami sangat membutuhkan kemenangan ini dan perlu memutus rekor tujuh tahun tanpa kemenangan melawan lawan ini. Kami benar-benar membutuhkannya dan kami tahu betapa berartinya ini bagi kota ini, karena menurut saya, Kota Malang saat ini membutuhkan kemenangan ini.\" Pernyataan itu dikutip dari laman resmi PT Liga Indonesia Baru (I.League) pada Senin, 30 November 2026.",
-          "Bagi Caldas, kemenangan tersebut bukan hanya keberhasilan para pemain di lapangan. Dia menilai hasil positif ini menjadi hadiah istimewa bagi masyarakat Malang dan suporter Arema FC yang selama bertahun-tahun menunggu tim kesayangannya kembali mengalahkan Persebaya. Karena itu Caldas secara khusus mendedikasikan kemenangan tersebut untuk Aremania, dan menilai dukungan suporter serta masyarakat Malang membuat keberhasilan mengakhiri catatan buruk dalam derbi kali ini terasa semakin bermakna. Ia menambahkan, \"Kami telah mempersembahkan kemenangan ini untuk mereka. Jadi, tentu saja ini adalah hasil yang layak kami dapatkan, tetapi kemenangan ini saya persembahkan untuk kota Malang dan untuk Aremania.\"",
-          "Kebahagiaan serupa juga dirasakan pemain Arema FC, Gustavo Franca. Pemain asal Brasil tersebut menilai pertandingan melawan Persebaya memiliki karakter berbeda dibandingkan pertandingan lainnya karena besarnya rivalitas kedua klub. Menurut Gustavo, setiap pemain Arema FC harus mengerahkan kemampuan dan komitmen lebih besar untuk mengamankan kemenangan, dan timnya berhasil menjawab tantangan tersebut dengan penampilan yang solid sepanjang pertandingan. Ia berkata, \"Seperti yang dikatakan pelatih, pertandingan hari ini terasa berbeda sebuah derby. Kami tahu kami harus mengerahkan usaha lebih, dan hari ini segalanya berpihak kepada kami.\" Gustavo kemudian memberikan apresiasi kepada seluruh rekan setimnya dan berkata, \"Menurut saya, kami memainkan pertandingan yang hampir sempurna, menunjukkan komitmen luar biasa dan ketangguhan yang nyata, benar-benar bermain dengan semangat seekor singa.\" Ia berkata, \"Masyarakat Malang layak mendapatkan kemenangan ini, sudah bertahun-tahun sejak kemenangan terakhir. Jadi, hari ini saya pulang dengan perasaan sangat bahagia dan merasa terhormat bisa menjadi bagian dari tim ini dan masyarakat Malang pastinya merasa bahagia hari ini.\" Kemenangan 1-0 ini sekaligus menjadi momentum penting bagi Arema FC dalam persaingan Super League 2026-2027."
-        ]
       }
     ],
     "Kesehatan": [
+      {
+        "slug": "kemenkes-siaga-bencana",
+        "title": "Kemenkes Minta RS & Puskesmas Siaga Bencana",
+        "summary": "Menjelang puncak musim hujan Desember 2026-Februari 2027, Kemenkes perintahkan seluruh fasilitas kesehatan siaga lewat Surat Edaran Menkes HK.01.07/MENKES/1429/2026 (26 Nov 2026).",
+        "source": "AADToday",
+        "sourceUrl": "https://aadtoday.com/detail/9044/hadapi-ancaman-bencana-hidrometeorologi-kemenkes-perkuat-kesiapsiagaan-layanan-kesehatan-2524bce85a",
+        "time": "04 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemenkes-siaga-bencana.jpg",
+        "body": [
+          "JAKARTA, Kementerian Kesehatan meminta seluruh rumah sakit dan puskesmas siaga menghadapi banjir dan longsor menjelang puncak musim hujan Desember 2026 sampai Februari 2027. Perintah itu tertuang dalam Surat Edaran Menteri Kesehatan Nomor HK.01.07/MENKES/1429/2026 yang diterbitkan pada 26 November 2026 dan berlaku bagi seluruh fasilitas kesehatan di daerah rawan bencana.",
+          "Kepala Pusat Krisis Kesehatan Kementerian Kesehatan, Bangun Cahyo Utomo, menegaskan kesiapsiagaan tidak boleh menunggu bencana terjadi. \"Keselamatan masyarakat menjadi prioritas. Kita tidak boleh menunggu sampai bencana terjadi baru bersiap,\" ujarnya pada Kamis, 3 Desember. Setiap fasilitas kesehatan wajib mampu bertahan beroperasi minimal 72 jam, sedangkan fasilitas yang berpotensi terisolasi harus siap bertahan minimal 7 hari.",
+          "Kementerian Kesehatan juga menargetkan penilaian cepat kesehatan atau Rapid Health Assessment selesai dalam 1 kali 24 jam setelah bencana, dengan pemutakhiran data kesiapsiagaan setiap minggu. Langkah ini berkaca pada banjir bandang dan longsor yang melanda Aceh, Sumatera Utara, dan Sumatera Barat pada akhir November lalu. Badan Meteorologi, Klimatologi, dan Geofisika memprakirakan puncak musim hujan 2026/2027 bergelombang dari Desember 2026 hingga Februari 2027, sehingga masyarakat di daerah rawan diminta tetap waspada."
+        ]
+      },
       {
         "slug": "kemenkes-lenacapavir",
         "title": "Kemenkes Siapkan 1.800 Suntikan Lenacapavir Cegah HIV",
@@ -1181,24 +1187,6 @@
           "Kemenkes menjalankan strategi STOP, yaitu Suluh, Temukan, Obati, dan Pertahankan, serta pendekatan Test and Treat, di mana orang yang terdiagnosis HIV dapat segera memperoleh terapi ARV tanpa harus menunggu penurunan sistem kekebalan tubuh. Tes HIV tersedia di 514 kabupaten/kota, sedangkan tes viral load tersedia di 192 kabupaten/kota. Pengobatan ARV gratis di puskesmas dan rumah sakit pemerintah. Kemenkes mengajak masyarakat tidak takut tes bila memiliki faktor risiko atau bila tenaga kesehatan menganjurkannya, dan layanan tes tersedia di rumah sakit, puskesmas, klinik, dan layanan berbasis komunitas.",
           "Secara global, laporan fakta terbaru UNAIDS mencatat sekitar 41 juta orang di seluruh dunia hidup dengan HIV pada akhir tahun 2025, terdiri dari 39,7 juta orang dewasa dan 1,3 juta anak-anak. Capaian target 95-95-95 secara global berada di angka 88 persen tahu status, 78 persen mengakses ARV, dan 74 persen virus tersupresi. Di Indonesia, peringatan Hari AIDS Sedunia menjadi momentum untuk mempercepat pencapaian target tidak ada infeksi baru HIV, tidak ada kematian akibat AIDS, dan tidak ada diskriminasi terhadap ODHIV, dengan akses terhadap layanan kesehatan sebagai kuncinya."
         ]
-      },
-      {
-        "slug": "kemenkes-air-minum-e-coli",
-        "title": "Kemenkes: Baru 50,58% Air Minum Rumah Tangga Bebas E.coli",
-        "summary": "Survei Kemenkes (SKAMRT 2025) menemukan baru 50,58 persen air minum rumah tangga yang memenuhi syarat bebas bakteri E.coli — naik dari 18,3 persen pada 2020, tetapi hampir separuh rumah tangga masih berisiko. Sekitar 36 persen masyarakat memakai air minum isi ulang sebagai sumber utama; depot air isi ulang wajib memiliki Sertifikat Laik Higiene Sanitasi. Bali tercatat terbaik, Sulawesi Barat terburuk.",
-        "source": "Bloomberg Technoz",
-        "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129304/kemenkes-50-58-air-minum-isi-ulang-ri-terkontaminasi-e-coli",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemenkes-air-minum-e-coli.jpg",
-        "body": [
-          "Survei Kementerian Kesehatan (Kemenkes) menemukan baru 50,58 persen air minum rumah tangga yang memenuhi syarat bebas bakteri Escherichia coli (E. coli). Angka itu berasal dari Surveilans Kualitas Air Minum Rumah Tangga (SKAMRT) Tahun 2025, yang hasilnya disampaikan dalam diseminasi di Bekasi, Jawa Barat, pada Senin, 30 November 2026. Meski naik dari 18,3 persen pada 2020, hampir separuh rumah tangga masih berisiko mengonsumsi air yang terkontaminasi.",
-          "SKAMRT 2025 memeriksa 185.944 sampel rumah tangga di 6.719 puskesmas. Akses air minum layak secara fisik sejatinya telah menjangkau 96,20 persen rumah tangga, tetapi sebagian besar di antaranya belum memenuhi persyaratan kualitas air minum wajib sesuai Peraturan Menteri Kesehatan Nomor 2 Tahun 2023. Akses air minum aman secara nasional baru mencapai 36,30 persen pada 2025, sehingga masih ada 63,7 persen rumah tangga di Indonesia yang mengonsumsi air minum belum memenuhi syarat aman.",
-          "Sumber air minum utama masyarakat didominasi air isi ulang sebesar 36,9 persen. Sumber berikutnya adalah sumur bor atau pompa sebesar 14,60 persen, sumur gali terlindung 13,5 persen, air kemasan 9,6 persen, perpipaan komunal atau KPSPAM 9,4 persen, serta jaringan perpipaan PDAM 8,3 persen. Pada air isi ulang yang paling banyak dikonsumsi masyarakat itu, ditemukan tingkat cemaran E. coli sebesar 43,40 persen. Sebaliknya, air perpipaan PDAM memiliki kualitas paling stabil dan paling rendah cemaran E. coli, dengan tingkat kelayakan memenuhi syarat kualitas mencapai 70,42 persen, meski baru dipakai 8,3 persen masyarakat sebagai sumber air minum utama.",
-          "Kualitas air minum juga berbeda antarwilayah. Persentase air minum yang memenuhi persyaratan kualitas E. coli tertinggi berada di Provinsi Bali, Sumatera Selatan, dan Jambi, sedangkan persentase terendah berada di Sulawesi Barat, Papua Barat Daya, dan DI Yogyakarta. Wakil Menteri Kesehatan Dante Saksono Harbuwono menilai trennya membaik dan berkata, \"Dari 18 persen menjadi 50 persen, semakin lama semakin membaik.\"",
-          "Menyikapi tingginya cemaran pada air isi ulang, Direktur Kesehatan Lingkungan Kemenkes, Then Suyanti, memastikan pihaknya akan memperketat pembinaan dan pengawasan terhadap Depot Air Minum Isi Ulang (DAMIU) melalui kewajiban kepemilikan Sertifikat Laik Higiene Sanitasi (SLHS). Then berkata, \"Sumber air minum yang paling banyak digunakan saat ini adalah air isi ulang, mencapai hampir 37 persen. Karena itu, fokus pengawasan kami arahkan ke sana. Setiap depot air isi ulang wajib memiliki dan menempelkan Sertifikat Laik Higiene Sanitasi di dindingnya agar masyarakat tahu depot tersebut layak atau tidak.\" Pembinaan dan pengawasan kualitas air minum dilakukan secara berkala sesuai peraturan menteri yang berlaku. Kemenkes juga mendorong penguatan sistem data dan informasi untuk memetakan wilayah berisiko, penegakan regulasi, serta peningkatan literasi masyarakat dalam mengolah air dan menjaga kebersihan galon di rumah tangga, dengan melibatkan puskesmas dan Laboratorium Kesehatan Masyarakat. Masyarakat diimbau lebih cermat memilih depot air minum isi ulang, termasuk memastikan keberadaan SLHS dan menjaga kebersihan galon sebelum digunakan, guna mencegah penularan penyakit diare hingga risiko stunting. Langkah ini menjadi bagian dari upaya mencapai target Rencana Pembangunan Jangka Menengah Nasional 2025 sampai 2029 dan Tujuan Pembangunan Berkelanjutan 2030."
-        ]
       }
     ],
     "Budaya": [
@@ -1211,13 +1199,12 @@
         "time": "04 Dec 2026",
         "read": "2 mnt baca",
         "score": 6,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/lasqi-20261204.jpg",
         "body": [
-          "Festival seni qasidah tingkat nasional, LASQI Nusantara Fest 2026, resmi dibuka di Gedong Budaya Soreang, Kabupaten Bandung, Jawa Barat, pada Kamis, 3 Desember 2026. Pembukaan ditandai pemukulan kendang oleh Wakil Ketua DPR RI Cucun Ahmad Syamsurijal. Festival ini berlangsung dari 2 hingga 6 Desember 2026 dan diikuti perwakilan dari 20 provinsi di Indonesia.",
-          "Hadir dalam pembukaan antara lain Ketua DPP LASQI Jazilul Fawaid, Bupati Bandung Dadang Supriatna, dan Ketua LASQI Jawa Barat Maman Imanul Haq. Provinsi peserta antara lain Aceh, Lampung, Sumatera Barat, Jawa Barat, DKI Jakarta, Nusa Tenggara Barat, Bali, Maluku, dan Maluku Utara. Festival ini menjadi ajang kompetisi seni qasidah dan musik religi, sekaligus silaturahmi para pelaku seni tradisi Islami dari berbagai daerah.",
-          "Cucun Ahmad Syamsurijal mengatakan seni qasidah adalah seni tradisi Islami yang harus dijaga dan dilestarikan, salah satunya melalui festival seperti ini. Di tengah derasnya arus budaya populer, LASQI Nusantara Fest menjadi ruang bagi generasi muda untuk mengenal dan merawat kesenian yang tumbuh dari pesantren dan masyarakat. DPP LASQI juga merencanakan transformasi seni qasidah lewat teknologi dan platform digital, termasuk album kompilasi karya qasidah dari berbagai daerah.",
-          "Seni qasidah telah lama menjadi bagian dari kehidupan masyarakat Muslim di Indonesia, dari majelis taklim hingga panggung festival. Kehadiran 20 provinsi dalam satu festival menunjukkan seni ini masih hidup dan berkembang, bukan sekadar warisan masa lalu. Bagi Kabupaten Bandung sebagai tuan rumah, festival ini juga menjadi panggung untuk memperkenalkan Gedong Budaya Soreang sebagai pusat seni budaya daerah."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/lasqi-20261204.jpg"
+          "SOREANG, LASQI Nusantara Fest 2026 resmi dibuka di Gedong Budaya Soreang, Kabupaten Bandung, pada Kamis, 3 Desember 2026. Festival seni qasidah tingkat nasional ini berlangsung selama lima hari, dari 2 sampai 6 Desember 2026, dan diikuti perwakilan dari 20 provinsi di Indonesia. Pembukaan ditandai dengan pemukulan kendang oleh Wakil Ketua DPR RI Cucun Ahmad Syamsurijal.",
+          "Sejumlah tokoh hadir dalam pembukaan, antara lain Ketua DPP LASQI Jazilul Fawaid dan Bupati Bandung Dadang Supriatna. Para peserta datang dari berbagai daerah, mulai dari Aceh, Lampung, Sumatera Barat, Jawa Barat, DKI Jakarta, Nusa Tenggara Barat, Bali, Maluku, hingga Maluku Utara. Festival ini menjadi ajang pertemuan para pelaku seni qasidah dari seluruh Nusantara, sekaligus ruang untuk menampilkan kekayaan musik religi Indonesia kepada publik yang lebih luas.",
+          "Selama festival berlangsung, para peserta mengikuti kompetisi seni qasidah dan musik religi yang dinilai oleh dewan juri. Kegiatan ini menjadi hari ketiga festival pada Jumat, 4 Desember 2026, dan akan ditutup pada Sabtu, 6 Desember. Penyelenggara berharap festival tahunan ini terus menjadi wadah pembinaan bagi generasi muda pecinta qasidah serta memperkuat silaturahmi antarprovinsi melalui seni dan budaya."
+        ]
       },
       {
         "slug": "tempe-perajin-ancam-mogok",
@@ -1350,6 +1337,23 @@
     ],
     "Sains": [
       {
+        "slug": "planet-x2-luar-neptunus",
+        "title": "Planet X2 di Luar Neptunus",
+        "summary": "Simulasi 4,5 miliar tahun evolusi tata surya menunjukkan planet hipotetis bermassa 1,5-2 kali Bumi bisa menjelaskan orbit aneh benda-benda es di tepi tata surya.",
+        "source": "SciTechDaily",
+        "sourceUrl": "https://scitechdaily.com/scientists-uncover-new-clues-to-a-mysterious-planet-hiding-at-the-edge-of-our-solar-system/",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/planet-x2-luar-neptunus.jpg",
+        "body": [
+          "Para astronom mengajukan kandidat planet baru di tepi tata surya yang disebut Planet X2, dengan massa 1,5 sampai 2 kali massa Bumi. Planet ini diduga bersembunyi di luar Neptunus dan belum pernah teramati oleh teleskop mana pun. Temuan ini penting karena bisa menjelaskan orbit aneh benda-benda es yang bergerak di wilayah jauh tata surya.",
+          "Penelitian ini dipimpin Patryk Sofia Lykawka dari University of Southern Queensland yang berbasis di Kindai University, Jepang, dan terbit di jurnal Monthly Notices of the Royal Astronomical Society pada 23 November 2026. Tim peneliti menjalankan simulasi yang mencakup 4,5 miliar tahun evolusi tata surya untuk menguji apakah planet hipotetis itu bisa menghasilkan pola orbit yang terlihat saat ini.",
+          "Menurut model tersebut, Planet X2 bergerak pada orbit elips dengan sumbu semi-mayor sekitar 350 sampai 500 satuan astronomi, dan tidak pernah lebih dekat dari 200 satuan astronomi dari Matahari. Satu satuan astronomi adalah jarak Bumi ke Matahari, sehingga planet ini berada sangat jauh dan sangat redup untuk diamati dengan teleskop yang ada saat ini.",
+          "Planet X2 berbeda dari Planet Nine yang lebih dulu diusulkan, karena Planet Nine diperkirakan bermassa 5 sampai 10 kali Bumi. Rekan penulis Jonti Horner menyebut bisa jadi ada keduanya, salah satu, atau tidak ada sama sekali. Pengujian model ini menanti survei Observatorium Vera C. Rubin. Perlu ditegaskan, Planet X2 adalah hipotesis, bukan penemuan, dan tim sendiri mengakui modelnya belum sepenuhnya cocok dengan pengamatan."
+        ]
+      },
+      {
         "slug": "gaia-dr4-peta-28-miliar-bintang",
         "title": "Gaia: Peta 2,8 Miliar Bintang",
         "summary": "Badan Antariksa Eropa merilis Gaia Data Release 4 pada Rabu 2 Desember: katalog langit terbesar yang pernah dibuat, dengan 1,5 triliun pengamatan atas 2,8 miliar bintang dan objek langit, 400 terabyte data, 550 planet raksasa baru, dan 26 lubang hitam dorman.",
@@ -1474,25 +1478,6 @@
           "Pembatalan proses pemadaman didasarkan pada hasil analisis teknis bersama. Salah satu pertimbangan utamanya adalah kebutuhan material fabrikasi khusus yang harus disiapkan terlebih dahulu sebelum titik api dipadamkan. Berdasarkan kajian teknis tim di lapangan, kondisi lokasi justru akan menjadi jauh lebih berbahaya apabila kobaran api langsung dipadamkan tanpa diikuti penanganan teknis untuk menutup dan mengendalikan sumber gas yang keluar dari perut bumi.",
           "Fauzan menegaskan alasan penundaan itu dalam keterangannya pada Minggu, 29 November 2026. \"Karena butuh material yang harus pabrikasi, maka sementara proses upaya pemadaman itu kami hentikan,\" katanya. Pemkab Bangkalan bersama Pemprov Jawa Timur juga akan melakukan sterilisasi terhadap sejumlah rumah warga di sekitar titik semburan, karena lokasi tersebut diketahui termasuk wilayah sumber gas alam berdasarkan data seismik Satuan Kerja Khusus Pelaksana Kegiatan Usaha Hulu Minyak dan Gas Bumi. \"Kami juga akan melakukan sterilisasi. Ternyata tidak hanya rumah yang ada di sumber sumur itu saja yang harus kita sterilkan, tapi rumah-rumah terdekat di situ harus kita sterilkan,\" kata Fauzan.",
           "Proses pemadaman dan penanganan menyeluruh atas semburan api tersebut dijadwalkan kembali dilakukan dalam beberapa hari ke depan, setelah seluruh peralatan serta material fabrikasi tambahan dari Pertamina dan Kementerian Energi dan Sumber Daya Mineral tiba di lokasi. Sampai penanganan itu berjalan, posko pemantauan dan petugas pemadam kebakaran tetap siaga mengawasi lokasi dan rumah-rumah warga di sekitarnya."
-        ]
-      },
-      {
-        "slug": "brin-ugm-ekspedisi-antartika",
-        "title": "BRIN–UGM Ikuti Ekspedisi Antartika, Kaji Dampak Kutub bagi Iklim Tropis",
-        "summary": "Peneliti BRIN dan UGM mengikuti Ekspedisi Antartika 'From Polar Regions to Tropics' pada 25 November–31 Desember 2026 bersama pusat sains Ukraina, meneliti di Stasiun Akademik Vernadsky. Tujuannya mengkaji dampak perubahan kutub terhadap kenaikan muka air laut dan iklim tropis Indonesia. Simposium Tropical Polar Indonesia Symposium dijadwalkan 10 Desember 2026.",
-        "source": "BRIN",
-        "sourceUrl": "https://brin.go.id/news/131688/kaji-dampak-kutub-bagi-iklim-tropis-peneliti-brin-dan-ugm-ikuti-ekspedisi-antartika",
-        "time": "30 Nov 2026",
-        "read": "1 mnt baca",
-        "score": 6,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-ugm-ekspedisi-antartika.jpg",
-        "body": [
-          "Badan Riset dan Inovasi Nasional bersama Universitas Gadjah Mada memperkuat riset kawasan kutub melalui keikutsertaan tim peneliti Indonesia dalam Ekspedisi Antartika bertema From Polar Regions to Tropics. Ekspedisi yang berlangsung pada 25 November hingga 31 Desember 2026 itu bekerja sama dengan National Antarctic Scientific Center Ukraina dan meneliti di Stasiun Akademik Vernadsky.",
-          "Tujuan ekspedisi ini adalah mengkaji secara langsung dampak perubahan di Antartika terhadap kenaikan muka air laut, dinamika iklim global, hingga potensi kebencanaan di wilayah tropis Indonesia. Kepala BRIN Arif Satria mengatakan penelitian di kawasan kutub memiliki arti strategis bagi Indonesia sebagai negara kepulauan tropis, dan Indonesia perlu membangun kemandirian data serta pengetahuan ilmiah terkait perubahan lingkungan di Antartika.",
-          "Arif menegaskan bahwa Indonesia tidak dapat hanya bergantung pada hasil penelitian negara lain untuk memahami perubahan di kawasan Antartika. \"Penelitian Antartika penting bagi Indonesia untuk memahami kenaikan muka air laut, pergeseran sebaran biota laut, dinamika iklim global, dan keterkaitan ekosistem laut tropis dengan kawasan kutub. Indonesia tidak dapat hanya bergantung pada hasil penelitian negara lain untuk memahami perubahan di kawasan Antartika,\" kata Arif di Gedung B.J. Habibie, Jakarta, Selasa, 24 November. Menurut dia, Indonesia sejatinya memiliki sumber daya peneliti dengan kapasitas dan pengalaman di bidang riset polar, meski keterlibatan yang lebih serius, terencana, dan berkelanjutan masih perlu terus diperkuat.",
-          "Untuk mendukung hal itu, BRIN telah menyediakan skema pendanaan yang dapat dimanfaatkan para periset, mulai dari skema Visiting Researcher untuk memfasilitasi ekspedisi lanjutan hingga skema pendanaan khusus analisis data penelitian. \"BRIN berkomitmen untuk terus memperluas pengembangan kerja sama penelitian internasional di masa mendatang, termasuk menjajaki peluang kolaborasi riset di bidang keantartikaan,\" tambah Arif.",
-          "Duta Besar Ukraina untuk Indonesia Yevhenia Shynkarenko menilai kolaborasi ilmiah Indonesia dan Ukraina menjadi langkah strategis dalam memperkuat hubungan bilateral kedua negara. Menurut dia, kerja sama ini mencerminkan perkembangan nyata sejak pertemuan awal pada 2026 hingga penandatanganan perjanjian pada Agustus 2026. Ukraina memiliki pengalaman lebih dari 30 tahun dalam riset kawasan Antartika melalui Stasiun Akademik Vernadsky, sementara Indonesia memiliki kekayaan ekosistem tropis. \"Meskipun Ukraina masih menghadapi situasi perang dan agresi Rusia, para ilmuwan kami tetap berkomitmen melanjutkan penelitian dan kerja sama internasional,\" tegas Yevhenia. Ia berharap kolaborasi ini menjadi titik awal kemitraan yang lebih luas di masa depan, meliputi proyek penelitian bersama, pertukaran akademisi dan peneliti, kerja sama antar universitas maupun lembaga riset, hingga pembukaan peluang bagi peneliti muda.",
-          "Deputi Bidang Kebijakan Pembangunan BRIN Nunung Nuryartono memaparkan bahwa ekspedisi ini merupakan buah dari proses kerja sama terstruktur yang diawali diskusi pada 4 Mei 2026 hingga penandatanganan nota kesepahaman antara BRIN dan NASC Ukraina pada 20 Agustus 2026. \"Ekspedisi ini diharapkan menghasilkan data observasi, sampel penelitian, dan pengalaman yang bermanfaat bagi pengembangan ilmu pengetahuan, khususnya penelitian Antartika,\" terang Nunung. Peneliti UGM Nugroho Imam Setiawan akan melaksanakan riset di Stasiun Akademik Vernadsky dengan fokus wilayah South Shetland Islands, mengkaji geologi khususnya dinamika tektonik dan evolusi batuan metamorf, termasuk evolusi temperatur dan tekanan serta proses metamorfik pada kumpulan batuan blueschist dan proses subduksi yang menghubungkan kawasan Antartika dengan wilayah tropis, khususnya kompleks akresi di Indonesia. Sebagai kegiatan pendukung, BRIN merencanakan Tropical Polar Indonesia Symposium pada 10 Desember 2026 sebagai salah satu side event Indonesia Innovation Summit and Expo dengan tema Connecting Polar and Tropical Marine Science for Sustainable Ocean Governance."
         ]
       }
     ],
@@ -1647,6 +1632,57 @@
     ],
     "Peristiwa": [
       {
+        "slug": "sopir-jaklingko-dipecat-permanen",
+        "title": "Sopir JakLingko Dipecat Permanen",
+        "summary": "Video pramudi Mikrotrans JAK33 bermain game mirip judi slot sambil mengemudi viral di Instagram; Transjakarta memberhentikan permanen dan memblokirnya dari seluruh ekosistem.",
+        "source": "NewsAre",
+        "sourceUrl": "http://newsare.net/news/1379607",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sopir-jaklingko-dipecat-permanen.jpg",
+        "body": [
+          "Video seorang pramudi Mikrotrans JAK33 yang diduga bermain game mirip judi slot sambil mengemudi viral di Instagram pada Jumat 4 Desember 2026. Video itu direkam pada Kamis 3 Desember, menurut Kepala Departemen Humas dan CSR Transjakarta Ayu Wardhani. Rekaman itu langsung menuai kecaman karena pramudi terlihat tidak fokus pada jalan saat mengangkut penumpang.",
+          "Dalam video tersebut, ponsel diletakkan di balik setir dan layarnya menampilkan permainan yang diduga judi slot, sementara pramudi mengemudikan Mikrotrans rute Pulogadung sampai Kota, tepatnya Stasiun Kota. Aksi itu dinilai membahayakan keselamatan penumpang dan pengguna jalan lain, karena perhatian pengemudi terbelah antara jalan dan layar ponsel.",
+          "Transjakarta mengambil tindakan tegas dengan memberhentikan pramudi itu secara permanen dan memblokirnya dari seluruh ekosistem Transjakarta. Mitra operator terkait juga diblokir. Transjakarta menegaskan nol toleransi terhadap pelanggaran yang membahayakan keselamatan penumpang, dan sanksi ini diharapkan menjadi peringatan bagi seluruh pramudi di bawah naungannya.",
+          "Yang terverifikasi dalam kasus ini adalah pemecatan permanen dan pernyataan resmi Transjakarta. Jenis permainan yang tampil di layar ponsel masih berstatus diduga, karena belum ada keterangan resmi yang memastikan permainan itu adalah judi slot. Karena itu, pemberitaan wajib memakai kata diduga untuk permainan tersebut, sementara sanksi terhadap pramudi sudah pasti dan resmi."
+        ]
+      },
+      {
+        "slug": "mapolres-bengkayang-dibakar-massa",
+        "title": "Mapolres Bengkayang Dibakar Massa",
+        "summary": "Ratusan warga menyerbu dan membakar Mapolres Bengkayang, Kalimantan Barat, Kamis malam, setelah tim Bareskrim menangkap Marsel dan Michael; tujuh aparat luka-luka.",
+        "source": "Lensa Hukum",
+        "sourceUrl": "https://lensahukum.co.id/massa-bakar-polres-bengkayang",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mapolres-bengkayang-dibakar-massa.jpg",
+        "body": [
+          "Ratusan warga menyerbu dan membakar Mapolres Bengkayang, Kalimantan Barat, pada Kamis 3 Desember 2026 sekitar pukul 18.10 sampai 18.30 WIB. Aksi itu terjadi setelah tim Direktorat Tindak Pidana Tertentu Bareskrim Polri menangkap Marsel, yang bernama lengkap Marselinus, dan Michael, dua orang yang diduga bos tambang emas ilegal. Penangkapan itu memicu kemarahan massa yang kemudian menyerang markas kepolisian setempat.",
+          "Tujuh aparat luka-luka akibat pemukulan dalam peristiwa itu, terdiri dari 6 anggota Polri dan 1 anggota TNI. Di antara korban luka ada Kompol Sri Handoko yang menerima 5 jahitan di kepala, serta Iptu Oman Kurniawan, Iptu Dwi Bhanu, Bripka Gideon, dan Briptu Debi Sinaga. Sejumlah ruangan rusak, yakni ruang Wakapolres, Satlantas, Intelkam, Binmas, perencanaan, sekretariat, dan bagian umum. Puluhan kaca, komputer, printer, pendingin ruangan, dan kamera pengawas ikut rusak.",
+          "Kapolres Bengkayang AKBP Syahirul Awab sempat berdialog dengan massa dan mengaku tim Bareskrim tidak berkoordinasi dulu dengan Polres sebelum melakukan penangkapan. Kapolda Kalimantan Barat Irjen Albert Teddy Benhard Sianipar menegaskan kekerasan dan perusakan tidak dapat dibenarkan, apa pun latar belakangnya. Polisi masih mendata kerugian dan menangani para pelaku perusakan.",
+          "Penangkapan Marsel dan Michael terkait pertambangan emas tanpa izin dan dugaan perdagangan emas ilegal ke luar negeri. Michael sebelumnya terlibat kericuhan dan penyanderaan lima pegawai Bea Cukai di Pos Lintas Batas Negara Aruk, Sambas, pada 2 November 2026. Klaim yang menyebut kantor Polres kini rata dengan tanah ditolak, karena bertentangan dengan pendataan Polda Kalimantan Barat yang mencatat kerusakan sejumlah ruangan, bukan bangunan yang rata dengan tanah."
+        ]
+      },
+      {
+        "slug": "papua-64-tewas-11111-mengungsi",
+        "title": "Papua: 64 Tewas, 11.111 Mengungsi",
+        "summary": "Polri memutakhirkan data Jumat siang: 62 tewas di Papua plus 2 di Kendari, terbanyak di Wamena 39 orang, dan 11.111 warga mengungsi.",
+        "source": "TRT Indonesia",
+        "sourceUrl": "https://www.trtindonesia.com/article/9c3990ca20a7",
+        "time": "04 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 10,
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/papua-64-tewas-11111-mengungsi.jpg",
+        "body": [
+          "Polri memutakhirkan jumlah korban kerusuhan di Papua menjadi 64 orang tewas, terdiri dari 62 orang di Papua dan 2 orang di Kendari, Sulawesi Tenggara. Data terbaru itu disampaikan Kepala Divisi Humas Polri Irjen Johnny Eddizon Isir dalam konferensi pers di Mapolda Papua pada Jumat 4 Desember 2026 pukul 13.50 WIT. Angka ini naik tajam dari data yang dipakai edisi pagi, yakni 36 orang tewas di Wamena, dan menjadi perkembangan paling besar dari cerita yang sama dalam satu hari.",
+          "Rincian korban menurut data Polri: Wamena mencatat 39 orang tewas, jumlah terbanyak di antara wilayah lain. Sebanyak 69 orang luka-luka, terdiri dari 54 warga sipil, 2 anggota TNI, dan 13 anggota Polri. Sebanyak 11.111 warga mengungsi, dengan rincian Wamena 8.722 orang, Nabire 1.170 orang, Oksibil 771 orang, dan Kenyam 448 orang. Sebanyak 277 bangunan rusak, ditambah 95 sepeda motor dan 23 mobil rusak. Penyidik menangani 14 tempat kejadian perkara di Wamena.",
+          "Pemicu kerusuhan diduga hoaks yang menyebut 18 mahasiswa Papua tewas di Kendari, kabar yang sudah dibantah polisi dan Kementerian Komunikasi dan Digital. Bareskrim menangkap dua terduga penyebar hoaks itu, satu dari Papua dan satu dari Jakarta, menurut konfirmasi Kapolresta Kendari Kombes Safi'i Nafsikin. Ketua Komisi III DPR Habiburokhman menduga ada kepentingan di balik bentrokan, misalnya tambang ilegal, tetapi dugaan itu belum menjadi kesimpulan resmi dan masih harus dibuktikan.",
+          "Ada perselisihan angka yang perlu dicatat. Media CNA pada 4 Desember pukul 10.47 masih menulis 47 orang tewas, tetapi angka itu lebih lama dari konferensi pers Polri pukul 13.50 WIT yang dipakai media lain, sehingga angka 64 yang dipakai. Presiden Prabowo memerintahkan Kapolri, Panglima TNI, dan aparat memulihkan keamanan secara tegas dan terukur. Sekitar 1.900 personel bantuan dikirim bertahap sejak 2 Desember, dan data korban masih bersifat sementara serta dapat berubah seiring terbukanya akses ke lapangan."
+        ]
+      },
+      {
         "slug": "kerusuhan-wamena-36-tewas",
         "title": "Kerusuhan Wamena: 36 Tewas, 8.058 Mengungsi",
         "summary": "Data Polres Jayawijaya dan RSUD Wamena mencatat sedikitnya 36 orang tewas dalam kerusuhan di Wamena, Papua Pegunungan, Selasa 1 Desember. Sebanyak 8.058 warga mengungsi; pemerintah menyebut sedikitnya 38 tewas di seluruh Papua, sementara media lokal menyebut 53. Hoaks soal 18 mahasiswa tewas di Kendari diduga memicu kerusuhan.",
@@ -1744,61 +1780,6 @@
           "Kericuhan itu terjadi di sejumlah titik sekaligus. Kawasan Perumnas III di Waena, Distrik Heram, menjadi salah satu pusat peristiwa, dengan pembakaran kios dan bangunan serta penganiayaan terhadap warga. Menurut laporan media, bangunan dan kendaraan di kawasan tersebut ikut terbakar. Peristiwa berlangsung sejak dini hari hingga menjelang subuh, ketika sebagian warga masih berada di dalam rumah dan kios mereka.",
           "Tiga korban yang ditemukan di lokasi pembakaran kios mi ayam diduga tidak sempat menyelamatkan diri. Mereka merupakan satu keluarga. Dua korban lainnya ditemukan di lokasi yang berbeda, masing-masing di depan sebuah ATM di Perumnas III dan di pinggir jalan di Distrik Heram. Polisi mencatat luka-luka yang dialami para korban, termasuk luka akibat benda tumpul dan benda tajam serta luka di kepala.",
           "Keterangan mengenai peristiwa ini disampaikan Kepala Bidang Hubungan Masyarakat Polda Papua Kombes Cahyo Sukarnito, yang dikutip JawaPos.com dan CNNIndonesia.com. JawaPos.com melaporkan bahwa polisi masih menangani rangkaian pembakaran dan penganiayaan di sejumlah titik. Sementara itu, TNI mengimbau masyarakat untuk menahan diri dan tidak terprovokasi, setelah kericuhan terjadi di Jayapura dan Kendari. Penanganan perkara di Jayapura tetap menjadi kewenangan aparat kepolisian setempat."
-        ]
-      },
-      {
-        "slug": "demo-mahasiswa-papua-jogja-ricuh",
-        "title": "Demo Jogja Ricuh, Gas Air Mata Kena SMPN 2",
-        "summary": "Aksi Aliansi Mahasiswa Papua di Gondomanan, Yogyakarta, Selasa 1 Desember berujung ricuh; gas air mata terbawa angin ke SMPN 2 hingga 675 siswa dievakuasi dan Polda DIY meminta maaf.",
-        "source": "WartaJogja",
-        "sourceUrl": "https://www.wartajogja.id/2026/12/kronologi-gas-air-mata-terbawa-angin-ke.html",
-        "time": "02 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/demo-jogja-gas-air-mata-20261202.jpg",
-        "body": [
-          "Aksi Aliansi Mahasiswa Papua di Gondomanan, Yogyakarta, pada Selasa, 1 Desember, berujung ricuh. Gas air mata yang ditembakkan aparat untuk menghalau massa terbawa angin hingga ke SMPN 2 Yogyakarta, dan 675 siswa dievakuasi, sementara Polda DIY menyampaikan permintaan maaf kepada pihak sekolah dan masyarakat.",
-          "Demonstrasi itu digelar Aliansi Mahasiswa Papua dan Front Rakyat Indonesia untuk West Papua di sekitar Jalan Panembahan Senopati, Gondomanan, Kota Yogyakarta, dengan tema 65 tahun Deklarasi Kemerdekaan Bangsa West Papua, terhitung sejak 1 Desember 1961 hingga 1 Desember 2026. Massa berusaha menerobos masuk ke kawasan Titik Nol Kilometer ketika Festival Budaya dan kirab budaya sedang berlangsung di lokasi tersebut, dan aparat melepaskan dua tembakan gas air mata untuk menghalau massa. \"Tadi ada kegiatan teman-teman Papua sudah agak panas mencoba menerobos ke kegiatan masyarakat Festival Budaya di Titik Nol, sehingga terpaksa teman-teman menghalau dengan dua tembakan gas air mata dan akhirnya aksi massa Papua bisa terhalau,\" kata Kepala Bidang Humas Polda DIY Kombes Memo Ardian.",
-          "Sekitar pukul 12.00 WIB, ketika kegiatan belajar mengajar masih berlangsung, bau menyengat mulai tercium oleh sejumlah siswa SMPN 2 Yogyakarta, terutama yang berada di bagian depan sekolah, dan sejumlah siswa merasakan perih pada mata. \"Lagi KBM ya. Kemudian tiba-tiba ada bau ya. Ada bau anak-anak membau sesuatu yang tidak biasanya gitu,\" jelas Kepala SMPN 2 Jogja Orbantari Dwi Santosawati. \"Baunya itu kayak bau petasan,\" sambungnya, dan arah angin saat kejadian membawa bau gas menuju lingkungan sekolah sehingga pihaknya segera mengevakuasi siswa. Sekolah menghentikan kegiatan belajar mengajar yang semestinya selesai pukul 13.00 WIB, mengumpulkan siswa di lapangan, lalu menghubungi orang tua dari 675 siswa untuk melakukan penjemputan, dan siswa yang belum bisa dijemput dievakuasi sementara ke Polsek Gondomanan.",
-          "Tiga siswa sempat dibawa ke rumah sakit, namun tidak ada siswa yang pingsan. Dua siswa dibawa karena mengalami kepanikan, sedangkan seorang siswa mengalami sesak napas karena memiliki riwayat penyakit asma dan tidak membawa inhaler. \"Yang sampai pingsan nggak ada. Yang dibawa ke RS itu kan sesak aja, tapi memang dia riwayat asma tapi bukan karena dampak ini kalau yang sesak itu karena memang dia punya asma dan kebetulan nggak bawa inhalernya,\" papar Orbantari. Ketiga siswa itu telah diperbolehkan pulang setelah mendapatkan penanganan medis, dengan bantuan petugas kesehatan sekolah bersama Dokpol. Koordinator tim kesehatan sekolah, Esi, menyebut sejumlah siswa merasakan perih pada mata, terutama mereka yang berada di ruang kelas bagian depan, namun kondisi itu tidak berkembang menjadi keluhan berat karena siswa segera dievakuasi.",
-          "Kepala Bidang Humas Polda DIY Kombes Memo Ardian menyampaikan permintaan maaf kepada masyarakat, khususnya keluarga besar sekolah yang terdampak situasi pengamanan. \"Kami menyampaikan permohonan maaf kepada masyarakat, khususnya pihak sekolah, para guru, orang tua, serta anak-anak yang mungkin merasakan dampak dari situasi pengamanan kegiatan penyampaian aspirasi di wilayah Yogyakarta,\" ujar Memo. Polda DIY menyatakan akan memeriksa informasi dampak kejadian tersebut dan berkoordinasi dengan pihak sekolah serta instansi terkait untuk memastikan masyarakat yang membutuhkan pertolongan memperoleh penanganan, serta akan melakukan evaluasi terhadap pelaksanaan pengamanan agar setiap tindakan kepolisian tetap mengedepankan prinsip kehati-hatian, proporsionalitas, pendekatan humanis, dan perlindungan terhadap masyarakat. Sementara itu, berdasarkan pemantauan di lokasi, massa masih tertahan di sekitar Perempatan Gondomanan setelah kericuhan sekitar pukul 12.30 WIB, situasi di kawasan Titik Nol Kilometer mulai kondusif sekitar pukul 12.40 WIB sedangkan kegiatan kirab budaya tetap berlangsung, dan pada pukul 15.40 WIB massa terlihat berkumpul di depan pintu masuk Taman Pintar untuk menyampaikan orasi sebelum membubarkan diri secara tertib sekitar pukul 16.30 WIB dan arus lalu lintas kembali normal. Seorang peserta aksi sempat diamankan aparat karena diduga memprovokasi massa, namun orang tersebut kemudian dibebaskan setelah menjalani pemeriksaan dan pemeriksaan kesehatan."
-        ]
-      },
-      {
-        "slug": "pelajar-tewas-ditikam-bulukumba",
-        "title": "Pelajar 17 Tahun Tewas Ditikam di Bulukumba",
-        "summary": "Pelajar 17 tahun berinisial FR tewas setelah ditikam di depan rumahnya di Kelurahan Bintarore, Kecamatan Ujung Bulu, Bulukumba, Senin 1 Desember dini hari. Pelaku diduga menyerang dari arah belakang dan melarikan diri sebelum warga dan keluarga korban sempat mengejar. Korban meninggal di rumah sakit akibat luka tusuk di bagian belakang badan. Polisi menangkap tiga remaja kurang dari 12 jam setelah kejadian; penyelidikan masih berjalan dan ketiganya masih berstatus terduga.",
-        "source": "RubrikNews",
-        "sourceUrl": "https://rubriknews.id/2026/12/01/tikam-pelajar-hingga-meninggal-dunia-tiga-remaja-di-bulukumba-ditangkap-polisi?page&year=2026&monthnum=12&day=01&name=tikam-pelajar-hingga-meninggal-dunia-tiga-remaja-di-bulukumba-ditangkap-polisi",
-        "time": "01 Dec 2026",
-        "read": "1 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pelajar-tewas-ditikam-bulukumba.jpg",
-        "body": [
-          "Pelajar 17 tahun berinisial MD tewas setelah ditikam di Tanggul Muara Sungai Tabuttu, Kelurahan Kalumeme, Kecamatan Ujung Bulu, Bulukumba, pada Selasa, 1 Desember, dini hari sekitar pukul 00.30 Wita. Rekannya, RD, 19 tahun, mengalami luka-luka, dan polisi menangkap tiga remaja kurang dari 12 jam setelah kejadian.",
-          "Dalam kejadian itu, dua korban masing-masing berinisial MD, 17 tahun, dan RD, 19 tahun, yang merupakan pelajar asal Parunge, Kelurahan Manjelling, Kecamatan Ujung Loe, menjadi korban penganiayaan menggunakan senjata tajam. Berdasarkan hasil penyelidikan awal, peristiwa tersebut bermula ketika korban MD menerima pesan singkat dari seorang perempuan berinisial VI yang merupakan pacarnya. \"Dalam pesan tersebut, VI mengirimkan titik lokasi dan meminta korban MD datang menemuinya dengan alasan dirinya sedang didatangi beberapa orang pria di lokasi tersebut,\" ungkap Kasat Reskrim Polres Bulukumba AKP Dr. H. Andi Imran Hamid.",
-          "Dengan pesan itu, MD kemudian menghubungi RD dan MH untuk menemaninya menuju lokasi yang dikirimkan oleh VI. Setibanya di lokasi, beberapa orang pria mendekati ketiganya yang masih berada di atas sepeda motor, dan korban berusaha memutar arah sepeda motor, namun salah seorang terduga pelaku diduga menebas ban belakang sepeda motor menggunakan parang. Pada saat bersamaan, terduga pelaku lainnya melakukan penganiayaan terhadap RD menggunakan senjata tajam jenis kerambit, sehingga RD mengalami sejumlah luka pada bagian pinggang kanan, lengan kanan, dan bagian belakang tubuhnya. Selanjutnya, korban MD juga mengalami penikaman menggunakan senjata tajam jenis kerambit yang mengenai bagian pinggang sebelah kiri.",
-          "Usai melakukan aksinya, para terduga pelaku meninggalkan lokasi kejadian, sementara para korban berupaya menyelamatkan diri dan menuju Puskesmas Ujung Loe untuk mendapatkan pertolongan medis. Karena kondisi luka yang cukup serius, kedua korban kemudian dirujuk ke RSUD Sultan Daeng Raja untuk mendapatkan penanganan medis lebih lanjut, namun setelah sekitar 30 menit menjalani perawatan, korban MD dinyatakan meninggal dunia, sementara korban RD masih menjalani perawatan medis akibat luka yang dialaminya.",
-          "Gerak cepat Tim URC Resmob Polres Bulukumba bersama Unit Kamneg Sat Intelkam dan Polsek Ujung Bulu berhasil mengamankan tiga orang terduga pelaku masing-masing berinisial MS, 23 tahun, MI, 19 tahun, dan MA, 17 tahun. Mereka diamankan pada Selasa, 1 Desember 2026, sekitar pukul 06.50 Wita, atau kurang dari 12 jam setelah peristiwa penganiayaan terjadi, dan penangkapan dipimpin Dantim URC Resmob Polres Bulukumba Aipda Arfan Aryadi bersama personel Unit Kamneg Sat Intelkam Polres Bulukumba. Petugas bergerak menuju lokasi keberadaan masing-masing terduga pelaku dan berhasil mengamankan ketiganya tanpa perlawanan. Berdasarkan hasil interogasi awal, para terduga pelaku mengakui keterlibatan masing-masing dalam peristiwa penganiayaan tersebut: salah seorang mengaku menebas kedua korban menggunakan parang, sementara terduga pelaku lainnya mengaku melakukan penikaman, dan terduga pelaku ketiga mengaku melakukan pemukulan dan menendang korban secara berulang kali.",
-          "Dalam pengembangan kasus, petugas juga berhasil menemukan dan mengamankan barang bukti berupa satu bilah parang dan satu bilah kerambit yang diduga digunakan dalam aksi penganiayaan tersebut. Kedua senjata tajam itu sebelumnya disembunyikan oleh salah seorang terduga pelaku di pinggir empang, Kelurahan Kalumeme, Kecamatan Ujung Bulu. Selanjutnya, ketiga terduga pelaku beserta barang bukti dibawa ke Mapolres Bulukumba untuk menjalani pemeriksaan lebih lanjut. \"Saat ini ketiga terduga pelaku telah kami amankan di Polres Bulukumba. Kami masih melakukan pendalaman dan pengembangan untuk mengungkap motif serta peran masing-masing terduga pelaku secara utuh dalam kasus ini,\" tutup Andi Imran. Penyelidikan masih berjalan dan ketiganya masih berstatus terduga."
-        ]
-      },
-      {
-        "slug": "sar-cikande-dihentikan-30-masih-hilang",
-        "title": "SAR Cikande Dihentikan, 30 Masih Hilang",
-        "summary": "Tim SAR gabungan resmi menghentikan operasi pencarian korban kebakaran pabrik permen PT Fonusa Agung Mulia di Kawasan Industri Pancatama, Cikande, Kabupaten Serang, Banten, Senin 30 November — setelah sepuluh hari pencarian dan mengevakuasi 27 kantong jenazah. Hingga penutupan operasi, 13 korban teridentifikasi dan 30 orang masih dilaporkan hilang. Dari 31 laporan orang hilang awal, satu orang ditemukan selamat di rumahnya.",
-        "source": "ANTARA Foto",
-        "sourceUrl": "https://www.antarafoto.com/id/view/2918367/operasi-pencarian-korban-kebakaran-pabrik-permen-dihentikan",
-        "time": "01 Dec 2026",
-        "read": "1 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sar-cikande-dihentikan-30-masih-hilang.jpg",
-        "body": [
-          "Tim SAR gabungan resmi menghentikan operasi pencarian korban kebakaran pabrik permen PT Fonusa Agung Mulia di Kawasan Industri Pancatama, Cikande, Kabupaten Serang, Banten, pada Senin, 30 November, setelah sepuluh hari pencarian dan mengevakuasi 27 kantong jenazah. Hingga penutupan operasi, 13 korban teridentifikasi dan 30 orang masih dilaporkan hilang.",
-          "Kantor Pencarian dan Pertolongan Banten resmi mengakhiri operasi pencarian aktif korban kebakaran pabrik PT Fonusa Agung Mulia di Kecamatan Cikande, Kabupaten Serang, dengan operasi berlangsung selama 10 hari, terhitung sejak 21 hingga 30 November 2026. Kepala Basarnas Banten Al Amrad menjelaskan bahwa penghentian operasi dilakukan setelah melalui evaluasi terhadap masa perpanjangan pencarian selama tiga hari yang sebelumnya disepakati bersama keluarga korban dan pemerintah daerah. \"Selama pelaksanaan hari pertama hingga ketujuh ditemukan 27 kantong jenazah yang telah diserahkan kepada tim Disaster Victim Identification. Sementara pada masa perpanjangan tiga hari sejak Sabtu hingga hari ini hasilnya masih nihil,\" katanya.",
-          "Berdasarkan data perusahaan, jumlah korban dalam peristiwa kebakaran tersebut diperkirakan mencapai 30 orang. Dari 27 kantong jenazah yang dievakuasi ke Rumah Sakit Bhayangkara Polda Banten, tim DVI telah berhasil mengidentifikasi sebanyak 13 jenazah. Dari 31 laporan orang hilang yang masuk, satu orang bernama Rendi Febriansyah dipastikan telah ditemukan dalam keadaan selamat di rumahnya, sehingga jumlah orang yang masih dilaporkan hilang menjadi 30 orang. Kepala BPBD Kabupaten Serang Ajat Sudrajat mengatakan jumlah karyawan dari gedung yang terbakar sebanyak 2 regu atau 60 orang, dengan rincian 30 orang selamat dan empat orang di antaranya dalam perawatan di Rumah Sakit Hermina serta 26 orang sudah kembali ke rumah, sedangkan 27 kantong jenazah berhasil dievakuasi dan 13 orang teridentifikasi dan meninggal dunia, 14 orang masih dalam identifikasi Tim Dokpol Polda Banten, dan 3 orang masih dalam proses verifikasi dan pencarian oleh Tim SAR gabungan.",
-          "Upaya penyisiran telah melibatkan anjing pelacak dari Markas Besar Polri serta tambahan unit anjing pelacak dari Basarnas, namun petugas menghadapi kendala cuaca berupa hujan dan angin kencang serta kondisi struktur bangunan yang rapuh sehingga membahayakan keselamatan personel. Selain faktor cuaca, sekitar 20 persen area di lantai dua pabrik belum dapat dijangkau petugas karena tertutup reruntuhan bangunan yang berat. Untuk mengatasi kendala tersebut, Basarnas bersama tim keselamatan dan kesehatan kerja perusahaan serta instansi terkait telah melakukan penilaian guna membuka akses menggunakan alat berat. Operasi SAR selama 10 hari ini melibatkan unsur gabungan dari Basarnas, Badan Penanggulangan Bencana Daerah, TNI, Polri, serta relawan setempat.",
-          "Al Amrad menegaskan bahwa meskipun pencarian aktif dihentikan, operasi SAR tetap berlanjut dalam bentuk pemantauan dan pendampingan. \"Meskipun pencarian aktif dihentikan, operasi SAR tetap berlanjut dalam bentuk pemantauan dan pendampingan. Apabila saat perusahaan melakukan pembersihan dengan alat berat ditemukan tanda-tanda korban atau akses terbuka, tim kami siap kembali turun melakukan evakuasi,\" ujarnya. Penyebab kebakaran maut yang melanda PT Fonusa Agung Mulia di Kawasan Industri Pancatama, Cikande, Kabupaten Serang, masih belum terungkap. Direktur Reserse Kriminal Umum Polda Banten Kombes Pol Muhammad Fauzan Syahrir mengatakan tim Puslabfor telah menyelesaikan olah tempat kejadian perkara, dan police line sudah dibuka serta diserahkan kepada tim SAR dan Polres untuk melakukan evakuasi lanjutan. Kebakaran terjadi di pabrik PT Fonusa Agung Mulia pada Sabtu, 21 November 2026, sekitar pukul 17.00 WIB."
         ]
       }
     ]
