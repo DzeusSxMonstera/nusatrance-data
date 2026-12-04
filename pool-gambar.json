@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T20:45:24",
+  "generated": "2026-12-04T00:05:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -756,6 +756,12 @@
           "source_slug": "banjir-sumatera-770-tewas",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "banjir-sumatera-770-tewas-pagi.jpg",
+          "source_slug": "banjir-sumatera-770-tewas-pagi",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     },
@@ -4495,6 +4501,12 @@
           "source_slug": "diduga-keracunan-mbg-12-siswa-sdn-karangrejo-blitar",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "korupsi-mbg-dadan-hindayana.jpg",
+          "source_slug": "korupsi-mbg-dadan-hindayana",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     },
@@ -4904,6 +4916,305 @@
         {
           "file": "img/pool/sejarah-perjuangan-bangsa-dalam-twk-yang-perlu-diingat.jpg",
           "source_slug": "sejarah-perjuangan-bangsa-dalam-twk-yang-perlu-diingat",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "prabowo-ekonomi": {
+      "aliases": [
+        "prabowo-ekonomi"
+      ],
+      "images": [
+        {
+          "file": "prabowo-ekonomi-20261204.jpg",
+          "source_slug": "prabowo-ekonomi-547-persen",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "lenacapavir": {
+      "aliases": [
+        "lenacapavir"
+      ],
+      "images": [
+        {
+          "file": "lenacapavir-20261204.jpg",
+          "source_slug": "kemenkes-lenacapavir",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "lasqi": {
+      "aliases": [
+        "lasqi"
+      ],
+      "images": [
+        {
+          "file": "lasqi-20261204.jpg",
+          "source_slug": "lasqi-nusantara-fest-2026",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "buffett": {
+      "aliases": [
+        "buffett"
+      ],
+      "images": [
+        {
+          "file": "buffett-20261204.jpg",
+          "source_slug": "warren-buffett-wafat-96",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "bogor-hujan": {
+      "aliases": [
+        "bogor-hujan"
+      ],
+      "images": [
+        {
+          "file": "bogor-hujan-20261204.jpg",
+          "source_slug": "bmkg-bogor-siaga-hujan-lebat",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "pdip-sugiono": {
+      "aliases": [
+        "pdip-sugiono"
+      ],
+      "images": [
+        {
+          "file": "pdip-sugiono-20261204.jpg",
+          "source_slug": "pdip-dukung-sugiono-wapres",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "semeru": {
+      "aliases": [
+        "semeru"
+      ],
+      "images": [
+        {
+          "file": "semeru-20261204.jpg",
+          "source_slug": "semeru-erupsi-4-desember",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "mbg-korupsi": {
+      "aliases": [
+        "mbg-korupsi"
+      ],
+      "images": [
+        {
+          "file": "mbg-korupsi-20261204.jpg",
+          "source_slug": "korupsi-mbg-dadan-hindayana",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "vivo-x500": {
+      "aliases": [
+        "vivo-x500"
+      ],
+      "images": [
+        {
+          "file": "vivo-x500-20261204.jpg",
+          "source_slug": "vivo-x500-x-fold6-indonesia",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "openai-dots": {
+      "aliases": [
+        "openai-dots"
+      ],
+      "images": [
+        {
+          "file": "openai-dots-20261204.jpg",
+          "source_slug": "openai-dots-chatgpt-plus",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "gekbrong": {
+      "aliases": [
+        "gekbrong"
+      ],
+      "images": [
+        {
+          "file": "gekbrong-20261204.jpg",
+          "source_slug": "gekbrong-truk-tangki-rem-blong",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "dwp-2026": {
+      "aliases": [
+        "dwp-2026"
+      ],
+      "images": [
+        {
+          "file": "dwp-2026-20261204.jpg",
+          "source_slug": "dwp-2026-lineup-74-artis",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "searah-gas": {
+      "aliases": [
+        "searah-gas"
+      ],
+      "images": [
+        {
+          "file": "searah-gas-20261204.jpg",
+          "source_slug": "searah-gas-15-tcf-kaltim",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Buffett": {
+      "aliases": [
+        "buffett"
+      ],
+      "images": [
+        {
+          "file": "warren-buffett-wafat-96.jpg",
+          "source_slug": "warren-buffett-wafat-96",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Bogor": {
+      "aliases": [
+        "bogor"
+      ],
+      "images": [
+        {
+          "file": "bmkg-bogor-siaga-hujan-lebat.jpg",
+          "source_slug": "bmkg-bogor-siaga-hujan-lebat",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "PDIP": {
+      "aliases": [
+        "pdip"
+      ],
+      "images": [
+        {
+          "file": "pdip-dukung-sugiono-wapres.jpg",
+          "source_slug": "pdip-dukung-sugiono-wapres",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Semeru": {
+      "aliases": [
+        "semeru"
+      ],
+      "images": [
+        {
+          "file": "semeru-erupsi-4-desember.jpg",
+          "source_slug": "semeru-erupsi-4-desember",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Vivo": {
+      "aliases": [
+        "vivo"
+      ],
+      "images": [
+        {
+          "file": "vivo-x500-x-fold6-indonesia.jpg",
+          "source_slug": "vivo-x500-x-fold6-indonesia",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Dots": {
+      "aliases": [
+        "dots"
+      ],
+      "images": [
+        {
+          "file": "openai-dots-chatgpt-plus.jpg",
+          "source_slug": "openai-dots-chatgpt-plus",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Gekbrong": {
+      "aliases": [
+        "gekbrong"
+      ],
+      "images": [
+        {
+          "file": "gekbrong-truk-tangki-rem-blong.jpg",
+          "source_slug": "gekbrong-truk-tangki-rem-blong",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "DWP": {
+      "aliases": [
+        "dwp"
+      ],
+      "images": [
+        {
+          "file": "dwp-2026-lineup-74-artis.jpg",
+          "source_slug": "dwp-2026-lineup-74-artis",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Searah": {
+      "aliases": [
+        "searah"
+      ],
+      "images": [
+        {
+          "file": "searah-gas-15-tcf-kaltim.jpg",
+          "source_slug": "searah-gas-15-tcf-kaltim",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "twk": {
+      "aliases": [
+        "twk"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-menjawab-soal-twk-yang-jawabannya-mirip-semua.jpg",
+          "source_slug": "cara-menjawab-soal-twk-yang-jawabannya-mirip-semua",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
@@ -7365,6 +7676,46 @@
       "file": "tempe-perajin-ancam-mogok.jpg",
       "title": "Tempe Diakui UNESCO, Perajin Ancam Mogok",
       "first_used": "2026-12-03"
+    },
+    "kerusuhan-wamena-36-tewas": {
+      "file": "kerusuhan-wamena-36-tewas.jpg",
+      "title": "Kerusuhan Wamena: 36 Tewas, 8.058 Mengungsi",
+      "first_used": "2026-12-04"
+    },
+    "banjir-sumatera-770-tewas-pagi": {
+      "file": "banjir-sumatera-770-tewas-pagi.jpg",
+      "title": "Banjir Sumatera: 770 Tewas, 463 Hilang",
+      "first_used": "2026-12-04"
+    },
+    "prabowo-pecat-jenderal-bintang-4": {
+      "file": "prabowo-pecat-jenderal-bintang-4.jpg",
+      "title": "Prabowo Pecat Jenderal Bintang 4",
+      "first_used": "2026-12-04"
+    },
+    "newcastle-bungkam-mu-2-1": {
+      "file": "newcastle-bungkam-mu-2-1.jpg",
+      "title": "Newcastle Bungkam MU 2-1",
+      "first_used": "2026-12-04"
+    },
+    "chip-nvidia-diselundupkan-china": {
+      "file": "chip-nvidia-diselundupkan-china.jpg",
+      "title": "Chip Nvidia Diselundupkan ke China",
+      "first_used": "2026-12-04"
+    },
+    "larc-en-ciel-kembali-jakarta": {
+      "file": "larc-en-ciel-kembali-jakarta.jpg",
+      "title": "L'Arc-en-Ciel Kembali ke Jakarta",
+      "first_used": "2026-12-04"
+    },
+    "ruu-pidana-mati-eksekusi-30-hari": {
+      "file": "ruu-pidana-mati-eksekusi-30-hari.jpg",
+      "title": "Pidana Mati: Eksekusi Maks 30 Hari",
+      "first_used": "2026-12-04"
+    },
+    "gaia-dr4-peta-28-miliar-bintang": {
+      "file": "gaia-dr4-peta-28-miliar-bintang.jpg",
+      "title": "Gaia: Peta 2,8 Miliar Bintang",
+      "first_used": "2026-12-04"
     }
   }
 }
