@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:45:16",
+  "generated": "2026-12-04T08:01:10",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5221,6 +5221,12 @@
         {
           "file": "img/pool/cara-menjawab-soal-twk-yang-jawabannya-mirip-semua.jpg",
           "source_slug": "cara-menjawab-soal-twk-yang-jawabannya-mirip-semua",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        },
+        {
+          "file": "target-13-soal-twk-benar-cara-menghitungnya.jpg",
+          "source_slug": "target-13-soal-twk-benar-cara-menghitungnya",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
