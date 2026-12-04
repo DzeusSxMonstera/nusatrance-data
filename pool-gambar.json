@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T16:03:40",
+  "generated": "2026-12-04T20:46:40",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5420,6 +5420,19 @@
         {
           "file": "contoh-soal-latihan-twk-cpns-dan-pembahasannya.jpg",
           "source_slug": "contoh-soal-latihan-twk-cpns-dan-pembahasannya",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Lucia Jason GTA 6 Vice City": {
+      "aliases": [
+        "lucia jason gta 6 vice city"
+      ],
+      "images": [
+        {
+          "file": "img/pool/mengenal-lucia-dan-jason-dua-protagonis-gta-6.jpg",
+          "source_slug": "mengenal-lucia-dan-jason-dua-protagonis-gta-6",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
