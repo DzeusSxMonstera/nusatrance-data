@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T21:18:35",
+  "generated": "2026-12-04T23:04:06",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -197,7 +197,7 @@
           "file": "bei-suspensi-5-saham-free-float.jpg",
           "source_slug": "bei-suspensi-5-saham-free-float",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-04"
+          "last_used": "2026-12-05"
         },
         {
           "file": "bi-rate-naik-jadi-6-persen.jpg",
@@ -1033,6 +1033,12 @@
           "source_slug": "kpk-telusuri-dugaan-kickback-pengadaan-bnpb",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "kpk-periksa-rustian.jpg",
+          "source_slug": "kpk-periksa-rustian",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -1114,7 +1120,7 @@
           "file": "jaff-21-festival-film-20261203.jpg",
           "source_slug": "jaff-21-254-film",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-05"
         },
         {
           "file": "film-menang-untuk-kalah-tayang-bioskop-20261203.jpg",
@@ -1482,7 +1488,7 @@
           "file": "emas-antam-naik-2517000.jpg",
           "source_slug": "emas-antam-naik-2517000",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-05"
         },
         {
           "file": "emas-antam-naik-2522000.jpg",
@@ -2063,6 +2069,12 @@
           "source_slug": "influenza-musim-hujan",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "influenza-a-terkendali.jpg",
+          "source_slug": "influenza-a-terkendali",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -4074,6 +4086,12 @@
           "source_slug": "dua-bibit-siklon-ancam-sumatra",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "siklon-bertrand-kategori-4.jpg",
+          "source_slug": "siklon-bertrand-kategori-4",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -4537,6 +4555,12 @@
           "source_slug": "korupsi-mbg-dadan-hindayana",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        },
+        {
+          "file": "mbg-klaim-vs-data.jpg",
+          "source_slug": "mbg-klaim-vs-data",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -5476,6 +5500,136 @@
         {
           "file": "img/pool/cpns2026-sscasn.jpg",
           "source_slug": "cpns2026-sscasn",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Deflasi": {
+      "aliases": [
+        "deflasi"
+      ],
+      "images": [
+        {
+          "file": "bps-deflasi-november-2026.jpg",
+          "source_slug": "bps-deflasi-november-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Gibran": {
+      "aliases": [
+        "gibran"
+      ],
+      "images": [
+        {
+          "file": "hak-pensiun-gibran-digugat-mk.jpg",
+          "source_slug": "hak-pensiun-gibran-digugat-mk",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Wapres": {
+      "aliases": [
+        "wapres"
+      ],
+      "images": [
+        {
+          "file": "amran-serahkan-mekanisme-wapres-ke-mpr.jpg",
+          "source_slug": "amran-serahkan-mekanisme-wapres-ke-mpr",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Persija": {
+      "aliases": [
+        "persija"
+      ],
+      "images": [
+        {
+          "file": "persija-ditahan-bhayangkara-0-0.jpg",
+          "source_slug": "persija-ditahan-bhayangkara-0-0",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Cikande": {
+      "aliases": [
+        "cikande"
+      ],
+      "images": [
+        {
+          "file": "kebakaran-cikande-26-jenazah-teridentifikasi.jpg",
+          "source_slug": "kebakaran-cikande-26-jenazah-teridentifikasi",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Riau": {
+      "aliases": [
+        "riau"
+      ],
+      "images": [
+        {
+          "file": "banjir-riau-siak-3679-jiwa-terdampak.jpg",
+          "source_slug": "banjir-riau-siak-3679-jiwa-terdampak",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "vivo": {
+      "aliases": [
+        "vivo"
+      ],
+      "images": [
+        {
+          "file": "vivo-x500-series-dijual-indonesia.jpg",
+          "source_slug": "vivo-x500-series-dijual-indonesia",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Solo-Jazz": {
+      "aliases": [
+        "solo-jazz"
+      ],
+      "images": [
+        {
+          "file": "solo-city-jazz-2026-lokananta.jpg",
+          "source_slug": "solo-city-jazz-2026-lokananta",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Android": {
+      "aliases": [
+        "android"
+      ],
+      "images": [
+        {
+          "file": "google-7-fitur-baru-android.jpg",
+          "source_slug": "google-7-fitur-baru-android",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Film-Indonesia": {
+      "aliases": [
+        "film-indonesia"
+      ],
+      "images": [
+        {
+          "file": "11-film-indonesia-desember-2026.jpg",
+          "source_slug": "11-film-indonesia-desember-2026",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
@@ -8017,6 +8171,46 @@
       "file": "gemini-4-live-039-detik.jpg",
       "title": "Gemini 4 Live: Suara 0,39 Detik",
       "first_used": "2026-12-04"
+    },
+    "16-jenazah-wamena-tiba-sulsel": {
+      "file": "16-jenazah-wamena-tiba-sulsel.jpg",
+      "title": "16 Jenazah Wamena Tiba di Sulsel, Total 19 Warga Sulsel Tewas",
+      "first_used": "2026-12-05"
+    },
+    "listyo-bukan-pengkhianat": {
+      "file": "listyo-bukan-pengkhianat.jpg",
+      "title": "Listyo: 'Saya Bukan Pengkhianat', Terima Dipecat Tanpa Banding",
+      "first_used": "2026-12-05"
+    },
+    "mbg-klaim-vs-data": {
+      "file": "mbg-klaim-vs-data.jpg",
+      "title": "MBG: Klaim Berkurang vs Data 2.227 Korban Oktober",
+      "first_used": "2026-12-05"
+    },
+    "kpk-periksa-rustian": {
+      "file": "kpk-periksa-rustian.jpg",
+      "title": "KPK Periksa Sestama BNPB Rustian ke-3 Kalinya",
+      "first_used": "2026-12-05"
+    },
+    "siklon-bertrand-kategori-4": {
+      "file": "siklon-bertrand-kategori-4.jpg",
+      "title": "Siklon Bertrand Menguat, Diprakirakan Jadi Kategori 4",
+      "first_used": "2026-12-05"
+    },
+    "orbit-bintang-neutron-terlonjong": {
+      "file": "orbit-bintang-neutron-terlonjong.jpg",
+      "title": "Orbit Bintang Neutron Terlonjong yang Pernah Ditemukan",
+      "first_used": "2026-12-05"
+    },
+    "quattrick-jose-enrique-persik": {
+      "file": "quattrick-jose-enrique-persik.jpg",
+      "title": "Quattrick Jose Enrique, Persik Hajar Isenmulang 4-2",
+      "first_used": "2026-12-05"
+    },
+    "war-tiket-txt-westlife": {
+      "file": "war-tiket-txt-westlife.jpg",
+      "title": "War Tiket TXT & Westlife Dibuka Jumat 4 Desember",
+      "first_used": "2026-12-05"
     }
   }
 }
