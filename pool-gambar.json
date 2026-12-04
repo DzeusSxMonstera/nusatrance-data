@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T00:09:36",
+  "generated": "2026-12-04T04:45:16",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5234,6 +5234,19 @@
         {
           "file": "img/pool/apa-itu-clickbait-dan-cara-mengenalinya-dari-judul.jpg",
           "source_slug": "apa-itu-clickbait-dan-cara-mengenalinya-dari-judul",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "update GTA 6": {
+      "aliases": [
+        "update gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-mengatasi-gangguan-saat-mengunduh-update-gta-6.jpg",
+          "source_slug": "cara-mengatasi-gangguan-saat-mengunduh-update-gta-6",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
