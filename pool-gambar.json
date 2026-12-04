@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T23:04:06",
+  "generated": "2026-12-04T23:56:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -3060,6 +3060,12 @@
           "source_slug": "cara-mengenali-penipuan-seputar-gta-6-tawaran-pc-dan-mode-online-palsu",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        },
+        {
+          "file": "img/pool/cara-menjaga-akun-tetap-aman-saat-bermain-gta-6-online.jpg",
+          "source_slug": "cara-menjaga-akun-tetap-aman-saat-bermain-gta-6-online",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -5630,6 +5636,19 @@
         {
           "file": "11-film-indonesia-desember-2026.jpg",
           "source_slug": "11-film-indonesia-desember-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "kabar viral": {
+      "aliases": [
+        "kabar viral"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-mencari-sumber-asli-sebuah-kabar-yang-viral.jpg",
+          "source_slug": "cara-mencari-sumber-asli-sebuah-kabar-yang-viral",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
