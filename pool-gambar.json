@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T12:54:19",
+  "generated": "2026-12-04T14:13:21",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -760,6 +760,12 @@
         {
           "file": "banjir-sumatera-770-tewas-pagi.jpg",
           "source_slug": "banjir-sumatera-770-tewas-pagi",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        },
+        {
+          "file": "banjir-riau-6-daerah.jpg",
+          "source_slug": "banjir-riau-6-daerah",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
@@ -1749,6 +1755,12 @@
           "source_slug": "eks-pejabat-bea-cukai-divonis-4-tahun",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "bea-cukai-musnahkan-363-miliar.jpg",
+          "source_slug": "bea-cukai-musnahkan-363-miliar",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     },
@@ -2622,6 +2634,12 @@
           "source_slug": "kemenkes-penyakit-pengungsian-sumatera",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "kemenkes-siaga-bencana.jpg",
+          "source_slug": "kemenkes-siaga-bencana",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
         }
       ]
     },
@@ -5272,6 +5290,123 @@
         {
           "file": "img/pool/gta-6-edisi-standard-vs-ultimate-mana-yang-layak-dibeli.jpg",
           "source_slug": "gta-6-edisi-standard-vs-ultimate-mana-yang-layak-dibeli",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "GAM": {
+      "aliases": [
+        "gam"
+      ],
+      "images": [
+        {
+          "file": "milad-gam-bulan-bintang.jpg",
+          "source_slug": "milad-gam-bulan-bintang",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Sukoharjo": {
+      "aliases": [
+        "sukoharjo"
+      ],
+      "images": [
+        {
+          "file": "dakwa-bupati-sukoharjo-155-miliar.jpg",
+          "source_slug": "dakwa-bupati-sukoharjo-155-miliar",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Liga Inggris": {
+      "aliases": [
+        "liga inggris"
+      ],
+      "images": [
+        {
+          "file": "liga-inggris-drama-injury-time.jpg",
+          "source_slug": "liga-inggris-drama-injury-time",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "BOYNEXTDOOR": {
+      "aliases": [
+        "boynextdoor"
+      ],
+      "images": [
+        {
+          "file": "boynextdoor-jakarta-5-desember.jpg",
+          "source_slug": "boynextdoor-jakarta-5-desember",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Bertrand": {
+      "aliases": [
+        "bertrand"
+      ],
+      "images": [
+        {
+          "file": "siklon-tropis-bertrand.jpg",
+          "source_slug": "siklon-tropis-bertrand",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Nagekeo": {
+      "aliases": [
+        "nagekeo"
+      ],
+      "images": [
+        {
+          "file": "gempa-nagekeo-m55.jpg",
+          "source_slug": "gempa-nagekeo-m55",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Xiaomi": {
+      "aliases": [
+        "xiaomi"
+      ],
+      "images": [
+        {
+          "file": "xiaomi-18-pro-max.jpg",
+          "source_slug": "xiaomi-18-pro-max",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Welopōʻai": {
+      "aliases": [
+        "welopōʻai"
+      ],
+      "images": [
+        {
+          "file": "welopoai-tiga-bintang.jpg",
+          "source_slug": "welopoai-tiga-bintang",
+          "first_used": "2026-12-04",
+          "last_used": "2026-12-04"
+        }
+      ]
+    },
+    "Tottenham": {
+      "aliases": [
+        "tottenham"
+      ],
+      "images": [
+        {
+          "file": "tottenham-imbang-fulham-1-1.jpg",
+          "source_slug": "tottenham-imbang-fulham-1-1",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
         }
