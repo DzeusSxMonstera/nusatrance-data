@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T00:46:58",
+  "generated": "2026-12-05T04:46:56",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5844,6 +5844,19 @@
         {
           "file": "ihsg-tutup-5410.jpg",
           "source_slug": "ihsg-tutup-5410",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "GTA 6 Leonida Vice City": {
+      "aliases": [
+        "gta 6 leonida vice city"
+      ],
+      "images": [
+        {
+          "file": "img/pool/menjelajahi-dunia-gta-6-yang-hidup.jpg",
+          "source_slug": "menjelajahi-dunia-gta-6-yang-hidup",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
