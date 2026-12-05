@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T08:04:19",
+  "generated": "2026-12-05T11:29:39",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -122,6 +122,12 @@
           "source_slug": "ajudan-jokowi-tak-tahu-makar",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "bareskrim-sita-14-kendaraan.jpg",
+          "source_slug": "bareskrim-sita-14-kendaraan",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -477,6 +483,12 @@
           "source_slug": "toto-konser-jakarta",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "konser-gbk-malam-ini.jpg",
+          "source_slug": "konser-gbk-malam-ini",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -511,7 +523,7 @@
           "file": "empat-timnas-lolos-piala-asia-2027.jpg",
           "source_slug": "empat-timnas-lolos-piala-asia-2027",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-05"
         },
         {
           "file": "timnas-u17-bantai-afghanistan-4-0.jpg",
@@ -2594,6 +2606,12 @@
           "source_slug": "samsung-robot-humanoid-ces-2027",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "samsung-s26-fe.jpg",
+          "source_slug": "samsung-s26-fe",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -4644,6 +4662,12 @@
           "source_slug": "karangetang-erupsi-dua-kali",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "semeru-erupsi-6-kali.jpg",
+          "source_slug": "semeru-erupsi-6-kali",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -5413,6 +5437,12 @@
           "source_slug": "xiaomi-18-pro-max",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        },
+        {
+          "file": "xiaomi-18-pro-9-desember.jpg",
+          "source_slug": "xiaomi-18-pro-9-desember",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
         }
       ]
     },
@@ -5870,6 +5900,136 @@
         {
           "file": "img/pool/soal-verbal-tiu-sinonim-antonim-dan-analogi.jpg",
           "source_slug": "soal-verbal-tiu-sinonim-antonim-dan-analogi",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Heksavalen": {
+      "aliases": [
+        "heksavalen"
+      ],
+      "images": [
+        {
+          "file": "heksavalen-nasional.jpg",
+          "source_slug": "heksavalen-nasional",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kades": {
+      "aliases": [
+        "kades"
+      ],
+      "images": [
+        {
+          "file": "kades-gugat-uu-desa-mk.jpg",
+          "source_slug": "kades-gugat-uu-desa-mk",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Bank Jatim": {
+      "aliases": [
+        "bank jatim"
+      ],
+      "images": [
+        {
+          "file": "kejati-jatim-tersangka-bank-jatim.jpg",
+          "source_slug": "kejati-jatim-tersangka-bank-jatim",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "UMKM": {
+      "aliases": [
+        "umkm"
+      ],
+      "images": [
+        {
+          "file": "kredit-umkm-2100-triliun-2027.jpg",
+          "source_slug": "kredit-umkm-2100-triliun-2027",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "5SOS": {
+      "aliases": [
+        "5sos"
+      ],
+      "images": [
+        {
+          "file": "5sos-jakarta-6-desember.jpg",
+          "source_slug": "5sos-jakarta-6-desember",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Gelombang": {
+      "aliases": [
+        "gelombang"
+      ],
+      "images": [
+        {
+          "file": "gelombang-tinggi-22-perairan.jpg",
+          "source_slug": "gelombang-tinggi-22-perairan",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Leptospirosis": {
+      "aliases": [
+        "leptospirosis"
+      ],
+      "images": [
+        {
+          "file": "leptospirosis-4-penyakit-musim-hujan.jpg",
+          "source_slug": "leptospirosis-4-penyakit-musim-hujan",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Bibit Siklon": {
+      "aliases": [
+        "bibit siklon"
+      ],
+      "images": [
+        {
+          "file": "bibit-siklon-92w-93b.jpg",
+          "source_slug": "bibit-siklon-92w-93b",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kopdes": {
+      "aliases": [
+        "kopdes"
+      ],
+      "images": [
+        {
+          "file": "kopdes-digugat-mk.jpg",
+          "source_slug": "kopdes-digugat-mk",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Solo City Jazz": {
+      "aliases": [
+        "solo city jazz"
+      ],
+      "images": [
+        {
+          "file": "solo-city-jazz-malam-kedua.jpg",
+          "source_slug": "solo-city-jazz-malam-kedua",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
@@ -8450,6 +8610,41 @@
     "war-tiket-txt-westlife": {
       "file": "war-tiket-txt-westlife.jpg",
       "title": "War Tiket TXT & Westlife Dibuka Jumat 4 Desember",
+      "first_used": "2026-12-05"
+    },
+    "semeru-erupsi-6-kali": {
+      "file": "semeru-erupsi-6-kali.jpg",
+      "title": "Semeru Erupsi 6 Kali Pagi Ini, Awan Panas Meluncur 5 Km",
+      "first_used": "2026-12-05"
+    },
+    "dirut-phe-ditangkap-bandara": {
+      "file": "dirut-phe-ditangkap-bandara.jpg",
+      "title": "Dirut PHE Ditangkap di Bandara, Ditahan atas Dugaan ITE",
+      "first_used": "2026-12-05"
+    },
+    "pasutri-probolinggo-tewas-wamena": {
+      "file": "pasutri-probolinggo-tewas-wamena.jpg",
+      "title": "Pasutri Probolinggo Tewas di Wamena, Dua Anak Kecil Selamat",
+      "first_used": "2026-12-05"
+    },
+    "danantara-rp3572-triliun": {
+      "file": "danantara-rp3572-triliun.jpg",
+      "title": "Danantara Kantongi Komitmen Rp3.572 Triliun di New Asia Forum",
+      "first_used": "2026-12-05"
+    },
+    "bareskrim-sita-14-kendaraan": {
+      "file": "bareskrim-sita-14-kendaraan.jpg",
+      "title": "Bareskrim Sita 14 Kendaraan & 58 HP Tim Pengintai Kasus Dugaan Makar",
+      "first_used": "2026-12-05"
+    },
+    "kendari-132-warga-papua-mengungsi": {
+      "file": "kendari-132-warga-papua-mengungsi.jpg",
+      "title": "Kendari: 132 Warga Papua Masih Mengungsi, 88 Diamankan di Sorong, 2 Penyebar Hoaks Ditangkap",
+      "first_used": "2026-12-05"
+    },
+    "konser-gbk-malam-ini": {
+      "file": "konser-gbk-malam-ini.jpg",
+      "title": "Malam Ini: BOYNEXTDOOR, Cowboy Festival, D'MASIV & Natal Tiberias Padati GBK",
       "first_used": "2026-12-05"
     }
   }
