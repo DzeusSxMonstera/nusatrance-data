@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T11:29:39",
+  "generated": "2026-12-05T12:45:18",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6030,6 +6030,19 @@
         {
           "file": "solo-city-jazz-malam-kedua.jpg",
           "source_slug": "solo-city-jazz-malam-kedua",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "GTA 6 Billboard musik": {
+      "aliases": [
+        "gta 6 billboard musik"
+      ],
+      "images": [
+        {
+          "file": "album-gta-6-soundtrack-game-pertama-puncaki-billboard-200.jpg",
+          "source_slug": "album-gta-6-soundtrack-game-pertama-puncaki-billboard-200",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
