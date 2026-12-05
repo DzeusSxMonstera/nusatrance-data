@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T16:02:27",
+  "generated": "2026-12-05T20:45:01",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6056,6 +6056,19 @@
         {
           "file": "soal-numerik-tiu-deret-angka-dan-aritmetika.jpg",
           "source_slug": "soal-numerik-tiu-deret-angka-dan-aritmetika",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "headset": {
+      "aliases": [
+        "headset"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memilih-headset-untuk-bermain-gta-6.jpg",
+          "source_slug": "cara-memilih-headset-untuk-bermain-gta-6",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
