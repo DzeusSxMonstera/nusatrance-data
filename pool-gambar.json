@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T00:02:36",
+  "generated": "2026-12-05T00:46:58",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5662,6 +5662,188 @@
         {
           "file": "img/pool/tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya.jpg",
           "source_slug": "tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Guru CPNS Kemendikdasmen": {
+      "aliases": [
+        "guru cpns kemendikdasmen"
+      ],
+      "images": [
+        {
+          "file": "kemendikdasmen-buka-1154-formasi-guru-cpns-2026.jpg",
+          "source_slug": "kemendikdasmen-buka-1154-formasi-guru-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "BIN Kemlu CPNS": {
+      "aliases": [
+        "bin kemlu cpns"
+      ],
+      "images": [
+        {
+          "file": "bin-kemlu-paling-sepi-peminat-cpns-2026.jpg",
+          "source_slug": "bin-kemlu-paling-sepi-peminat-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kemenkeu CPNS": {
+      "aliases": [
+        "kemenkeu cpns"
+      ],
+      "images": [
+        {
+          "file": "kemenkeu-buka-1915-formasi-cpns-2026.jpg",
+          "source_slug": "kemenkeu-buka-1915-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kemenkes CPNS Dokter": {
+      "aliases": [
+        "kemenkes cpns dokter"
+      ],
+      "images": [
+        {
+          "file": "kemenkes-buka-12612-formasi-cpns-2026.jpg",
+          "source_slug": "kemenkes-buka-12612-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Mahkamah Agung CPNS Hakim": {
+      "aliases": [
+        "mahkamah agung cpns hakim"
+      ],
+      "images": [
+        {
+          "file": "mahkamah-agung-buka-4430-formasi-cpns-2026.jpg",
+          "source_slug": "mahkamah-agung-buka-4430-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "UIN Saizu Dosen CPNS": {
+      "aliases": [
+        "uin saizu dosen cpns"
+      ],
+      "images": [
+        {
+          "file": "uin-saizu-buka-102-formasi-dosen-cpns-2026.jpg",
+          "source_slug": "uin-saizu-buka-102-formasi-dosen-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "BPS CPNS Statistisi": {
+      "aliases": [
+        "bps cpns statistisi"
+      ],
+      "images": [
+        {
+          "file": "bps-buka-7285-formasi-cpns-2026.jpg",
+          "source_slug": "bps-buka-7285-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kemenag Dosen CPNS": {
+      "aliases": [
+        "kemenag dosen cpns"
+      ],
+      "images": [
+        {
+          "file": "kemenag-buka-5840-formasi-dosen-cpns-2026.jpg",
+          "source_slug": "kemenag-buka-5840-formasi-dosen-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kemdiktisaintek CPNS PTN": {
+      "aliases": [
+        "kemdiktisaintek cpns ptn"
+      ],
+      "images": [
+        {
+          "file": "kemdiktisaintek-siapkan-10456-formasi-cpns-2026.jpg",
+          "source_slug": "kemdiktisaintek-siapkan-10456-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kemlu Diplomat CPNS": {
+      "aliases": [
+        "kemlu diplomat cpns"
+      ],
+      "images": [
+        {
+          "file": "kemlu-buka-285-formasi-cpns-2026.jpg",
+          "source_slug": "kemlu-buka-285-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Kemenhut Polhut CPNS": {
+      "aliases": [
+        "kemenhut polhut cpns"
+      ],
+      "images": [
+        {
+          "file": "kemenhut-buka-70000-formasi-cpns-2026.jpg",
+          "source_slug": "kemenhut-buka-70000-formasi-cpns-2026",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Pendaftaran CPNS SSCASN": {
+      "aliases": [
+        "pendaftaran cpns sscasn"
+      ],
+      "images": [
+        {
+          "file": "pendaftaran-cpns-2026-dibuka-27-november.jpg",
+          "source_slug": "pendaftaran-cpns-2026-dibuka-27-november",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Emas Antam": {
+      "aliases": [
+        "emas antam"
+      ],
+      "images": [
+        {
+          "file": "emas-antam-2525000.jpg",
+          "source_slug": "emas-antam-2525000",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "IHSG BEI": {
+      "aliases": [
+        "ihsg bei"
+      ],
+      "images": [
+        {
+          "file": "ihsg-tutup-5410.jpg",
+          "source_slug": "ihsg-tutup-5410",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
