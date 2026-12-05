@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T04:46:56",
+  "generated": "2026-12-05T08:04:19",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5857,6 +5857,19 @@
         {
           "file": "img/pool/menjelajahi-dunia-gta-6-yang-hidup.jpg",
           "source_slug": "menjelajahi-dunia-gta-6-yang-hidup",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "soal verbal TIU sinonim antonim analogi": {
+      "aliases": [
+        "soal verbal tiu sinonim antonim analogi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/soal-verbal-tiu-sinonim-antonim-dan-analogi.jpg",
+          "source_slug": "soal-verbal-tiu-sinonim-antonim-dan-analogi",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
