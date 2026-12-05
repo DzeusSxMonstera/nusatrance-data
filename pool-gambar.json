@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T23:56:55",
+  "generated": "2026-12-05T00:02:36",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5649,6 +5649,19 @@
         {
           "file": "img/pool/cara-mencari-sumber-asli-sebuah-kabar-yang-viral.jpg",
           "source_slug": "cara-mencari-sumber-asli-sebuah-kabar-yang-viral",
+          "first_used": "2026-12-05",
+          "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "TIU CPNS": {
+      "aliases": [
+        "tiu cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya.jpg",
+          "source_slug": "tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
         }
