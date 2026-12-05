@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T12:45:18",
+  "generated": "2026-12-05T16:02:27",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6045,6 +6045,19 @@
           "source_slug": "album-gta-6-soundtrack-game-pertama-puncaki-billboard-200",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        }
+      ]
+    },
+    "Soal Numerik TIU": {
+      "aliases": [
+        "soal numerik tiu"
+      ],
+      "images": [
+        {
+          "file": "soal-numerik-tiu-deret-angka-dan-aritmetika.jpg",
+          "source_slug": "soal-numerik-tiu-deret-angka-dan-aritmetika",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     }
