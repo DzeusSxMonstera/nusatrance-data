@@ -3011,6 +3011,36 @@
     "Pencegahan sama pentingnya dengan pengobatan. Tanaman yang sehat dan cukup sinar lebih tahan hama, jadi jangan menaruh tanaman rapat-rapat sampai udara tidak bergerak dan jangan menyiram berlebihan. Tanaman baru sebaiknya dipisahkan dulu selama beberapa hari sebelum diletakkan dekat tanaman lama, dan tanaman yang sudah terserang parah sebaiknya dijauhkan supaya hama tidak pindah ke tanaman sehat. Periksa tanaman secara rutin, seminggu sekali sudah cukup, karena hama yang ketahuan lebih awal jauh lebih mudah diatasi.",
     "Ada batasnya juga. Kalau satu tanaman sudah dipenuhi hama dan tidak membaik setelah dirawat berulang kali, merelakannya adalah pilihan yang masuk akal demi melindungi tanaman lain. Mengatasi hama tanpa pestisida kimia memang butuh kesabaran dan pengulangan, tapi caranya sederhana, bahannya ada di rumah, dan tanaman tetap aman disentuh anak maupun hewan peliharaan."
    ]
+  },
+  {
+   "slug": "soal-figural-tiu-membaca-pola-gambar",
+   "title": "Soal Figural TIU: Membaca Pola Gambar",
+   "excerpt": "Soal figural tidak meminta kamu menghafal rumus. Ia meminta matamu bekerja seperti detektif: melihat gambar, menemukan apa yang berubah, lalu menebak gambar berikutnya.",
+   "category": "CPNS",
+   "author": "Redaksi NusaTrance",
+   "date": "2026-12-06",
+   "dateLabel": "6 Desember 2026",
+   "tags": [
+    "cpns",
+    "tiu",
+    "skd",
+    "tes-intelegensia-umum",
+    "soal-figural"
+   ],
+   "body": [
+    "Soal figural tidak meminta kamu menghafal rumus. Ia meminta matamu bekerja seperti detektif: melihat gambar, menemukan apa yang berubah, lalu menebak gambar berikutnya. Banyak peserta gagal di sini bukan karena tidak pintar, melainkan karena menatap gambarnya utuh-utuh tanpa memecahnya.",
+    "Figural adalah kemampuan ketiga dalam TIU, bersama verbal dan numerik. TIU berisi 35 soal dengan ambang batas 80, dan setiap jawaban benar bernilai 5 poin, jadi 16 jawaban benar sudah cukup untuk lolos bagian ini. Soal figural sendiri biasanya terbagi tiga bentuk: serial (deret gambar), analogi (gambar pertama berhubungan dengan gambar kedua seperti gambar ketiga dengan gambar keempat), dan klasifikasi (mencari gambar yang berbeda dari kelompoknya). Ketiganya memakai cara berpikir yang sama: cari atribut yang berubah.",
+    "Cara paling ampuh adalah memecah tiap gambar menjadi atribut yang bisa diperiksa satu per satu: bentuknya apa, jumlah elemennya berapa, posisinya di mana, menghadap ke mana, dan isinya kosong atau terarsir. Coret dulu atribut yang tidak berubah dari gambar ke gambar. Yang tersisa adalah polanya. Bila kamu memeriksa kelima atribut itu setiap kali, pola yang tadinya tersembunyi jadi terlihat.",
+    "Rotasi adalah pola yang paling sering muncul. Gambar berputar dengan sudut tetap setiap langkah, searah atau berlawanan arah jarum jam, biasanya 45 derajat, 90 derajat, atau 180 derajat. Contoh soal latihan: segitiga menunjuk ke atas, lalu ke kanan, lalu ke bawah, lalu ke kiri. Tiap langkah berputar 90 derajat searah jarum jam, jadi gambar berikutnya kembali menunjuk ke atas. Kuncinya adalah mengukur sudutnya, bukan menebak dari kesan. Bila putarannya 45 derajat, empat langkah baru kembali ke posisi awal, dan pilihan jawaban yang berputar berlawanan arah adalah jebakan.",
+    "Pola kedua adalah jumlah sisi. Bentuk berubah mengikuti bertambahnya jumlah sisi: segitiga (3), persegi (4), segi lima (5), segi enam (6), dan seterusnya. Contoh soal latihan: bila gambar pertama segitiga, gambar kedua persegi, dan gambar ketiga segi lima, maka gambar berikutnya adalah segi enam. Pola yang sama berlaku untuk jumlah elemen di dalam gambar, misalnya titik yang bertambah satu setiap langkah, atau arsiran yang berubah dari kosong menjadi sebagian lalu penuh.",
+    "Pola ketiga adalah pencerminan. Gambar dipantulkan terhadap garis tegak atau mendatar, seperti melihatnya di cermin. Ini sering tertukar dengan rotasi 180 derajat. Bedanya sederhana: pada pencerminan vertikal, posisi atas dan bawah tetap, hanya kiri dan kanan yang bertukar. Pada rotasi setengah putaran, atas dan bawah ikut bertukar. Bila kamu ragu, bayangkan garis cerminnya dan tanyakan apakah atas gambar tetap di atas.",
+    "Jebakan soal figural biasanya ada pada pilihan jawaban, bukan pada soalnya. Pilihan yang bentuknya benar tetapi arahnya terbalik. Pilihan yang satu atributnya benar tetapi atribut lain salah, misalnya arahnya tepat tetapi isinya masih kosong. Pilihan yang jumlah elemennya kurang atau lebih satu. Cara menghadapinya: setelah menemukan pola, periksa setiap pilihan jawaban atribut demi atribut, dan buang yang gagal di satu atribut saja. Satu atribut yang salah sudah cukup untuk mencoret satu pilihan.",
+    "Latihan figural paling efektif bukan mengerjakan puluhan soal sekaligus, melainkan sedikit setiap hari dengan batas waktu. Gambarlah sendiri pola-pola sederhana di kertas: segitiga yang berputar, titik yang bertambah, bentuk yang berubah sisi. Menggambar melatih matamu mengenali pola lebih cepat daripada sekadar membaca pembahasan. SKD berisi 110 soal dalam 100 menit, jadi rata-rata waktu per soal kurang dari satu menit. Soal figural yang sudah kamu kenali polanya bisa dijawab dalam hitungan detik, dan waktu yang tersisa bisa dipakai untuk soal verbal dan numerik yang butuh membaca lebih lama."
+   ],
+   "readMinutes": 3,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/soal-figural-tiu-membaca-pola-gambar.jpg",
+   "alt": "Ilustrasi Soal Figural TIU: Membaca Pola Gambar NusaTrance",
+   "_words": 552
   }
  ],
  "artikel": [
