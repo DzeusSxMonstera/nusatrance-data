@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:01:49",
+  "generated": "2026-12-06T20:43:30",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6546,6 +6546,19 @@
         {
           "file": "img/pool/jebakan-umum-soal-tiu-yang-sering-menjatuhkan-peserta.jpg",
           "source_slug": "jebakan-umum-soal-tiu-yang-sering-menjatuhkan-peserta",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "controller GTA 6": {
+      "aliases": [
+        "controller gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memilih-controller-tambahan-untuk-bermain-gta-6.jpg",
+          "source_slug": "cara-memilih-controller-tambahan-untuk-bermain-gta-6",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
         }
