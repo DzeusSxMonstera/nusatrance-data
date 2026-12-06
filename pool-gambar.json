@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T20:45:01",
+  "generated": "2026-12-05T23:59:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6069,6 +6069,32 @@
         {
           "file": "img/pool/cara-memilih-headset-untuk-bermain-gta-6.jpg",
           "source_slug": "cara-memilih-headset-untuk-bermain-gta-6",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "judul berita": {
+      "aliases": [
+        "judul berita"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kenapa-berita-yang-sama-bisa-berbeda-judul-di-media-yang-berbeda.jpg",
+          "source_slug": "kenapa-berita-yang-sama-bisa-berbeda-judul-di-media-yang-berbeda",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "hama tanaman": {
+      "aliases": [
+        "hama tanaman"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-mengatasi-hama-tanaman-tanpa-pestisida-kimia.jpg",
+          "source_slug": "cara-mengatasi-hama-tanaman-tanpa-pestisida-kimia",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
