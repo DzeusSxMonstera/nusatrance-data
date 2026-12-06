@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T10:13:18",
+  "generated": "2026-12-06T12:45:41",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6520,6 +6520,19 @@
         {
           "file": "gaia-23-lubang-hitam-eksoplanet.jpg",
           "source_slug": "gaia-23-lubang-hitam-eksoplanet",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "TV GTA 6": {
+      "aliases": [
+        "tv gta 6"
+      ],
+      "images": [
+        {
+          "file": "cara-memilih-tv-untuk-bermain-gta-6.jpg",
+          "source_slug": "cara-memilih-tv-untuk-bermain-gta-6",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
