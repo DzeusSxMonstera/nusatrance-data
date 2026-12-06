@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T00:03:02",
+  "generated": "2026-12-06T00:30:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -203,7 +203,7 @@
           "file": "bei-suspensi-5-saham-free-float.jpg",
           "source_slug": "bei-suspensi-5-saham-free-float",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-05"
+          "last_used": "2026-12-06"
         },
         {
           "file": "bi-rate-naik-jadi-6-persen.jpg",
@@ -373,6 +373,12 @@
           "source_slug": "komdigi-google-19372-kanal-youtube",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "rupiah-rp18800-bi-bantah.jpg",
+          "source_slug": "rupiah-rp18800-bi-bantah",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -523,7 +529,7 @@
           "file": "empat-timnas-lolos-piala-asia-2027.jpg",
           "source_slug": "empat-timnas-lolos-piala-asia-2027",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-05"
+          "last_used": "2026-12-06"
         },
         {
           "file": "timnas-u17-bantai-afghanistan-4-0.jpg",
@@ -780,6 +786,12 @@
           "source_slug": "banjir-riau-6-daerah",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        },
+        {
+          "file": "banjir-longsor-bengkulu.jpg",
+          "source_slug": "banjir-longsor-bengkulu",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -1132,7 +1144,7 @@
           "file": "jaff-21-festival-film-20261203.jpg",
           "source_slug": "jaff-21-254-film",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-05"
+          "last_used": "2026-12-06"
         },
         {
           "file": "film-menang-untuk-kalah-tayang-bioskop-20261203.jpg",
@@ -1435,7 +1447,7 @@
           "file": "meteor-20261121.jpg",
           "source_slug": "hujan-meteor-leonid-aktif-hingga-30-november",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-24"
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -1500,7 +1512,7 @@
           "file": "emas-antam-naik-2517000.jpg",
           "source_slug": "emas-antam-naik-2517000",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-05"
+          "last_used": "2026-12-06"
         },
         {
           "file": "emas-antam-naik-2522000.jpg",
@@ -2444,6 +2456,12 @@
           "source_slug": "arema-kalahkan-persebaya-1-0",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "img/pool/arema-comeback-4-2-hattrick-raianderson.jpg",
+          "source_slug": "arema-comeback-4-2-hattrick-raianderson",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -5028,6 +5046,12 @@
           "source_slug": "kemenkes-lenacapavir",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        },
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/lenacapavir-hiv-6-bulan.jpg",
+          "source_slug": "lenacapavir-hiv-6-bulan",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -6108,6 +6132,175 @@
         {
           "file": "soal-figural-tiu-membaca-pola-gambar.jpg",
           "source_slug": "soal-figural-tiu-membaca-pola-gambar",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "pulang-kampung": {
+      "aliases": [
+        "pulang-kampung"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/pulang-kampung-600-ribu-penonton.jpg",
+          "source_slug": "pulang-kampung-600-ribu-penonton",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "apple-openai": {
+      "aliases": [
+        "apple-openai"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/apple-vs-openai-481-rahasia.jpg",
+          "source_slug": "apple-vs-openai-481-rahasia",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "geminid": {
+      "aliases": [
+        "geminid"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/geminid-puncak-13-14-desember.jpg",
+          "source_slug": "geminid-puncak-13-14-desember",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "phk": {
+      "aliases": [
+        "phk"
+      ],
+      "images": [
+        {
+          "file": "img/pool/phk-80801-pekerja-jawa-barat-terbanyak.jpg",
+          "source_slug": "phk-80801-pekerja-jawa-barat-terbanyak",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "boynextdoor": {
+      "aliases": [
+        "boynextdoor"
+      ],
+      "images": [
+        {
+          "file": "img/pool/boynextdoor-buka-tur-asia-ice-bsd.jpg",
+          "source_slug": "boynextdoor-buka-tur-asia-ice-bsd",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "truk-tangki": {
+      "aliases": [
+        "truk-tangki"
+      ],
+      "images": [
+        {
+          "file": "img/pool/truk-tangki-pertamina-tabrak-xenia-tol.jpg",
+          "source_slug": "truk-tangki-pertamina-tabrak-xenia-tol",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "bmkg": {
+      "aliases": [
+        "bmkg"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bmkg-11-provinsi-siaga-cuaca-ekstrem.jpg",
+          "source_slug": "bmkg-11-provinsi-siaga-cuaca-ekstrem",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "5g": {
+      "aliases": [
+        "5g"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ericsson-5g-ri-213-juta-2031.jpg",
+          "source_slug": "ericsson-5g-ri-213-juta-2031",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "pupr-oki": {
+      "aliases": [
+        "pupr-oki"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kabid-sda-pupr-oki-tersangka-pemerasan.jpg",
+          "source_slug": "kabid-sda-pupr-oki-tersangka-pemerasan",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "dprd": {
+      "aliases": [
+        "dprd"
+      ],
+      "images": [
+        {
+          "file": "img/pool/golkar-usul-dprd-diperpanjang-2031.jpg",
+          "source_slug": "golkar-usul-dprd-diperpanjang-2031",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "layang-layang": {
+      "aliases": [
+        "layang-layang"
+      ],
+      "images": [
+        {
+          "file": "img/pool/festival-layang-layang-sumut-766-pelayang.jpg",
+          "source_slug": "festival-layang-layang-sumut-766-pelayang",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "sasi": {
+      "aliases": [
+        "sasi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pelajar-aru-sasi-jaga-laut.jpg",
+          "source_slug": "pelajar-aru-sasi-jaga-laut",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "banjarnegara": {
+      "aliases": [
+        "banjarnegara"
+      ],
+      "images": [
+        {
+          "file": "img/pool/banjarnegara-longsor-pencarian-dihentikan.jpg",
+          "source_slug": "banjarnegara-longsor-pencarian-dihentikan",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
@@ -8724,6 +8917,46 @@
       "file": "konser-gbk-malam-ini.jpg",
       "title": "Malam Ini: BOYNEXTDOOR, Cowboy Festival, D'MASIV & Natal Tiberias Padati GBK",
       "first_used": "2026-12-05"
+    },
+    "rupiah-rp18800-bi-bantah": {
+      "file": "rupiah-rp18800-bi-bantah.jpg",
+      "title": "Rupiah Rp18.800? BI Bantah — Anomali Google, Kurs Riil Rp18.400-an",
+      "first_used": "2026-12-06"
+    },
+    "banjir-longsor-bengkulu": {
+      "file": "banjir-longsor-bengkulu.jpg",
+      "title": "Banjir-Longsor Bengkulu, 3.400 Warga Terdampak",
+      "first_used": "2026-12-06"
+    },
+    "pdip-dukung-sugiono-wapres": {
+      "file": "pdip-dukung-sugiono-wapres.jpg",
+      "title": "PDIP Beri Sinyal Dukung Sugiono Jadi Wapres",
+      "first_used": "2026-12-06"
+    },
+    "chelsea-bantai-liverpool-3-0": {
+      "file": "chelsea-bantai-liverpool-3-0.jpg",
+      "title": "Chelsea Bantai Liverpool 3-0 di Stamford Bridge",
+      "first_used": "2026-12-06"
+    },
+    "5sos-kembali-jakarta-malam-ini": {
+      "file": "5sos-kembali-jakarta-malam-ini.jpg",
+      "title": "5SOS Kembali ke Jakarta Malam Ini",
+      "first_used": "2026-12-06"
+    },
+    "bareskrim-tangkap-penyebar-hoaks-papua": {
+      "file": "bareskrim-tangkap-penyebar-hoaks-papua.jpg",
+      "title": "Bareskrim Tangkap Dua Penyebar Hoaks 18 Mahasiswa Papua Tewas",
+      "first_used": "2026-12-06"
+    },
+    "fahry-viral-inggris-diundang-gubernur": {
+      "file": "fahry-viral-inggris-diundang-gubernur.jpg",
+      "title": "Remaja Viral Bahasa Inggris Diundang Gubernur Jakarta",
+      "first_used": "2026-12-06"
+    },
+    "kpk-tahan-eks-ppk-kereta": {
+      "file": "kpk-tahan-eks-ppk-kereta.jpg",
+      "title": "KPK Tahan Eks PPK Proyek Kereta, Diduga Suap Rp19,3 Miliar",
+      "first_used": "2026-12-06"
     }
   }
 }
