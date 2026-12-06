@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T08:01:27",
+  "generated": "2026-12-06T10:13:18",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -377,6 +377,12 @@
         {
           "file": "rupiah-rp18800-bi-bantah.jpg",
           "source_slug": "rupiah-rp18800-bi-bantah",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        },
+        {
+          "file": "gemini-4-live-suara-039-detik.jpg",
+          "source_slug": "gemini-4-live-suara-039-detik",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
@@ -965,6 +971,12 @@
           "source_slug": "persib-sapu-bersih-grup-e",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "persebaya-tahan-imbang-persib-1-1.jpg",
+          "source_slug": "persebaya-tahan-imbang-persib-1-1",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -1419,6 +1431,12 @@
           "source_slug": "mpr-mufakat-voting-cadangan",
           "first_used": "2026-12-04",
           "last_used": "2026-12-04"
+        },
+        {
+          "file": "mpr-voting-tertutup-wapres.jpg",
+          "source_slug": "mpr-voting-tertutup-wapres",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -4686,6 +4704,12 @@
           "source_slug": "semeru-erupsi-6-kali",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "semeru-erupsi-7-kali.jpg",
+          "source_slug": "semeru-erupsi-7-kali",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
         }
       ]
     },
@@ -6327,6 +6351,175 @@
         {
           "file": "img/pool/cara-cepat-mengerjakan-soal-hitung-tiu-tanpa-kalkulator.jpg",
           "source_slug": "cara-cepat-mengerjakan-soal-hitung-tiu-tanpa-kalkulator",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "dmasiv": {
+      "aliases": [
+        "dmasiv"
+      ],
+      "images": [
+        {
+          "file": "dmasiv-tutup-tur-asia.jpg",
+          "source_slug": "dmasiv-tutup-tur-asia",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "mak-yong": {
+      "aliases": [
+        "mak-yong"
+      ],
+      "images": [
+        {
+          "file": "mak-yong-unesco.jpg",
+          "source_slug": "mak-yong-unesco",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "bennu": {
+      "aliases": [
+        "bennu"
+      ],
+      "images": [
+        {
+          "file": "sampel-bennu-resep-kehidupan.jpg",
+          "source_slug": "sampel-bennu-resep-kehidupan",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "lhkpn": {
+      "aliases": [
+        "lhkpn"
+      ],
+      "images": [
+        {
+          "file": "dirut-phe-dugaan-ite-lhkpn.jpg",
+          "source_slug": "dirut-phe-dugaan-ite-lhkpn",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "awu": {
+      "aliases": [
+        "awu"
+      ],
+      "images": [
+        {
+          "file": "gunung-awu-naik-siaga-level-3.jpg",
+          "source_slug": "gunung-awu-naik-siaga-level-3",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "malang": {
+      "aliases": [
+        "malang"
+      ],
+      "images": [
+        {
+          "file": "dpr-revisi-uu-perlindungan-anak-malang.jpg",
+          "source_slug": "dpr-revisi-uu-perlindungan-anak-malang",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "siak": {
+      "aliases": [
+        "siak"
+      ],
+      "images": [
+        {
+          "file": "banjir-riau-meluap-siak.jpg",
+          "source_slug": "banjir-riau-meluap-siak",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "seluma": {
+      "aliases": [
+        "seluma"
+      ],
+      "images": [
+        {
+          "file": "banjir-seluma-300-kk-terisolasi.jpg",
+          "source_slug": "banjir-seluma-300-kk-terisolasi",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "gelombang": {
+      "aliases": [
+        "gelombang"
+      ],
+      "images": [
+        {
+          "file": "bmkg-20-wilayah-siklon-bertrand.jpg",
+          "source_slug": "bmkg-20-wilayah-siklon-bertrand",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "enkripsi": {
+      "aliases": [
+        "enkripsi"
+      ],
+      "images": [
+        {
+          "file": "as-minta-enkripsi-diganti-chrome.jpg",
+          "source_slug": "as-minta-enkripsi-diganti-chrome",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "character": {
+      "aliases": [
+        "character"
+      ],
+      "images": [
+        {
+          "file": "character-ai-bangkrut-data-dilelang.jpg",
+          "source_slug": "character-ai-bangkrut-data-dilelang",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "pmi": {
+      "aliases": [
+        "pmi"
+      ],
+      "images": [
+        {
+          "file": "rupiah-rekor-terlemah-pmi-548.jpg",
+          "source_slug": "rupiah-rekor-terlemah-pmi-548",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "lubang-hitam": {
+      "aliases": [
+        "lubang-hitam"
+      ],
+      "images": [
+        {
+          "file": "gaia-23-lubang-hitam-eksoplanet.jpg",
+          "source_slug": "gaia-23-lubang-hitam-eksoplanet",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
@@ -8982,6 +9175,46 @@
     "kpk-tahan-eks-ppk-kereta": {
       "file": "kpk-tahan-eks-ppk-kereta.jpg",
       "title": "KPK Tahan Eks PPK Proyek Kereta, Diduga Suap Rp19,3 Miliar",
+      "first_used": "2026-12-06"
+    },
+    "prabowo-apbn-bocor-rp400-triliun": {
+      "file": "prabowo-apbn-bocor-rp400-triliun.jpg",
+      "title": "Prabowo: APBN Bocor Rp400 Triliun per Tahun",
+      "first_used": "2026-12-06"
+    },
+    "semeru-erupsi-7-kali": {
+      "file": "semeru-erupsi-7-kali.jpg",
+      "title": "Semeru Erupsi 7 Kali, Awan Panas Meluncur 5 Km",
+      "first_used": "2026-12-06"
+    },
+    "brimob-tembak-warga-aceh": {
+      "file": "brimob-tembak-warga-aceh.jpg",
+      "title": "Brimob Tembak Warga Aceh Timur, 1 Tewas",
+      "first_used": "2026-12-06"
+    },
+    "mpr-voting-tertutup-wapres": {
+      "file": "mpr-voting-tertutup-wapres.jpg",
+      "title": "MPR: PDIP & DPD Tolak Mufakat, Dorong Voting Tertutup",
+      "first_used": "2026-12-06"
+    },
+    "persebaya-tahan-imbang-persib-1-1": {
+      "file": "persebaya-tahan-imbang-persib-1-1.jpg",
+      "title": "Persebaya Tahan Imbang Persib 1-1 di Gelora Bung Tomo",
+      "first_used": "2026-12-06"
+    },
+    "polri-64-tewas-kendari-papua": {
+      "file": "polri-64-tewas-kendari-papua.jpg",
+      "title": "Polri: 64 Tewas Kendari–Papua, 11.111 Mengungsi",
+      "first_used": "2026-12-06"
+    },
+    "bsu-dipangkas-rp600-ribu": {
+      "file": "bsu-dipangkas-rp600-ribu.jpg",
+      "title": "BSU 2026 Dipangkas Jadi Rp600 Ribu untuk 13,3 Juta Pekerja",
+      "first_used": "2026-12-06"
+    },
+    "gemini-4-live-suara-039-detik": {
+      "file": "gemini-4-live-suara-039-detik.jpg",
+      "title": "Google Rilis Gemini 4 Live, Suara AI 0,39 Detik",
       "first_used": "2026-12-06"
     }
   }

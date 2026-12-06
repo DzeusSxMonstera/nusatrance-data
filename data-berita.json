@@ -1,146 +1,184 @@
 {
   "edition": {
     "date": "Minggu, 6 Desember 2026",
-    "label": "Edisi Pagi"
+    "label": "Edisi Malam"
   },
   "ticker": [
-    "Rupiah Rp18.800? BI Bantah — Anomali Google, Kurs Riil Rp18.400-an",
-    "Banjir-Longsor Bengkulu, 3.400 Warga Terdampak",
-    "PDIP Beri Sinyal Dukung Sugiono Jadi Wapres",
-    "Chelsea Bantai Liverpool 3-0 di Stamford Bridge",
-    "5SOS Kembali ke Jakarta Malam Ini",
-    "Bareskrim Tangkap Dua Penyebar Hoaks 18 Mahasiswa Papua Tewas",
-    "Remaja Viral Bahasa Inggris Diundang Gubernur Jakarta",
-    "KPK Tahan Eks PPK Proyek Kereta, Diduga Suap Rp19,3 Miliar"
+    "Prabowo: APBN Bocor Rp400 Triliun per Tahun",
+    "Semeru Erupsi 7 Kali, Awan Panas Meluncur 5 Km",
+    "Brimob Tembak Warga Aceh Timur, 1 Tewas",
+    "MPR: PDIP & DPD Tolak Mufakat, Dorong Voting Tertutup",
+    "Persebaya Tahan Imbang Persib 1-1 di Gelora Bung Tomo",
+    "Polri: 64 Tewas Kendari–Papua, 11.111 Mengungsi",
+    "BSU 2026 Dipangkas Jadi Rp600 Ribu untuk 13,3 Juta Pekerja",
+    "Google Rilis Gemini 4 Live, Suara AI 0,39 Detik"
   ],
   "headlines": [
     {
-      "slug": "rupiah-rp18800-bi-bantah",
-      "cat": "Ekonomi",
-      "title": "Rupiah Rp18.800? BI Bantah — Anomali Google, Kurs Riil Rp18.400-an",
-      "excerpt": "BI: Rp18.800 anomali Google; kurs riil Rp18.400-an, JISDOR Rp18.417.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rupiah-rp18800-bi-bantah.jpg",
-      "alt": "Gedung kaca Bank Indonesia di Jakarta dengan uang rupiah dan simbol dolar melayang, langit biru cerah",
-      "score": 9,
-      "body": [
-        "Bank Indonesia menegaskan kabar rupiah menembus Rp18.800 per dolar Amerika Serikat tidak benar. Angka yang sempat ramai di media sosial itu ternyata merupakan anomali tampilan di mesin pencari Google, bukan nilai tukar yang sebenarnya berlaku di pasar. Penegasan ini disampaikan Kepala Departemen Pengelolaan Moneter Bank Indonesia, Erwin Gunawan Hutapea, pada Jumat, 4 Desember 2026, untuk meluruskan informasi yang beredar dan menenangkan masyarakat.",
-        "Berdasarkan data pasar, rupiah sebenarnya masih berada di kisaran Rp18.400-an per dolar Amerika Serikat. Pada penutupan perdagangan Kamis, 3 Desember 2026, rupiah berada di level Rp18.405 per dolar Amerika Serikat. Keesokan harinya, Jumat, 4 Desember 2026, rupiah dibuka di Rp18.410 dan ditutup di Rp18.420 per dolar Amerika Serikat menurut data Bloomberg. Sementara itu, kurs referensi Jakarta Interbank Spot Dollar Rate atau JISDOR pada 4 Desember tercatat Rp18.417 per dolar Amerika Serikat.",
-        "Selisih antara angka yang ditampilkan Google dan kurs yang sebenarnya cukup jauh, sehingga wajar bila kabar tersebut sempat membuat banyak orang khawatir. Nilai tukar rupiah memang sedang berada dalam tren pelemahan, tetapi tidak sampai menyentuh Rp18.800 seperti yang ditampilkan Google. Bank Indonesia meminta masyarakat merujuk pada sumber resmi seperti JISDOR atau data pasar keuangan, bukan pada tampilan mesin pencari yang bisa mengalami kesalahan teknis.",
-        "Sepanjang tahun 2026, dolar Amerika Serikat tercatat menguat 10,38 persen terhadap rupiah. Penguatan dolar ini menjadi salah satu faktor yang menekan nilai tukar rupiah selama setahun terakhir. Meski demikian, Bank Indonesia memastikan kondisi pasar valuta asing tetap terpantau dan berada dalam kisaran yang wajar, jauh dari angka Rp18.800 yang sempat viral. Masyarakat diimbau tetap tenang dan tidak mudah percaya pada angka kurs yang beredar tanpa verifikasi dari sumber resmi."
-      ]
-    },
-    {
-      "slug": "banjir-longsor-bengkulu",
-      "cat": "Bencana",
-      "title": "Banjir-Longsor Bengkulu, 3.400 Warga Terdampak",
-      "excerpt": "6 kabupaten terdampak; Lebong 3.120 jiwa, 730 rumah.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-longsor-bengkulu.jpg",
-      "alt": "Jalan desa Bengkulu yang banjir dengan perahu karet dan karung pasir, langit cerah",
-      "score": 9,
-      "body": [
-        "Banjir dan longsor melanda enam kabupaten di Provinsi Bengkulu dan berdampak pada lebih dari 3.400 warga. Data Badan Penanggulangan Bencana Daerah Bengkulu per Sabtu, 5 Desember 2026, mencatat ribuan warga terdampak di sejumlah wilayah, dengan Kabupaten Lebong menjadi daerah yang paling parah. Curah hujan tinggi yang mengguyur wilayah tersebut memicu banjir dan tanah longsor di beberapa titik sekaligus.",
-        "Di Kabupaten Lebong, sebanyak 3.120 jiwa atau 1.185 kepala keluarga di tujuh desa di Kecamatan Uram Jaya terdampak banjir dan longsor. Sebanyak 730 rumah di wilayah tersebut ikut terdampak oleh bencana ini. Selain Lebong, banjir dan longsor juga terjadi di Bengkulu Utara, Kepahiang, Kaur, Bengkulu Tengah, dan Seluma, sehingga penanganan harus dilakukan secara serentak di enam kabupaten.",
-        "Kerusakan infrastruktur turut dilaporkan dalam bencana ini. Dua jembatan di Kabupaten Kepahiang putus akibat terjangan banjir, termasuk jembatan penghubung Bengkulu dan Sumatera Selatan yang ambruk dan terputus. Di Kabupaten Seluma, satu rumah dilaporkan hanyut terbawa arus banjir. Putusnya jembatan penghubung antarprovinsi tersebut mengganggu akses transportasi warga dan distribusi bantuan ke daerah terdampak.",
-        "Hingga Sabtu, 5 Desember 2026, tidak ada laporan korban jiwa dalam bencana banjir dan longsor di Bengkulu ini. Meski demikian, ribuan warga masih membutuhkan bantuan dan penanganan darurat, terutama di Lebong yang mencatat jumlah terdampak terbesar. Badan Penanggulangan Bencana Daerah bersama pemerintah daerah dan aparat terkait terus melakukan pendataan serta penyaluran bantuan bagi warga yang rumahnya terdampak dan aksesnya terputus akibat bencana."
-      ]
-    },
-    {
-      "slug": "pdip-dukung-sugiono-wapres",
+      "slug": "prabowo-apbn-bocor-rp400-triliun",
       "cat": "Politik",
-      "title": "PDIP Beri Sinyal Dukung Sugiono Jadi Wapres",
-      "excerpt": "110 anggota MPR PDIP disebut bakal bulat dukung Sugiono.",
+      "title": "Prabowo: APBN Bocor Rp400 Triliun per Tahun",
+      "excerpt": "40% belanja barang/jasa bocor; badan baru pekan depan.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pdip-dukung-sugiono-wapres.jpg",
-      "alt": "Gedung parlemen MPR DPR di Jakarta dengan bendera merah putih, langit biru cerah",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-apbn-bocor-rp400-triliun.jpg",
+      "alt": "Gedung kementerian pemerintah Indonesia dengan tumpukan uang rupiah dan kaca pembesar, langit biru cerah",
       "score": 9,
       "body": [
-        "Partai Demokrasi Indonesia Perjuangan memberi sinyal dukungan kepada Sugiono untuk menjadi wakil presiden. Sinyal itu disampaikan Ketua Dewan Pimpinan Pusat PDIP, Said Abdullah, saat berbicara di Kompleks Parlemen pada Kamis, 3 Desember 2026. Dalam pernyataannya, Said Abdullah tiga kali menyebut nomor dua, yang merujuk pada nomor urut Sugiono dalam pemilihan calon wakil presiden di Majelis Permusyawaratan Rakyat.",
-        "Said Abdullah memastikan 110 anggota MPR dari PDIP akan bulat mengikuti keputusan partai dalam pemilihan calon wakil presiden tersebut. Jumlah itu merupakan seluruh kursi PDIP di MPR, sehingga sikap bulat fraksi menjadi modal penting bagi pasangan calon yang didukung. Pernyataan ini menjadi isyarat terbuka bahwa PDIP condong mendukung Sugiono, yang menempati nomor urut dua, sementara Amran Sulaiman berada di nomor urut satu.",
-        "Meski sinyal sudah disampaikan, arahan resmi dari Ketua Umum PDIP Megawati Soekarnoputri belum turun. Arahan tersebut rencananya akan disampaikan melalui Ketua DPR Puan Maharani pada pekan depan, menjelang sidang paripurna MPR yang dijadwalkan pada 11 Desember 2026. Keputusan akhir partai akan mengikuti arahan tersebut, dan seluruh anggota MPR dari PDIP diminta menunggu instruksi resmi sebelum pemungutan suara.",
-        "Sinyal dukungan PDIP kepada Sugiono menjadi perkembangan penting dalam dinamika pemilihan wakil presiden di MPR. Dengan 110 suara yang disebut akan bulat, dukungan PDIP dapat berpengaruh besar pada hasil pemilihan pada 11 Desember mendatang. Kini perhatian tertuju pada arahan Megawati yang akan disampaikan Puan pekan depan, yang akan memastikan sikap resmi PDIP dalam pemilihan calon wakil presiden ini."
+        "Presiden Prabowo Subianto mengungkap kebocoran belanja negara yang besar dalam orasi ilmiah Sidang Senat Terbuka Wisuda Universitas Kebangsaan Republik Indonesia (UKRI) di Bandung, Minggu 6 Desember 2026. Menurut laporan yang diterima Presiden, kebocoran mencapai 40 persen dari belanja barang dan jasa pemerintah, atau sekitar Rp400 triliun per tahun. Belanja barang dan jasa pemerintah sendiri mencapai sekitar 70 miliar dolar AS, atau sekitar Rp1.000 triliun, setiap tahun.",
+        "Prabowo menilai kebocoran sebesar itu tidak bisa dibiarkan karena menyangkut uang negara yang seharusnya dipakai untuk kepentingan rakyat. Ia mencontohkan lebih dari 400 rumah sakit pemerintah yang membeli obat sendiri-sendiri dengan harga berbeda-beda, padahal barang yang dibeli sama. Kondisi seperti inilah yang menurutnya membuat belanja negara menjadi boros dan tidak efisien.",
+        "Untuk menutup celah tersebut, Presiden mengumumkan pembentukan Badan Pengadaan Belanja Negara yang akan dilantik paling lambat pekan depan. Badan baru ini akan mengatur pengadaan secara terpusat dengan satu standar harga untuk barang sejenis di seluruh instansi pemerintah. Dengan cara itu, pemerintah berharap harga yang dibayar negara menjadi seragam dan kebocoran bisa ditekan secara sistematis.",
+        "Dalam orasi yang sama, Prabowo juga menyampaikan rencana pendirian 10 fakultas kedokteran baru dalam tiga tahun ke depan. Rencana ini menjadi bagian dari upaya pemerintah memperkuat layanan kesehatan dan menambah jumlah dokter di Indonesia. Pengumuman pembentukan badan baru ini menjadi salah satu sorotan utama dari wisuda UKRI hari ini."
       ]
     },
     {
-      "slug": "chelsea-bantai-liverpool-3-0",
+      "slug": "semeru-erupsi-7-kali",
+      "cat": "Bencana",
+      "title": "Semeru Erupsi 7 Kali, Awan Panas Meluncur 5 Km",
+      "excerpt": "Awan panas 5 km ke Besuk Kobokan; status tetap Siaga.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/semeru-erupsi-7-kali.jpg",
+      "alt": "Gunung Semeru meletus dengan kolom abu tinggi, lembah hijau dan sungai di bawahnya, langit biru cerah",
+      "score": 9,
+      "body": [
+        "Gunung Semeru di Jawa Timur kembali erupsi tujuh kali pada Sabtu 5 Desember 2026, pukul 03.37 hingga 18.30 WIB. Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) mencatat kolom abu mencapai 800 hingga 1.000 meter di atas puncak pada rangkaian erupsi tersebut. Erupsi pertama yang terjadi pukul 03.37 WIB disertai awan panas guguran yang meluncur sejauh lima kilometer ke arah tenggara, menuju Besuk Kobokan, dengan amplitudo maksimum 22 milimeter dan durasi sekitar lima menit sembilan detik.",
+        "Citra satelit Himawari-9 milik BMKG menunjukkan sebaran abu vulkanik bergerak ke arah tenggara hingga mencapai sebagian wilayah Kabupaten Lumajang. Meski begitu, BPBD Lumajang memastikan tidak ada dampak signifikan ke permukiman karena jalur awan panas merupakan zona merah yang sudah steril dari aktivitas warga.",
+        "Status Gunung Semeru tetap berada di Level III atau Siaga. PVMBG melarang segala aktivitas di sektor tenggara Besuk Kobokan sejauh 13 kilometer dari puncak, serta dalam radius lima kilometer dari kawah karena bahaya lontaran batu pijar. Warga diimbau tetap waspada, mengikuti arahan petugas, dan tidak mendekati kawasan yang dilarang demi keselamatan."
+      ]
+    },
+    {
+      "slug": "brimob-tembak-warga-aceh",
+      "cat": "Hukum",
+      "title": "Brimob Tembak Warga Aceh Timur, 1 Tewas",
+      "excerpt": "10 personel dipatsus; Yusril minta warga tenang.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brimob-tembak-warga-aceh.jpg",
+      "alt": "Jalan kebun sawit di Aceh dengan pos polisi kecil dan pita pembatas merah putih, langit biru cerah",
+      "score": 9,
+      "body": [
+        "Bentrokan antara personel Brimob dan petani di perkebunan PT Bumi Flora, Aceh Timur, Sabtu 5 Desember 2026 pagi, menewaskan satu warga dan melukai empat orang lainnya. Peristiwa terjadi di Camp Simpang Buket Ule, Desa Seunebok Buya, Kecamatan Idi Tunong, ketika warga menghalangi eksekusi lahan yang diklaim milik PT Bumi Flora.",
+        "Korban tewas bernama Bakhtiar, berusia 47 tahun. Menurut Kapolda Aceh, korban diduga terkena peluru karet di kaki, namun penyebab pasti kematian belum dapat dipastikan karena keluarga menolak autopsi. Ejaan nama korban tercatat bervariasi antar sumber, ada yang menulis Bakhtiar dan ada yang menulis Bachtiar.",
+        "Sebanyak 10 personel Brimob yang terlibat dalam peristiwa itu telah ditempatkan di tempat khusus (patsus) Propam Polda Aceh untuk menjalani pemeriksaan. Langkah ini diambil untuk memastikan proses penyelidikan berjalan transparan dan akuntabel.",
+        "Menko Hukum, HAM, Imigrasi dan Pemasyarakatan Yusril Ihza Mahendra merespons peristiwa ini pada Minggu 6 Desember. Ia meminta warga tetap tenang dan memberi kesempatan kepada Polda Aceh untuk menyelidiki kejadian tersebut hingga tuntas."
+      ]
+    },
+    {
+      "slug": "mpr-voting-tertutup-wapres",
+      "cat": "Politik",
+      "title": "MPR: PDIP & DPD Tolak Mufakat, Dorong Voting Tertutup",
+      "excerpt": "PDIP & DPD tolak mufakat; LSI: Amran unggul atas Sugiono.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-voting-tertutup-wapres.jpg",
+      "alt": "Gedung parlemen MPR DPR di Jakarta dengan kotak suara dan bendera merah putih, langit biru cerah",
+      "score": 9,
+      "body": [
+        "Pemilihan wakil presiden pengganti Gibran Rakabuming Raka di MPR terancam berakhir lewat pemungutan suara karena Fraksi PDIP MPR dan sejumlah anggota DPD menolak musyawarah mufakat. Mereka menegaskan pemilihan harus dilakukan lewat voting sesuai konstitusi, Undang-Undang MD3, dan Tata Tertib MPR.",
+        "Wakil Ketua Panitia Ad Hoc MPR Sarifuddin Sudding dari PAN menyebut mufakat sulit tercapai karena membutuhkan persetujuan 100 persen dari 732 anggota MPR. Sementara itu, Pimpinan DPD melalui Wakil Ketua DPD Tamsil Linrung pada Sabtu 5 Desember menyatakan dukungan terhadap voting tertutup.",
+        "Sidang Paripurna MPR untuk memilih wakil presiden dijadwalkan berlangsung Jumat 11 Desember 2026. Dua calon yang akan dipilih adalah Andi Amran Sulaiman dengan nomor urut 1 dan Sugiono dengan nomor urut 2.",
+        "Di tengah perdebatan mekanisme itu, survei terbaru Lembaga Survei Indonesia (LSI) yang dilakukan 1 sampai 3 Desember 2026 terhadap 1.097 responden dengan margin of error sekitar 3 persen menempatkan Amran di posisi teratas dengan 38,7 persen, diikuti Sugiono 24,9 persen, sementara 36,5 persen responden belum menentukan pilihan."
+      ]
+    },
+    {
+      "slug": "persebaya-tahan-imbang-persib-1-1",
       "cat": "Olahraga",
-      "title": "Chelsea Bantai Liverpool 3-0 di Stamford Bridge",
-      "excerpt": "Caicedo, Emegha, Estevao cetak gol; Liverpool 10 pemain.",
+      "title": "Persebaya Tahan Imbang Persib 1-1 di Gelora Bung Tomo",
+      "excerpt": "Penalti Rivera dibalas sundulan Mutombo.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chelsea-bantai-liverpool-3-0.jpg",
-      "alt": "Stadion sepak bola dengan rumput hijau dan bola di titik tengah, tribun biru merah",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persebaya-tahan-imbang-persib-1-1.jpg",
+      "alt": "Stadion sepak bola penuh dengan rumput hijau dan bola di titik tengah, langit biru cerah",
       "score": 9,
       "body": [
-        "Chelsea menang telak 3-0 atas Liverpool pada laga pekan ke-14 Liga Inggris yang digelar di Stadion Stamford Bridge, Sabtu, 5 Desember 2026. Kemenangan besar ini diraih Chelsea atas Liverpool yang bermain dengan sepuluh pemain setelah satu pemainnya diusir wasit. Hasil ini sekaligus mengangkat posisi Chelsea di klasemen sementara Liga Inggris.",
-        "Gol pembuka Chelsea dicetak Moises Caicedo pada menit ke-17. Gol cepat tersebut membuat Chelsea memegang kendali permainan sejak babak pertama. Liverpool berusaha membalas, tetapi situasi menjadi semakin sulit ketika Bradley Barcola menerima kartu merah pada menit ke-60. Bermain dengan sepuluh pemain, Liverpool kesulitan menahan gempuran tuan rumah di sisa pertandingan.",
-        "Chelsea memastikan kemenangan lewat dua gol tambahan di pengujung laga. Emmanuel Emegha mencetak gol kedua pada menit ke-82, sebelum Estevao menutup pesta gol Chelsea dengan gol ketiga pada menit ke-87. Tiga gol tanpa balas ini menegaskan dominasi Chelsea atas Liverpool di Stamford Bridge, di bawah asuhan pelatih Xabi Alonso.",
-        "Berkat kemenangan ini, Chelsea naik ke peringkat keenam klasemen Liga Inggris dengan koleksi 22 poin. Sementara itu, Liverpool tetap bertahan di peringkat ketiga dengan 25 poin meski menelan kekalahan telak. Hasil ini menjadi pukulan bagi Liverpool dalam perburuan gelar, sekaligus menjadi momentum penting bagi Chelsea untuk terus merangkak naik di papan klasemen Liga Inggris musim ini."
+        "Persebaya Surabaya menahan imbang Persib Bandung 1-1 dalam laga pekan ke-12 BRI Super League 2026/2027 di Stadion Gelora Bung Tomo, Surabaya, Minggu 6 Desember 2026. Laga yang dimulai pukul 15.30 WIB atau 16.30 WITA itu disiarkan Indosiar dan Vidio.",
+        "Persebaya unggul lebih dulu lewat penalti Francisco Rivera pada menit 45+3 setelah tinjauan VAR. Gol tersebut menutup babak pertama dengan keunggulan tuan rumah.",
+        "Persib membalas cepat dua menit selepas jeda. Pemain pengganti Gabriel Mutombo yang masuk di awal babak kedua mencetak gol lewat sundulan pada menit 48, memanfaatkan umpan Julio Cesar. Gol itu menyamakan kedudukan dan bertahan hingga peluit akhir.",
+        "Hasil imbang ini membuat kedua tim berbagi satu poin. Sebelum laga, Persib berada di peringkat enam dengan 19 poin dari 11 pertandingan, sedangkan Persebaya menempati peringkat 10 hingga 11 dengan 14 poin.",
+        "Pertandingan ini menjadi salah satu big match yang paling dinantikan pada pekan ke-12. Kedua tim sama-sama mengincar kemenangan untuk memperbaiki posisi di klasemen. Persebaya bermain di hadapan pendukungnya sendiri di Gelora Bung Tomo, sementara Persib datang dengan modal 19 poin dan ambisi menjaga posisi di papan atas. Hasil imbang membuat persaingan di klasemen tetap ketat."
       ]
     },
     {
-      "slug": "5sos-kembali-jakarta-malam-ini",
-      "cat": "Entertainment",
-      "title": "5SOS Kembali ke Jakarta Malam Ini",
-      "excerpt": "Konser tambahan di Indonesia Arena GBK, tiket ludes.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/5sos-kembali-jakarta-malam-ini.jpg",
-      "alt": "Arena konser modern di Jakarta dengan lampu panggung emas, langit biru cerah",
-      "score": 9,
-      "body": [
-        "Grup musik asal Australia 5 Seconds of Summer atau 5SOS kembali menyapa penggemarnya di Jakarta pada Minggu malam, 6 Desember 2026. Konser tambahan dalam rangkaian tur dunia Everyone's A Star! ini dijadwalkan mulai pukul 19.00 WIB di Indonesia Arena, kawasan Gelora Bung Karno. Band pop rock yang digawangi Luke Hemmings dan kawan-kawan itu tidak tampil sendirian, karena band asal Indonesia Reality Club dipercaya menjadi penampil pembuka. Kehadiran mereka di panggung yang sama memberi warna tersendiri bagi penonton yang sudah menunggu sejak sore hari.",
-        "Konser malam ini merupakan pertunjukan kedua 5SOS di Jakarta dalam rangkaian tur yang sama. Penampilan pertama mereka pada 14 November 2026 lalu berakhir dengan seluruh tiket terjual habis, sehingga promotor Chakra Live Asia memutuskan menambah satu jadwal lagi untuk menjawab permintaan penggemar yang tidak kebagian tiket. Antusiasme itu kembali terlihat dari penjualan tiket konser tambahan ini. Per 2 Desember, sejumlah kategori tempat duduk sudah habis terjual, antara lain VIP Box, CAT 2, CAT 3, dan CAT 4.",
-        "Bagi penggemar yang masih ingin menonton, harga tiket konser ini berada pada kisaran Rp910.000 hingga Rp5.000.000, tergantung kategori yang dipilih. Rentang harga tersebut mencerminkan perbedaan posisi tempat duduk dan fasilitas yang didapat penonton. Konser yang digelar malam ini menjadi penutup rangkaian kunjungan 5SOS ke Jakarta pada tahun ini, dan para penggemar berharap band kesayangannya membawakan lagu-lagu andalan dari album terbaru maupun lagu lama yang sudah melekat di telinga mereka."
-      ]
-    },
-    {
-      "slug": "bareskrim-tangkap-penyebar-hoaks-papua",
-      "cat": "Hukum",
-      "title": "Bareskrim Tangkap Dua Penyebar Hoaks 18 Mahasiswa Papua Tewas",
-      "excerpt": "JF dan RV tersangka; klaim 18 mahasiswa tewas dibantah.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bareskrim-tangkap-penyebar-hoaks-papua.jpg",
-      "alt": "Gedung markas polisi modern dengan ponsel menampilkan peringatan merah, langit cerah",
-      "score": 9,
-      "body": [
-        "Direktorat Tindak Pidana Siber Bareskrim Polri menangkap dua pemilik akun media sosial yang diduga menyebarkan kabar bohong tentang 18 mahasiswa Papua tewas dalam kerusuhan di Kendari, Sulawesi Tenggara. Kabar tersebut sebelumnya sudah dibantah oleh Polda Sulawesi Tenggara karena tidak sesuai dengan fakta di lapangan. Penangkapan ini diumumkan pada Jumat, 4 Desember 2026, oleh Kepala Biro Penerangan Masyarakat Polri Brigjen Trunoyudo Wisnu Andiko.",
-        "Dua orang yang ditangkap berinisial JF dan RV. JF diketahui aktif di Threads dengan nama akun @juanmarpaung99 dan memiliki sekitar 126.401 pengikut. Ia berdomisili di Bekasi Utara. Sementara itu RV aktif di platform X dengan nama akun @VitakurRonaldo dan tinggal di Pondok Labu, Jakarta Selatan. Keduanya diduga menyebarkan informasi yang tidak benar serta konten yang bersifat provokatif terkait situasi di Papua dan Kendari, sehingga penyidik menetapkan keduanya sebagai tersangka.",
-        "Atas perbuatannya, JF dijerat dengan Pasal 246 dan Pasal 247 Kitab Undang-Undang Hukum Pidana, sedangkan RV dijerat dengan Pasal 263 dan Pasal 264 KUHP. Penangkapan ini menjadi pengingat bahwa penyebaran kabar bohong di media sosial dapat berujung pada proses hukum. Polri mengimbau masyarakat untuk memeriksa kebenaran informasi sebelum membagikannya, terutama kabar yang menyangkut isu sensitif seperti kerusuhan dan keselamatan warga."
-      ]
-    },
-    {
-      "slug": "fahry-viral-inggris-diundang-gubernur",
+      "slug": "polri-64-tewas-kendari-papua",
       "cat": "Peristiwa",
-      "title": "Remaja Viral Bahasa Inggris Diundang Gubernur Jakarta",
-      "excerpt": "Fahry 15 tahun viral; pertemuan dengan gubernur 7 Des.",
+      "title": "Polri: 64 Tewas Kendari–Papua, 11.111 Mengungsi",
+      "excerpt": "11.111 mengungsi; 11 tersangka ditetapkan.",
       "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/fahry-viral-inggris-diundang-gubernur.jpg",
-      "alt": "Balai Kota Jakarta dengan bendera Indonesia dan buku teks bahasa Inggris, langit cerah",
-      "score": 9,
-      "body": [
-        "Al Fahry Wahyu Pratama, remaja 15 tahun asal Jatinegara, Jakarta Timur, mendadak menjadi perbincangan di media sosial setelah video dirinya berbicara bahasa Inggris dengan lancar tersebar luas. Dalam video itu, Fahry tampak berbincang santai dengan Brent Tim, seorang kreator konten asal Amerika Serikat, dan sempat memperingatkan Brent agar tidak berdiri di rel kereta yang masih aktif di kawasan Stasiun Jatinegara. Kemampuan berbahasa Inggris Fahry yang fasih membuat banyak warganet kagum.",
-        "Video yang viral itu sebenarnya bukan rekaman baru. Video tersebut direkam sekitar dua tahun lalu, ketika Fahry masih berusia 13 tahun. Meski begitu, baru belakangan ini video tersebut ramai dibagikan dan menuai pujian dari berbagai kalangan. Kepopuleran Fahry pun sampai ke telinga Gubernur DKI Jakarta Pramono Anung, yang kemudian mengundangnya untuk bertemu di Balai Kota.",
-        "Undangan itu disampaikan melalui pesan WhatsApp dari staf gubernur kepada ibu Fahry, Dona Ariyani, yang berusia 38 tahun. Pertemuan dengan Gubernur Pramono dijadwalkan berlangsung pada Senin, 7 Desember 2026, di Balai Kota Jakarta. Ayah Fahry, Andry Wahyudi, yang berusia 40 tahun, turut mendampingi keluarga dalam menyambut kabar tersebut. Pertemuan ini diharapkan menjadi penyemangat bagi Fahry untuk terus mengasah kemampuan berbahasa Inggrisnya."
-      ]
-    },
-    {
-      "slug": "kpk-tahan-eks-ppk-kereta",
-      "cat": "Hukum",
-      "title": "KPK Tahan Eks PPK Proyek Kereta, Diduga Suap Rp19,3 Miliar",
-      "excerpt": "Diduga terima Rp19,3 M dari 13 paket proyek kereta Jatim.",
-      "read": "3 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kpk-tahan-eks-ppk-kereta.jpg",
-      "alt": "Stasiun kereta modern dengan kereta dan rel baja, langit biru cerah",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/polri-64-tewas-kendari-papua.jpg",
+      "alt": "Kota pegunungan Papua dengan rumah adat dan merpati putih terbang, langit biru cerah",
       "score": 8,
       "body": [
-        "Komisi Pemberantasan Korupsi menahan R. Reza Maullana Maghribi, mantan Pejabat Pembuat Komitmen atau PPK Balai Teknik Perkeretaapian Kelas I Surabaya. Ia diduga menerima suap dari proyek pembangunan jalur kereta api di Jawa Timur. Penahanan ini merupakan pengembangan dari operasi tangkap tangan yang dilakukan KPK terhadap Direktorat Jenderal Perkeretaapian pada April 2023 lalu.",
-        "Reza ditahan selama 20 hari, terhitung sejak 3 hingga 22 Desember 2026, di Rumah Tahanan Negara KPK. Penyidik menduga ia menerima sedikitnya Rp19,3 miliar dari 13 paket pekerjaan proyek kereta api. Selama menjabat, Reza bertanggung jawab atas 16 paket proyek dengan nilai total mencapai Rp1,10 triliun pada periode 2021 hingga 2022. Ia diduga mengatur proses tender agar dimenangkan pihak tertentu sebagai imbalan atas uang yang diterimanya.",
-        "Atas dugaan perbuatannya, Reza dijerat dengan Pasal 12 huruf a atau huruf b atau Pasal 11 Undang-Undang Pemberantasan Tindak Pidana Korupsi. Penahanan ini menunjukkan bahwa KPK terus menelusuri aliran suap dalam proyek perkeretaapian yang sudah bergulir sejak 2023. Pengembangan perkara ini diharapkan dapat mengungkap pihak lain yang terlibat dalam pengaturan tender proyek jalur kereta api tersebut."
+        "Polri merilis daftar lengkap korban kerusuhan di Kendari dan Papua yang dipicu penyerangan asrama mahasiswa Nduga di Kendari pada Selasa 1 Desember 2026 serta penyebaran hoaks yang menyebut 18 mahasiswa Papua meninggal. Data sementara itu disampaikan Kadiv Humas Polri Irjen Johnny Eddizon Isir dalam konferensi pers di Jayapura, Jumat 4 Desember 2026, pukul 13.50 WIT.",
+        "Sebanyak 64 orang tewas, terdiri dari 62 orang di Papua dan dua orang di Kendari. Korban terbanyak berada di Wamena dengan 39 orang, disusul Jayapura enam orang, Nduga, Nabire, dan Manokwari masing-masing empat orang, Mimika tiga orang, serta Kota Sorong dan Sorong Selatan masing-masing satu orang.",
+        "Selain korban tewas, sebanyak 69 orang luka, terdiri dari 54 warga sipil, dua personel TNI, dan 13 personel Polri. Sebanyak 11.111 warga mengungsi, dengan rincian Wamena 8.722 orang, Nabire 1.170 orang, Oksibil atau Pegunungan Bintang 771 orang, dan Kenyam 448 orang.",
+        "Polri menetapkan 11 tersangka terkait kekerasan dan penyebaran hoaks dalam rangkaian kerusuhan tersebut. Sebanyak 1.900 personel tambahan juga diberangkatkan secara bertahap sejak 2 Desember untuk membantu pengamanan. Polri menyebut situasi di Kendari sudah kondusif."
+      ]
+    },
+    {
+      "slug": "bsu-dipangkas-rp600-ribu",
+      "cat": "Ekonomi",
+      "title": "BSU 2026 Dipangkas Jadi Rp600 Ribu untuk 13,3 Juta Pekerja",
+      "excerpt": "Dari Rp900 ribu; 13,3 juta pekerja terdampak.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bsu-dipangkas-rp600-ribu.jpg",
+      "alt": "Meja kantor modern dengan laptop menampilkan grafik batang naik dan secangkir kopi, cahaya matahari",
+      "score": 8,
+      "body": [
+        "Kementerian Ketenagakerjaan resmi menurunkan Bantuan Subsidi Upah (BSU) 2026 dari Rp900 ribu menjadi Rp600 ribu. Ketentuan itu tertuang dalam Peraturan Menteri Ketenagakerjaan (Permenaker) Nomor 18 Tahun 2026, perubahan ketiga atas Permenaker 10/2022, yang ditandatangani Menteri Ketenagakerjaan Yassierli dan berlaku sejak Jumat 4 Desember 2026.",
+        "BSU sebesar Rp600 ribu akan dibayar sekaligus, menggantikan skema sebelumnya Rp300 ribu per bulan selama tiga bulan dengan total Rp900 ribu. Bantuan ini ditargetkan bagi sekitar 13,3 juta pekerja. Syarat penerima adalah warga negara Indonesia yang memiliki NIK, peserta aktif BPJS Ketenagakerjaan hingga Agustus 2026, dan bergaji maksimal Rp3,5 juta per bulan.",
+        "Penurunan nominal ini berdampak pada anggaran. Bila jumlah penerima tetap 13,3 juta orang, selisih anggaran mencapai sekitar Rp3,99 triliun, dari pagu awal sekitar Rp11,97 triliun menjadi kebutuhan baru sekitar Rp7,98 triliun.",
+        "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Wibowo menjelaskan kepada CNBC Indonesia pada Minggu 6 Desember bahwa upah rata-rata nasional sebesar Rp3,42 juta per Agustus 2026 hanya berselisih Rp20 ribu dari kebutuhan Rp3,44 juta, sementara BSU setara Rp50 ribu per bulan selama setahun. Menteri Keuangan Suahasil Nazara pada Jumat 4 Desember memastikan anggaran BSU sudah selesai dan tinggal menunggu pencairan oleh Kemnaker."
+      ]
+    },
+    {
+      "slug": "gemini-4-live-suara-039-detik",
+      "cat": "Teknologi",
+      "title": "Google Rilis Gemini 4 Live, Suara AI 0,39 Detik",
+      "excerpt": "Respons 3x lebih cepat; ada aksen Indonesia.",
+      "read": "3 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gemini-4-live-suara-039-detik.jpg",
+      "alt": "Ponsel modern melayang dengan gelombang suara warna-warni dan mikrofon bercahaya, langit biru cerah",
+      "score": 8,
+      "body": [
+        "Google merilis Gemini 4 Live, asisten suara berbasis kecerdasan buatan yang merespons jauh lebih cepat dari pendahulunya. Waktu yang dibutuhkan hingga suara pertama terdengar turun dari di atas satu detik, tepatnya 1,18 detik, menjadi 0,39 detik. Artinya, respons suara Gemini 4 Live lebih dari tiga kali lebih cepat dibandingkan Gemini 3.8 Live.",
+        "Kecepatan juga ditingkatkan pada fitur terjemahan langsung. Gemini 4 Live Translate memangkas waktu tunggu awal dari 3,20 detik menjadi 1,83 detik untuk lebih dari 70 bahasa, termasuk Bahasa Indonesia. Skor benchmark Tau Voice v2 naik dari 65,1 persen menjadi 79,6 persen.",
+        "Pengembang kini bisa mengatur tingkat penalaran model dan memilih dari lebih dari 2.000 preset suara. Google juga menyediakan suara baru beraksen lokal untuk Amerika Serikat, Inggris, India, Indonesia, Korea Selatan, dan Brasil. Ada pula fitur video proaktif, di mana model dapat bersuara saat kamera atau layar pengguna berubah.",
+        "Gemini 4 Live diumumkan pada Rabu 2 Desember 2026 dan hadir di aplikasi Gemini, Google Translate, Google Meet, serta Samsung Intelligent Eyewear yang dijual mulai 10 Desember di Amerika Serikat dan Korea Selatan. Kehadiran di Search Live menyusul kemudian."
       ]
     }
   ],
   "categories": {
     "Politik": [
+      {
+        "slug": "mpr-voting-tertutup-wapres",
+        "title": "MPR: PDIP & DPD Tolak Mufakat, Dorong Voting Tertutup",
+        "summary": "Pemilihan wapres pengganti Gibran terancam berakhir lewat voting karena Fraksi PDIP MPR dan sejumlah anggota DPD menolak musyawarah mufakat. Sidang Paripurna dijadwalkan Jumat 11 Desember; survei LSI mencatat Amran 38,7 persen dan Sugiono 24,9 persen.",
+        "source": "Lidik.id",
+        "sourceUrl": "https://www.lidik.id/sudding-pesimis-musyawarah-pemilihan-wapres-di-mpr-berujung-mufakat-voting-masih-terbuka",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "body": [
+          "Pemilihan wakil presiden pengganti Gibran Rakabuming Raka di MPR terancam berakhir lewat pemungutan suara karena Fraksi PDIP MPR dan sejumlah anggota DPD menolak musyawarah mufakat. Mereka menegaskan pemilihan harus dilakukan lewat voting sesuai konstitusi, Undang-Undang MD3, dan Tata Tertib MPR.",
+          "Wakil Ketua Panitia Ad Hoc MPR Sarifuddin Sudding dari PAN menyebut mufakat sulit tercapai karena membutuhkan persetujuan 100 persen dari 732 anggota MPR. Sementara itu, Pimpinan DPD melalui Wakil Ketua DPD Tamsil Linrung pada Sabtu 5 Desember menyatakan dukungan terhadap voting tertutup.",
+          "Sidang Paripurna MPR untuk memilih wakil presiden dijadwalkan berlangsung Jumat 11 Desember 2026. Dua calon yang akan dipilih adalah Andi Amran Sulaiman dengan nomor urut 1 dan Sugiono dengan nomor urut 2.",
+          "Di tengah perdebatan mekanisme itu, survei terbaru Lembaga Survei Indonesia (LSI) yang dilakukan 1 sampai 3 Desember 2026 terhadap 1.097 responden dengan margin of error sekitar 3 persen menempatkan Amran di posisi teratas dengan 38,7 persen, diikuti Sugiono 24,9 persen, sementara 36,5 persen responden belum menentukan pilihan."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-voting-tertutup-wapres.jpg"
+      },
+      {
+        "slug": "prabowo-apbn-bocor-rp400-triliun",
+        "title": "Prabowo: APBN Bocor Rp400 Triliun per Tahun",
+        "summary": "Presiden Prabowo Subianto mengungkap kebocoran belanja negara mencapai 40 persen, atau sekitar Rp400 triliun per tahun, dalam orasi ilmiah wisuda UKRI di Bandung. Untuk menutup celah itu, Badan Pengadaan Belanja Negara dibentuk dan dilantik paling lambat pekan depan.",
+        "source": "OneNews",
+        "sourceUrl": "https://one.news/id/ekonomi-bisnis/160775/prabowo-gugat-kebocoran-rp400-triliun-dan-ancam-efisiensi-belanja-negara",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "body": [
+          "Presiden Prabowo Subianto mengungkap kebocoran belanja negara yang besar dalam orasi ilmiah Sidang Senat Terbuka Wisuda Universitas Kebangsaan Republik Indonesia (UKRI) di Bandung, Minggu 6 Desember 2026. Menurut laporan yang diterima Presiden, kebocoran mencapai 40 persen dari belanja barang dan jasa pemerintah, atau sekitar Rp400 triliun per tahun. Belanja barang dan jasa pemerintah sendiri mencapai sekitar 70 miliar dolar AS, atau sekitar Rp1.000 triliun, setiap tahun.",
+          "Prabowo menilai kebocoran sebesar itu tidak bisa dibiarkan karena menyangkut uang negara yang seharusnya dipakai untuk kepentingan rakyat. Ia mencontohkan lebih dari 400 rumah sakit pemerintah yang membeli obat sendiri-sendiri dengan harga berbeda-beda, padahal barang yang dibeli sama. Kondisi seperti inilah yang menurutnya membuat belanja negara menjadi boros dan tidak efisien.",
+          "Untuk menutup celah tersebut, Presiden mengumumkan pembentukan Badan Pengadaan Belanja Negara yang akan dilantik paling lambat pekan depan. Badan baru ini akan mengatur pengadaan secara terpusat dengan satu standar harga untuk barang sejenis di seluruh instansi pemerintah. Dengan cara itu, pemerintah berharap harga yang dibayar negara menjadi seragam dan kebocoran bisa ditekan secara sistematis.",
+          "Dalam orasi yang sama, Prabowo juga menyampaikan rencana pendirian 10 fakultas kedokteran baru dalam tiga tahun ke depan. Rencana ini menjadi bagian dari upaya pemerintah memperkuat layanan kesehatan dan menambah jumlah dokter di Indonesia. Pengumuman pembentukan badan baru ini menjadi salah satu sorotan utama dari wisuda UKRI hari ini."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-apbn-bocor-rp400-triliun.jpg"
+      },
       {
         "slug": "pdip-dukung-sugiono-wapres",
         "title": "PDIP Beri Sinyal Dukung Sugiono Jadi Wapres",
@@ -242,53 +280,26 @@
           "Perkembangan pada 3 Desember, Presiden Prabowo dalam forum New Asia Forum di Nusa Dua, Bali, menyebut keduanya sebagai orang terbaik di timnya. Prabowo juga mengaku awalnya hanya ingin mengusulkan satu nama, tetapi konstitusi mewajibkan dua usulan."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/amran-nomor-1-sugiono-nomor-2.jpg"
-      },
-      {
-        "slug": "mpr-kunci-cawapres-tak-bisa-mundur",
-        "title": "MPR Kunci Cawapres: Tak Bisa Mundur",
-        "summary": "MPR menetapkan nomor urut kedua cawapres pengganti Gibran: Andi Amran Sulaiman nomor 1 dan Sugiono nomor 2. Keduanya menerima surat ketetapan dan menandatangani pakta integritas di Senayan, Rabu, 2 Desember, berisi janji tidak mundur sampai Sidang Paripurna 11 Desember. Mekanisme pemilihan tetap musyawarah mufakat dulu, baru voting bila mufakat gagal. Fraksi PDIP meminta pemilihan dilakukan lewat voting.",
-        "source": "One News",
-        "sourceUrl": "https://one.news/id/nasional/158814/mpr-kunci-dua-cawapres-tak-bisa-mundur-usai-teken-pakta-integritas",
-        "time": "03 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-kunci-cawapres-tak-bisa-mundur.jpg",
-        "body": [
-          "Majelis Permusyawaratan Rakyat (MPR) RI menegaskan dua calon wakil presiden, Andi Amran Sulaiman dan Sugiono, tidak dapat mengundurkan diri dari pencalonan setelah menandatangani pakta integritas. Penegasan itu disampaikan Ketua MPR RI Ahmad Muzani dalam konferensi pers di Jakarta, Rabu, 2 Desember 2026, setelah proses verifikasi administrasi dan faktual terhadap kedua kandidat dinyatakan lengkap.",
-          "Menurut Muzani, pakta integritas yang ditandatangani kedua calon wakil presiden memuat komitmen untuk mengikuti seluruh proses pemilihan sampai Sidang Paripurna MPR pada 11 Desember 2026. 'Pakta integritas tersebut isinya adalah bahwa yang bersangkutan akan mengikuti proses pemilihan ini dan tidak akan mengundurkan diri sampai dengan dilaksanakannya Sidang Paripurna MPR tanggal 11 Desember 2026,' kata Muzani.",
-          "Penandatanganan pakta integritas itu sekaligus menandai penetapan nomor urut kedua kandidat. Andi Amran Sulaiman, yang saat ini menjabat Menteri Pertanian, memperoleh nomor urut 1, sedangkan Sugiono, Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan, memperoleh nomor urut 2. Penetapan nomor urut tersebut merujuk pada Surat Presiden Nomor R-61/Pres/11/2026 tanggal 23 November 2026.",
-          "Ketua Pelaksana Harian Panitia Ad Hoc MPR RI Benny K Harman menyatakan kedua calon wakil presiden akan diberi kesempatan menyampaikan pidato politik dalam Sidang Paripurna MPR. Masing-masing kandidat mendapat waktu 10 menit untuk memaparkan visi serta kesiapannya membantu Presiden mewujudkan Astacita. Pidato itu akan disiarkan secara langsung agar dapat disaksikan seluruh masyarakat Indonesia.",
-          "Benny menambahkan kedua kandidat diperbolehkan membentuk tim sukses untuk melakukan pendekatan politik kepada anggota MPR. 'Silakan kedua calon membentuk tim suksesnya, ya kan? Tim suksesnya untuk bagaimana meyakinkan setiap anggota MPR. Itu dimungkinkan,' ujar Benny di Kompleks Parlemen, Jakarta. Ia menilai lobi politik merupakan hal yang lazim dalam sistem demokrasi, tetapi mengingatkan agar praktik tersebut tidak disamakan dengan transaksi politik.",
-          "Meski tim sukses diizinkan, Benny menegaskan pemilihan wakil presiden akan mengutamakan mekanisme musyawarah mufakat. Kesepakatan harus diperoleh dari pimpinan delapan fraksi DPR dan pimpinan kelompok DPD yang terlibat dalam MPR. Apabila musyawarah tidak mencapai kata sepakat, proses pemilihan akan dilanjutkan melalui pemungutan suara atau voting.",
-          "Untuk menghindari kecurangan, Benny menyatakan setiap anggota MPR yang akan menghadiri sidang pemilihan calon wakil presiden akan diperiksa identitasnya secara ketat. Langkah ini dilakukan untuk mencegah praktik joki atau penggantian pemilih, mengingat pemilihan dilaksanakan dengan asas langsung, bebas, dan rahasia. 'Siapa tahu nanti enggak datang, tapi tiba-tiba ada yang mewakili. Sebab pemilihannya asasnya adalah langsung, bebas, dan rahasia,' kata Benny.",
-          "Kedua calon wakil presiden dinyatakan lolos verifikasi setelah Tim Verifikasi MPR menyelesaikan pemeriksaan terhadap dokumen dan persyaratan keduanya. Hasil verifikasi dituangkan dalam Keputusan Pimpinan MPR Nomor 16 Tahun 2026 tentang Penetapan Calon Wakil Presiden Republik Indonesia untuk Sisa Masa Jabatan 2024-2029. Muzani menyampaikan apresiasi kepada tim verifikasi serta kementerian dan lembaga yang membantu proses pemeriksaan. Dengan penetapan ini, peta politik menuju Sidang Paripurna MPR pada 11 Desember 2026 semakin jelas, dan kedua kandidat kini bersaing untuk mengisi kekosongan jabatan Wakil Presiden RI sisa masa jabatan 2024-2029."
-        ]
-      },
-      {
-        "slug": "mpr-musyawarah-dulu-voting-terakhir",
-        "title": "MPR: Musyawarah Dulu, Voting Jalan Terakhir",
-        "summary": "Panitia Ad Hoc MPR menyepakati mekanisme pemilihan wakil presiden pengganti Gibran Rakabuming Raka: musyawarah mufakat dulu, baru voting bila mufakat tidak tercapai. Wakil Ketua DPR Sufmi Dasco Ahmad menyampaikan kesepakatan itu di Senayan, Rabu. Bila voting, anggota MPR dipanggil satu per satu untuk menuliskan nama calon. Hasil pembahasan dibawa ke rapat gabungan MPR, Senin 7 Desember; paripurna dijadwalkan Jumat 11 Desember.",
-        "source": "OWRITE",
-        "sourceUrl": "https://www.owrite.id/politik/2026/12/02/dasco-sebut-pemilihan-cawapres-lewat-musyawarah-voting-jadi-jalan-terakhir/",
-        "time": "02 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 9,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-musyawarah-dulu-voting-terakhir.jpg",
-        "body": [
-          "Pemilihan calon wakil presiden pengganti Gibran Rakabuming Raka di MPR RI akan mengutamakan mekanisme musyawarah sebelum voting. Hal itu disampaikan Wakil Ketua DPR RI Sufmi Dasco Ahmad setelah meninjau kesiapan Panitia Ad Hoc di Kompleks Parlemen, Senayan, Jakarta, Rabu, 2 Desember 2026.",
-          "Dasco menjelaskan bahwa Panitia Ad Hoc telah menyepakati tata cara pemilihan tersebut. Musyawarah dilakukan terlebih dahulu, dan voting baru ditempuh apabila musyawarah tidak menghasilkan kesepakatan atau kata mufakat di antara anggota MPR. Menurut Dasco, urutan itu sesuai dengan jati diri MPR sebagai Majelis Permusyawaratan Rakyat.",
-          "Penentuan tercapai atau tidaknya mufakat akan dilakukan langsung dalam sidang paripurna MPR. Dengan demikian, keputusan mengenai mekanisme lanjutan tidak ditentukan di luar forum pengambilan keputusan. Hasil pembahasan Panitia Ad Hoc selanjutnya akan dibawa ke rapat gabungan MPR untuk diselesaikan agar tahapan pemilihan dapat berlanjut.",
-          "Dasco juga memastikan unsur Dewan Perwakilan Daerah telah dilibatkan dalam pembahasan mekanisme itu. Anggota DPD turut menjadi bagian dari Panitia Ad Hoc yang menyepakati musyawarah sebagai tahapan awal. Ia menilai pelibatan DPD penting karena anggota DPD juga akan mengambil bagian dalam proses pemilihan di MPR.",
-          "Menurut Dasco, pemilihan melalui musyawarah terlebih dahulu dipilih karena MPR merupakan lembaga yang mengedepankan tradisi permusyawaratan. Tradisi itu sudah menjadi kebiasaan di MPR. Namun mekanisme voting tetap disiapkan apabila kesepakatan tidak tercapai, sehingga proses pemilihan tetap memiliki jalan keluar.",
-          "Di sisi lain, panitia masih menyusun rancangan acara dan jadwal sidang pemilihan calon wakil presiden. Dasco mengatakan rancangan itu kemungkinan baru terlihat pada minggu depan. Panitia juga masih mempertimbangkan kemungkinan kehadiran Presiden Prabowo Subianto dalam sidang tersebut, apakah sejak awal atau hanya saat pelantikan.",
-          "Panitia juga masih mengkaji apakah kedua calon wakil presiden perlu menyampaikan visi dan misi dalam proses pemilihan. Menurut Dasco, hal itu perlu dipertimbangkan karena visi dan misi calon wakil presiden semestinya sejalan dengan presiden. Selain itu, mekanisme seperti ini belum pernah terjadi di MPR, sehingga panitia akan melihat hasil rapat lanjutan.",
-          "Sementara itu, perdebatan mengenai landasan mekanisme tersebut masih berlanjut di Panitia Ad Hoc. Ketua Pelaksana Harian Panitia Ad Hoc MPR RI Benny K Harman mengatakan perdebatan itu belum selesai karena tim masih mendalami landasan konstitusional yang mengatur pengisian jabatan wakil presiden untuk sisa masa jabatan 2024-2029. Menurut Benny, persoalannya bukan soal suara terbanyak, melainkan apa kata konstitusi tentang pemilihan tersebut. Panitia berpegang pada ketentuan konstitusi dalam merumuskan mekanisme pemilihan, dan pembahasan akan diperdalam dalam rapat lanjutan.",
-          "Ketua Pelaksana Harian Panitia Ad Hoc MPR RI Benny K Harman menegaskan bahwa Panitia Ad Hoc berpegang pada ketentuan konstitusi dalam merumuskan mekanisme pemilihan. Menurut Benny, perdebatan mengenai dua mekanisme itu masih akan diperdalam dalam rapat lanjutan. Panitia Ad Hoc belum menetapkan rumusan final mengenai tata cara pemilihan pengganti Gibran.",
-          "Di sisi lain, kedua calon wakil presiden dijadwalkan hadir pukul 16.00 WIB untuk menandatangani pakta integritas sekaligus menyerahkan dokumen kelayakan yang sebelumnya telah diumumkan. Hasil pembahasan Panitia Ad Hoc itu selanjutnya akan dibawa ke rapat gabungan MPR untuk diselesaikan, agar tahapan pemilihan dapat berlanjut."
-        ]
       }
     ],
     "Ekonomi": [
+      {
+        "slug": "bsu-dipangkas-rp600-ribu",
+        "title": "BSU 2026 Dipangkas Jadi Rp600 Ribu untuk 13,3 Juta Pekerja",
+        "summary": "Kementerian Ketenagakerjaan resmi menurunkan Bantuan Subsidi Upah 2026 dari Rp900 ribu menjadi Rp600 ribu lewat Permenaker Nomor 18 Tahun 2026 yang berlaku sejak Jumat 4 Desember. Bantuan Rp600 ribu dibayar sekaligus kepada sekitar 13,3 juta pekerja.",
+        "source": "Bloomberg Technoz",
+        "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129838/penjelasan-kemnaker-soal-bsu-berubah-dari-rp900-000-ke-rp600-000",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "body": [
+          "Kementerian Ketenagakerjaan resmi menurunkan Bantuan Subsidi Upah (BSU) 2026 dari Rp900 ribu menjadi Rp600 ribu. Ketentuan itu tertuang dalam Peraturan Menteri Ketenagakerjaan (Permenaker) Nomor 18 Tahun 2026, perubahan ketiga atas Permenaker 10/2022, yang ditandatangani Menteri Ketenagakerjaan Yassierli dan berlaku sejak Jumat 4 Desember 2026.",
+          "BSU sebesar Rp600 ribu akan dibayar sekaligus, menggantikan skema sebelumnya Rp300 ribu per bulan selama tiga bulan dengan total Rp900 ribu. Bantuan ini ditargetkan bagi sekitar 13,3 juta pekerja. Syarat penerima adalah warga negara Indonesia yang memiliki NIK, peserta aktif BPJS Ketenagakerjaan hingga Agustus 2026, dan bergaji maksimal Rp3,5 juta per bulan.",
+          "Penurunan nominal ini berdampak pada anggaran. Bila jumlah penerima tetap 13,3 juta orang, selisih anggaran mencapai sekitar Rp3,99 triliun, dari pagu awal sekitar Rp11,97 triliun menjadi kebutuhan baru sekitar Rp7,98 triliun.",
+          "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Wibowo menjelaskan kepada CNBC Indonesia pada Minggu 6 Desember bahwa upah rata-rata nasional sebesar Rp3,42 juta per Agustus 2026 hanya berselisih Rp20 ribu dari kebutuhan Rp3,44 juta, sementara BSU setara Rp50 ribu per bulan selama setahun. Menteri Keuangan Suahasil Nazara pada Jumat 4 Desember memastikan anggaran BSU sudah selesai dan tinggal menunggu pencairan oleh Kemnaker."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bsu-dipangkas-rp600-ribu.jpg"
+      },
       {
         "slug": "rupiah-rp18800-bi-bantah",
         "title": "Rupiah Rp18.800? BI Bantah — Anomali Google, Kurs Riil Rp18.400-an",
@@ -403,33 +414,26 @@
           "Sejumlah saham berkapitalisasi besar menjadi pemberat IHSG sepanjang perdagangan. Saham barang baku, saham konsumen non primer, dan saham properti mencatat pelemahan paling dalam, masing-masing turun 1,21 persen, 0,92 persen, dan 0,87 persen. IHSG terus tertekan sepanjang hari. Posisi tertinggi pun hanya bertahan di level 5.493,83 sebelum indeks merosot hingga posisi terendah 5.401,18. Pergerakan ini menunjukkan tekanan jual yang berlangsung dari awal hingga akhir perdagangan di Bursa Saham Indonesia.",
           "IHSG tidak sendiri. Bursa Asia lainnya juga tergelincir pada perdagangan siang hari itu dan terbenam di zona merah hingga penutupan. Bursa yang melemah antara lain SETI Thailand, TW Weighted Index Taiwan, Hang Seng Hong Kong, bursa Singapura, PSEi Filipina, Ho Chi Minh Stock Index Vietnam, KLCI Malaysia, dan CSI 300 China. Pelemahan serentak di kawasan ini memperlihatkan sentimen negatif yang meluas, seiring tekanan terhadap rupiah yang juga memengaruhi pergerakan IHSG."
         ]
-      },
-      {
-        "slug": "ninja-xpress-tutup-10-tahun",
-        "title": "Ninja Xpress Tutup Setelah 10 Tahun",
-        "summary": "Layanan ekspedisi Ninja Xpress resmi mengakhiri operasional di Indonesia setelah 10 tahun berjalan, sejak 2015. Pembubaran dan likuidasi PT Andiarta Muzizat berlaku efektif sejak 10 November, dengan pengumuman resmi pada 20 November. ASPERINDO mengonfirmasi pembubaran pada Selasa. Manajemen menyampaikan pesan perpisahan lewat LinkedIn resmi pada 30 November. Sejumlah karyawan mengaku mengetahui PHK lewat media sosial, dan jumlah karyawan yang terdampak belum diungkap manajemen.",
-        "source": "FORTUNE Indonesia",
-        "sourceUrl": "https://www.fortuneidn.com/business/ninja-xpress-indonesia-resmi-bubar-setelah-10-tahun-beroperasi-d7w02-00-lflgw-hl2v0m",
-        "time": "02 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ninja-xpress-tutup-10-tahun.jpg",
-        "body": [
-          "Layanan ekspedisi Ninja Xpress resmi mengakhiri operasional di Indonesia setelah 10 tahun berjalan, sejak 2015. PT Andiarta Muzizat, perusahaan yang menaungi layanan pengiriman Ninja Xpress di Indonesia, resmi dibubarkan dan memasuki proses likuidasi.",
-          "Keputusan pembubaran itu berlaku efektif sejak 10 November 2026. Para pemegang saham telah menyetujui pembubaran dan likuidasi perseroan melalui keputusan sirkuler sebagai pengganti Rapat Umum Pemegang Saham Luar Biasa. Perusahaan mengumumkan pembubaran melalui pemberitahuan resmi pada 20 November 2026.",
-          "Perusahaan kemudian menunjuk Roni Heilig Marpaung sebagai likuidator. Ia bertugas menangani proses pemberesan perusahaan, termasuk menerima dan memeriksa tagihan dari para kreditor. Kreditor diberikan waktu 60 hari sejak pengumuman pembubaran di surat kabar untuk mengajukan tagihan secara tertulis. Pengajuan wajib menyertakan identitas kreditor, jumlah dan dasar tagihan, serta dokumen pendukung.",
-          "Dokumen tagihan dapat disampaikan secara langsung, melalui pos, atau melalui email. Likuidator dapat dihubungi melalui Roni Marpaung Studio Legal di Park Tower, Jalan Kebon Sirih Kavling 17 sampai 19, Jakarta Pusat, melalui telepon, maupun melalui email yang dicantumkan dalam pengumuman pembubaran.",
-          "Ninja Xpress mulai beroperasi di Indonesia pada 2015 sebagai bagian dari grup logistik Ninja Van asal Singapura. Berdasarkan profilnya, perusahaan menyediakan jasa pengiriman yang fleksibel dengan fitur pelacakan paket secara real-time dan dukungan layanan pelanggan.",
-          "Selain jasa pengiriman, Ninja Xpress mengembangkan berbagai program untuk mendukung pertumbuhan usaha mikro, kecil, dan menengah. Program tersebut meliputi Point Rewards, Creative Hub, Prima Benefit, Aksilerasi, dan Capital Loans.",
-          "Sebelum pengumuman pembubaran perusahaan, sejumlah agen Ninja Xpress di berbagai daerah dilaporkan telah menutup layanan. Beberapa karyawan juga mengungkapkan bahwa mereka terkena pemutusan hubungan kerja melalui LinkedIn dan media sosial.",
-          "Ninja Xpress turut mengundurkan diri dari keanggotaan Asosiasi Perusahaan Jasa Pengiriman Ekspres, Pos, dan Logistik Indonesia. Pemberitahuan pengunduran diri tersebut tercantum dalam surat Nomor 012/LGL-NXP/XI/2026. Sekretaris Jenderal DPP ASPERINDO Tekad Sukatno menyatakan bahwa selama menjadi anggota asosiasi, Ninja Xpress tidak memiliki persoalan dalam memenuhi kewajibannya kepada organisasi.",
-          "Seiring dengan pembubaran perusahaan, Ninja Xpress menyampaikan pesan perpisahan melalui unggahan di LinkedIn. Dalam unggahan tersebut, Ninja Xpress berterima kasih kepada karyawan yang telah membangun bisnis perusahaan dan pelanggan yang mempercayakan pengiriman paketnya. Apresiasi juga disampaikan kepada vendor dan mitra yang selama ini mendukung kegiatan operasional. Meski perjalanan bisnisnya berakhir, perusahaan menyatakan kontribusi dan hubungan yang terjalin selama 10 tahun akan tetap dikenang.",
-          "Perjalanan Ninja Xpress di Indonesia dimulai pada 2015. Selama lebih dari satu dekade, perusahaan melayani pengiriman paket sebagai bagian dari grup logistik Ninja Van asal Singapura. Keputusan pembubaran berlaku efektif sejak 10 November 2026, dan diumumkan secara resmi sepuluh hari kemudian, pada 20 November 2026. Setelah pengumuman itu, proses likuidasi berjalan untuk menyelesaikan aset dan kewajiban perusahaan.",
-          "Unggahan perpisahan itu diberi judul 10 Years. Countless Stories. One Journey We Will Always Remember. Perusahaan menulis bahwa siapa pun yang pernah menjadi bagian dari Ninja akan selalu menjadi bagian dari ceritanya. Pesan itu menjadi penutup perjalanan sepuluh tahun Ninja Xpress di Indonesia."
-        ]
       }
     ],
     "Hukum": [
+      {
+        "slug": "brimob-tembak-warga-aceh",
+        "title": "Brimob Tembak Warga Aceh Timur, 1 Tewas",
+        "summary": "Bentrokan Brimob dengan petani di perkebunan PT Bumi Flora, Aceh Timur, Sabtu 5 Desember pagi, menewaskan warga bernama Bakhtiar, 47 tahun. Sepuluh personel Brimob ditempatkan di tempat khusus Propam Polda Aceh; Menko Yusril Ihza Mahendra meminta warga tenang.",
+        "source": "Jawawa",
+        "sourceUrl": "https://jawawa.id/newsitem/aceh-resident-allegedly-shot-dead-by-brimob-yusril-responds-1796550673",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "body": [
+          "Bentrokan antara personel Brimob dan petani di perkebunan PT Bumi Flora, Aceh Timur, Sabtu 5 Desember 2026 pagi, menewaskan satu warga dan melukai empat orang lainnya. Peristiwa terjadi di Camp Simpang Buket Ule, Desa Seunebok Buya, Kecamatan Idi Tunong, ketika warga menghalangi eksekusi lahan yang diklaim milik PT Bumi Flora.",
+          "Korban tewas bernama Bakhtiar, berusia 47 tahun. Menurut Kapolda Aceh, korban diduga terkena peluru karet di kaki, namun penyebab pasti kematian belum dapat dipastikan karena keluarga menolak autopsi. Ejaan nama korban tercatat bervariasi antar sumber, ada yang menulis Bakhtiar dan ada yang menulis Bachtiar.",
+          "Sebanyak 10 personel Brimob yang terlibat dalam peristiwa itu telah ditempatkan di tempat khusus (patsus) Propam Polda Aceh untuk menjalani pemeriksaan. Langkah ini diambil untuk memastikan proses penyelidikan berjalan transparan dan akuntabel.",
+          "Menko Hukum, HAM, Imigrasi dan Pemasyarakatan Yusril Ihza Mahendra merespons peristiwa ini pada Minggu 6 Desember. Ia meminta warga tetap tenang dan memberi kesempatan kepada Polda Aceh untuk menyelidiki kejadian tersebut hingga tuntas."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brimob-tembak-warga-aceh.jpg"
+      },
       {
         "slug": "kpk-tahan-eks-ppk-kereta",
         "title": "KPK Tahan Eks PPK Proyek Kereta, Diduga Suap Rp19,3 Miliar",
@@ -546,26 +550,27 @@
           "Penyidik sudah meminta klarifikasi terhadap seorang perempuan berinisial DW sebanyak satu kali, dan pemeriksaan saksi lain dijadwalkan, termasuk bidan pengelola tempat vaksinasi yang terkait dengan anak-anak itu. Komisi Perlindungan Anak Indonesia dan UPT P2TP2A ikut terlibat dalam penanganan kasus ini, terutama untuk memastikan perlindungan dan pendampingan bagi ke-13 anak tersebut.",
           "Anggota Komisi VIII DPR Matindas J. Rumambi mendesak pengusutan tuntas dan menyebut adanya indikasi sindikat atau adopsi ilegal, tetapi tuduhan perdagangan orang itu masih berstatus dugaan. Belum ada tersangka atau penetapan dalam kasus ini, dan yayasan tidak boleh disebut sebagai pelaku sebelum ada penetapan resmi dari penyidik."
         ]
-      },
-      {
-        "slug": "ajudan-jokowi-tak-tahu-makar",
-        "title": "Ajudan: Jokowi Tak Tahu soal Makar",
-        "summary": "Bareskrim Polri mengkaji pemanggilan Presiden ke-7 Joko Widodo sebagai saksi dalam penyidikan kasus dugaan makar yang menyeret eks Kapolri Listyo Sigit dan lima perwira lain. Ajudan Jokowi menegaskan Jokowi tidak tahu-menahu; Jokowi berstatus calon saksi, bukan tersangka.",
-        "source": "OneNews",
-        "sourceUrl": "https://one.news/id/nasional/158852/polri-kaji-pemanggilan-jokowi-di-kasus-makar-listyo-sigit-cs",
-        "time": "03 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 9,
-        "body": [
-          "Bareskrim Polri masih mengkaji kemungkinan memanggil Joko Widodo sebagai saksi dalam perkara dugaan makar yang menjerat mantan Kapolri Listyo Sigit dan lima orang lainnya. Direktur Tindak Pidana Umum Bareskrim Brigjen Susatyo Purnomo Condro menyampaikan hal itu pada Rabu 2 Desember dan menegaskan pemanggilan harus berdasar alat bukti.",
-          "Ajudan Jokowi, AKBP Syarif Muhammad Fitriansyah, sudah diperiksa pada 25 November. Menurut sumber, ia menegaskan Jokowi tidak tahu-menahu soal dugaan penyadapan dan makar, dan menyebut Jokowi memintanya menyampaikan fakta apa adanya. Selain Syarif, lingkaran Jokowi yang sudah diperiksa adalah Devid Agus Yunanto pada 30 November, Budi Arie Setiadi pada 27 November, dan Komjen Martinus Hukom pada 26 November.",
-          "Enam tersangka dalam perkara ini adalah Listyo Sigit, Slamet Uliandi, Ahrie Sonta, Eko Hadi Santoso, Tedjo Kusumo, dan Iman Imanuddin. Menurut penyidik, dugaan makar direncanakan sejak sebelum Prabowo dilantik dan diduga berkaitan dengan upaya mempertahankan jabatan Kapolri. Motif itu masih merupakan dugaan penyidik, bukan fakta yang sudah diputuskan pengadilan.",
-          "Listyo Sigit dijatuhi pemberhentian tidak dengan hormat melalui sidang Komisi Kode Etik Polri pada Senin 30 November. Masa penahanannya diperpanjang sampai 2 Januari 2027. Jokowi berstatus calon saksi yang pemanggilannya masih dikaji, bukan tersangka."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ajudan-jokowi-tak-tahu-makar.jpg"
       }
     ],
     "Entertainment": [
+      {
+        "slug": "dmasiv-tutup-tur-asia",
+        "title": "D'MASIV Tutup Tur Asia Home Run di Jakarta",
+        "summary": "D'MASIV menutup rangkaian tur Asia Home Run dengan konser di Tennis Indoor Senayan, Jakarta, Sabtu 5 Desember. Konser tunggal pertama di era independen ini menghadirkan kolaborasi King Nassar, Rossa, Afgan, dan Sammy Simorangkir.",
+        "source": "LensaHukum",
+        "sourceUrl": "https://lensahukum.co.id/king-nassar-goyang-konser-dmasiv",
+        "time": "06 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Grup band D'MASIV menutup rangkaian tur Asia Home Run lewat konser di Tennis Indoor Senayan, Jakarta, Sabtu 5 Desember 2026 malam. Konser ini menjadi konser tunggal pertama D'MASIV di era independen dan menjadi penutup tur Asia mereka.",
+          "Tur sebelumnya telah singgah di Taiwan, Hong Kong, Singapura, dan Malaysia. Konser penutup di Jakarta menghadirkan sejumlah tamu kolaborator, antara lain King Nassar, Sammy Simorangkir, Rossa, Afgan, David Bayu, dan Jevin Julian.",
+          "Kolaborasi dengan King Nassar menjadi salah satu sorotan malam itu. Penyanyi dangdut tersebut ikut menggoyang panggung dan menghadirkan suasana berbeda dalam konser band rock itu. Konsep artistik konser mengusung tema 'Kisruh Harmonisnya Ciledug', dengan visual yang digarap kolektif Kelas Pagi dan RUX.",
+          "Konser ini juga membawa misi sosial. Sebanyak 10 persen dari setiap pembelian tiket didonasikan melalui Save the Children. Dengan cara itu, penonton tidak hanya menikmati musik, tetapi juga ikut berkontribusi pada kegiatan kemanusiaan.",
+          "Tur Asia Home Run menjadi bukti perjalanan panjang D'MASIV di industri musik Indonesia. Setelah belasan tahun berkarya, band ini memilih jalur independen dan tetap mampu menggelar tur ke beberapa negara Asia. Konser penutup di Jakarta menjadi perayaan atas perjalanan itu, sekaligus ajang temu dengan para penggemar setia mereka."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dmasiv-tutup-tur-asia.jpg"
+      },
       {
         "slug": "5sos-kembali-jakarta-malam-ini",
         "title": "5SOS Kembali ke Jakarta Malam Ini",
@@ -690,31 +695,26 @@
           "Bagi dunia perfilman Indonesia, kepergian Tabah menutup perjalanan panjang seorang aktor yang sudah berkarya sejak 1991. Karya-karyanya di layar kaca dan layar lebar tetap menjadi bagian dari jejak yang ia tinggalkan.",
           "Kepergian Tabah menjadi kehilangan besar bagi dunia seni dan perfilman Indonesia, sebagaimana disampaikan Festival Film Kabupaten Bogor. Selamat jalan, Bang Tabah."
         ]
-      },
-      {
-        "slug": "syahrini-gaun-copot-viral",
-        "title": "Syahrini Viral: Gaun Copot di Panggung",
-        "summary": "Sehari setelah konser 'Aku Kembali' di Tennis Indoor Senayan, momen-momen konser Syahrini viral. Gaun polkadot hitam-putihnya sempat copot saat menyapa penonton, lalu ia memanggil Ivan Gunawan dan Caren Delano untuk membenahi busana langsung di panggung. Syahrini tampil dengan lima konsep busana, termasuk gaun yang disebut berbobot sekitar 50 kilogram. Tiket konser dibanderol Rp500 ribu hingga Rp35 juta. Konser menandai kembalinya ia ke panggung solo setelah delapan tahun vakum.",
-        "source": "Zetizens",
-        "sourceUrl": "https://zetizens.id/02/12/2026/konser-tunggal-syahrini-viral-di-media-sosial/",
-        "time": "02 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/syahrini-gaun-copot-viral.jpg",
-        "body": [
-          "Syahrini baru saja menggelar konser tunggal bertajuk Syahrini: Aku Kembali Live in Concert pada Selasa malam, 1 Desember 2026, di Tennis Indoor Senayan, Jakarta. Konser yang menandai kembalinya ia ke panggung konser solo setelah vakum sekitar tujuh hingga delapan tahun ini langsung viral di media sosial.",
-          "Momen yang paling banyak dibicarakan adalah insiden gaun yang copot di atas panggung. Gaun polkadot hitam-putih Syahrini sempat terlepas saat ia menyapa penonton dari area tribun. Syahrini kemudian memanggil Ivan Gunawan dan Caren Delano ke atas panggung untuk membenahi busana secara langsung di hadapan ribuan penonton.",
-          "Sebagai desainer dan penata gaya utama konser tersebut, Ivan Gunawan dan Caren Delano naik ke atas panggung di tengah pertunjukan. Dengan sigap, keduanya mencopot ekor gaun polkadot hitam-putih yang panjang dan menggantinya dengan ekor gaun baru bermotif mawar merah. Momen bongkar-pasang gaun itu dibalut interaksi jenaka khas ketiganya, sehingga kendala kostum yang awalnya tak terduga justru berubah menjadi suguhan teaterikal yang membuat penonton tertawa dan bertepuk tangan.",
-          "Ivan dan Caren tidak sekadar tampil sebagai tim di balik layar. Keduanya tampil penuh gaya mengenakan setelan busana bertema polkadot hitam-putih yang serasi dengan gaun Syahrini, lengkap dengan properti balon hingga kostum para penari latar.",
-          "Syahrini tampil dengan lima konsep busana dalam konser itu, mulai dari maskulin, princessy, romantis, hingga dramatis. Salah satu busana berbentuk awan dikenakan saat membawakan lagu Kau yang Utama, sementara sebuah gaun disebut memiliki berat mencapai sekitar 50 kilogram.",
-          "Kehadiran Rina Nose menjadi salah satu kejutan paling pecah dan viral dalam konser tersebut. Rina tampil cosplay total menirukan gaya ikonik Syahrini era 2011 lengkap dengan Jambul Khatulistiwa. Banyak penonton yang awalnya mengira sosok yang berdiri membelakangi panggung itu adalah Syahrini asli. Begitu berbalik badan, Rina melontarkan kalimat pembuka bahwa hari itu ia menjadi Syahrini, dengan intonasi manja persis seperti Syahrini, yang langsung disambut tawa riuh penonton.",
-          "Syahrini ikut meladeni aksi parodi tersebut dengan candaan bahwa Rina rela operasi hidung demi mirip dirinya. Keduanya juga saling menggerutu kocak karena gaun mewah mereka membuat keduanya kesulitan menaiki tangga panggung. Di penghujung segmen komedinya, Rina Nose dan Syahrini berduet membawakan lagu Cinta Terbaik.",
-          "Konser itu juga dimeriahkan sejumlah duet lain. Syahrini berduet bersama Cakra Khan membawakan lagu Cinta Sendirian, sementara Uan dari Juicy Luicy berduet membawakan lagu Jangan Memilih Aku. Syahrini juga menyanyikan lagu berbahasa Jepang berjudul Anata dari L Arc-en-Ciel sebagai kejutan romantis untuk sang suami, Reino Barack, serta lagu berbahasa Inggris Die On This Hill dengan iringan paduan suara dan balutan busana serba putih.",
-          "Harga tiket konser tunggal itu dibanderol mulai dari Rp500.000 hingga Rp35.000.000 sebelum pajak dan biaya administrasi. Tersedia delapan kategori tiket yang namanya diambil dari jargon dan judul lagu ikonik Syahrini. Setelah ditambah PPN dan biaya layanan, harga tiket kategori Kau Yang Utama mencapai sekitar Rp40 juta hingga Rp45 juta per lembar. Pemegang tiket termahal mendapatkan akses VIP, private lounge, posisi duduk tepat di depan panggung utama, suvenir khusus, hingga kesempatan meet and greet atau makan malam bersama Syahrini."
-        ]
       }
     ],
     "Teknologi": [
+      {
+        "slug": "gemini-4-live-suara-039-detik",
+        "title": "Google Rilis Gemini 4 Live, Suara AI 0,39 Detik",
+        "summary": "Google merilis Gemini 4 Live, asisten suara AI yang merespons dalam 0,39 detik, lebih dari tiga kali lebih cepat dari Gemini 3.8 Live. Fitur terjemahan live di lebih dari 70 bahasa, termasuk Bahasa Indonesia, juga dipangkas waktunya menjadi 1,83 detik.",
+        "source": "Telset.id",
+        "sourceUrl": "https://telset.id/news/ai/google-rilis-gemini-4-live-respons-suara-tembus-039-detik",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "body": [
+          "Google merilis Gemini 4 Live, asisten suara berbasis kecerdasan buatan yang merespons jauh lebih cepat dari pendahulunya. Waktu yang dibutuhkan hingga suara pertama terdengar turun dari di atas satu detik, tepatnya 1,18 detik, menjadi 0,39 detik. Artinya, respons suara Gemini 4 Live lebih dari tiga kali lebih cepat dibandingkan Gemini 3.8 Live.",
+          "Kecepatan juga ditingkatkan pada fitur terjemahan langsung. Gemini 4 Live Translate memangkas waktu tunggu awal dari 3,20 detik menjadi 1,83 detik untuk lebih dari 70 bahasa, termasuk Bahasa Indonesia. Skor benchmark Tau Voice v2 naik dari 65,1 persen menjadi 79,6 persen.",
+          "Pengembang kini bisa mengatur tingkat penalaran model dan memilih dari lebih dari 2.000 preset suara. Google juga menyediakan suara baru beraksen lokal untuk Amerika Serikat, Inggris, India, Indonesia, Korea Selatan, dan Brasil. Ada pula fitur video proaktif, di mana model dapat bersuara saat kamera atau layar pengguna berubah.",
+          "Gemini 4 Live diumumkan pada Rabu 2 Desember 2026 dan hadir di aplikasi Gemini, Google Translate, Google Meet, serta Samsung Intelligent Eyewear yang dijual mulai 10 Desember di Amerika Serikat dan Korea Selatan. Kehadiran di Search Live menyusul kemudian."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gemini-4-live-suara-039-detik.jpg"
+      },
       {
         "slug": "apple-vs-openai-481-rahasia",
         "title": "Apple Tuduh OpenAI Curi 481 Rahasia Dagang",
@@ -840,27 +840,27 @@
           "Pemerintah Amerika Serikat memasukkan Megaspeed ke daftar hitam pada 23 November 2026 karena kekhawatiran chip AI canggih Nvidia dialihkan kepada pengguna yang tidak berhak di China. Nvidia mengatakan kepada Reuters bahwa perusahaan telah memenuhi permintaan dokumen terkait Megaspeed dan bekerja sama dengan penyelidikan Kongres AS. Megaspeed sendiri tidak menanggapi permintaan komentar mengenai laporan terbaru Reuters.",
           "Sebelumnya, Megaspeed membantah melakukan pelanggaran dan menyatakan kegiatan bisnisnya mematuhi peraturan yang berlaku. Hingga kini, Reuters belum dapat memastikan transaksi mana yang telah terealisasi, siapa pengguna akhir seluruh perangkat komputasi tersebut, ataupun apakah izin ekspor AS yang diperlukan telah diperoleh. Kemunculan nama Indonesia dalam dokumen Megaspeed juga belum membuktikan adanya pengalihan chip Nvidia melalui Indonesia menuju China."
         ]
-      },
-      {
-        "slug": "samsung-robot-humanoid-ces-2027",
-        "title": "Samsung Siapkan Robot Humanoid, Debut di CES 2027",
-        "summary": "Samsung dilaporkan memamerkan prototipe robot humanoid ke dewan direksi dan akan menampilkannya ke publik di CES 2027, Las Vegas, 6–9 Januari 2027.",
-        "source": "Engadget",
-        "sourceUrl": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
-        "time": "02 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/samsung-humanoid-ces-20261202.jpg",
-        "body": [
-          "Samsung dilaporkan memamerkan prototipe robot humanoid pertamanya kepada dewan direksi dan berencana menampilkannya ke publik pada ajang CES 2027 di Las Vegas, 6 sampai 9 Januari 2027. Kabar itu dilaporkan Reuters dan dikutip Engadget. Langkah ini menandai keseriusan Samsung memasuki perlombaan robot humanoid, meski perusahaan itu terbilang terlambat dibanding para pesaingnya.",
-          "Ini bukan kali pertama rencana robot humanoid Samsung terdengar. Awal tahun ini perusahaan tersebut membentuk divisi baru bernama Robotics eXperience atau RX yang menaungi seluruh pekerjaan robotikanya. Laporan sebelumnya menyebut Samsung berencana mulai memproduksi robot humanoid pada 2026.",
-          "Pasar robot humanoid saat ini sudah ditempati Tesla dengan Optimus, Unitree, dan Boston Dynamics, ditambah pesaing mendatang dari Meta dan OpenAI. Samsung akan masuk sebagai penantang baru dan berharap membedakan diri lewat kemampuan manipulasi tangan yang lebih baik. Fokusnya adalah membuat robot bisa berinteraksi dengan objek secara andal, terutama di lingkungan pabrik dan manufaktur.",
-          "Menurut Korea JoongAng Daily, Samsung memakai teknik permesinan presisi dan perakitan yang sama seperti pada ponsel lipat Galaxy untuk mencapai ketangkasan tangan yang menyerupai manusia. Pendekatan ini memanfaatkan keahlian manufaktur yang sudah dimiliki perusahaan selama bertahun-tahun di lini ponsel lipatnya.",
-          "Robot humanoid pertama Samsung ini akan jauh berbeda dari Ballie, robot asisten rumah yang debut pada CES 2024 sebagai perangkat pendamping yang unik tetapi akhirnya ditunda tanpa batas waktu. Kini publik menanti apakah prototipe yang ditunjukkan ke dewan direksi itu benar-benar tampil di panggung CES 2027."
-        ]
       }
     ],
     "Olahraga": [
+      {
+        "slug": "persebaya-tahan-imbang-persib-1-1",
+        "title": "Persebaya Tahan Imbang Persib 1-1 di Gelora Bung Tomo",
+        "summary": "Persebaya menahan imbang Persib 1-1 dalam laga pekan ke-12 BRI Super League di Stadion Gelora Bung Tomo, Surabaya, Minggu 6 Desember. Gol Persebaya dicetak Francisco Rivera lewat penalti; Persib membalas lewat sundulan pemain pengganti Gabriel Mutombo.",
+        "source": "Persib.co.id",
+        "sourceUrl": "https://persib.co.id/all-results",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "body": [
+          "Persebaya Surabaya menahan imbang Persib Bandung 1-1 dalam laga pekan ke-12 BRI Super League 2026/2027 di Stadion Gelora Bung Tomo, Surabaya, Minggu 6 Desember 2026. Laga yang dimulai pukul 15.30 WIB atau 16.30 WITA itu disiarkan Indosiar dan Vidio.",
+          "Persebaya unggul lebih dulu lewat penalti Francisco Rivera pada menit 45+3 setelah tinjauan VAR. Gol tersebut menutup babak pertama dengan keunggulan tuan rumah.",
+          "Persib membalas cepat dua menit selepas jeda. Pemain pengganti Gabriel Mutombo yang masuk di awal babak kedua mencetak gol lewat sundulan pada menit 48, memanfaatkan umpan Julio Cesar. Gol itu menyamakan kedudukan dan bertahan hingga peluit akhir.",
+          "Hasil imbang ini membuat kedua tim berbagi satu poin. Sebelum laga, Persib berada di peringkat enam dengan 19 poin dari 11 pertandingan, sedangkan Persebaya menempati peringkat 10 hingga 11 dengan 14 poin.",
+          "Pertandingan ini menjadi salah satu big match yang paling dinantikan pada pekan ke-12. Kedua tim sama-sama mengincar kemenangan untuk memperbaiki posisi di klasemen. Persebaya bermain di hadapan pendukungnya sendiri di Gelora Bung Tomo, sementara Persib datang dengan modal 19 poin dan ambisi menjaga posisi di papan atas. Hasil imbang membuat persaingan di klasemen tetap ketat."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persebaya-tahan-imbang-persib-1-1.jpg"
+      },
       {
         "slug": "chelsea-bantai-liverpool-3-0",
         "title": "Chelsea Bantai Liverpool 3-0 di Stamford Bridge",
@@ -980,27 +980,26 @@
           "Selain dua laga tersebut, sejumlah pertandingan lain juga tersaji pada Rabu, 2 Desember 2026. Persita tampil dominan saat menghadapi Persiraja Aceh dan menang telak 4-0. Tim berjuluk Pendekar Cisadane itu menunjukkan ketajaman serupa dengan Persikad. Pada laga lain, Persis Solo juga meraih kemenangan meyakinkan dengan skor 3-0 saat menjamu Deltras Sidoarjo. Rangkaian hasil ini menutup matchday terakhir fase grup dengan banyak cerita, dari kejutan besar Persikad atas PSIM hingga kepastian tim-tim yang melaju ke babak 16 besar.",
           "Kemenangan Persikad ini menegaskan bahwa status kasta tidak selalu menentukan hasil di lapangan. Tim dari kasta kedua mampu mengalahkan kontestan BRI Super League dengan skor meyakinkan dan memulangkan mereka lebih awal dari turnamen. Efektivitas dalam memanfaatkan peluang menjadi pembeda utama pada laga di Stadion Sultan Agung tersebut. Bagi Persikad, hasil ini menjadi modal penting untuk menatap babak berikutnya, sementara bagi PSIM, kekalahan telak ini menjadi catatan pahit yang harus dievaluasi sebelum kembali berlaga di kompetisi domestik."
         ]
-      },
-      {
-        "slug": "persib-incar-6-kemenangan-acl-two",
-        "title": "Persib Incar 6 Kemenangan Beruntun di ACL Two",
-        "summary": "Persib Bandung membidik rekor sebagai klub Indonesia pertama yang menyapu bersih fase grup kompetisi kontinental saat bertandang ke markas Viettel, Rabu 2 Desember; sudah 15 poin dari 5 laga sebagai juara Grup E.",
-        "source": "Topik.id",
-        "sourceUrl": "https://www.topik.id/persib-siap-cetak-sejarah-di-acl-two-saat-menghadapi-viettel-fc",
-        "time": "02 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-acl-two-20261202.jpg",
-        "body": [
-          "Persib Bandung tinggal selangkah lagi mengukir catatan bersejarah di kompetisi antarklub Asia saat menghadapi The Cong Viettel FC pada laga pamungkas Grup E AFC Champions League Two (ACL Two) 2026/2027. Pertandingan itu berlangsung di Stadion Hang Day, Hanoi, Vietnam, pada Rabu, 2 Desember 2026, pukul 17.00 WIB. Maung Bandung sudah memastikan tiket ke babak 16 besar sebagai juara grup dengan 15 poin dari lima kemenangan, dan kemenangan keenam akan membuat mereka mengoleksi 18 poin.",
-          "Catatan sempurna itu berpotensi menjadikan Persib sebagai satu-satunya klub peserta ACL Two musim 2026/2027 yang mampu memenangi seluruh pertandingan fase grup. Pencapaian tersebut sekaligus akan menjadi tonggak penting dalam perjalanan Maung Bandung di kompetisi antarklub Asia. Performa Persib sepanjang fase grup terbilang impresif meski menghadapi klub-klub dari Korea Selatan, Australia, dan Vietnam. FC Seoul, Melbourne Victory, serta The Cong Viettel menjadi tiga tim yang gagal menghentikan laju kemenangan Persib dalam lima pertandingan sebelumnya.",
-          "Selain mengoleksi 15 poin, Persib mencatatkan sembilan gol dan hanya dua kali kebobolan. Produktivitas lini serang yang diimbangi solidnya pertahanan menjadi modal penting bagi Persib untuk menghadapi persaingan di babak gugur. Kini hanya The Cong Viettel yang menjadi penghalang terakhir Persib untuk menuntaskan fase grup dengan enam kemenangan beruntun.",
-          "Persib memiliki bekal kemenangan pada pertemuan pertama menghadapi The Cong Viettel di Stadion Si Jalak Harupat, Kabupaten Bandung, pada Rabu, 14 Oktober 2026. Kala itu Maung Bandung mengamankan tiga poin berkat gol tunggal Mariano Peralta melalui tendangan penalti. Peralta juga telah bergabung dengan rombongan Persib yang bertolak ke Hanoi setelah absen dalam pertandingan melawan Persita Tangerang di kompetisi domestik, sehingga pelatih Igor Tolic memiliki tambahan pilihan untuk meracik komposisi lini depan.",
-          "Di sisi lain, The Cong Viettel belum mampu meraih kemenangan sepanjang fase grup ACL Two musim ini. Klub asal Vietnam itu menempati dasar klasemen Grup E dengan koleksi dua poin dari dua hasil imbang dan tiga kekalahan. Meski demikian, bermain di hadapan pendukung sendiri memberikan kesempatan bagi The Cong Viettel untuk menutup kiprahnya di kompetisi Asia musim ini dengan hasil positif. Pertandingan melawan Viettel memang tidak lagi menentukan kelolosan Persib, tetapi kemenangan di Hanoi penting untuk menjaga momentum menjelang babak 16 besar dan membangun kembali kepercayaan diri setelah Persib menelan kekalahan 1-2 dari Persita Tangerang dalam lanjutan Super League pada Minggu, 29 November 2026."
-        ]
       }
     ],
     "Kesehatan": [
+      {
+        "slug": "flu-naik-bukan-super-flu",
+        "title": "Kasus Flu Naik, Kemenkes: Bukan 'Super Flu'",
+        "summary": "Kasus influenza naik menjelang akhir tahun, namun Kemenkes menegaskan kenaikan ini masih pola musiman dan bukan 'super flu' yang mengerikan. Subtipe dominan di Indonesia adalah influenza A(H1N1), bukan H3N2 subclade K.",
+        "source": "Kabar Harian",
+        "sourceUrl": "https://kabarharian.id/post/kasus-flu-naik-jelang-akhir-tahun-benarkah-ada-superflu",
+        "time": "06 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "body": [
+          "Kasus influenza meningkat menjelang akhir tahun, namun Kementerian Kesehatan menegaskan kenaikan ini bukan 'super flu' yang mengerikan seperti ramai dibicarakan di media sosial. Kenaikan kasus saat ini masih mengikuti pola musiman dan tidak menunjukkan lonjakan yang luar biasa, sehingga bukan otomatis wabah atau darurat.",
+          "Istilah 'super flu' sendiri bukan istilah resmi dari Organisasi Kesehatan Dunia (WHO) maupun Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat (CDC). Istilah awam itu merujuk pada influenza A(H3N2) subclade K. Di Indonesia, temuan subclade K pada 2026 hanya 22 kasus hingga pekan ke-38, jauh di bawah 166 kasus pada 2025, dan tidak ada penambahan kasus baru sejak April 2026 menurut Kemenkes.",
+          "Subtipe yang dominan di Indonesia adalah influenza A(H1N1)pdm09. Dari surveilans sentinel, positivity rate influenza mencapai 56 persen pada pekan ke-38 akhir September 2026. Dari 8.757 spesimen yang diperiksa, 1.527 di antaranya positif atau sekitar 17 persen. Aktivitas penyakit di layanan primer tercatat tingkat sedang, sedangkan di rumah sakit masih rendah.",
+          "Kemenkes mengimbau masyarakat tidak melakukan panic buying oseltamivir. Obat tersebut hanya diperuntukkan bagi pasien influenza berat dan harus digunakan dengan resep dokter. Masyarakat diminta tetap tenang, menjaga kebersihan, dan segera memeriksakan diri ke fasilitas kesehatan bila mengalami gejala flu yang berat."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/influenza-20261129.jpg"
+      },
       {
         "slug": "lenacapavir-hiv-6-bulan",
         "title": "Suntik Cegah HIV 6 Bulan Diuji di 6 Wilayah",
@@ -1117,27 +1116,27 @@
           "Hingga saat ini sudah 753 jiwa dinyatakan meninggal dunia akibat banjir bandang dan tanah longsor di tiga provinsi tersebut. Di Sumatra Utara, Kabupaten Tapanuli Selatan mencatat 277 kasus demam dalam periode 25 November sampai 1 Desember 2025, disusul myalgia 151 kasus, gatal 150 kasus, dispepsia 94 kasus, ISPA 96 kasus, dan hipertensi 75 kasus. Sementara di Aceh, laporan dari Kabupaten Pidie Jaya pada periode 25 sampai 30 November 2025 menunjukkan keluhan tertinggi berupa luka-luka sebanyak 35 kasus, disusul ISPA 15 kasus dan diare 6 kasus.",
           "Kepala Pusat Krisis Kesehatan, Agus Jamaludin, mengatakan tingginya kasus demam berkaitan dengan kondisi lingkungan pascabencana yang masih belum stabil. Demam adalah keluhan yang paling cepat meningkat setelah banjir, terutama ketika tempat pengungsian padat dan akses air bersih terbatas. Disebabkan juga karena pelindung tubuh yang kurang memadai selama mengungsi, ujarnya. Kementerian Kesehatan telah mengirim tenaga kesehatan tambahan dan memperkuat distribusi logistik medis ke berbagai wilayah terdampak. Pemerintah juga mewaspadai potensi peningkatan kasus Demam Berdarah Dengue (DBD) dan Leptospirosis karena genangan air pascabanjir berpotensi menjadi tempat berkembang biak nyamuk Aedes aegypti, sementara banjir memicu risiko penyebaran bakteri penyebab Leptospirosis melalui urine hewan."
         ]
-      },
-      {
-        "slug": "hiv-kota-batu-85-kasus",
-        "title": "HIV Kota Batu Tembus 85 Kasus pada 2026",
-        "summary": "Dinas Kesehatan Kota Batu mencatat kasus HIV/AIDS naik tiga tahun berturut-turut hingga 85 kasus pada 2026; tes dan pengobatan ARV gratis di puskesmas dan rumah sakit.",
-        "source": "SerulingMedia",
-        "sourceUrl": "https://serulingmedia.com/kasus-hiv-di-kota-batu-melonjak-tembus-85-kasus-pada-2026-dinkes-gratiskan-tes-dan-pengobatan/",
-        "time": "02 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 7,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hiv-kota-batu-85-kasus.jpg",
-        "body": [
-          "Dinas Kesehatan Kota Batu mencatat kasus HIV/AIDS naik tiga tahun berturut-turut hingga 85 kasus pada 2026. Data itu disampaikan Sekretaris Dinas Kesehatan Kota Batu, dr. Susana Indahwati, kepada wartawan pada Selasa, 1 Desember 2026, bertepatan dengan peringatan Hari AIDS Sedunia. Dinas Kesehatan mengajak masyarakat memanfaatkan momentum peringatan itu agar lebih peduli terhadap HIV/AIDS.",
-          "Rincian datanya menunjukkan kenaikan yang konsisten. Pada 2024 tercatat 64 kasus, 34 di antaranya warga Kota Batu. Pada 2025 naik menjadi 77 kasus, 41 di antaranya warga Kota Batu. Pada 2026 tercatat 85 kasus, 48 di antaranya warga Kota Batu. Susana berkata, \"Data Dinas Kesehatan menunjukkan jumlah kasus HIV/AIDS yang tercatat di Kota Batu terus bertambah, yakni pada 2024 64 kasus, 34 di antaranya warga Kota Batu, 2025 sejumlah 77 kasus, 41 di antaranya warga Kota Batu, 2026 sejumlah 85 kasus, 48 di antaranya warga Kota Batu.\"",
-          "Layanan pemeriksaan dan pengobatan tersedia dan gratis. Tes HIV tersedia di lima puskesmas, yakni Puskesmas Batu, Sisir, Beji, Junrejo, dan Bumiaji, serta enam rumah sakit di wilayah Kota Batu. Layanan Perawatan, Dukungan, dan Pengobatan (PDP) tersedia di lima puskesmas dan tiga rumah sakit rujukan, yakni RS Karsa Husada, RS Bhayangkara Hasta Brata, dan RS Baptis Batu. Reagen pemeriksaan dan obat antiretroviral (ARV) disediakan oleh Dinas Kesehatan Kota Batu dan Pemerintah Provinsi Jawa Timur, sehingga masyarakat dapat memperolehnya secara gratis.",
-          "Kepala Dinas Kesehatan Kota Batu, dr. Yuni Astuti, menjelaskan pemerintah daerah telah menyediakan sejumlah fasilitas pelayanan kesehatan untuk mendukung pemeriksaan dan penanganan HIV/AIDS, mencakup pemeriksaan atau testing serta perawatan, dukungan, dan pengobatan. Dinas Kesehatan juga menjamin kerahasiaan identitas pasien yang menjalani pemeriksaan, dan mengajak masyarakat tidak takut melakukan tes HIV, segera menjalani pengobatan apabila dinyatakan positif, serta mematuhi aturan konsumsi obat ARV.",
-          "Kenaikan kasus ini menjadi peringatan sekaligus cermin bahwa persoalan HIV belum selesai di Kota Batu. Di sisi lain, persoalan kelembagaan ikut mencuat: Komisi Penanggulangan AIDS (KPA) tidak lagi beroperasi sebagai lembaga mandiri, dan hingga akhir 2026 Kota Batu juga belum memiliki peraturan daerah khusus yang mengatur penanggulangan HIV/AIDS, sehingga pelaksanaan program masih mengacu pada kebijakan dan anggaran Dinas Kesehatan. Fungsi koordinasi dan penanggulangan HIV/AIDS di daerah selanjutnya dijalankan melalui Dinas Kesehatan. Sekretaris Dinas Kesehatan, dr. Susana Indahwati, menegaskan dalam keterangan tertulisnya bahwa meskipun KPA tidak lagi beroperasi sebagai lembaga mandiri, layanan pemeriksaan, pendampingan, dan pengobatan HIV/AIDS tetap berjalan dan seluruh layanan itu diberikan secara gratis kepada masyarakat. DPRD Kota Batu pun menyoroti tidak aktifnya KPA dan mendesak pembentukan tim khusus. Peringatan Hari AIDS Sedunia tahun 2026 mengusung tema Ending AIDS Starts with Access, yaitu mengakhiri AIDS dimulai dari akses."
-        ]
       }
     ],
     "Budaya": [
+      {
+        "slug": "mak-yong-unesco",
+        "title": "Teater Mak Yong Resmi Jadi Warisan Budaya Takbenda UNESCO",
+        "summary": "UNESCO memperluas inskripsi teater Mak Yong yang sejak 2008 hanya atas nama Malaysia — kini diakui sebagai warisan budaya takbenda bersama Indonesia–Malaysia. Mak Yong menjadi warisan ke-18 Indonesia di daftar UNESCO.",
+        "source": "ValidNews",
+        "sourceUrl": "https://validnews.id/kultura/2026/12/03/selain-malaysia-unesco-akui-teater-mak-yong-warisan-budaya-indonesia-202400110",
+        "time": "06 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Teater Mak Yong resmi menjadi Warisan Budaya Takbenda UNESCO milik Indonesia dan Malaysia. Keputusan itu diambil dalam Sidang ke-21 Komite Antarpemerintah UNESCO di Xiamen, Tiongkok, Kamis 3 Desember 2026.",
+          "Penetapan ini dilakukan melalui mekanisme perluasan nominasi bersama Indonesia dan Malaysia. Sebelumnya, Mak Yong telah tercatat di daftar UNESCO sejak 2008, namun kala itu hanya atas nama Malaysia. Kini, warisan budaya tersebut diakui sebagai milik bersama dua negara.",
+          "Dengan penetapan ini, Mak Yong menjadi warisan budaya takbenda ke-18 Indonesia di daftar UNESCO, setelah Budaya Tempe yang juga diakui dalam sidang yang sama. Menteri Kebudayaan Fadli Zon hadir dalam sidang tersebut dan menyambut baik penetapan itu.",
+          "Mak Yong merupakan seni pertunjukan yang memadukan drama, tari, nyanyian, musik instrumental, gerak tubuh, dan kostum yang rumit. Kesenian ini hidup di komunitas Melayu Riau dan Kepulauan Riau di Indonesia serta Kelantan di Malaysia, dan telah diwariskan lintas generasi.",
+          "Pengakuan UNESCO menjadi kabar baik bagi para pelaku dan pelestari Mak Yong. Seni pertunjukan ini membutuhkan banyak seniman, mulai dari pemain, penari, penyanyi, hingga pemusik, serta perajin kostum. Dengan status warisan budaya takbenda, Mak Yong diharapkan semakin dikenal generasi muda dan terus hidup di tengah perubahan zaman."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mak-yong-unesco.jpg"
+      },
       {
         "slug": "pulang-kampung-600-ribu-penonton",
         "title": "Pulang Kampung Tembus 600 Ribu Penonton",
@@ -1262,27 +1261,26 @@
           "Presiden Festival JAFF, Budi Irawanto, mengatakan tema Influx dipilih karena festival tahun ini ingin melihat bagaimana arus perubahan mempengaruhi kehidupan kita dan cara kita memahami satu sama lain. Ia berkata, \"JAFF tahun ini ingin melihat bagaimana arus perubahan mempengaruhi kehidupan kita dan cara kita memahami satu sama lain. JAFF21 ingin menjaga ruang pertemuan itu tetap terbuka, agar pembuat film dan penonton dapat berbagi pandangan tentang dunia yang sedang kita diami dan jalani bersama.\" Pernyataan itu disampaikan Budi saat konferensi pers di Jakarta pada Jumat, 6 November 2026.",
           "Pemutaran film dipusatkan di Empire XXI Yogyakarta, sedangkan kegiatan non-pemutaran berlangsung di LPP Yogyakarta dan ARTOTEL Suites Bianti Yogyakarta. Festival ini menerima lebih dari 1.000 submisi untuk edisi ke-21, dan mendapat dukungan dari Kementerian Kebudayaan melalui program Dana Indonesia Raya. Jadwal program JAFF21 dan cara membeli tiket dapat ditemukan di akun media sosial resmi @jaffjogja dan situs resmi jaff-filmfest.org, dengan tiket tersedia melalui TipTip mulai 21 November."
         ]
-      },
-      {
-        "slug": "purple-jakarta-sambut-bts",
-        "title": "Purple Jakarta Sambut Konser BTS di GBK 26-29 Desember",
-        "summary": "Kementerian Pariwisata bersama Pemprov DKI Jakarta meluncurkan program Purple Jakarta, 22-30 Desember 2026, menyambut konser BTS World Tour 'Arirang' di GBK pada 26, 27, dan 29 Desember. Sebanyak 12 ikon ibu kota diterangi ungu — Monas, kawasan GBK, Bundaran HI, Simpang Susun Semanggi, Kota Tua, TMII, dan lainnya — umumnya menyala 18.00-06.00 WIB. Panduan digital 'ARMY Visits Jakarta Guide' disiapkan untuk penggemar; live viewing hari terakhir 29 Desember digelar di sejumlah bioskop Jakarta.",
-        "source": "PortalKompas",
-        "sourceUrl": "https://portalkompas.co/2026/11/29/program-purple-jakarta-22-30-desember-2026-sambut-bts-di-gbk/",
-        "time": "01 Dec 2026",
-        "read": "1 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/purple-jakarta-bts-20261201.jpg",
-        "body": [
-          "Kementerian Pariwisata bersama Pemerintah Provinsi DKI Jakarta meluncurkan program Purple Jakarta untuk menyambut konser BTS World Tour Arirang di Stadion Utama Gelora Bung Karno (GBK) pada 26, 27, dan 29 Desember 2026. Sebanyak 12 ikon ibu kota diterangi lampu ungu, warna yang identik dengan BTS dan penggemarnya, ARMY. Program ini diumumkan pada Selasa, 1 Desember 2026, dan menjadi bagian dari persiapan perayaan 500 tahun Jakarta pada 2027.",
-          "Kedua belas lokasi yang akan diterangi ungu meliputi kawasan pusat dan monumen, yakni Monumen Nasional (Monas), Bundaran Hotel Indonesia (HI), kawasan Semanggi, dan Sarinah; pusat budaya dan sejarah, yakni Museum Nasional, Taman Ismail Marzuki (TIM), kawasan Kota Tua, dan Taman Mini Indonesia Indah (TMII); serta fasilitas olahraga dan transportasi, yakni Gelora Bung Karno (GBK), Jembatan Penyeberangan Orang (JPO) GBK, Jakarta International Stadium (JIS), serta kawasan berorientasi transit Dukuh Atas Hub. Gubernur DKI Jakarta Pramono Anung berkata, \"Jadi, ada 12 gedung, tempat, atau fasilitas yang dimiliki oleh Jakarta yang akan kita purple-kan.\"",
-          "Pramono menjelaskan program ini merupakan tindak lanjut arahan Presiden Prabowo Subianto. Ia berkata, \"Kami ingin menyampaikan hal terkait rencana konser BTS pada 26, 27, dan 29 Desember. Sesuai arahan Bapak Presiden sebelumnya melalui Pak Seskab dan juga Menteri Pariwisata, Jakarta diharapkan benar-benar menjadi ungu ketika konser berlangsung.\" Pramono juga mengungkapkan pemilihan 12 titik berkaitan dengan persiapan peringatan 500 tahun Jakarta, dan ide jumlah 12 itu berasal dari Asisten Perekonomian dan Keuangan Sekda Provinsi DKI Jakarta, yang menjadi koordinator dan penanggung jawab acara lima abad Jakarta. Bahkan saat rapat paripurna, lampu di Balai Kota sempat dibuat ungu sebagai uji coba awal Desember.",
-          "Menteri Pariwisata Widiyanti Putri Wardhana berkata, \"Kami juga ingin menghadirkan suasana Jakarta yang lebih istimewa bagi BTS dan Army melalui inisiatif Purple Jakarta. Jadi diharapkan Jakarta juga akan menjadi purple.\" Kemenpar memandang konser BTS sebagai momentum penting sekaligus peluang strategis untuk menjangkau komunitas penggemar BTS atau ARMY yang tersebar di lebih dari 100 negara. Promotor iMe Indonesia memproyeksikan konser di Jakarta menarik 180 ribu penonton, termasuk lebih dari 30.700 wisatawan mancanegara. Konser BTS yang semula dijadwalkan berlangsung selama dua hari, yakni 26 dan 27 Desember, mendapat tambahan jadwal pada 29 Desember menyusul tingginya antusiasme dan permintaan masyarakat. Indonesia menjadi penutup rangkaian konser BTS di Asia pada 2026, sehingga konser BTS di Jakarta pada 29 Desember akan disiarkan langsung ke bioskop di lebih dari 80 negara dan wilayah melalui sekitar 2.800 layar di seluruh dunia.",
-          "Selain pencahayaan 12 ikon, pemerintah menyiapkan panduan digital ARMY Visits Jakarta Guide untuk penggemar, serta aktivasi lain seperti dekorasi ungu di pusat belanja melalui kolaborasi dengan Asosiasi Pengelola Pusat Belanja Indonesia, pemutaran musik dan video bertema BTS, promosi destinasi melalui media luar ruang di enam lokasi yang telah terkonfirmasi, yakni Balai Kota DKI Jakarta, Taman Ismail Marzuki, halaman Bapenda, Kantor Dinas Perhubungan di Jalan Jenderal Sudirman, serta Kantor Wali Kota Jakarta Timur dan Jakarta Selatan, dan rencana pemasangan dekorasi bus Transjakarta bertema BTS. Garuda Indonesia turut menyiapkan penerbangan khusus bagi ARMY menuju Jakarta, dengan rencana pemutaran musik BTS di bandara dan dekorasi bernuansa ungu. Kemenpar berharap wisatawan tidak hanya datang menghadiri konser, tetapi juga menikmati kuliner, belanja, mengunjungi berbagai atraksi wisata Jakarta, serta melanjutkan perjalanan ke destinasi lain di Indonesia. Sebagai gambaran skala ekonomi acara di Jakarta, hingga September 2026 sebanyak 160 event telah terselenggara dengan estimasi perputaran ekonomi mencapai Rp22,14 triliun. Perlu dicatat sebagai penjernih angka, dalam pemberitaan awal IDXChannel mencatat delapan ikon dalam program Purple Jakarta dengan aktivasi pada 25 sampai 30 Desember 2026, sementara pernyataan resmi Pemprov DKI pada 1 Desember 2026 menetapkan 12 titik."
-        ]
       }
     ],
     "Sains": [
+      {
+        "slug": "sampel-bennu-resep-kehidupan",
+        "title": "Sampel Asteroid Bennu Simpan 'Resep Kehidupan'",
+        "summary": "Tim Jepang menemukan fosfoester — ikatan kimia tulang punggung DNA/RNA dan penyimpan energi ATP — dalam sampel asteroid Bennu yang dibawa pulang NASA. Makalahnya terbit di jurnal Nature pada 2 Desember 2026.",
+        "source": "WiseVoter",
+        "sourceUrl": "https://wisevoter.com/world/2026/12/03/organophosphate-esters-asteroid-bennu-samples",
+        "time": "06 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Sampel asteroid Bennu menyimpan temuan penting bagi ilmu pengetahuan tentang asal-usul kehidupan. Tim peneliti Jepang menemukan fosfoester, ikatan kimia yang menjadi tulang punggung DNA dan RNA serta penyimpan energi dalam molekul ATP, di dalam debu asteroid yang dibawa pulang misi OSIRIS-REx NASA.",
+          "Temuan ini dipublikasikan dalam makalah Hirakawa dan kawan-kawan di jurnal Nature pada 2 Desember 2026. Para peneliti menemukan metil fosfat dan etil fosfat dalam sampel Bennu, asteroid berusia sekitar 4,5 miliar tahun. Sampel seberat 121,6 gram itu mendarat di Utah pada 24 September 2023.",
+          "Kadar senyawa yang terdeteksi sangat kecil, sekitar 30 hingga 200 pikomol per gram, dari dua sampel yang masing-masing seberat 20 miligram. Semua pemeriksaan kontaminasi dinyatakan bersih, sehingga para peneliti yakin senyawa itu memang berasal dari asteroid, bukan dari Bumi.",
+          "Melalui eksperimen laboratorium, peneliti menunjukkan senyawa terkait dapat terbentuk tanpa makhluk hidup, kemungkinan saat air kaya fosfat mengering di dalam induk asteroid Bennu. Temuan ini bukan bukti adanya kehidupan di Bennu dan bukan pula DNA, melainkan bukti bahwa satu bahan kimia kunci kehidupan bisa terbentuk tanpa kehidupan. Langkah berikutnya adalah mencari molekul yang sama pada sampel asteroid Ryugu dari misi Hayabusa2 Jepang."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sampel-bennu-resep-kehidupan.jpg"
+      },
       {
         "slug": "geminid-puncak-13-14-desember",
         "title": "Hujan Meteor Geminid Puncak 13–14 Desember",
@@ -1399,32 +1397,25 @@
           "Berbeda dengan sebagian besar hujan meteor yang berasal dari sisa material komet, Geminid berkaitan dengan asteroid 3200 Phaethon. Meteor Geminid bergerak dengan kecepatan sekitar 35 kilometer per detik. Penamaan Geminid berasal dari rasi bintang Gemini, wilayah langit yang menjadi titik semu kemunculan meteor. Pengamat tidak harus menatap rasi tersebut karena meteor bisa muncul di berbagai bagian langit.",
           "Supermoon akan menjadi peristiwa astronomi penutup tahun 2026. Menurut Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), Bulan akan memasuki fase purnama pada Kamis, 24 Desember 2026, pukul 08.28 WIB, bertepatan dengan malam menjelang perayaan Natal. Pada hari yang sama, pukul 15.29 WIB, Bulan akan mencapai titik terdekatnya dengan Bumi atau perige dengan jarak sekitar 356.651 kilometer, jarak terdekat sepanjang tahun 2026. Selisih waktu antara fase purnama dan perige hanya sekitar tujuh jam satu menit, menjadikan fenomena ini supermoon terbesar tahun ini. Untuk pengamatan yang optimal, masyarakat disarankan mencari lokasi terbuka dengan tingkat polusi cahaya rendah, dan memantau prakiraan cuaca setempat karena Desember merupakan periode musim hujan di banyak wilayah Indonesia."
         ]
-      },
-      {
-        "slug": "kyber-galaxy-data-center-orbit",
-        "title": "Data Center AI di Orbit Bumi",
-        "summary": "Nvidia memperkenalkan superkomputer ringkas Kyber Galaxy untuk pusat data di luar angkasa, dirancang bersama SpaceX dan dijadwalkan meluncur ke orbit pada 2027. Sistem ini versi rancangan ulang rak superkomputer Vera Rubin NVL72: 72 GPU Rubin dan 32 hingga 36 CPU Vera, berat sekitar setengah ton. Sistem diintegrasikan ke satelit SpaceX bertenaga surya bernama Starmind. Menurut Nvidia, pemanfaatannya antara lain pemantauan perubahan iklim, penanganan bencana, dan penelitian geospasial.",
-        "source": "Reuters",
-        "sourceUrl": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/",
-        "time": "02 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kyber-galaxy-data-center-orbit.jpg",
-        "body": [
-          "Nvidia memperkenalkan superkomputer ringkas untuk pusat data di luar angkasa, menjelang konferensi pengembang GTC di Washington pada Selasa, 1 Desember 2026. Infrastruktur luar angkasa itu disebut Kyber Galaxy, dan dirancang bersama SpaceX dengan jadwal peluncuran ke orbit pada 2027.",
-          "Kyber Galaxy merupakan versi rancangan ulang dari rak superkomputer Vera Rubin NVL72 yang mulai dikirim Nvidia kepada pelanggan pada awal tahun ini. Menurut Ian Buck, wakil presiden hyperscale dan high-performance computing Nvidia, versi luar angkasa itu direkayasa menjadi sekitar tiga kali lebih kecil dari segi ukuran dan bobot dibandingkan rak yang dipasang di Bumi.",
-          "Kyber Galaxy berbobot sekitar 0,5 metrik ton, yang menurut Nvidia mewakili ukuran paket muatan satelit komersial pada umumnya. Nvidia bekerja sama dengan SpaceX, yang pemimpinnya Elon Musk selama ini dikenal sebagai pendukung gagasan pusat data satelit, untuk merancang infrastruktur tersebut.",
-          "Peluncuran Kyber Galaxy berlangsung pada hari yang sama ketika CEO Nvidia Jensen Huang menghadapi anggota parlemen Amerika Serikat. Huang dimintai keterangan di bawah sumpah dalam wawancara tertutup oleh Komite Urusan Luar Negeri DPR dan Komite Khusus mengenai Partai Komunis China. Pemeriksaan itu merupakan bagian dari pengawasan Kongres atas dugaan hubungan Huang dengan seorang perempuan yang disebut sebagai mata-mata China serta apa yang diketahui Nvidia tentang pengalihan produknya ke China.",
-          "Huang yang biasanya menjadi daya tarik utama di konferensi AI Nvidia kali ini tidak dijadwalkan tampil di acara publik selama GTC. Sejumlah eksekutif Nvidia lainnya tetap dijadwalkan berbicara di konferensi tersebut pada Selasa sore.",
-          "Para ahli telah memperingatkan bahwa pusat data berbasis luar angkasa masih jauh dari kenyataan karena konsep itu menghadapi tantangan besar dan sarat risiko teknis. Hal-hal yang belum jelas antara lain soal radiasi, puing luar angkasa, manajemen panas, latensi, serta hitung-hitungan ekonominya.",
-          "Nvidia tetap bertaruh bahwa pusat data orbital akan menjadi bisnis yang didukung perusahaan. Menurut Ian Buck, pusat data orbital yang baru akan menambah kapasitas inferensi untuk membantu memenuhi permintaan di Bumi. Pusat data itu juga dapat menempatkan komputasi tepat di samping satelit yang mengumpulkan data dalam jumlah besar, serta memanfaatkan agen untuk mempercepat penggunaan geospasial.",
-          "Buck menepis anggapan soal hambatan rantai pasok dan menyatakan rancangan ulang itu tidak memerlukan pengerjaan ulang pada proses mekanis maupun termal superkomputer tersebut. Menurutnya, pusat data luar angkasa dapat membuka peluang bisnis bagi setiap perusahaan. Ia menambahkan, dengan menambah lebih banyak infrastruktur di Bumi dan di luar angkasa, pertumbuhan ekonomi negara dapat dipercepat.",
-          "Konferensi pengembang GTC di Washington menjadi panggung pengenalan Kyber Galaxy. Huang yang biasanya menjadi daya tarik utama di konferensi AI Nvidia kali ini tidak dijadwalkan tampil di acara publik selama GTC. Sejumlah eksekutif Nvidia lainnya tetap dijadwalkan berbicara di konferensi tersebut pada Selasa sore.",
-          "Para ahli telah memperingatkan bahwa pusat data berbasis luar angkasa masih jauh dari kenyataan. Selain soal radiasi, puing luar angkasa, manajemen panas, dan latensi, hitung-hitungan ekonominya juga belum jelas. Meski demikian, Nvidia menilai peluang bisnisnya tetap ada dan menyatakan akan mendukung bisnis pusat data orbital."
-        ]
       }
     ],
     "Bencana": [
+      {
+        "slug": "semeru-erupsi-7-kali",
+        "title": "Semeru Erupsi 7 Kali, Awan Panas Meluncur 5 Km",
+        "summary": "Gunung Semeru erupsi tujuh kali pada Sabtu 5 Desember, dengan kolom abu setinggi 800 hingga 1.000 meter di atas puncak. Erupsi pertama disertai awan panas guguran yang meluncur sejauh lima kilometer ke Besuk Kobokan; status tetap Level III atau Siaga.",
+        "source": "EX-POSE.NET",
+        "sourceUrl": "https://ex-pose.net/semeru-masih-siaga-erupsi-berulang-dan-abu-bergerak-ke-lumajang/",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 9,
+        "body": [
+          "Gunung Semeru di Jawa Timur kembali erupsi tujuh kali pada Sabtu 5 Desember 2026, pukul 03.37 hingga 18.30 WIB. Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) mencatat kolom abu mencapai 800 hingga 1.000 meter di atas puncak pada rangkaian erupsi tersebut. Erupsi pertama yang terjadi pukul 03.37 WIB disertai awan panas guguran yang meluncur sejauh lima kilometer ke arah tenggara, menuju Besuk Kobokan, dengan amplitudo maksimum 22 milimeter dan durasi sekitar lima menit sembilan detik.",
+          "Citra satelit Himawari-9 milik BMKG menunjukkan sebaran abu vulkanik bergerak ke arah tenggara hingga mencapai sebagian wilayah Kabupaten Lumajang. Meski begitu, BPBD Lumajang memastikan tidak ada dampak signifikan ke permukiman karena jalur awan panas merupakan zona merah yang sudah steril dari aktivitas warga.",
+          "Status Gunung Semeru tetap berada di Level III atau Siaga. PVMBG melarang segala aktivitas di sektor tenggara Besuk Kobokan sejauh 13 kilometer dari puncak, serta dalam radius lima kilometer dari kawah karena bahaya lontaran batu pijar. Warga diimbau tetap waspada, mengikuti arahan petugas, dan tidak mendekati kawasan yang dilarang demi keselamatan."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/semeru-erupsi-7-kali.jpg"
+      },
       {
         "slug": "banjir-longsor-bengkulu",
         "title": "Banjir-Longsor Bengkulu, 3.400 Warga Terdampak",
@@ -1548,27 +1539,26 @@
           "BMKG juga mengingatkan masyarakat pesisir dan pengguna transportasi laut terhadap potensi gelombang tinggi mencapai 2,5 hingga 4 meter serta banjir rob di sejumlah kawasan pesisir. Hujan lebat pada hari itu diprakirakan mengguyur Bengkulu dan Mamuju, sementara warga di Padang perlu mewaspadai potensi hujan petir dan warga Banjarmasin serta Samarinda diminta mengantisipasi petir. Peringatan ini datang sehari setelah hujan deras melumpuhkan sebagian Jakarta Selatan, ketika banjir merendam empat rukun tetangga di Pondok Labu dan Jagakarsa hingga 150 sentimeter dan membuat arus lalu lintas di Jalan TB Simatupang macet hingga dua jam setelah Kali Krukut meluap. Di Sumatera, dampak tidak langsung dua bibit siklon tropis itu sudah lebih dulu terasa, ketika banjir dan longsor di sana menelan ratusan korban jiwa.",
           "Prospek cuaca belum membaik dalam waktu dekat. BMKG memperingatkan potensi cuaca ekstrem masih berpeluang terjadi hingga 7 Desember 2026. Pada periode 1 sampai 3 Desember, wilayah yang masuk kategori Siaga hujan lebat meliputi Aceh, Sumatera Utara, Kepulauan Bangka Belitung, Bengkulu, Jawa Tengah, Jawa Timur, Kalimantan Barat, dan Kalimantan Timur, dan memasuki 4 sampai 7 Desember potensi hujan sedang menjangkau wilayah yang lebih luas dari Sumatera hingga Papua, dengan Aceh dan Kalimantan Tengah ditetapkan berstatus Siaga. Bagi warga di daerah rawan, persiapan sederhana bisa menyelamatkan banyak hal: pantau pembaruan cuaca resmi BMKG setiap pagi, hindari bepergian melewati daerah yang biasa tergenang saat hujan deras, amankan dokumen dan barang elektronik di tempat yang tinggi, dan siapkan tas siaga berisi obat-obatan serta senter, sementara nelayan dan operator kapal diminta menunda pelayaran bila gelombang sudah melebihi batas aman. Desember adalah puncak musim hujan, sehingga kewaspadaan pekan ini bukan berlebihan, melainkan keharusan."
         ]
-      },
-      {
-        "slug": "mendagri-bencana-sumatera-kurang-siap",
-        "title": "Mendagri: Bencana Sumatera, Kita Kurang Siap",
-        "summary": "Menteri Dalam Negeri Tito Karnavian mengakui kesiapan menghadapi banjir bandang dan longsor di Aceh, Sumatera Utara, dan Sumatera Barat kurang memadai. Angka resmi BNPB terakhir tetap 442 tewas dan 402 hilang, disampaikan Kepala BNPB, Senin 30 November. Presiden Prabowo telah meninjau Tapanuli Tengah. Status bencana ditetapkan tingkat provinsi, bukan bencana nasional. BMKG mewaspadai hujan lebat di sembilan provinsi hingga 3 Desember.",
-        "source": "KoranKota",
-        "sourceUrl": "https://www.korankota.co.id/v151/t502/87514/mendagri-tito-bencana-aceh-sumut-sumbar-skalanya-luas-dan-cepat-kita-kurang-siap",
-        "time": "02 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 8,
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mendagri-bencana-sumatera-kurang-siap.jpg",
-        "body": [
-          "Menteri Dalam Negeri Tito Karnavian mengakui kesiapan menghadapi banjir bandang dan longsor di Aceh, Sumatera Utara, dan Sumatera Barat kurang memadai. Pernyataan itu disampaikan dalam rapat koordinasi di Kementerian Dalam Negeri, Jakarta Pusat, pada Senin, 1 Desember, saat membahas persiapan Natal dan Tahun Baru 2026. \"Bencana yang cukup skalanya luas di Aceh, Sumatera Utara, dan di Sumatera Barat. Kemudian kita belum tahu, nanti kita akan mendengarkan dari BMKG karena kita semuanya perlu persiapan. Sama seperti yang di Sumatera Utara itu terjadi sangat cepat dan kemudian mungkin kita kurang siap untuk itu,\" kata Tito di Kemendagri, Jakarta Pusat.",
-          "Angka resmi BNPB terakhir tetap 442 tewas dan 402 hilang, disampaikan Kepala BNPB Suharyanto pada Senin, 30 November. Rinciannya: Sumatera Utara 217 orang tewas dan 209 orang hilang, Sumatera Barat 129 orang tewas dan 118 orang hilang, serta Aceh 96 orang tewas dan 75 orang hilang. Tito mengatakan bencana besar bisa terjadi kapan saja dan di mana saja, sehingga pemerintah perlu mengetahui prediksi dan peringatan dini dari BMKG untuk langkah antisipasi. \"Bencana ini bisa terjadi kapan saja, at any time, setiap saat dan di mana saja, at any place. Oleh karena itu, kita mengundang BMKG untuk memberikan prediksi dan peringatan dini,\" jelas dia.",
-          "Kepala BMKG Teuku Faisal Fathani menjelaskan bahwa bencana besar di Sumatera Utara terjadi karena adanya perubahan tak terduga pada iklim. Anomali atmosfer, cuaca, dan seruakan dingin menyebabkan terbentuknya Siklon Senyar di Selat Malaka. Suhu Selat Malaka yang agak hangat menaikkan hujan dan membentuk awan hujan dalam jumlah cukup banyak, sehingga walaupun Siklon Senyar berkategori 1, kategori paling rendah dari 1 sampai 5, dampak bencana yang ditimbulkannya sangat besar. Tito menyebut dalam dua hingga tiga minggu terakhir telah terjadi dua bencana berskala cukup besar, pertama banjir bandang dan longsor di Jawa Tengah, di Cilacap dan Banjarnegara, dan saat itu ia bersama Menko PMK dan Kepala BNPB turun langsung ke lokasi.",
-          "Sehari sebelumnya, Senin, 30 November, Tito memimpin Rapat Koordinasi Penanganan Daerah Terdampak Banjir dan Antisipasi Bencana Banjir di Kantor Pusat Kemendagri, Jakarta, sebagai tindak lanjut arahan Presiden Prabowo Subianto dalam rapat terbatas terkait antisipasi bencana hidrometeorologi. \"Dan dari pengalaman kita di bencana Sumatera, kita perlu untuk mengambil langkah-langkah antisipasi,\" ujarnya. Presiden telah meminta kementerian dan lembaga terkait mempersiapkan berbagai kebutuhan untuk mempercepat penanganan apabila bencana terjadi: Kementerian Pertahanan diminta menyiapkan helikopter dan perahu karet untuk mendukung evakuasi, Kementerian Kesehatan diminta memastikan kesiapan fasilitas kesehatan, sedangkan Perum Bulog harus menjamin ketersediaan pangan di setiap daerah, terutama wilayah yang berpotensi terisolasi akibat akses transportasi terputus.",
-          "Tito menekankan kesiapan menghadapi bencana harus dilakukan sejak dini dan pemerintah daerah tidak boleh menunggu bencana terjadi baru bergerak menyiapkan personel, logistik, maupun fasilitas pendukung. \"Jadi tidak perlu kaget-kaget lagi, kalau terjadi semua sudah siap, tetapi kita lakukan tanpa membuat panik publik, justru membuat masyarakat lebih tenang dan terayomi,\" kata Tito. Ia meminta seluruh kepala daerah segera menindaklanjuti hasil rapat koordinasi melalui pertemuan bersama unsur Forum Koordinasi Pimpinan Daerah dan instansi terkait di wilayah masing-masing, untuk memastikan kesiapan personel, peralatan evakuasi, layanan kesehatan, logistik pangan, serta mekanisme penanganan darurat. Rapat koordinasi itu dihadiri sejumlah pimpinan kementerian dan lembaga, di antaranya Kepala Basarnas Mohammad Syafii, Kepala BMKG Teuku Faisal Fathani, Wakil Menteri Sosial Agus Jabo Priyono, Wakil Menteri Dalam Negeri Akhmad Wiyagus, serta Sekretaris Jenderal Kemendagri Tomsi Tohir. Status bencana ditetapkan tingkat provinsi, bukan bencana nasional, dan BMKG mewaspadai hujan lebat di sembilan provinsi hingga 3 Desember."
-        ]
       }
     ],
     "Peristiwa": [
+      {
+        "slug": "polri-64-tewas-kendari-papua",
+        "title": "Polri: 64 Tewas Kendari–Papua, 11.111 Mengungsi",
+        "summary": "Polri merilis daftar lengkap korban kerusuhan Kendari dan Papua yang dipicu hoaks penyerangan asrama mahasiswa di Kendari. Sebanyak 64 orang tewas, terdiri dari 62 orang di Papua dan dua orang di Kendari; 11.111 warga mengungsi dan 11 tersangka ditetapkan.",
+        "source": "NTV News",
+        "sourceUrl": "https://www.ntvnews.id/news/01129309/korban-jiwa-berjatuhan-di-kendari-dan-papua-masyarakat-diimbau-jaga-persatuan",
+        "time": "06 Dec 2026",
+        "read": "3 mnt baca",
+        "score": 8,
+        "body": [
+          "Polri merilis daftar lengkap korban kerusuhan di Kendari dan Papua yang dipicu penyerangan asrama mahasiswa Nduga di Kendari pada Selasa 1 Desember 2026 serta penyebaran hoaks yang menyebut 18 mahasiswa Papua meninggal. Data sementara itu disampaikan Kadiv Humas Polri Irjen Johnny Eddizon Isir dalam konferensi pers di Jayapura, Jumat 4 Desember 2026, pukul 13.50 WIT.",
+          "Sebanyak 64 orang tewas, terdiri dari 62 orang di Papua dan dua orang di Kendari. Korban terbanyak berada di Wamena dengan 39 orang, disusul Jayapura enam orang, Nduga, Nabire, dan Manokwari masing-masing empat orang, Mimika tiga orang, serta Kota Sorong dan Sorong Selatan masing-masing satu orang.",
+          "Selain korban tewas, sebanyak 69 orang luka, terdiri dari 54 warga sipil, dua personel TNI, dan 13 personel Polri. Sebanyak 11.111 warga mengungsi, dengan rincian Wamena 8.722 orang, Nabire 1.170 orang, Oksibil atau Pegunungan Bintang 771 orang, dan Kenyam 448 orang.",
+          "Polri menetapkan 11 tersangka terkait kekerasan dan penyebaran hoaks dalam rangkaian kerusuhan tersebut. Sebanyak 1.900 personel tambahan juga diberangkatkan secara bertahap sejak 2 Desember untuk membantu pengamanan. Polri menyebut situasi di Kendari sudah kondusif."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/polri-64-tewas-kendari-papua.jpg"
+      },
       {
         "slug": "fahry-viral-inggris-diundang-gubernur",
         "title": "Remaja Viral Bahasa Inggris Diundang Gubernur Jakarta",
@@ -1686,23 +1676,6 @@
           "Pemicu kerusuhan diduga hoaks yang menyebut 18 mahasiswa Papua tewas di Kendari, kabar yang sudah dibantah polisi dan Kementerian Komunikasi dan Digital. Bareskrim menangkap dua terduga penyebar hoaks itu, satu dari Papua dan satu dari Jakarta, menurut konfirmasi Kapolresta Kendari Kombes Safi'i Nafsikin. Ketua Komisi III DPR Habiburokhman menduga ada kepentingan di balik bentrokan, misalnya tambang ilegal, tetapi dugaan itu belum menjadi kesimpulan resmi dan masih harus dibuktikan.",
           "Ada perselisihan angka yang perlu dicatat. Media CNA pada 4 Desember pukul 10.47 masih menulis 47 orang tewas, tetapi angka itu lebih lama dari konferensi pers Polri pukul 13.50 WIT yang dipakai media lain, sehingga angka 64 yang dipakai. Presiden Prabowo memerintahkan Kapolri, Panglima TNI, dan aparat memulihkan keamanan secara tegas dan terukur. Sekitar 1.900 personel bantuan dikirim bertahap sejak 2 Desember, dan data korban masih bersifat sementara serta dapat berubah seiring terbukanya akses ke lapangan."
         ]
-      },
-      {
-        "slug": "kerusuhan-wamena-36-tewas",
-        "title": "Kerusuhan Wamena: 36 Tewas, 8.058 Mengungsi",
-        "summary": "Data Polres Jayawijaya dan RSUD Wamena mencatat sedikitnya 36 orang tewas dalam kerusuhan di Wamena, Papua Pegunungan, Selasa 1 Desember. Sebanyak 8.058 warga mengungsi; pemerintah menyebut sedikitnya 38 tewas di seluruh Papua, sementara media lokal menyebut 53. Hoaks soal 18 mahasiswa tewas di Kendari diduga memicu kerusuhan.",
-        "source": "Cakrawala Media",
-        "sourceUrl": "https://cakrawala.media/korban-tewas-kerusuhan-wamena-jadi-36-orang-8058-warga-mengungsi/",
-        "time": "04 Dec 2026",
-        "read": "3 mnt baca",
-        "score": 9,
-        "body": [
-          "Data Kepolisian Resor Jayawijaya dan Rumah Sakit Umum Daerah (RSUD) Wamena mencatat sedikitnya 36 orang tewas dalam kerusuhan di Wamena, Kabupaten Jayawijaya, Papua Pegunungan. Kerusuhan pecah pada Selasa, 1 Desember 2026, sekitar pukul 10.00 hingga 15.00 WIT. Menurut Kompas TV, ke-36 korban terdiri atas 28 laki-laki dan delapan perempuan, termasuk dua balita. Jurnalis BBC News Indonesia di Wamena, Stefanus Tarsi, yang menghitung sendiri jumlah korban di RSUD Wamena, menyebut mayoritas korban meninggal akibat luka bacok senjata tajam.",
-          "Sebanyak 8.058 warga mengungsi akibat memburuknya situasi keamanan di Wamena, menurut Detik.com. Mereka tersebar di Mapolres, Kodim, masjid, dan gereja. Di antara korban terdapat satu keluarga perantau asal Probolinggo, Jawa Timur, Agus Wahyudi dan Rosida, yang tewas akibat luka senjata tajam; kedua anak mereka, usia empat dan tujuh tahun, sempat terpisah sebelum ditemukan selamat. Ikatan Keluarga Minang juga melaporkan tiga anggotanya tewas, termasuk seorang bayi berusia enam bulan.",
-          "Hingga Kamis malam, 3 Desember, belum ada angka resmi tunggal untuk total korban tewas di seluruh Papua. Kantor Kementerian Koordinator Bidang Politik dan Keamanan (Kemenko Polkam) menyampaikan kepada Amnesty International bahwa sedikitnya 38 orang tewas hingga Rabu malam, termasuk satu orang di Kendari, dengan 80 orang luka-luka dan 9.172 orang mengungsi. Komnas HAM perwakilan Papua memperkirakan sekitar 40 tewas di sedikitnya enam wilayah, sementara sejumlah media lokal menyebut sedikitnya 53 tewas, delapan di antaranya anak-anak. Angka media lokal itu belum terverifikasi secara independen.",
-          "Dugaan pemicu kerusuhan adalah hoaks bahwa 18 mahasiswa Papua tewas di Kendari, Sulawesi Tenggara. Menko Polkam Dudung Abdurachman menyatakan penyebaran hoaks itu diduga kuat memicu meluasnya kekerasan, padahal korban tewas di Kendari sebelum mahasiswa Muhammad Nachwareza meninggal Kamis pagi setelah dirawat, hanya satu orang, Novison Pigai. Presiden Prabowo Subianto memerintahkan aparat memulihkan ketertiban dan mengusut tuntas kekerasan itu. Kapolri Jenderal Suyudi Ario Seto, Panglima TNI Jenderal Agus Subiyanto, dan Kepala BIN Muhammad Herindra meninjau Wamena pada Kamis pagi, dan Polri mengerahkan 300 personel tambahan ke Papua."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kerusuhan-wamena-36-tewas.jpg"
       }
     ]
   },
