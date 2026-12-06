@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T04:43:23",
+  "generated": "2026-12-06T08:01:27",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6314,6 +6314,19 @@
         {
           "file": "img/pool/cara-memilih-kursi-gaming-untuk-sesi-panjang-gta-6.jpg",
           "source_slug": "cara-memilih-kursi-gaming-untuk-sesi-panjang-gta-6",
+          "first_used": "2026-12-06",
+          "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "hitung cepat TIU": {
+      "aliases": [
+        "hitung cepat tiu"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-cepat-mengerjakan-soal-hitung-tiu-tanpa-kalkulator.jpg",
+          "source_slug": "cara-cepat-mengerjakan-soal-hitung-tiu-tanpa-kalkulator",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
         }
