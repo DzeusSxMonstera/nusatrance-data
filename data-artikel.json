@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
   "articles": [
     {
@@ -3130,6 +3130,34 @@
       "_words": 595,
       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cara-memilih-tv-untuk-bermain-gta-6.jpg",
       "alt": "Ilustrasi Cara Memilih TV untuk Bermain GTA 6 NusaTrance"
+    },
+    {
+      "slug": "jebakan-umum-soal-tiu-yang-sering-menjatuhkan-peserta",
+      "title": "Jebakan Umum Soal TIU yang Sering Menjatuhkan Peserta",
+      "excerpt": "Soal yang menjatuhkan peserta TIU sering kali bukan soal yang paling sulit. Soal itu terlihat mudah, jawabannya terasa jelas, dan justru di situlah jebakannya.",
+      "category": "CPNS",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-07",
+      "dateLabel": "7 Desember 2026",
+      "tags": [
+        "cpns",
+        "tiu",
+        "skd",
+        "tes-intelegensia-umum",
+        "strategi-ujian"
+      ],
+      "body": [
+        "Soal yang menjatuhkan peserta TIU sering kali bukan soal yang paling sulit. Soal itu terlihat mudah, jawabannya terasa jelas, dan justru di situlah jebakannya. TIU berisi 35 soal dengan ambang batas 80, jadi 16 jawaban benar sudah cukup untuk lolos. Masalahnya, jebakan kecil bisa menghabiskan soal demi soal sebelum kamu sadar. Lima jebakan di bawah ini paling sering muncul, dan semuanya bisa dikenali sebelum ujian.",
+        "Jebakan pertama adalah menyimpulkan pola deret dari tiga angka pertama. Contoh soal latihan: 2, 4, 8, ... Banyak peserta langsung menjawab 16 karena polanya terlihat seperti dikali dua. Padahal pola lain juga cocok: selisihnya 2 lalu 4, jadi suku berikutnya bisa 14 dengan selisih 6. Sebelum memilih, periksa semua pilihan jawaban dan cari pola yang konsisten dengan seluruh deret, bukan hanya tiga angka pertama. Deret yang pendek sengaja dibuat ambigu, dan pengecohnya adalah pola yang paling cepat terlihat.",
+        "Jebakan kedua ada di soal silogisme: mencampur fakta dunia nyata dengan premis soal. Contoh soal latihan: semua buku di rak itu berbahasa Indonesia, dan sebagian buku di rak itu novel. Kesimpulan yang benar hanya yang mengikuti premis: sebagian novel di rak itu berbahasa Indonesia. Menyimpulkan semua novel berbahasa Indonesia adalah kesalahan, karena soal tidak pernah bicara tentang novel di luar rak itu. Aturan mainnya sederhana: lupakan apa yang kamu tahu di luar soal, dan ikuti hanya apa yang ditulis di premis. Kata semua, sebagian, dan tidak ada mengubah kesimpulan sepenuhnya, jadi lingkari kata-kata itu sebelum menjawab.",
+        "Jebakan ketiga adalah kata kunci yang dibaca sekilas. Kata kecuali, yang bukan, dan paling tepat menentukan arah jawaban, tapi mata yang terburu-buru sering melewatkannya. Satu kata itu bisa membalik soal: yang dicari bukan jawaban yang benar, melainkan satu-satunya yang salah. Jebakan keempat mirip: pilihan jawaban yang sengaja dibuat mirip jawaban benar. Pada soal sinonim, misalnya, beberapa pilihan terdengar positif dan masuk akal, padahal hanya satu yang benar-benar searti. Bila dua pilihan terasa sama benarnya, kembali ke soal dan cari kata yang membedakan keduanya, bukan yang menyamakannya.",
+        "Jebakan kelima adalah waktu. SKD berisi 110 soal dalam 100 menit, jadi rata-rata waktu per soal kurang dari satu menit. Satu soal TIU yang macet bisa memakan waktu tiga soal lain. Bila satu soal tidak tembus setelah satu menit, tandai dan lanjut. Jawaban salah bernilai nol dan soal kosong juga bernilai nol, jadi tidak ada alasan membiarkan soal kosong di akhir. Tebakan di soal yang tidak sempat dikerjakan masih lebih baik daripada kotak kosong.",
+        "Kelima jebakan itu tidak menuntut kamu lebih pintar, hanya lebih waspada. Latihannya juga sederhana: kerjakan soal dengan stopwatch, dan setiap kali salah, catat jebakan mana yang menjebakmu, bukan hanya kunci jawabannya. Setelah seminggu, pola kesalahanmu sendiri akan terlihat, dan itulah daftar jebakan yang paling perlu kamu waspadai di ruang ujian."
+      ],
+      "readMinutes": 3,
+      "_words": 449,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jebakan-umum-soal-tiu-yang-sering-menjatuhkan-peserta.jpg",
+      "alt": "Ilustrasi Jebakan Umum Soal TIU yang Sering Menjatuhkan Peserta NusaTrance"
     }
   ],
   "artikel": [

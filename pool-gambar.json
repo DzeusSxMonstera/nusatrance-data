@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T12:45:41",
+  "generated": "2026-12-06T16:01:49",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6535,6 +6535,19 @@
           "source_slug": "cara-memilih-tv-untuk-bermain-gta-6",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
+        }
+      ]
+    },
+    "soal TIU": {
+      "aliases": [
+        "soal tiu"
+      ],
+      "images": [
+        {
+          "file": "img/pool/jebakan-umum-soal-tiu-yang-sering-menjatuhkan-peserta.jpg",
+          "source_slug": "jebakan-umum-soal-tiu-yang-sering-menjatuhkan-peserta",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     }
