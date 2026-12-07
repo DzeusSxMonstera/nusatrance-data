@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T21:47:50",
+  "generated": "2026-12-07T23:54:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7161,6 +7161,32 @@
         {
           "file": "siswi-smp-bekasi-tewas.jpg",
           "source_slug": "siswi-smp-bekasi-tewas",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "anak berita media sosial": {
+      "aliases": [
+        "anak berita media sosial"
+      ],
+      "images": [
+        {
+          "file": "mendampingi-anak-membaca-berita-di-media-sosial.jpg",
+          "source_slug": "mendampingi-anak-membaca-berita-di-media-sosial",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "tanaman gantung": {
+      "aliases": [
+        "tanaman gantung"
+      ],
+      "images": [
+        {
+          "file": "cara-merawat-tanaman-gantung-supaya-tidak-mudah-rontok.jpg",
+          "source_slug": "cara-merawat-tanaman-gantung-supaya-tidak-mudah-rontok",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
