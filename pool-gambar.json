@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T08:03:15",
+  "generated": "2026-12-07T10:16:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -385,6 +385,12 @@
           "source_slug": "gemini-4-live-suara-039-detik",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
+        },
+        {
+          "file": "android-18-beta-1.jpg",
+          "source_slug": "android-18-beta-1",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
@@ -1211,6 +1217,12 @@
           "source_slug": "film-3726-mdpl-1-juta-penonton",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "danur-film-terlaris-2026.jpg",
+          "source_slug": "danur-film-terlaris-2026",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
@@ -1473,6 +1485,12 @@
           "source_slug": "mpr-voting-tertutup-wapres",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
+        },
+        {
+          "file": "mpr-tentukan-cara-pilih-wapres.jpg",
+          "source_slug": "mpr-tentukan-cara-pilih-wapres",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
@@ -2594,6 +2612,12 @@
           "source_slug": "purple-jakarta-sambut-bts",
           "first_used": "2026-12-01",
           "last_used": "2026-12-01"
+        },
+        {
+          "file": "tren-wisata-2027-tiketcom.jpg",
+          "source_slug": "tren-wisata-2027-tiketcom",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
@@ -3433,6 +3457,12 @@
           "source_slug": "cpns-untuk-lulusan-baru-mulai-dari-mana",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "cpns-kemenkum-1297-formasi.jpg",
+          "source_slug": "cpns-kemenkum-1297-formasi",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
@@ -4746,6 +4776,12 @@
           "source_slug": "semeru-erupsi-7-kali",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
+        },
+        {
+          "file": "gunung-awu-siaga-radius-4-km.jpg",
+          "source_slug": "gunung-awu-siaga-radius-4-km",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
@@ -6776,6 +6812,123 @@
         {
           "file": "img/pool/tips-bermain-gta-6-bareng-teman-supaya-tetap-menyenangkan.jpg",
           "source_slug": "tips-bermain-gta-6-bareng-teman-supaya-tetap-menyenangkan",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "D'Academy": {
+      "aliases": [
+        "d'academy"
+      ],
+      "images": [
+        {
+          "file": "d-academy-8-top-7-result.jpg",
+          "source_slug": "d-academy-8-top-7-result",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "Verstappen": {
+      "aliases": [
+        "verstappen"
+      ],
+      "images": [
+        {
+          "file": "verstappen-abu-dhabi-2026.jpg",
+          "source_slug": "verstappen-abu-dhabi-2026",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "Kolintang": {
+      "aliases": [
+        "kolintang"
+      ],
+      "images": [
+        {
+          "file": "hari-kolintang-nasional.jpg",
+          "source_slug": "hari-kolintang-nasional",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "PSSI": {
+      "aliases": [
+        "pssi"
+      ],
+      "images": [
+        {
+          "file": "pssi-desak-sanksi-berat.jpg",
+          "source_slug": "pssi-desak-sanksi-berat",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "Meta": {
+      "aliases": [
+        "meta"
+      ],
+      "images": [
+        {
+          "file": "meta-smartphone-ai-muse.jpg",
+          "source_slug": "meta-smartphone-ai-muse",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "Gaia": {
+      "aliases": [
+        "gaia"
+      ],
+      "images": [
+        {
+          "file": "gaia-23-lubang-hitam-dorman.jpg",
+          "source_slug": "gaia-23-lubang-hitam-dorman",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "RSUD": {
+      "aliases": [
+        "rsud"
+      ],
+      "images": [
+        {
+          "file": "rsud-66-naik-kelas.jpg",
+          "source_slug": "rsud-66-naik-kelas",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "Betis": {
+      "aliases": [
+        "betis"
+      ],
+      "images": [
+        {
+          "file": "betis-menang-6-5-atletico.jpg",
+          "source_slug": "betis-menang-6-5-atletico",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "AKAMSI": {
+      "aliases": [
+        "akamsi"
+      ],
+      "images": [
+        {
+          "file": "akamsi-budaya-jakarta.jpg",
+          "source_slug": "akamsi-budaya-jakarta",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
         }
@@ -9526,6 +9679,46 @@
     "setahun-herdman-timnas": {
       "file": "setahun-herdman-timnas.jpg",
       "title": "Setahun Herdman di Timnas: 7 Menang dari 12 Laga, 1 Gelar, Naik 8 Peringkat",
+      "first_used": "2026-12-07"
+    },
+    "mpr-tentukan-cara-pilih-wapres": {
+      "file": "mpr-tentukan-cara-pilih-wapres.jpg",
+      "title": "MPR Tentukan Cara Pilih Wapres",
+      "first_used": "2026-12-07"
+    },
+    "yaqut-tuntutan-jpu-sesat": {
+      "file": "yaqut-tuntutan-jpu-sesat.jpg",
+      "title": "Yaqut: Tuntutan JPU Sesat",
+      "first_used": "2026-12-07"
+    },
+    "bener-meriah-4489-jiwa-terdampak": {
+      "file": "bener-meriah-4489-jiwa-terdampak.jpg",
+      "title": "Bener Meriah: 4.489 Jiwa Terdampak",
+      "first_used": "2026-12-07"
+    },
+    "evakuasi-806-warga-wamena": {
+      "file": "evakuasi-806-warga-wamena.jpg",
+      "title": "806 Warga Wamena Dievakuasi",
+      "first_used": "2026-12-07"
+    },
+    "kim-desak-aturan-khusus-medsos": {
+      "file": "kim-desak-aturan-khusus-medsos.jpg",
+      "title": "KIM Desak Aturan Khusus Medsos",
+      "first_used": "2026-12-07"
+    },
+    "pusat-kanker-rsmh-palembang": {
+      "file": "pusat-kanker-rsmh-palembang.jpg",
+      "title": "Pusat Kanker RSMH Resmi Dibuka",
+      "first_used": "2026-12-07"
+    },
+    "devisa-ri-147-9-miliar": {
+      "file": "devisa-ri-147-9-miliar.jpg",
+      "title": "Devisa RI US$147,9 Miliar",
+      "first_used": "2026-12-07"
+    },
+    "defisit-apbn-464-7-triliun": {
+      "file": "defisit-apbn-464-7-triliun.jpg",
+      "title": "Defisit APBN Rp464,7 Triliun",
       "first_used": "2026-12-07"
     }
   }
