@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:24:21",
+  "generated": "2026-12-06T23:58:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6719,6 +6719,32 @@
         {
           "file": "evakuasi-188-minang.jpg",
           "source_slug": "evakuasi-188-minang",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "kolom komentar": {
+      "aliases": [
+        "kolom komentar"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-membaca-kolom-komentar-tanpa-ikut-tersulut-emosi.jpg",
+          "source_slug": "cara-membaca-kolom-komentar-tanpa-ikut-tersulut-emosi",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "etika bermain GTA 6 online": {
+      "aliases": [
+        "etika bermain gta 6 online"
+      ],
+      "images": [
+        {
+          "file": "img/pool/etika-bermain-gta-6-online-menghormati-pemain-lain.jpg",
+          "source_slug": "etika-bermain-gta-6-online-menghormati-pemain-lain",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
         }
