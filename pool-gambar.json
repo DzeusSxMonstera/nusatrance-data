@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:02:07",
+  "generated": "2026-12-07T20:42:45",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6955,6 +6955,19 @@
         {
           "file": "img/pool/tkp-cpns-bukan-ujian-benar-salah.jpg",
           "source_slug": "tkp-cpns-bukan-ujian-benar-salah",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "album GTA 6 Billboard 200": {
+      "aliases": [
+        "album gta 6 billboard 200"
+      ],
+      "images": [
+        {
+          "file": "img/pool/album-gta-6-soundtrack-game-pertama-puncaki-billboard-200.jpg",
+          "source_slug": "album-gta-6-soundtrack-game-pertama-puncaki-billboard-200",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
