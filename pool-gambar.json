@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T04:43:34",
+  "generated": "2026-12-07T08:03:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5782,6 +5782,12 @@
         {
           "file": "target-16-soal-tiu-benar-cara-menghitungnya.jpg",
           "source_slug": "target-16-soal-tiu-benar-cara-menghitungnya",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        },
+        {
+          "file": "contoh-soal-latihan-tiu-cpns-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-tiu-cpns-dan-pembahasannya",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
         }
