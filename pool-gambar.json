@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:46:42",
+  "generated": "2026-12-07T21:47:50",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -246,6 +246,12 @@
           "source_slug": "ihsg-melemah-5434",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "ihsg-melemah-5357.jpg",
+          "source_slug": "ihsg-melemah-5357",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -391,6 +397,12 @@
           "source_slug": "android-18-beta-1",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "google-mozilla-tinggalkan-p-256.jpg",
+          "source_slug": "google-mozilla-tinggalkan-p-256",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -633,7 +645,7 @@
           "file": "webb-galaksi-primitif-lap1-b.jpg",
           "source_slug": "webb-galaksi-primitif-lap1-b",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-07"
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -1216,7 +1228,7 @@
           "file": "film-3726-mdpl-1-juta-penonton.jpg",
           "source_slug": "film-3726-mdpl-1-juta-penonton",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-07"
+          "last_used": "2026-12-08"
         },
         {
           "file": "danur-film-terlaris-2026.jpg",
@@ -1491,6 +1503,12 @@
           "source_slug": "mpr-tentukan-cara-pilih-wapres",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "mpr-3-skenario-pilih-wapres.jpg",
+          "source_slug": "mpr-3-skenario-pilih-wapres",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -1519,7 +1537,7 @@
           "file": "meteor-20261121.jpg",
           "source_slug": "hujan-meteor-leonid-aktif-hingga-30-november",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-07"
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -6972,6 +6990,181 @@
           "last_used": "2026-12-08"
         }
       ]
+    },
+    "Dicky": {
+      "aliases": [
+        "dicky"
+      ],
+      "images": [
+        {
+          "file": "dicky-erlangga-kpk.jpg",
+          "source_slug": "dicky-erlangga-kpk",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Asrul": {
+      "aliases": [
+        "asrul"
+      ],
+      "images": [
+        {
+          "file": "asrul-aliran-dana-haji.jpg",
+          "source_slug": "asrul-aliran-dana-haji",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Aceh Utara": {
+      "aliases": [
+        "aceh utara"
+      ],
+      "images": [
+        {
+          "file": "banjir-aceh-utara-35-desa.jpg",
+          "source_slug": "banjir-aceh-utara-35-desa",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Indosat": {
+      "aliases": [
+        "indosat"
+      ],
+      "images": [
+        {
+          "file": "indosat-uipath-100000-talenta.jpg",
+          "source_slug": "indosat-uipath-100000-talenta",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Kebakaran Samarinda": {
+      "aliases": [
+        "kebakaran samarinda"
+      ],
+      "images": [
+        {
+          "file": "kebakaran-kos-samarinda.jpg",
+          "source_slug": "kebakaran-kos-samarinda",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "SBY": {
+      "aliases": [
+        "sby"
+      ],
+      "images": [
+        {
+          "file": "sby-pertanyakan-sadapan.jpg",
+          "source_slug": "sby-pertanyakan-sadapan",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Tumor 3D": {
+      "aliases": [
+        "tumor 3d"
+      ],
+      "images": [
+        {
+          "file": "brin-model-tumor-3d.jpg",
+          "source_slug": "brin-model-tumor-3d",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Drone Leopard": {
+      "aliases": [
+        "drone leopard"
+      ],
+      "images": [
+        {
+          "file": "drone-leopard-unhan.jpg",
+          "source_slug": "drone-leopard-unhan",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "JAFF": {
+      "aliases": [
+        "jaff"
+      ],
+      "images": [
+        {
+          "file": "jaff-2026-pemenang.jpg",
+          "source_slug": "jaff-2026-pemenang",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        },
+        {
+          "file": "jaff-ke-21-2026.jpg",
+          "source_slug": "jaff-ke-21-2026",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "RANS": {
+      "aliases": [
+        "rans"
+      ],
+      "images": [
+        {
+          "file": "rans-barito-3-2.jpg",
+          "source_slug": "rans-barito-3-2",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Mak Yong": {
+      "aliases": [
+        "mak yong"
+      ],
+      "images": [
+        {
+          "file": "mak-yong-unesco.jpg",
+          "source_slug": "mak-yong-unesco",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Kepiting": {
+      "aliases": [
+        "kepiting"
+      ],
+      "images": [
+        {
+          "file": "kepiting-baru-atambua.jpg",
+          "source_slug": "kepiting-baru-atambua",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Bekasi": {
+      "aliases": [
+        "bekasi"
+      ],
+      "images": [
+        {
+          "file": "siswi-smp-bekasi-tewas.jpg",
+          "source_slug": "siswi-smp-bekasi-tewas",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -9759,6 +9952,36 @@
       "file": "defisit-apbn-464-7-triliun.jpg",
       "title": "Defisit APBN Rp464,7 Triliun",
       "first_used": "2026-12-07"
+    },
+    "skema-ganti-presiden-terbongkar": {
+      "file": "skema-ganti-presiden-terbongkar.jpg",
+      "title": "Polri: Skema Ganti Presiden Terbongkar",
+      "first_used": "2026-12-08"
+    },
+    "mpr-3-skenario-pilih-wapres": {
+      "file": "mpr-3-skenario-pilih-wapres.jpg",
+      "title": "MPR Siapkan 3 Skenario Pilih Wapres",
+      "first_used": "2026-12-08"
+    },
+    "14-akun-hoaks-ditangkap": {
+      "file": "14-akun-hoaks-ditangkap.jpg",
+      "title": "14 Akun Hoaks Papua-Malang Ditangkap",
+      "first_used": "2026-12-08"
+    },
+    "tahu-tempe-mogok-3-hari": {
+      "file": "tahu-tempe-mogok-3-hari.jpg",
+      "title": "Perajin Tahu-Tempe Mogok 3 Hari",
+      "first_used": "2026-12-08"
+    },
+    "covid-perijove-belum-masuk-ri": {
+      "file": "covid-perijove-belum-masuk-ri.jpg",
+      "title": "Kemenkes: Varian COVID Perijove Belum Masuk RI",
+      "first_used": "2026-12-08"
+    },
+    "google-mozilla-tinggalkan-p-256": {
+      "file": "google-mozilla-tinggalkan-p-256.jpg",
+      "title": "Google-Mozilla Tinggalkan Enkripsi P-256",
+      "first_used": "2026-12-08"
     }
   }
 }
