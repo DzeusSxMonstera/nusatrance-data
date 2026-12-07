@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T10:16:53",
+  "generated": "2026-12-07T12:44:38",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -6929,6 +6929,19 @@
         {
           "file": "akamsi-budaya-jakarta.jpg",
           "source_slug": "akamsi-budaya-jakarta",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
+        }
+      ]
+    },
+    "taksi rydeMe bepergian Leonida": {
+      "aliases": [
+        "taksi rydeme bepergian leonida"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-cepat-bepergian-di-leonida-taksi-rydeme-dan-transportasi-umum.jpg",
+          "source_slug": "cara-cepat-bepergian-di-leonida-taksi-rydeme-dan-transportasi-umum",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
         }
