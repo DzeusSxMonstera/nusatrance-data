@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T23:58:28",
+  "generated": "2026-12-07T00:08:56",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5772,6 +5772,12 @@
           "source_slug": "tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "target-16-soal-tiu-benar-cara-menghitungnya.jpg",
+          "source_slug": "target-16-soal-tiu-benar-cara-menghitungnya",
+          "first_used": "2026-12-07",
+          "last_used": "2026-12-07"
         }
       ]
     },
