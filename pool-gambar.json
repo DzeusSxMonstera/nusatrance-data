@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T23:54:05",
+  "generated": "2026-12-08T00:07:08",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7187,6 +7187,19 @@
         {
           "file": "cara-merawat-tanaman-gantung-supaya-tidak-mudah-rontok.jpg",
           "source_slug": "cara-merawat-tanaman-gantung-supaya-tidak-mudah-rontok",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "soal TKP": {
+      "aliases": [
+        "soal tkp"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-menjawab-soal-tkp-pilih-sikap-paling-bijak-bukan-paling-ideal.jpg",
+          "source_slug": "cara-menjawab-soal-tkp-pilih-sikap-paling-bijak-bukan-paling-ideal",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
