@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T08:01:55",
+  "generated": "2026-12-08T12:08:49",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -252,6 +252,12 @@
           "source_slug": "ihsg-melemah-5357",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "ihsg-melemah-5352.jpg",
+          "source_slug": "ihsg-melemah-5352",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -401,6 +407,12 @@
         {
           "file": "google-mozilla-tinggalkan-p-256.jpg",
           "source_slug": "google-mozilla-tinggalkan-p-256",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        },
+        {
+          "file": "chrome-edge-tinggalkan-p-256.jpg",
+          "source_slug": "chrome-edge-tinggalkan-p-256",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
@@ -1645,6 +1657,18 @@
           "source_slug": "tim-ui-itb-emas-igem-2026-paris",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "emas-antam-turun-2525000-20261208.jpg",
+          "source_slug": "emas-antam",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        },
+        {
+          "file": "wika-salim-resmi-menikah.jpg",
+          "source_slug": "wika-salim-resmi-menikah",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -2494,6 +2518,12 @@
           "source_slug": "prabowo-renovasi-semua-puskesmas-ambulans-udara",
           "first_used": "2026-11-30",
           "last_used": "2026-11-30"
+        },
+        {
+          "file": "puskesmas-rujukan-20261208.jpg",
+          "source_slug": "puskesmas-rujukan",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -2797,6 +2827,12 @@
           "source_slug": "geminid-supermoon-desember-2026",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "geminid-20261208.jpg",
+          "source_slug": "geminid",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -4828,6 +4864,12 @@
           "source_slug": "kericuhan-demo-ugm-dpr-dorong-tgpf",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "dpr-sahkan-uu-statistik-baru.jpg",
+          "source_slug": "dpr-sahkan-uu-statistik-baru",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -6845,6 +6887,12 @@
           "source_slug": "d-academy-8-top-7-result",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "d-academy-top7-20261208.jpg",
+          "source_slug": "d-academy",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -7079,6 +7127,12 @@
           "source_slug": "brin-model-tumor-3d",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "model-tumor-3d-brin-20261208.jpg",
+          "source_slug": "model-tumor-3d-brin",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
         }
       ]
     },
@@ -7226,6 +7280,149 @@
         {
           "file": "img/pool/tkp-tentang-pelayanan-publik-pola-soal-yang-sering-muncul.jpg",
           "source_slug": "tkp-tentang-pelayanan-publik-pola-soal-yang-sering-muncul",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Tiga Gunung Siaga": {
+      "aliases": [
+        "tiga gunung siaga"
+      ],
+      "images": [
+        {
+          "file": "tiga-gunung-api-siaga-20261208.jpg",
+          "source_slug": "tiga-gunung-api-siaga",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "BWF World Tour Finals": {
+      "aliases": [
+        "bwf world tour finals"
+      ],
+      "images": [
+        {
+          "file": "bwf-world-tour-finals-20261208.jpg",
+          "source_slug": "bwf-world-tour-finals-2026",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Christmas Market Ancol": {
+      "aliases": [
+        "christmas market ancol"
+      ],
+      "images": [
+        {
+          "file": "christmas-market-ancol-20261208.jpg",
+          "source_slug": "christmas-market-ancol-2026",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "IEU-CEPA": {
+      "aliases": [
+        "ieu-cepa"
+      ],
+      "images": [
+        {
+          "file": "ieu-cepa-ratifikasi-20261208.jpg",
+          "source_slug": "ieu-cepa",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Motif Hoaks": {
+      "aliases": [
+        "motif hoaks"
+      ],
+      "images": [
+        {
+          "file": "motif-hoaks-papua-malang-20261208.jpg",
+          "source_slug": "motif-hoaks",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Label AI": {
+      "aliases": [
+        "label ai"
+      ],
+      "images": [
+        {
+          "file": "instagram-label-ai-20261208.jpg",
+          "source_slug": "label-ai",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "BSU": {
+      "aliases": [
+        "bsu"
+      ],
+      "images": [
+        {
+          "file": "bsu-600ribu-20261208.jpg",
+          "source_slug": "bsu-2026",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Bener Meriah": {
+      "aliases": [
+        "bener meriah"
+      ],
+      "images": [
+        {
+          "file": "bener-meriah-banjir-20261208.jpg",
+          "source_slug": "bener-meriah",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Tahu Tempe": {
+      "aliases": [
+        "tahu tempe"
+      ],
+      "images": [
+        {
+          "file": "tahu-tempe-mogok-20261208.jpg",
+          "source_slug": "tahu-tempe",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Ojol Bekasi": {
+      "aliases": [
+        "ojol bekasi"
+      ],
+      "images": [
+        {
+          "file": "ojol-bekasi-20261208.jpg",
+          "source_slug": "ojol-bekasi",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "Sumsel United": {
+      "aliases": [
+        "sumsel united"
+      ],
+      "images": [
+        {
+          "file": "sumsel-united-20261208.jpg",
+          "source_slug": "sumsel-united",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
@@ -10046,6 +10243,46 @@
     "google-mozilla-tinggalkan-p-256": {
       "file": "google-mozilla-tinggalkan-p-256.jpg",
       "title": "Google-Mozilla Tinggalkan Enkripsi P-256",
+      "first_used": "2026-12-08"
+    },
+    "sby-mengapa-saya-disadap": {
+      "file": "sby-mengapa-saya-disadap.jpg",
+      "title": "SBY: Mengapa Saya Disadap?",
+      "first_used": "2026-12-08"
+    },
+    "3664-warga-dievakuasi-wamena": {
+      "file": "3664-warga-dievakuasi-wamena.jpg",
+      "title": "3.664 Warga Dievakuasi dari Wamena",
+      "first_used": "2026-12-08"
+    },
+    "wika-salim-resmi-menikah": {
+      "file": "wika-salim-resmi-menikah.jpg",
+      "title": "Wika Salim Resmi Menikah, Mahar 100 Gram Emas",
+      "first_used": "2026-12-08"
+    },
+    "pleidoi-maraton-175-jam": {
+      "file": "pleidoi-maraton-175-jam.jpg",
+      "title": "Pleidoi Maraton 17,5 Jam: Yaqut Klaim Ada Invisible Hand",
+      "first_used": "2026-12-08"
+    },
+    "chrome-edge-tinggalkan-p-256": {
+      "file": "chrome-edge-tinggalkan-p-256.jpg",
+      "title": "Chrome-Edge Tinggalkan P-256, Microsoft Ikut Google",
+      "first_used": "2026-12-08"
+    },
+    "ihsg-melemah-5352": {
+      "file": "ihsg-melemah-5352.jpg",
+      "title": "IHSG Melemah ke 5.352,62, Transaksi Terendah Sejak 2023",
+      "first_used": "2026-12-08"
+    },
+    "influenza-a-terkendali": {
+      "file": "influenza-a-terkendali.jpg",
+      "title": "Kemenkes: Influenza A Terkendali, Anak 0-4 Tahun Terbanyak",
+      "first_used": "2026-12-08"
+    },
+    "dpr-sahkan-uu-statistik-baru": {
+      "file": "dpr-sahkan-uu-statistik-baru.jpg",
+      "title": "DPR Sahkan UU Statistik Baru dan RUU Kadin",
       "first_used": "2026-12-08"
     }
   }

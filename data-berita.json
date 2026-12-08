@@ -1,216 +1,176 @@
 {
  "edition": {
   "date": "Selasa, 8 Desember 2026",
-  "label": "Edisi Pagi"
+  "label": "Edisi Malam"
  },
  "ticker": [
-  "Polri: Skema Ganti Presiden Terbongkar",
-  "MPR Siapkan 3 Skenario Pilih Wapres",
-  "14 Akun Hoaks Papua-Malang Ditangkap",
-  "BSU 2026 Dipangkas Jadi Rp600 Ribu",
-  "Perajin Tahu-Tempe Mogok 3 Hari",
-  "Bener Meriah: 4.489 Jiwa Terdampak",
-  "Kemenkes: Varian COVID Perijove Belum Masuk RI",
-  "Google-Mozilla Tinggalkan Enkripsi P-256"
+  "SBY: Mengapa Saya Disadap?",
+  "3.664 Warga Dievakuasi dari Wamena",
+  "Wika Salim Resmi Menikah, Mahar 100 Gram Emas",
+  "Pleidoi Maraton 17,5 Jam: Yaqut Klaim Ada Invisible Hand",
+  "Chrome-Edge Tinggalkan P-256, Microsoft Ikut Google",
+  "IHSG Melemah ke 5.352,62, Transaksi Terendah Sejak 2023",
+  "Kemenkes: Influenza A Terkendali, Anak 0-4 Tahun Terbanyak",
+  "DPR Sahkan UU Statistik Baru dan RUU Kadin"
  ],
  "headlines": [
   {
-   "slug": "skema-ganti-presiden-terbongkar",
+   "slug": "sby-mengapa-saya-disadap",
    "cat": "Hukum",
-   "title": "Polri: Skema Ganti Presiden Terbongkar",
-   "excerpt": "Bareskrim sita 86 senjata api; 6 tersangka dugaan makar.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/skema-ganti-presiden-terbongkar.jpg",
+   "title": "SBY: Mengapa Saya Disadap?",
+   "excerpt": "SMRC bantah survei pilpres dini; 86 senjata disita.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sby-mengapa-saya-disadap.jpg",
    "alt": "Gedung Mabes Polri dengan kolom tinggi dan bendera merah putih, langit biru cerah",
-   "score": 9,
+   "score": 10,
    "body": [
-    "Badan Reserse Kriminal Polri mengungkap dugaan skema pergantian presiden dalam penyidikan kasus dugaan makar yang menyeret mantan Kapolri Jenderal Listyo Sigit Prabowo. Kabareskrim Polri Komjen Asep Safrudin menyampaikan temuan itu dalam konferensi pers di Gedung Bareskrim, Jakarta, Senin, 7 Desember 2026. Dokumen yang disita dari laptop seorang saksi memuat dua skema pergantian presiden, yakni mangkat dan pemakzulan atau impeachment, serta survei pemilihan presiden baru yang menurut penyidik dibuat atas perintah tersangka.",
-    "Menurut Asep, dokumen itu berasal dari hasil analisis dan evaluasi tertanggal 4 Juni 2026, yang ditemukan setelah para tersangka menggelar rapat pada 3 Oktober 2024, sebelum Presiden Prabowo dilantik. Survei pemilihan presiden baru itu dilaksanakan pada 14 sampai 24 Juli 2026 atas permintaan tersangka LSP, dengan pertanyaan berbunyi bagaimana apabila dilakukan pemilihan presiden saat ini. Materi pertanyaan itu menurut penyidik berasal dari LSP sendiri, padahal pemerintahan Prabowo saat itu belum berjalan dua tahun dan pemilihan presiden berikutnya secara konstitusional baru digelar pada 2029.",
-    "Dalam penggeledahan di 42 lokasi, penyidik menyita 86 pucuk senjata api, termasuk 19 pucuk dari tersangka LSP, 16 pucuk dari tersangka TK, dua pucuk dari tersangka ASN, dan tiga pucuk dari tersangka SU. Sisanya disita dari sejumlah saksi, antara lain 37 pucuk dari saksi DM, enam pucuk dari saksi RWA, dua pucuk dari saksi EP dan OS, serta satu pucuk dari saksi R. Barang bukti lain yang disita adalah 21.832 butir peluru tajam, 24 butir peluru karet, uang tunai Rp3,2 miliar, 156.500 dolar Amerika Serikat, 221.200 dolar Singapura, dan 61.264 baht. Penyidik juga menyita lima mobil dan sembilan sepeda motor yang diduga dipakai untuk pengintaian, serta 119 ponsel dan 23 laptop.",
-    "Polri menetapkan enam orang sebagai tersangka dugaan makar, yakni LSP, SU, EH, ASN, TK, dan II. Keenamnya adalah Listyo Sigit Prabowo, Slamet Uliandi, Eko Hadi Santoso, Ahrie Sonta Nasution, Tedjo Kusumo, dan Iman Imanuddin. Dua orang lain berinisial RWA dan EP masih diperiksa sebagai saksi karena diduga ditugasi memantau keberadaan dan kondisi Presiden Prabowo. Penyidik juga telah memeriksa 114 saksi dan meminta keterangan lima ahli untuk melengkapi perkara ini. Menurut Asep, motif utama yang diduga melatarbelakangi perkara ini adalah upaya mempertahankan jabatan Kapolri demi kepentingan konstelasi politik.",
-    "Perkara dugaan makar ini merupakan pengembangan dari penyidikan dugaan penyadapan ilegal terhadap Presiden Prabowo, penghapusan data elektronik, dan akses ilegal. Dalam perkara penyadapan itu, empat perwira tinggi sudah lebih dulu ditetapkan sebagai tersangka. Penyidik menilai rangkaian dokumen skema dan survei itu sebagai dugaan permufakatan ekstrakonstitusional, karena pergantian presiden di luar jadwal konstitusi. Namun seluruh temuan itu masih berupa dugaan penyidik dan belum diuji di pengadilan. Asas praduga tak bersalah berlaku bagi para tersangka sampai ada putusan yang berkekuatan hukum tetap, dan penyidikan masih berjalan untuk mendalami kemungkinan keterlibatan pihak lain."
-   ],
-   "source": "Mata Hukum, InvestorTrust, ValidNews",
-   "sourceUrl": "https://matahukum.net/polri-ada-skema-pergantian-presiden-survei-pilpres-dalam-kasus-makar-jenderal-listyo-cs/",
-   "sumber_lengkap": [
-    "Mata Hukum: https://matahukum.net/polri-ada-skema-pergantian-presiden-survei-pilpres-dalam-kasus-makar-jenderal-listyo-cs/",
-    "InvestorTrust: https://investortrust.id/national/124860/polri-sebut-listyo-sigit-cs-siapkan-2-skema-pergantian-presiden-mangkat-dan-impeachment",
-    "ValidNews: https://validnews.id/nasional/2026/12/08/bareskrim-listyo-sigit-siapkan-2-skenario-ganti-presiden-084100316"
+    "Badan Reserse Kriminal Polri menemukan dokumen berisi skema pergantian presiden dan survei pemilihan presiden dini dalam penyidikan kasus dugaan makar. Temuan itu diungkap penyidik setelah menggeledah 42 lokasi di sejumlah daerah dan menyita 86 pucuk senjata api serta 21.832 butir peluru tajam. Lembaga survei Saiful Mujani Research and Consulting membantah terlibat dalam survei pesanan yang ditemukan penyidik tersebut. Di sisi lain, mantan Presiden Susilo Bambang Yudhoyono mempertanyakan mengapa namanya disebut menjadi salah satu sasaran penyadapan.",
+    "Rincian barang bukti yang disita penyidik terbilang besar. Selain 86 senjata api dan 21.832 peluru tajam, penyidik juga menyita 24 butir peluru karet. Senjata itu berasal dari sejumlah pihak yang diperiksa, yakni 19 pucuk dari tersangka berinisial LSP, 16 pucuk dari tersangka TK, tiga pucuk dari tersangka SU, dua pucuk dari tersangka ASN, dan 37 pucuk dari saksi berinisial DM. Penyidik juga menyita uang tunai Rp3,2 miliar, 156.500 dolar Amerika Serikat, 221.200 dolar Singapura, dan 61.264 baht. Lima mobil dan sembilan sepeda motor yang diduga dipakai tim pengintai turut disita sebagai barang bukti.",
+    "Dokumen yang ditemukan penyidik memuat dua skenario pergantian presiden, yakni skenario mangkat dan skenario pemakzulan. Penyidik juga menemukan survei pesanan LSP yang dilakukan pada 14 sampai 24 Juli 2026 dengan pertanyaan berbunyi bagaimana apabila dilakukan pemilihan presiden saat ini. SMRC membantah terlibat dalam survei itu dan menegaskan survei pesanan tersebut bukan produk lembaganya. Bantahan ini penting karena survei pilpres dini menjadi salah satu temuan yang disorot penyidik dalam perkara ini.",
+    "SBY menyampaikan pertanyaan terbuka soal penyadapan yang disebut menyasar dirinya. Ia menyebut namanya berada pada urutan kedua sasaran sadap setelah Presiden Prabowo Subianto, disusul Megawati Soekarnoputri. Jumlah orang yang disebut menjadi korban penyadapan masih diperselisihkan. Ada versi yang menyebut 41 atau 43 orang, ada pula versi yang menyebut angka 2.000 hingga 6.000 orang. Perbedaan angka yang sangat jauh ini menunjukkan penyidikan masih menyisakan pertanyaan yang belum terjawab.",
+    "Sejauh ini penyidik telah menetapkan enam tersangka, yakni LSP, ASN, EH, SU, TK, dan II. Sebanyak 114 saksi dan lima ahli sudah diperiksa. Semua temuan ini masih berstatus dugaan penyidik dan belum menjadi putusan pengadilan. Pemilihan presiden secara konstitusional sendiri baru akan digelar pada 2029. Publik kini menunggu langkah penyidik selanjutnya, termasuk kejelasan soal survei pesanan dan daftar sasaran penyadapan yang masih simpang siur."
    ]
   },
   {
-   "slug": "mpr-3-skenario-pilih-wapres",
-   "cat": "Politik",
-   "title": "MPR Siapkan 3 Skenario Pilih Wapres",
-   "excerpt": "Paripurna 11 Desember; bila imbang, Presiden putuskan.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mpr-3-skenario-pilih-wapres.jpg",
-   "alt": "Ruang sidang paripurna MPR dengan kursi merah dan lambang Garuda, cahaya alami",
+   "slug": "3664-warga-dievakuasi-wamena",
+   "cat": "Peristiwa",
+   "title": "3.664 Warga Dievakuasi dari Wamena",
+   "excerpt": "Pesawat militer angkut ribuan warga; situasi mulai tenang.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/3664-warga-dievakuasi-wamena.jpg",
+   "alt": "Pesawat Hercules di landasan bandara pegunungan Papua, langit biru cerah",
    "score": 9,
    "body": [
-    "Majelis Permusyawaratan Rakyat menyiapkan tiga skenario untuk memilih wakil presiden pengganti Gibran Rakabuming Raka dalam sidang paripurna yang dijadwalkan pada Jumat, 11 Desember 2026 pukul 09.00 WIB di kompleks parlemen, Senayan, Jakarta. Dua calon yang akan dipilih adalah Menteri Pertanian Andi Amran Sulaiman sebagai calon nomor urut 1 dan Menteri Luar Negeri Sugiono sebagai calon nomor urut 2. Keduanya sudah dinyatakan memenuhi syarat dan menandatangani pakta integritas untuk tidak mengundurkan diri, dan wakil presiden terpilih direncanakan langsung dilantik pada hari yang sama.",
-    "Skenario pertama adalah musyawarah mufakat, yang ditargetkan selesai sekitar pukul 15.30 WIB. Mufakat membutuhkan persetujuan seluruh anggota, sehingga satu anggota saja yang tidak setuju sudah cukup menggagalkannya. Bila musyawarah tidak mencapai mufakat, MPR beralih ke skenario kedua, yaitu pemungutan suara dengan prinsip satu orang satu suara. Surat suara memuat nomor urut, nama, dan foto calon, dan anggota boleh menandainya dengan cara dicoblos, dilingkari, disilang, atau dicontreng. Calon yang memperoleh suara 50 persen ditambah satu dinyatakan menang, dan proses ini diperkirakan selesai sekitar pukul 20.00 WIB.",
-    "Skenario ketiga disiapkan bila pemungutan suara berakhir imbang. MPR akan menggelar pemungutan suara ulang yang ditargetkan selesai sekitar pukul 22.00 WIB, dan bila masih imbang, keputusan diserahkan kepada Presiden untuk memilih satu dari dua calon, paling lambat sekitar pukul 23.30 WIB. Mekanisme itu merujuk pada Pasal 46 ayat 6 dan 7 Undang-Undang Nomor 17 Tahun 2014 tentang MPR, DPR, DPD, dan DPRD, serta Pasal 140 ayat 3 dan 4 Peraturan MPR Nomor 1 Tahun 2024 tentang Tata Tertib MPR. Ketua MPR Ahmad Muzani menegaskan seluruh tahapan akan berpedoman pada konstitusi, Undang-Undang MD3, dan tata tertib lembaga.",
-    "MPR beranggotakan 732 orang, terdiri dari 580 anggota DPR dan 152 anggota DPD, sehingga calon membutuhkan sedikitnya 367 suara untuk menang. Di DPR, kursi terbanyak dimiliki PDIP dengan 110 kursi, disusul Golkar 102, Gerindra 86, NasDem 69, PKB 68, PKS 53, PAN 48, dan Demokrat 44. Tiga fraksi sudah menyatakan dukungan kepada Sugiono, yakni Gerindra, NasDem, dan PAN, dengan total 203 kursi. PDIP memberi sinyal ke arah yang sama dan menyebut suaranya akan bulat, meski keputusan resmi masih menunggu Ketua Umum Megawati Soekarnoputri melalui Ketua DPR Puan Maharani.",
-    "Bila PDIP resmi bergabung, dukungan untuk Sugiono di atas kertas mencapai 313 suara, masih kurang sekitar 54 suara dari ambang kemenangan. Tambahan suara itu bisa datang dari Golkar, PKB, PKS, dan Demokrat, atau dari anggota DPD, yang sikapnya masih terbuka. Golkar masih menunggu arahan Ketua Umum Bahlil Lahadalia, PKB masih berkonsultasi dengan partai koalisi, PKS membahasnya di Majelis Syura, dan Demokrat menunggu keputusan Ketua Umum Agus Harimurti Yudhoyono. Hingga kini belum ada fraksi yang terbuka menyatakan dukungan kepada Amran.",
-    "Pemilihan ini mengisi kekosongan jabatan wakil presiden untuk sisa masa jabatan 2024-2029. Gibran menyerahkan surat pengunduran diri kepada MPR pada Kamis, 12 November 2026, dan Pasal 8 ayat 2 Undang-Undang Dasar 1945 mengatur MPR wajib memilih wakil presiden dari dua calon yang diusulkan Presiden paling lambat 60 hari. Sidang pada Jumat, 11 Desember, jatuh pada hari ke-29 sejak surat itu diserahkan, sehingga masih di dalam batas waktu konstitusional. Sebelum pemilihan, masing-masing calon akan diberi waktu 10 menit untuk memaparkan kesiapannya di hadapan sidang, dan publik kini menanti apakah wakil presiden terpilih lewat mufakat, pemungutan suara, atau keputusan Presiden."
-   ],
-   "source": "AFU.id, LensaHukum, Jawawa",
-   "sourceUrl": "https://afu.id/hukum-kriminal/mpr-siapkan-3-skenario-pilih-wapres-pengganti-gibran-dari-voting-hingga-diputus-presiden",
-   "sumber_lengkap": [
-    "AFU.id: https://afu.id/hukum-kriminal/mpr-siapkan-3-skenario-pilih-wapres-pengganti-gibran-dari-voting-hingga-diputus-presiden",
-    "LensaHukum: https://lensahukum.co.id/mpr-skenario-pemilihan-wakil-presiden",
-    "Jawawa: https://jawawa.id/newsitem/mpr-stresses-vice-presidential-election-must-follow-the-constitution-md3-law-and-its-rules-of-procedure-1796662279"
+    "Sebanyak 3.664 warga sipil dievakuasi dari Wamena dengan pesawat militer menyusul kerusuhan pekan lalu yang menewaskan lebih dari 60 orang. Evakuasi itu disampaikan juru bicara TNI Angkatan Udara Feri Yunaldi kepada Reuters pada Senin malam, 7 Desember 2026. Warga diterbangkan keluar dari Wamena menuju sejumlah daerah di Papua, Jawa, dan Sulawesi. Puluhan pengungsi dilaporkan tiba di Padang, Sumatra Barat, pada Senin malam yang sama.",
+    "Kerusuhan di Wamena dipicu rumor yang menyebut mahasiswa Papua tewas di Kendari saat peringatan 1 Desember 1961. Rumor itu menyebar cepat dan memicu amarah warga hingga berujung kerusuhan. Data Polri per 4 Desember 2026 mencatat 62 orang tewas dalam kerusuhan tersebut. Angka itu menunjukkan skala kekerasan yang terjadi jauh melampaui bentrokan biasa dan membuat ribuan warga memilih meninggalkan kota.",
+    "Jumlah warga yang dievakuasi terus bertambah dari hari ke hari. Pada malam 7 Desember, jumlah warga yang sudah diterbangkan keluar dari Wamena baru tercatat 806 orang. Dalam waktu kurang dari sehari, angka itu melonjak menjadi 3.664 orang. Lonjakan ini menunjukkan banyak warga yang masih merasa tidak aman dan memilih mengungsi ke daerah lain meski kerusuhan sudah mereda. Sebagian pengungsi diterbangkan ke daerah yang lebih jauh, termasuk ke Pulau Jawa dan Sulawesi. Evakuasi dengan pesawat militer menjadi cara cepat memindahkan ribuan orang dari kota pegunungan itu.",
+    "Warga di Jayapura menyebut situasi Wamena mulai tenang pada Selasa, 8 Desember 2026. Meski begitu, banyak warga masih takut keluar rumah. Ketakutan itu wajar setelah kerusuhan menewaskan puluhan orang dan merusak rasa aman di kota tersebut. Ketenangan yang mulai terasa belum serta merta memulihkan keberanian warga untuk beraktivitas seperti biasa.",
+    "Evakuasi besar-besaran ini menjadi pekerjaan rumah bagi pemerintah dan aparat keamanan. Ribuan pengungsi yang tersebar di Papua, Jawa, Sulawesi, hingga Sumatra Barat membutuhkan pendataan dan bantuan. Di Wamena sendiri, pemulihan rasa aman warga menjadi kunci agar kehidupan kota bisa kembali normal. Perkembangan evakuasi dan kondisi kota akan terus dipantau dalam beberapa hari ke depan."
    ]
   },
   {
-   "slug": "14-akun-hoaks-ditangkap",
+   "slug": "wika-salim-resmi-menikah",
+   "cat": "Entertainment",
+   "title": "Wika Salim Resmi Menikah, Mahar 100 Gram Emas",
+   "excerpt": "Mahar 100 gram emas, 812 dolar AS, dan Rp2.060.000 tunai.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wika-salim-resmi-menikah.jpg",
+   "alt": "Panggung resepsi pernikahan berhias bunga putih dan emas, siang terang",
+   "score": 9,
+   "body": [
+    "Penyanyi dangdut Wika Salim resmi menikah dengan Max Adam Kamil pada Selasa, 8 Desember 2026. Akad nikah digelar di The Tribrata, Dharmawangsa, Kebayoran Baru, Jakarta Selatan. Mahar pernikahan itu terdiri dari 100 gram emas, 812 dolar Amerika Serikat, dan Rp2.060.000 tunai. Angka 812 pada mahar itu merujuk pada tanggal pernikahan mereka, 8 Desember.",
+    "Rincian mahar tersebut menjadi sorotan karena angkanya disusun dengan makna khusus. Seratus gram emas menjadi mahar utama, sementara 812 dolar Amerika Serikat menyematkan tanggal 8 Desember dan Rp2.060.000 tunai melengkapi rangkaian mahar. Perpaduan angka-angka itu menunjukkan pernikahan ini dirancang dengan sentuhan personal. Mahar bukan sekadar kewajiban dalam akad, melainkan juga penanda tanggal yang akan selalu diingat pasangan ini.",
+    "Akad nikah dipimpin oleh wali nikah ayah Wika Salim, Agus Salim. Prosesi berlangsung di The Tribrata yang dikenal sebagai tempat acara di kawasan Dharmawangsa, Jakarta Selatan. Setelah akad, resepsi digelar dengan sekitar 200 tamu undangan. Jumlah tamu yang terbatas itu menunjukkan resepsi digelar secara intim, dihadiri keluarga dan kerabat dekat kedua mempelai. Resepsi dengan sekitar 200 tamu undangan itu digelar setelah prosesi akad selesai, dalam suasana yang hangat bersama keluarga dan kerabat dekat.",
+    "Max Adam Kamil menegaskan tidak akan membatasi karier Wika Salim setelah menikah. Pernyataan itu penting karena Wika dikenal sebagai penyanyi dangdut yang aktif tampil di berbagai panggung dan program televisi. Dukungan suami terhadap karier istri menjadi pesan yang disambut hangat oleh para penggemar. Wika pun dipastikan tetap bisa berkarya di dunia hiburan setelah menyandang status baru sebagai istri.",
+    "Pernikahan Wika Salim dan Max Adam Kamil menjadi salah satu kabar hiburan yang paling ramai dibicarakan pada Selasa ini. Kabar bahagia itu menyebar cepat di media sosial dan diberitakan sejumlah media hiburan. Bagi para penggemar, pernikahan ini menandai babak baru dalam kehidupan penyanyi yang selama ini dikenal lewat lagu-lagu dangdut dan penampilannya di layar kaca. Kabar pernikahan ini diberitakan sejumlah media hiburan pada hari yang sama, Selasa, 8 Desember 2026."
+   ]
+  },
+  {
+   "slug": "pleidoi-maraton-175-jam",
    "cat": "Hukum",
-   "title": "14 Akun Hoaks Papua-Malang Ditangkap",
-   "excerpt": "Hoaks 18 mahasiswa tewas memicu kerusuhan.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/14-akun-hoaks-ditangkap.jpg",
-   "alt": "Meja penyidik siber dengan ponsel dan laptop, latar kantor terang",
+   "title": "Pleidoi Maraton 17,5 Jam: Yaqut Klaim Ada Invisible Hand",
+   "excerpt": "Yaqut bantah terima fee kuota haji; minta dibebaskan.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pleidoi-maraton-175-jam.jpg",
+   "alt": "Gedung Pengadilan Tipikor dengan tangga lebar dan kolom, langit biru cerah",
    "score": 9,
    "body": [
-    "Badan Reserse Kriminal Polri menangkap 14 pemilik akun media sosial yang diduga menyebar hoaks dan provokasi pemicu kerusuhan maut di Malang dan Papua. Penangkapan itu disampaikan Direktorat Tindak Pidana Siber Bareskrim dalam konferensi pers di Gedung Awaloedin Djamin, Jakarta, pada Senin, 7 Desember 2026, yang dipimpin Direktur Tindak Pidana Siber Brigjen Suhermanto dan didampingi Karo Penmas Divhumas Polri Brigjen Trunoyudo Wisnu Andiko. Pengungkapan dilakukan bersama Polda Papua Barat Daya, Polda Jawa Timur, Polda Jawa Tengah, dan Polda Aceh.",
-    "Dalam klaster Papua, penyidik menangkap delapan tersangka dan mengidentifikasi 41 akun, terdiri dari 27 akun asli dan 14 akun anonim, dengan rincian 39 akun personal dan dua akun grup. Selain itu, terdapat dua akun pendukung separatis Papua Merdeka. Dua orang masih berstatus daftar pencarian orang, yakni Sebby Sambom, juru bicara Tentara Pembebasan Nasional Papua Barat-Organisasi Papua Merdeka, dan AU, pemilik akun Facebook Green Papua Central Collective. Keduanya diduga menjadi pihak yang pertama kali menyebarkan kabar bohong bahwa 18 mahasiswa Papua tewas di Kendari, kabar yang menurut penyidik tidak benar dan memicu kerusuhan.",
-    "Dalam klaster Malang, penyidik menangkap enam tersangka, yakni MAH berusia 19 tahun, FAH berusia 25 tahun, ALS berusia 28 tahun, RAA berusia 20 tahun, MAP berusia 19 tahun, dan MRA berusia 19 tahun. Perkara itu terdiri dari enam laporan polisi dan melibatkan empat platform, yakni Instagram, WhatsApp, Reddit, dan TikTok. Para tersangka diduga mengamplifikasi tiga isu palsu, yakni tersangka pengeroyokan yang disebut boleh mengikuti ujian sekolah, rumah tersangka yang disebut dijaga mobil patroli polisi, dan warga yang disebut tertabrak mobil dinas polisi. Penyebar awal yang menggunakan akun Intelpolis 86 ikut ditangkap, dan akun itu memiliki kanal WhatsApp dengan hampir seribu anggota.",
-    "Data Polri per 4 Desember 2026 mencatat dampak kerusuhan di Papua berupa 62 orang meninggal dunia, 69 orang luka-luka, 11.111 orang mengungsi, dan sekitar 277 bangunan rusak, serta 95 kendaraan roda dua dan 23 kendaraan roda empat rusak. Secara keseluruhan, kerusuhan di Kendari dan Papua menewaskan 64 orang, terdiri dari 62 orang di Papua dan dua orang di Kendari. Penyidik masih menelusuri kemungkinan adanya tersangka lain serta pihak yang memerintahkan penyebaran hoaks tersebut, dan menegaskan patroli siber berjalan 24 jam untuk memantau ruang digital.",
-    "Para tersangka dijerat dengan sejumlah pasal, antara lain Pasal 45A ayat 2 juncto Pasal 28 ayat 2 Undang-Undang Nomor 1 Tahun 2024 tentang Informasi dan Transaksi Elektronik, serta sejumlah pasal dalam Undang-Undang Nomor 1 Tahun 2023 tentang KUHP, yakni Pasal 246, 247, 263, dan 264. Polri mengimbau masyarakat untuk tidak menyebarkan kabar yang belum terverifikasi, terutama yang berkaitan dengan isu sensitif seperti kerusuhan dan korban jiwa, dan meminta warga memeriksa informasi melalui jalur resmi sebelum membagikannya. Penyidikan terhadap jaringan ini masih berjalan, termasuk pengejaran terhadap dua orang yang masih berstatus daftar pencarian orang."
-   ],
-   "source": "TribrataNews Polri, Saibumi.id, LensaHukum",
-   "sourceUrl": "https://tribratanews.polri.go.id/article/polri-tangkap-14-pemilik-akun-medsos-penyebar-hoaks-dan-provokasi-kerusuhan-malang-papua",
-   "sumber_lengkap": [
-    "TribrataNews Polri: https://tribratanews.polri.go.id/article/polri-tangkap-14-pemilik-akun-medsos-penyebar-hoaks-dan-provokasi-kerusuhan-malang-papua",
-    "Saibumi.id: https://saibumi.id/polri-tangkap-14-pemilik-akun-medsos-penyebar-hoaks-dan-provokasi-kerusuhan-malang-papua",
-    "LensaHukum: https://lensahukum.co.id/polri-14-tersangka-hoaks-malang-papua"
+    "Sidang pleidoi kasus dugaan korupsi kuota haji berakhir pada Selasa dini hari setelah berjalan selama 17,5 jam di Pengadilan Tipikor Jakarta Pusat. Sidang dimulai Senin, 7 Desember 2026 pukul 09.00 WIB dan baru selesai Selasa, 8 Desember 2026 pukul 02.30 WIB. Terdakwa Yaqut Cholil Qoumas membantah menerima fee dan mengklaim ada tangan tak terlihat di balik kasusnya, lalu meminta majelis hakim membebaskannya. Durasi sidang yang menembus tengah malam itu menjadi salah satu pleidoi terpanjang dalam perkara korupsi yang disidangkan tahun ini.",
+    "Perkara ini menyeret empat terdakwa, yakni Yaqut Cholil Qoumas, Ishfah Abidal Aziz yang dikenal sebagai Gus Alex, Ismail Adham dari Maktour, dan Asrul Aziz Taba dari Kesthuri yang berusia 77 tahun. Kerugian negara yang didakwakan mencapai Rp622.090.207.166,41. Angka kerugian sebesar itu menempatkan perkara kuota haji ini di antara perkara korupsi dengan nilai kerugian terbesar yang ditangani pengadilan tahun ini.",
+    "Dalam pleidoinya, Yaqut membantah menerima 271.500 dolar Amerika Serikat dan membantah menyiapkan 1 juta dolar Amerika Serikat untuk Panitia Khusus Haji DPR 2024. Ia mengklaim ada pihak tak terlihat yang mengatur perkara ini dari belakang layar. Klaim tentang tangan tak terlihat itu menjadi bagian yang paling disorot dari pleidoi maraton tersebut. Yaqut meminta majelis hakim membebaskannya dari seluruh dakwaan jaksa.",
+    "Jaksa penuntut umum sebelumnya menuntut Yaqut dan Gus Alex masing-masing tujuh tahun enam bulan penjara ditambah denda Rp300 juta. Asrul Aziz Taba dituntut empat tahun penjara dengan denda Rp300 juta. Pleidoi Gus Alex sendiri sempat tertunda karena alasan kesehatan dan dijadwalkan dilanjutkan pada Selasa, 8 Desember pukul 11.00 WIB. Tahapan sidang berikutnya adalah replik jaksa pada 9 Desember dan duplik pada 11 Desember 2026.",
+    "Sidang maraton ini menunjukkan betapa panjang dan rumitnya perkara kuota haji. Pleidoi yang dibacakan hingga dini hari memberi gambaran betapa banyak hal yang ingin disampaikan para terdakwa untuk membela diri. Kini giliran jaksa yang akan menyampaikan replik, lalu para terdakwa mendapat kesempatan terakhir lewat duplik sebelum majelis hakim menjatuhkan putusan."
    ]
   },
   {
-   "slug": "bsu-dipangkas-rp600-ribu",
-   "cat": "Ekonomi",
-   "title": "BSU 2026 Dipangkas Jadi Rp600 Ribu",
-   "excerpt": "Turun dari Rp900 ribu; KSPI protes.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bsu-dipangkas-rp600-ribu.jpg",
-   "alt": "Pekerja pabrik berhelm berjalan keluar dari pabrik modern, langit biru cerah",
-   "score": 8,
-   "body": [
-    "Bantuan Subsidi Upah tahun 2026 resmi dipangkas dari Rp900.000 menjadi Rp600.000. Ketentuan itu diatur dalam Peraturan Menteri Ketenagakerjaan Nomor 18 Tahun 2026, perubahan ketiga atas Permenaker Nomor 10 Tahun 2022, yang ditetapkan dan diundangkan pada 4 Desember 2026. Pasal 6 ayat 1 peraturan tersebut menyatakan BSU sebesar Rp600.000 dibayar sekaligus satu kali, menggantikan skema lama yang diatur dalam Permenaker Nomor 16 Tahun 2026, yakni Rp300.000 per bulan selama tiga bulan dengan total Rp900.000.",
-    "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo menjelaskan pemangkasan itu terjadi karena pemerintah harus memenuhi tahapan tata kelola sebelum menyalurkan bantuan, sehingga BSU belum dapat disalurkan pada Oktober 2026. Dalam rapat koordinasi kementerian dan lembaga di bawah Kemenko Perekonomian, disepakati bantuan diberikan untuk dua bulan, yakni November dan Desember 2026. Menurut Dradjad, Rp600.000 itu setara tambahan Rp50.000 per bulan untuk menutupi selisih upah riil akibat inflasi sebesar 3,19 persen, dan dinilai masih memadai untuk menjaga daya beli pekerja dengan upah di bawah rata-rata nasional.",
-    "Syarat penerima BSU tetap diatur dalam peraturan tersebut. Penerima harus warga negara Indonesia yang memiliki Nomor Induk Kependudukan, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dan bergaji maksimal Rp3.500.000 per bulan, kecuali pekerja di wilayah yang memiliki upah minimum lebih tinggi sesuai ketentuan peraturan. Aparatur sipil negara, anggota TNI, dan anggota Polri dikecualikan dari penerima bantuan ini. Kementerian Ketenagakerjaan mengimbau pekerja memeriksa persyaratan dan hanya mengikuti informasi resmi, antara lain melalui laman bsu.kemnaker.go.id dan pusat layanan di nomor 1500 630.",
-    "Presiden KSPI Said Iqbal, yang juga Presiden Partai Buruh dan Penasihat Khusus Presiden Bidang Ketenagakerjaan dan Kesejahteraan Buruh, menyatakan akan menyurati Menteri Ketenagakerjaan dan Menteri Koordinator Bidang Perekonomian, bahkan melapor langsung kepada Presiden Prabowo melalui Menteri Sekretaris Negara Prasetyo Hadi. Langkah itu diambil karena KSPI menilai pemangkasan BSU memberatkan pekerja di tengah tekanan ekonomi. Said mempertanyakan alasan perubahan itu, sebab Menko Perekonomian sebelumnya menyampaikan BSU sebesar Rp900.000, sementara Menteri Ketenagakerjaan kemudian menyebut angka Rp600.000.",
-    "KSPI dan Partai Buruh juga memproyeksikan pekerja yang terdampak pemutusan hubungan kerja bisa mencapai 100 ribu orang hingga akhir 2026, namun angka itu merupakan klaim KSPI dan berbeda dari data resmi Kementerian Ketenagakerjaan. Perdebatan soal BSU ini diperkirakan berlanjut karena menyangkut 13,3 juta pekerja penerima bantuan. Pemerintah perlu menjelaskan alasan perubahan skema secara terbuka agar tidak menimbulkan kesalahpahaman di kalangan pekerja, sementara serikat pekerja menuntut agar besaran BSU dikembalikan sesuai rencana awal. Perkembangan lanjutan akan terlihat dari respons pemerintah terhadap surat dan laporan yang akan disampaikan KSPI."
-   ],
-   "source": "Bloomberg Technoz, InvestorTrust, Majalah Nurani",
-   "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129905/bsu-2026-kena-pangkas-jadi-rp600-ribu-cek-syarat-penerima",
-   "sumber_lengkap": [
-    "Bloomberg Technoz: https://www.bloombergtechnoz.com/detail-news/129905/bsu-2026-kena-pangkas-jadi-rp600-ribu-cek-syarat-penerima",
-    "InvestorTrust: https://investortrust.id/macro/124788/said-iqbal-minta-pemerintah-batalkan-rencana-potong-bsu-2026-jadi-rp-600000",
-    "InvestorTrust: https://investortrust.id/macro/124828/wamenko-perekonomian-jawab-alasan-turunnya-nilai-bsu-menjadi-rp-600000",
-    "Majalah Nurani: https://majalahnurani.com/2026/12/07/buruh-protes-bsu-rp900-ribu-dipangkas-jadi-rp600-ribu/"
-   ]
-  },
-  {
-   "slug": "tahu-tempe-mogok-3-hari",
-   "cat": "Ekonomi",
-   "title": "Perajin Tahu-Tempe Mogok 3 Hari",
-   "excerpt": "Mogok Jabar 8-10 Desember; Mentan janji beres 2 hari.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tahu-tempe-mogok-3-hari.jpg",
-   "alt": "Kios tahu-tempe tradisional dengan tumpukan tahu putih dan tempe, pasar pagi",
-   "score": 8,
-   "body": [
-    "Perajin tahu dan tempe di Jawa Barat memulai mogok produksi selama tiga hari, dari 8 sampai 10 Desember 2026, sebagai protes atas melonjaknya harga kedelai. Mogok ini diperkirakan berdampak pada pasokan tahu dan tempe di pasar-pasar Jawa Barat, karena lebih dari 200 dari 700 sampai 1.000 pabrik di provinsi itu diprediksi berhenti berproduksi selama mogok berlangsung. Keputusan mogok diambil Paguyuban Perajin Tahu dan Tempe Jawa Barat dalam musyawarah pada 30 November 2026, dan perajin di DKI Jakarta akan menyusul dengan mogok pada 14 sampai 16 Desember 2026.",
-    "Harga kedelai di tingkat perajin rata-rata mencapai Rp12.405 per kilogram per 4 Desember 2026, menurut laporan Gabungan Koperasi Produsen Tempe Tahu Indonesia atau Gakoptindo dari 19 provinsi. Angka itu berada 3,38 persen di atas Harga Acuan Penjualan kedelai impor sebesar Rp12.000 per kilogram, dan naik jauh dari kisaran normal sekitar Rp8.000 per kilogram. Di tingkat grosir, harga kedelai tercatat Rp11.900 per kilogram, sedangkan di tingkat pengecer harganya berada pada rentang Rp12.050 sampai Rp12.100 per kilogram. Kenaikan juga terjadi pada bahan pendukung, seperti plastik kemasan yang naik dari sekitar Rp30.000 menjadi Rp50.000 sampai Rp60.000 per kilogram.",
-    "Penyebab mahalnya kedelai antara lain nilai tukar rupiah yang terus melemah terhadap dolar Amerika Serikat, sementara sebagian besar kedelai untuk tahu dan tempe masih diimpor. Harga kontrak berjangka kedelai di Chicago Board of Trade juga naik dari 10,31 dolar Amerika Serikat per bushel pada akhir 2025 menjadi 12,58 dolar Amerika Serikat per bushel pada 4 Desember 2026, atau naik 22,02 persen. Di DKI Jakarta, tahapan mogok dilakukan bertahap, yakni perajin tidak merebus kedelai pada 11 sampai 13 Desember 2026, lalu berhenti berjualan pada 14 sampai 16 Desember 2026. Ketua DPR Puan Maharani mendesak pemerintah segera berdialog dengan perajin agar persoalan ini tidak berlarut-larut.",
-    "Pemerintah Provinsi Jawa Barat, melalui Kepala Dinas Perindustrian dan Perdagangan Nining Yuliastiani, berupaya mencegah mogok itu dengan mengumpulkan importir, distributor, paguyuban perajin, dan Badan Pangan Nasional untuk duduk bersama. Badan Pangan Nasional memastikan stok kedelai nasional aman hingga akhir 2026, dengan ketersediaan 3,11 juta ton berbanding kebutuhan 2,73 juta ton, dan menyebut kedelai masih dapat dilepas ke pasar pada kisaran Rp11.300 sampai Rp11.400 per kilogram. Untuk jangka pendek, paguyuban mengusulkan subsidi harga kedelai sekitar Rp2.000 per kilogram, sedangkan untuk jangka panjang mereka meminta pemerintah menghidupkan kembali program swasembada kedelai lokal.",
-    "Setelah mogok berakhir, perajin dijadwalkan kembali berproduksi pada 11 Desember 2026 dengan penyesuaian harga jual baru, yakni tahu naik Rp5.000 per papan dari Rp60.000 menjadi Rp65.000, dan tempe naik Rp500 sampai Rp1.000 per kilogram. Gakoptindo memperkirakan harga tahu dan tempe dapat naik sekitar 10 sampai 20 persen pada pekan sesudah mogok. Mogok perajin tahu dan tempe menjadi ujian bagi pemerintah dalam menjaga stabilitas harga pangan, karena tahu dan tempe adalah makanan sehari-hari jutaan keluarga Indonesia. Publik kini menanti apakah dialog pemerintah dengan perajin menghasilkan solusi, dan apakah harga kedelai di tingkat perajin segera turun ke kisaran normal."
-   ],
-   "source": "Bloomberg Technoz, Periskop, KuninganID",
-   "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129950/perajin-tahu-tempe-jabar-serukan-mogok-3-hari-mulai-besok",
-   "sumber_lengkap": [
-    "Bloomberg Technoz: https://www.bloombergtechnoz.com/detail-news/129950/perajin-tahu-tempe-jabar-serukan-mogok-3-hari-mulai-besok",
-    "Periskop: https://periskop.id/nasional/20261203/pengrajin-tahu-tempe-di-jabar-mogok-3-hari-pasokan-terancam-langka",
-    "KuninganID: https://kuninganid.com/kedelai-rp12405-mogok-tahu-tempe/"
-   ]
-  },
-  {
-   "slug": "bener-meriah-4489-jiwa-terdampak",
-   "cat": "Bencana",
-   "title": "Bener Meriah: 4.489 Jiwa Terdampak",
-   "excerpt": "Penanganan terkendala BBM; tanggap darurat 14 hari.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bener-meriah-4489-jiwa-terdampak.jpg",
-   "alt": "Jalan lembah pegunungan Aceh yang banjir dengan jembatan rusak, langit biru cerah",
-   "score": 8,
-   "body": [
-    "Banjir dan longsor di Kabupaten Bener Meriah, Aceh, berdampak pada 4.489 jiwa atau 2.131 kepala keluarga di tujuh kecamatan. Data Badan Nasional Penanggulangan Bencana pada Senin, 7 Desember 2026 pukul 09.30 WIB, menunjukkan jumlah terdampak naik dua kali lipat dari data sebelumnya yang mencatat 2.177 jiwa. Tujuh kecamatan yang terdampak adalah Timang Gajah, Wih Peusan, Syiah Utama, Bukit, Gajah Putih, Bener Kelipah, dan Pintu Rime Gayo.",
-    "Kerusakan yang tercatat meliputi 184 rumah rusak, terdiri dari 23 rumah rusak berat, 75 rumah rusak sedang, dan 86 rumah rusak ringan. Sebanyak 50 kepala keluarga mengungsi secara mandiri. Empat akses jalan terdampak dan tujuh jembatan terputus, sehingga sejumlah wilayah terisolasi. Hujan yang memicu bencana ini mulai turun sejak Minggu, 6 Desember 2026 pukul 01.44 WIB, dan data yang disampaikan BNPB masih bersifat sementara karena pendataan di desa-desa terpencil masih berjalan.",
-    "Pemerintah Kabupaten Bener Meriah menetapkan status tanggap darurat selama 14 hari, dari 6 sampai 19 Desember 2026, melalui Keputusan Bupati Nomor 360/603/SK/2026. Kebijakan itu selaras dengan Keputusan Gubernur Aceh Nomor 300.2/875/2026 yang menetapkan status siaga darurat bencana hidrometeorologi di Provinsi Aceh sejak 11 November 2026 hingga 31 Januari 2027. Tim gabungan yang terdiri dari BPBD, TNI, Polri, Basarnas, organisasi perangkat daerah, aparat kampung, dan relawan memprioritaskan pembukaan akses jalan yang terputus total agar bantuan dan alat berat bisa masuk ke lokasi terdampak.",
-    "Penanganan bencana menghadapi kendala utama berupa keterbatasan bahan bakar minyak dan banyaknya titik kejadian yang terjadi secara bersamaan. Hal itu disampaikan Pelaksana Tugas Kepala Pusat Data, Informasi dan Komunikasi Kebencanaan BNPB Berton Suar Pelita Panjaitan. Keterbatasan BBM menghambat mobilisasi alat berat dan kendaraan logistik ke lokasi yang jalannya terputus, sehingga pembukaan akses berjalan lebih lambat dari yang diharapkan. Banyaknya titik kejadian yang terjadi secara bersamaan membuat tim gabungan harus membagi personel dan peralatan ke berbagai lokasi sekaligus.",
-    "Bener Meriah merupakan kabupaten di dataran tinggi Gayo, Aceh, wilayah penghasil kopi yang dikelilingi perbukitan dan hutan, sehingga hujan deras pada musim hujan kerap memicu longsor. Hingga laporan ini disusun, belum ada korban jiwa yang dilaporkan dalam bencana di Bener Meriah. BNPB juga melaksanakan operasi modifikasi cuaca untuk mengurangi risiko bencana hidrometeorologi di Aceh. Pemerintah daerah bersama BNPB dan tim gabungan terus bekerja membuka akses jalan dan menyalurkan bantuan kepada warga terdampak, dan publik menanti percepatan penanganan, terutama pasokan BBM dan pembukaan jembatan yang terputus, agar bantuan bisa menjangkau seluruh kecamatan yang terdampak."
-   ],
-   "source": "Holopis, Channel9, iNews",
-   "sourceUrl": "https://holopis.com/2026/12/07/tangani-banjir-dan-longsor-di-bener-meriah-petugas-alami-banyak-kendala/",
-   "sumber_lengkap": [
-    "Holopis: https://holopis.com/2026/12/07/tangani-banjir-dan-longsor-di-bener-meriah-petugas-alami-banyak-kendala/",
-    "Channel9: https://channel9.id/4-489-jiwa-terdampak-banjir-dan-longsor-di-bener-meriah-aceh/",
-    "iNews: https://beta.inews.co.id/news/nasional/banjir-dan-longsor-terjang-bener-meriah-7-jembatan-putus-hingga-4489-warga-terdampak"
-   ]
-  },
-  {
-   "slug": "covid-perijove-belum-masuk-ri",
-   "cat": "Kesehatan",
-   "title": "Kemenkes: Varian COVID Perijove Belum Masuk RI",
-   "excerpt": "Varian PJ.2.1 belum terdeteksi di Indonesia.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/covid-perijove-belum-masuk-ri.jpg",
-   "alt": "Laboratorium rumah sakit modern dengan ilmuwan memeriksa sampel, interior terang",
-   "score": 8,
-   "body": [
-    "Kementerian Kesehatan menegaskan varian COVID-19 Perijove atau PJ.2.1 belum terdeteksi di Indonesia. Penegasan itu disampaikan pada 6 sampai 7 Desember 2026, menyusul kabar seorang warga Taiwan berusia 30-an tahun yang dinyatakan positif varian PJ.2.1 sepulang dari Indonesia. Kemenkes menyatakan situasi COVID-19 nasional masih terkendali dan surveilans genomik yang berjalan belum menemukan varian tersebut di Tanah Air.",
-    "Kasus itu diumumkan otoritas kesehatan Taiwan pada Jumat, 4 Desember 2026. Pasien adalah pria berusia 30-an tahun yang mengalami gejala ringan selama berada di Indonesia, yakni demam, batuk, sakit tenggorokan, dan hidung tersumbat pada 16 November 2026. Ia kembali ke Taiwan pada 17 November 2026 dan langsung menjalani pemeriksaan COVID-19, tetapi hasil positif baru keluar pada 27 November 2026. Juru bicara Pusat Pengendalian Penyakit Taiwan, Tseng Shu-hui, menyampaikan kasus itu sebagai temuan perdana varian PJ.2.1 di wilayah Taiwan.",
-    "Subvarian PJ.2.1 merupakan turunan dari galur Omicron JN.1 dan pertama kali ditemukan di Kanada pada Mei 2026. Varian ini dilaporkan memiliki 24 mutasi pada protein spike dibandingkan dengan varian terdekat sebelumnya. Hingga 8 November 2026, jumlah sekuens varian itu yang tercatat di pangkalan data GISAID mencapai 722 dari 18 negara, dan proporsinya naik dari 1 persen menjadi 11,6 persen dari seluruh sekuens global dalam delapan minggu. Perkembangan itu mendorong Organisasi Kesehatan Dunia memasukkan PJ.2.1 ke dalam daftar varian dalam pemantauan pada 19 November 2026, dengan penilaian risiko tambahan terhadap kesehatan masyarakat yang rendah.",
-    "Indonesia belum menerima notifikasi resmi melalui mekanisme International Health Regulations dari National Focal Point Taiwan terkait kasus tersebut. Kemenkes menjelaskan hasil surveilans genomik melalui sistem Influenza-Like Illness dan Severe Acute Respiratory Infection belum menemukan varian PJ.2.1 di Indonesia. Kemenkes mencatat subvarian dominan di Indonesia saat ini adalah XFG.5.1.7 dan RF.5, masing-masing sebesar 50 persen. Kemenkes juga melakukan pengawasan dan skrining di pintu masuk negara terhadap pelaku perjalanan luar negeri melalui deklarasi kesehatan digital All Indonesia, thermal scanner, dan observasi fisik.",
-    "Asal penularan pasien Taiwan itu masih diperselisihkan dan belum pasti. Ketua Majelis Kehormatan Perhimpunan Dokter Paru Indonesia, Prof. Tjandra Yoga Aditama, meminta penyelidikan epidemiologi yang mendalam dilakukan terlebih dahulu sebelum menghubungkan kasus ini dengan Indonesia. Menurut Tjandra, bila penyelidikan menunjukkan penularan memang terjadi di Indonesia, pemerintah perlu melakukan penelusuran kontak dan memperluas surveilans. Penelitian yang tersedia menunjukkan PJ.2.1 tidak memiliki kemampuan menghindari kekebalan tubuh yang lebih kuat dibanding varian sebelumnya, sehingga vaksin COVID-19 yang tersedia diperkirakan masih efektif. Kemenkes meminta masyarakat tetap tenang, waspada, dan menjaga perilaku hidup bersih dan sehat."
-   ],
-   "source": "LensaHukum, Bloomberg Technoz, CNA Indonesia",
-   "sourceUrl": "https://lensahukum.co.id/kemenkes-varian-covid-perijove-indonesia",
-   "sumber_lengkap": [
-    "LensaHukum: https://lensahukum.co.id/kemenkes-varian-covid-perijove-indonesia",
-    "Bloomberg Technoz: https://www.bloombergtechnoz.com/detail-news/129916/warga-taiwan-kena-covid-19-usai-dari-ri-ini-penjelasan-kemenkes",
-    "CNA Indonesia: https://www.cna.id/indonesia/varian-baru-covid-19-pj21-taiwan-indonesia-53881"
-   ]
-  },
-  {
-   "slug": "google-mozilla-tinggalkan-p-256",
+   "slug": "chrome-edge-tinggalkan-p-256",
    "cat": "Teknologi",
-   "title": "Google-Mozilla Tinggalkan Enkripsi P-256",
-   "excerpt": "Chrome berhenti percaya sertifikat P-256 mulai 15 Maret 2027.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/google-mozilla-tinggalkan-p-256.jpg",
+   "title": "Chrome-Edge Tinggalkan P-256, Microsoft Ikut Google",
+   "excerpt": "Windows cabut kepercayaan root P-256 pada 23 Februari 2027.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chrome-edge-tinggalkan-p-256.jpg",
    "alt": "Gembok hologram bercahaya di atas keyboard laptop, kantor modern terang",
+   "score": 9,
+   "body": [
+    "Setelah Google, Microsoft Edge ikut mengumumkan penghentian kepercayaan pada sertifikat otoritas berbasis enkripsi P-256. Chrome akan berhenti mempercayai kunci otoritas sertifikat ECDSA P-256 mulai 15 Maret 2027, dan situs yang masih memakai sertifikat terkait akan menampilkan peringatan satu halaman penuh. Microsoft mengikuti tenggat yang sama untuk Edge, sementara Windows akan mencabut kepercayaan terhadap root P-256 pada 23 Februari 2027. Langkah beruntun dua perusahaan besar ini menandai berakhirnya era P-256 sebagai standar enkripsi web.",
+    "Peringatan yang memicu langkah ini datang dari Badan Keamanan Nasional Amerika Serikat pada 2 Desember 2026. NSA memperingatkan adanya kemajuan kriptoanalisis berbasis kecerdasan buatan yang berpotensi melemahkan P-256. Sekitar 330 otoritas perantara dan tiga otoritas root terdampak oleh keputusan ini. Para pengelola situs dan otoritas sertifikat kini punya waktu sekitar tiga bulan untuk beralih ke standar yang lebih aman sebelum tenggat diberlakukan.",
+    "Anthropic dan OpenAI mengonfirmasi temuan kelemahan kriptografi tersebut pada 5 Desember 2026. Konfirmasi dari dua perusahaan kecerdasan buatan terkemuka itu memperkuat alasan Google dan Microsoft untuk bergerak cepat. Mozilla, pengembang Firefox, belum menetapkan tanggal pasti untuk langkah serupa. Mozilla menyatakan akan memprioritaskan X25519MLKEM768, lalu P-384, sebagai pengganti P-256. Perbedaan sikap ini menunjukkan tiap pengembang peramban punya jadwal dan prioritas migrasi masing-masing.",
+    "Penting dicatat bahwa tidak ada pihak yang membuktikan P-256 sudah praktis dibobol. Langkah Google, Microsoft, dan Mozilla bersifat pencegahan, bukan keadaan darurat. P-256 masih berfungsi seperti biasa saat ini, dan situs-situs yang memakainya belum berada dalam bahaya langsung. Namun peringatan NSA cukup serius untuk membuat industri tidak mau menunggu sampai kelemahan itu benar-benar dieksploitasi.",
+    "Bagi pengguna biasa, perubahan ini akan berjalan di balik layar. Peramban akan menangani transisi secara otomatis, dan situs yang sudah bermigrasi tidak akan menampilkan peringatan apa pun. Dampak terbesar dirasakan para pengelola situs dan otoritas sertifikat yang harus memperbarui sertifikat mereka sebelum tenggat Maret 2027. Bila tidak, pengunjung situs mereka akan menemui halaman peringatan penuh yang bisa mengusir pengguna."
+   ]
+  },
+  {
+   "slug": "ihsg-melemah-5352",
+   "cat": "Ekonomi",
+   "title": "IHSG Melemah ke 5.352,62, Transaksi Terendah Sejak 2023",
+   "excerpt": "Koreksi hari kelima; pasar reguler Rp5,62 triliun.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-melemah-5352.jpg",
+   "alt": "Lantai bursa efek modern dengan layar grafik saham merah, interior terang",
    "score": 8,
    "body": [
-    "Google dan Mozilla mengumumkan akan meninggalkan enkripsi P-256, standar kriptografi yang dipakai luas di internet. Pengumuman itu disampaikan pada 3 Desember 2026, dan ramai diberitakan media Indonesia pada Senin, 7 Desember 2026 sore. Langkah ini dipicu peringatan Badan Keamanan Nasional Amerika Serikat atau NSA pada 2 Desember 2026 soal kemajuan kriptoanalisis yang dinilai mengancam kriptografi yang dipakai luas, termasuk yang dibantu kecerdasan buatan.",
-    "Google menyatakan peramban Chrome mulai 15 Maret 2027 akan berhenti memercayai rantai sertifikat yang mengandung kunci otoritas sertifikat atau CA berkunci P-256. Artinya, situs yang sertifikatnya berantai ke CA berkunci P-256 akan mendapat peringatan satu halaman penuh bagi pengguna Chrome. Google sudah memberi tahu operator CA terkait dan menganjurkan sertifikat baru yang memenuhi standar CNSA 1.0, yakni memakai P-384, RSA-3072, atau yang lebih kuat, serta mengaktifkan skema hibrida X25519MLKEM768 untuk pertukaran kunci TLS.",
-    "Mozilla menyatakan akan menyusul langkah serupa tanpa menyebutkan tenggat waktu yang pasti. Dalam penjelasan para insinyur kriptografinya, Mozilla menyebut ada kemajuan besar dalam kriptoanalisis klasik terhadap sedikitnya satu sistem kunci publik yang dipakai luas, dan mengasumsikan sistem itu kini berada dalam jangkauan pelaku negara yang memiliki sumber daya besar. Mozilla mempercepat migrasi ke kriptografi pasca-kuantum dengan skema hibrida X25519MLKEM768 dan mengutamakan P-384 sebagai pengganti P-256. Mozilla juga menilai sertifikat Merkle Tree sebagai jalan ke depan agar jabat tangan TLS tetap cepat dan aman secara pasca-kuantum.",
-    "Skala migrasi ini sangat besar. Intermediate milik Google sendiri, WE1, menandatangani 128.396.133 sertifikat pada November 2026, dan per 5 Desember 2026 tercatat 3.358.680 sertifikat yang ditandatangani CA berkunci P-256 masih berlaku melewati 15 Maret 2027, dengan 98,5 persen di antaranya berasal dari Amazon Trust Services. Microsoft Edge mengambil langkah yang sama dengan Chrome, yakni berhenti memercayai kunci CA P-256 mulai 15 Maret 2027, termasuk untuk aplikasi berbasis WebView2. Para pengelola situs diminta segera memeriksa sertifikat mereka dan menghubungi penyedia sertifikat masing-masing sebelum batas waktu itu.",
-    "NSA menegaskan temuan yang menjadi dasar peringatan itu bukan ancaman luas yang langsung terjadi saat ini, dan belum ada bukti praktis bahwa P-256 sudah dibobol. Pernyataan bersama NSA, Kantor Direktur Siber Nasional, dan Badan Keamanan Siber dan Infrastruktur Amerika Serikat menyebut kemajuan itu tidak menimbulkan ancaman segera yang meluas terhadap kriptografi yang dipakai saat ini. Namun ancaman panen sekarang dan dekripsi nanti, yakni pengumpulan data terenkripsi hari ini untuk dibuka belakangan, dinilai menjadi lebih mendesak. Keputusan Google dan Mozilla ini menandai babak baru dalam keamanan internet, dan pengelola situs perlu menyiapkan migrasi sebelum batas waktu 15 Maret 2027, sementara pengguna internet diimbau tidak perlu panik."
-   ],
-   "source": "The Register, Crowdfund Insider, Digital Trends",
-   "sourceUrl": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-   "sumber_lengkap": [
-    "The Register: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-    "Crowdfund Insider: https://www.crowdfundinsider.com/2026/12/327361-google-and-mozilla-drop-p-256-encryption-support-after-urgent-nsa-security-alert/",
-    "Digital Trends: https://www.digitaltrends.com/computing/chrome-firefox-ai-security-threats/"
+    "Indeks Harga Saham Gabungan ditutup melemah 0,1 persen atau 5,38 poin ke level 5.352,62 pada Selasa, 8 Desember 2026. Indeks sempat menguat di sesi pertama ke 5.370,15 sebelum berbalik merah hingga penutupan. Nilai transaksi seluruh pasar hanya Rp6,24 triliun, dengan pasar reguler Rp5,62 triliun. Nilai transaksi ini tercatat sebagai yang terendah sejak 3 Januari 2023. Koreksi yang sudah berjalan lima hari beruntun ini menunjukkan pasar saham masih berada dalam tekanan. Pelemahan ini melanjutkan tren negatif yang sudah terlihat sejak awal pekan, dan pelaku pasar kini menunggu katalis baru yang bisa membalikkan arah indeks.",
+    "Perjalanan indeks sepanjang hari ini cukup bergejolak. Pada sesi pertama, IHSG sempat menguat 0,23 persen atau 12,16 poin ke 5.370,15. Namun penguatan itu tidak bertahan. Indeks berbalik arah dan terus melemah hingga penutupan. Tertinggi intraday tercatat di 5.394,83, sedangkan terendah di 5.328,1. Rentang pergerakan yang lebar ini menunjukkan tarik-menarik antara pembeli dan penjual yang cukup sengit sepanjang perdagangan.",
+    "Penutupan hari Senin, 7 Desember 2026, menjadi pembanding penting. Saat itu IHSG melemah 0,97 persen ke 5.357,99. Dengan penutupan hari ini, koreksi sudah berlangsung lima hari beruntun. Nilai transaksi yang rendah menambah catatan suram. Pasar reguler yang hanya membukukan Rp5,62 triliun menunjukkan banyak investor memilih menahan diri dan menunggu kepastian sebelum kembali masuk ke pasar.",
+    "Nilai tukar rupiah terhadap dolar Amerika Serikat juga menjadi sorotan. Dua sumber mencatat angka yang sedikit berbeda, yakni Rp18.373 per dolar Amerika Serikat menurut IDNFinancials dan Rp18.380 menurut Investor.id dan Pasardana. Perbedaan tipis ini kemungkinan disebabkan perbedaan waktu pemantauan. Angka-angka ini menunjukkan rupiah masih berada di kisaran yang lemah terhadap dolar Amerika Serikat.",
+    "Pelaku pasar kini menanti keputusan suku bunga bank sentral Amerika Serikat yang menjadi penentu arah pasar dalam beberapa hari ke depan. Selama kepastian itu belum muncul, pasar saham Indonesia diperkirakan masih bergerak hati-hati. Nilai transaksi yang rendah sejak awal 2023 menjadi pengingat bahwa minat beli investor belum pulih sepenuhnya. Penutupan di 5.352,62 menjadi level yang akan diuji lagi pada perdagangan berikutnya."
+   ]
+  },
+  {
+   "slug": "influenza-a-terkendali",
+   "cat": "Kesehatan",
+   "title": "Kemenkes: Influenza A Terkendali, Anak 0-4 Tahun Terbanyak",
+   "excerpt": "Anak 0-4 tahun 33 persen kasus; superflu bukan istilah resmi.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/influenza-a-terkendali.jpg",
+   "alt": "Laboratorium virologi modern yang terang dengan mikroskop dan tabung sampel",
+   "score": 8,
+   "body": [
+    "Kementerian Kesehatan memastikan kenaikan kasus Influenza A menjelang akhir tahun masih terkendali dan belum membebani layanan kesehatan. Anak usia nol sampai empat tahun menjadi kelompok terbanyak, mencapai 33 persen dari keseluruhan kasus influenza yang terdeteksi. Pernyataan itu disampaikan Aji Muhawarman dari Kementerian Kesehatan. Aktivitas influenza di layanan primer tercatat tingkat sedang, sedangkan di rumah sakit masih rendah. Kondisi ini menunjukkan sistem layanan kesehatan masih mampu menangani lonjakan kasus yang terjadi.",
+    "Influenza A menjadi jenis yang dominan dalam kenaikan kasus kali ini. Sebagian kecil kasus disebabkan Rhinovirus. Positivity rate surveilans sentinel mencapai 56 persen pada pekan ke-38, yakni akhir September 2026. Angka itu disampaikan Menteri Kesehatan Budi Gunadi Sadikin. Meski positivity rate tergolong tinggi, aktivitas influenza di rumah sakit tetap rendah, sehingga layanan kesehatan tidak sampai kewalahan menghadapi pasien flu.",
+    "Istilah superflu yang ramai dibicarakan di media sosial ternyata bukan istilah resmi Organisasi Kesehatan Dunia atau CDC. Istilah itu dikaitkan dengan influenza A H3N2 subclade K. Temuan subclade K di Indonesia hingga pekan ke-38 tahun 2026 hanya tercatat 22 kasus. Jumlah itu jauh di bawah 166 temuan pada 2025. Subtipe yang dominan beredar saat ini adalah A(H1N1)pdm09, bukan subclade K yang dikaitkan dengan istilah superflu.",
+    "Kementerian Kesehatan mengingatkan masyarakat untuk tetap waspada, terutama bagi keluarga yang memiliki anak balita. Kelompok usia nol sampai empat tahun yang menjadi terbanyak menunjukkan anak kecil paling rentan tertular influenza pada musim seperti ini. Pencegahan sederhana seperti menjaga kebersihan tangan, memakai masker saat sakit, dan segera memeriksakan diri bila gejala memburuk tetap menjadi langkah yang dianjurkan.",
+    "Kenaikan kasus influenza menjelang akhir tahun bukan hal baru. Setiap pergantian musim, kasus flu memang cenderung meningkat. Yang membedakan kali ini adalah perhatian publik yang besar terhadap istilah superflu yang beredar di media sosial. Kementerian Kesehatan menegaskan situasi masih terkendali dan meminta masyarakat mengacu pada informasi resmi, bukan istilah yang beredar tanpa dasar dari otoritas kesehatan dunia."
+   ]
+  },
+  {
+   "slug": "dpr-sahkan-uu-statistik-baru",
+   "cat": "Politik",
+   "title": "DPR Sahkan UU Statistik Baru dan RUU Kadin",
+   "excerpt": "Gantikan UU 1997; kuorum 327 anggota hadir.",
+   "read": "3 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-statistik-baru.jpg",
+   "alt": "Gedung DPR Senayan dengan kubah, halaman hijau, langit biru cerah",
+   "score": 8,
+   "body": [
+    "DPR mengesahkan Rancangan Undang-Undang Statistik menjadi undang-undang dalam rapat paripurna ke-14 Masa Persidangan II pada Selasa, 8 Desember 2026. Rapat dipimpin Ketua DPR Puan Maharani dengan kuorum 327 anggota hadir. Undang-undang baru ini menggantikan Undang-Undang Nomor 16 Tahun 1997 yang berlaku hampir 30 tahun. Dalam paripurna yang sama, DPR juga mengesahkan Rancangan Undang-Undang Kadin.",
+    "Undang-Undang Nomor 16 Tahun 1997 sudah berlaku sejak hampir tiga dekade lalu, jauh sebelum era data digital seperti sekarang. Selama itu, undang-undang tersebut menjadi payung hukum penyelenggaraan statistik nasional. Pengesahan undang-undang baru ini menandai pembaruan menyeluruh terhadap aturan pengelolaan data dan statistik negara. DPR menilai aturan lama sudah tidak lagi memadai untuk menjawab kebutuhan penyelenggaraan statistik di tengah pesatnya perkembangan teknologi dan kebutuhan data. Kebutuhan akan data yang akurat dan mutakhir semakin besar seiring berkembangnya kebijakan berbasis bukti di berbagai sektor. Undang-undang baru diharapkan memberi kepastian hukum bagi Badan Pusat Statistik dan lembaga lain yang mengelola data nasional.",
+    "Rancangan Undang-Undang Kadin yang disahkan dalam paripurna yang sama juga punya sejarah pembahasan tersendiri. RUU Kadin telah disepakati Komisi VI DPR pada 26 November 2026. Rancangan undang-undang itu terdiri dari 11 bab dan 23 pasal. Pengesahan dua rancangan undang-undang sekaligus dalam satu paripurna menunjukkan agenda legislasi DPR yang padat pada masa persidangan kali ini.",
+    "Kehadiran 327 anggota DPR dalam paripurna ini memenuhi kuorum pengambilan keputusan. Puan Maharani yang memimpin rapat meminta persetujuan peserta sidang sebelum mengetuk palu pengesahan. Mekanisme paripurna seperti ini menjadi penanda bahwa kedua rancangan undang-undang telah melewati pembahasan di tingkat komisi dan dinyatakan siap untuk disahkan menjadi undang-undang.",
+    "Dengan disahkannya kedua undang-undang ini, pemerintah dan DPR kini punya landasan hukum baru di dua bidang sekaligus, yakni penyelenggaraan statistik nasional dan kelembagaan Kamar Dagang dan Industri. Tahap berikutnya adalah implementasi aturan turunan yang akan mengatur pelaksanaan kedua undang-undang tersebut di lapangan. Publik dan pelaku usaha akan menunggu bagaimana aturan baru ini diterjemahkan dalam kebijakan yang lebih teknis."
    ]
   }
  ],
  "categories": {
   "Politik": [
+   {
+    "slug": "dpr-sahkan-uu-statistik-baru",
+    "title": "DPR Sahkan UU Statistik Baru dan RUU Kadin",
+    "summary": "DPR sahkan UU Statistik baru gantikan UU 16/1997; RUU Kadin juga disahkan.",
+    "source": "Ifakta",
+    "sourceUrl": "https://ifakta.co/2026/12/08/dpr-sahkan-uu-statistik-baru-pengelolaan-data-nasional/",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 8,
+    "body": [
+     "DPR mengesahkan Rancangan Undang-Undang Statistik menjadi undang-undang dalam rapat paripurna ke-14 Masa Persidangan II pada Selasa, 8 Desember 2026. Rapat dipimpin Ketua DPR Puan Maharani dengan kuorum 327 anggota hadir. Undang-undang baru ini menggantikan Undang-Undang Nomor 16 Tahun 1997 yang berlaku hampir 30 tahun. Dalam paripurna yang sama, DPR juga mengesahkan Rancangan Undang-Undang Kadin.",
+     "Undang-Undang Nomor 16 Tahun 1997 sudah berlaku sejak hampir tiga dekade lalu, jauh sebelum era data digital seperti sekarang. Selama itu, undang-undang tersebut menjadi payung hukum penyelenggaraan statistik nasional. Pengesahan undang-undang baru ini menandai pembaruan menyeluruh terhadap aturan pengelolaan data dan statistik negara. DPR menilai aturan lama sudah tidak lagi memadai untuk menjawab kebutuhan penyelenggaraan statistik di tengah pesatnya perkembangan teknologi dan kebutuhan data. Kebutuhan akan data yang akurat dan mutakhir semakin besar seiring berkembangnya kebijakan berbasis bukti di berbagai sektor. Undang-undang baru diharapkan memberi kepastian hukum bagi Badan Pusat Statistik dan lembaga lain yang mengelola data nasional.",
+     "Rancangan Undang-Undang Kadin yang disahkan dalam paripurna yang sama juga punya sejarah pembahasan tersendiri. RUU Kadin telah disepakati Komisi VI DPR pada 26 November 2026. Rancangan undang-undang itu terdiri dari 11 bab dan 23 pasal. Pengesahan dua rancangan undang-undang sekaligus dalam satu paripurna menunjukkan agenda legislasi DPR yang padat pada masa persidangan kali ini.",
+     "Kehadiran 327 anggota DPR dalam paripurna ini memenuhi kuorum pengambilan keputusan. Puan Maharani yang memimpin rapat meminta persetujuan peserta sidang sebelum mengetuk palu pengesahan. Mekanisme paripurna seperti ini menjadi penanda bahwa kedua rancangan undang-undang telah melewati pembahasan di tingkat komisi dan dinyatakan siap untuk disahkan menjadi undang-undang.",
+     "Dengan disahkannya kedua undang-undang ini, pemerintah dan DPR kini punya landasan hukum baru di dua bidang sekaligus, yakni penyelenggaraan statistik nasional dan kelembagaan Kamar Dagang dan Industri. Tahap berikutnya adalah implementasi aturan turunan yang akan mengatur pelaksanaan kedua undang-undang tersebut di lapangan. Publik dan pelaku usaha akan menunggu bagaimana aturan baru ini diterjemahkan dalam kebijakan yang lebih teknis."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-statistik-baru.jpg"
+   },
    {
     "slug": "mpr-3-skenario-pilih-wapres",
     "title": "MPR Siapkan 3 Skenario Pilih Wapres",
@@ -329,26 +289,27 @@
      "Sinyal dukungan PDIP kepada Sugiono menjadi perkembangan penting dalam dinamika pemilihan wakil presiden di MPR. Dengan 110 suara yang disebut akan bulat, dukungan PDIP dapat berpengaruh besar pada hasil pemilihan pada 11 Desember mendatang. Kini perhatian tertuju pada arahan Megawati yang akan disampaikan Puan pekan depan, yang akan memastikan sikap resmi PDIP dalam pemilihan calon wakil presiden ini."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pdip-dukung-sugiono-wapres.jpg"
-   },
-   {
-    "slug": "ruu-pidana-mati-eksekusi-30-hari",
-    "title": "RUU Pidana Mati: Eksekusi Maksimal 30 Hari, 683 Terpidana Menanti",
-    "summary": "Pemerintah dan DPR sepakat dalam Panja Komisi III: eksekusi pidana mati paling lama 30 hari setelah terpidana menerima pemberitahuan, dan terpidana baru bisa dieksekusi bila melakukan pidana baru selama masa percobaan 10 tahun; ada 683 terpidana mati di Indonesia.",
-    "source": "Samudra Fakta",
-    "sourceUrl": "https://samudrafakta.com/",
-    "time": "05 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 8,
-    "body": [
-     "Pemerintah dan DPR sepakat dalam Panja Komisi III DPR pada Kamis, 3 Desember 2026, soal Rancangan Undang-Undang tentang Tata Cara Pelaksanaan Pidana Mati. RUU ini amanat Pasal 102 Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana dan pengganti Peraturan Presiden Nomor 2 Tahun 1964. Kesepakatan utamanya, eksekusi paling lama 30 hari setelah terpidana menerima pemberitahuan, sesuai usulan Wakil Menteri Hukum Edward Omar Sharif Hiariej.",
-     "Usulan awal pemerintah adalah 3 hari. Pada 24 November muncul opsi 30 hari sejak Jaksa Agung menetapkan eksekusi, lalu pada 1 Desember opsi pemberitahuan 7 hari sebelum eksekusi. PDIP dan Golkar sempat mengusulkan 14 hari, namun pemerintah menilai terlalu lama. Kesepakatan akhirnya menetapkan 30 hari setelah pemberitahuan diterima terpidana.",
-     "Panja juga menyepakati tolok ukur kelakuan baik. Terpidana dinyatakan berkelakuan baik bila selama masa percobaan 10 tahun tidak melakukan tindak pidana baru yang diancam penjara minimal 5 tahun. Usulan Ketua Komisi III, Habiburokhman, itu disetujui pemerintah. Metode eksekusi tetap regu tembak sebagai cara utama, sesuai kesepakatan 1 Desember pada DIM 117 Pasal 17 ayat 1, dengan peluang cara lain yang lebih manusiawi kelak.",
-     "RUU ini juga mengatur penundaan eksekusi bagi perempuan hamil, ibu menyusui, dan orang dengan gangguan jiwa, serta mewajibkan Kejaksaan memublikasikan pelaksanaan putusan di laman resmi Kejagung. Tercatat 683 terpidana mati di Indonesia per 6 Oktober 2026. RUU ini memuat 200 daftar inventarisasi masalah batang tubuh, 113 tetap, 63 substansi, 17 redaksional, dan 7 substansi baru, plus 66 penjelasan. Semua ini kesepakatan tingkat Panja, dan RUU belum disahkan, sehingga aturan ini belum berlaku."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ruu-pidana-mati-eksekusi-30-hari.jpg"
    }
   ],
   "Ekonomi": [
+   {
+    "slug": "ihsg-melemah-5352",
+    "title": "IHSG Melemah ke 5.352,62, Transaksi Terendah Sejak 2023",
+    "summary": "IHSG turun 0,1 persen ke 5.352,62; nilai transaksi terendah sejak 2023.",
+    "source": "IDNFinancials",
+    "sourceUrl": "https://www.idnfinancials.com/id/news/72904/transaksi-di-saham-ri-terendah-sejak-2023-ihsg-melemah-0-1",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 8,
+    "body": [
+     "Indeks Harga Saham Gabungan ditutup melemah 0,1 persen atau 5,38 poin ke level 5.352,62 pada Selasa, 8 Desember 2026. Indeks sempat menguat di sesi pertama ke 5.370,15 sebelum berbalik merah hingga penutupan. Nilai transaksi seluruh pasar hanya Rp6,24 triliun, dengan pasar reguler Rp5,62 triliun. Nilai transaksi ini tercatat sebagai yang terendah sejak 3 Januari 2023. Koreksi yang sudah berjalan lima hari beruntun ini menunjukkan pasar saham masih berada dalam tekanan. Pelemahan ini melanjutkan tren negatif yang sudah terlihat sejak awal pekan, dan pelaku pasar kini menunggu katalis baru yang bisa membalikkan arah indeks.",
+     "Perjalanan indeks sepanjang hari ini cukup bergejolak. Pada sesi pertama, IHSG sempat menguat 0,23 persen atau 12,16 poin ke 5.370,15. Namun penguatan itu tidak bertahan. Indeks berbalik arah dan terus melemah hingga penutupan. Tertinggi intraday tercatat di 5.394,83, sedangkan terendah di 5.328,1. Rentang pergerakan yang lebar ini menunjukkan tarik-menarik antara pembeli dan penjual yang cukup sengit sepanjang perdagangan.",
+     "Penutupan hari Senin, 7 Desember 2026, menjadi pembanding penting. Saat itu IHSG melemah 0,97 persen ke 5.357,99. Dengan penutupan hari ini, koreksi sudah berlangsung lima hari beruntun. Nilai transaksi yang rendah menambah catatan suram. Pasar reguler yang hanya membukukan Rp5,62 triliun menunjukkan banyak investor memilih menahan diri dan menunggu kepastian sebelum kembali masuk ke pasar.",
+     "Nilai tukar rupiah terhadap dolar Amerika Serikat juga menjadi sorotan. Dua sumber mencatat angka yang sedikit berbeda, yakni Rp18.373 per dolar Amerika Serikat menurut IDNFinancials dan Rp18.380 menurut Investor.id dan Pasardana. Perbedaan tipis ini kemungkinan disebabkan perbedaan waktu pemantauan. Angka-angka ini menunjukkan rupiah masih berada di kisaran yang lemah terhadap dolar Amerika Serikat.",
+     "Pelaku pasar kini menanti keputusan suku bunga bank sentral Amerika Serikat yang menjadi penentu arah pasar dalam beberapa hari ke depan. Selama kepastian itu belum muncul, pasar saham Indonesia diperkirakan masih bergerak hati-hati. Nilai transaksi yang rendah sejak awal 2023 menjadi pengingat bahwa minat beli investor belum pulih sepenuhnya. Penutupan di 5.352,62 menjadi level yang akan diuji lagi pada perdagangan berikutnya."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-melemah-5352.jpg"
+   },
    {
     "slug": "tahu-tempe-mogok-3-hari",
     "title": "Perajin Tahu-Tempe Mogok 3 Hari",
@@ -468,26 +429,45 @@
      "Danantara Investment Management juga menandatangani nota kesepahaman dengan Stonepeak, investor infrastruktur asal Amerika Serikat, pada 3 Desember. Kesepakatan nyata yang ditandatangani pada hari pembukaan forum itu sendiri bernilai lebih dari US$3 miliar, menurut The Jakarta Post. Angka US$194 miliar itu adalah nilai komitmen lewat nota kesepahaman, bukan uang yang sudah masuk, sehingga realisasinya masih bergantung pada tindak lanjut dari masing-masing kesepakatan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/danantara-rp3572-triliun.jpg"
-   },
-   {
-    "slug": "emas-antam-2525000",
-    "title": "Emas Antam Naik ke Rp2.525.000 per Gram",
-    "summary": "Harga emas batangan Antam naik Rp20.000 menjadi Rp2.525.000 per gram pada Jumat 4 Desember, sementara harga buyback melesat Rp53.000 ke Rp2.224.000 per gram. Proyeksi analis soal harga Sabtu adalah perkiraan, bukan harga resmi.",
-    "source": "Investor.id",
-    "sourceUrl": "https://investor.id/market/464472/harga-emas-antam-antm-meroketbuyback-langsung-melompat-rp-53000",
-    "time": "05 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Harga emas batangan Antam naik Rp20.000 menjadi Rp2.525.000 per gram pada Jumat, 4 Desember 2026, berdasarkan harga yang tercantum di laman Logam Mulia. Kenaikan ini melanjutkan tren positif sehari sebelumnya, ketika harga emas naik Rp10.000 menjadi Rp2.505.000 per gram pada Kamis.",
-     "Kenaikan yang lebih besar terjadi pada harga buyback atau harga beli kembali. Buyback emas Antam melesat Rp53.000 menjadi Rp2.224.000 per gram pada Jumat. Untuk pecahan lain, harga emas 0,5 gram tercatat Rp1.312.500, 5 gram Rp12.400.000, 10 gram Rp24.745.000, 100 gram Rp246.712.000, dan 1.000 gram Rp2.465.600.000.",
-     "Dalam sepekan terakhir, harga emas Antam bergerak dalam rentang Rp2.495.000 hingga Rp2.525.000 per gram, sedangkan dalam sebulan terakhir rentangnya Rp2.495.000 hingga Rp2.565.000 per gram. Pergerakan ini menunjukkan harga emas masih berada di kisaran tinggi setelah sempat menyentuh level yang lebih tinggi pada November.",
-     "Direktur Traze Andalan Futures Ibrahim Assuaibi yang dikutip Investor Daily pada Jumat, 4 Desember, memperkirakan harga emas berpotensi melemah ke Rp2.400.000 pada Sabtu, 5 Desember, tetapi peluang menguat ke level resistance Rp2.600.000 tetap terbuka. Perlu dicatat, angka Rp2,4 juta dan Rp2,6 juta itu adalah perkiraan analis, bukan harga resmi yang sudah terjadi, sehingga pembeli sebaiknya memantau harga terbaru di laman Logam Mulia sebelum bertransaksi."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/emas-antam-2525000.jpg"
    }
   ],
   "Hukum": [
+   {
+    "slug": "pleidoi-maraton-175-jam",
+    "title": "Pleidoi Maraton 17,5 Jam: Yaqut Klaim Ada Invisible Hand",
+    "summary": "Sidang pleidoi kuota haji berjalan 17,5 jam; Yaqut membantah menerima fee.",
+    "source": "Samudra Fakta",
+    "sourceUrl": "https://samudrafakta.com/pleidoi-maraton-175-jam-yaqut-membantah-menerima-fee-kuota-haji/",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 9,
+    "body": [
+     "Sidang pleidoi kasus dugaan korupsi kuota haji berakhir pada Selasa dini hari setelah berjalan selama 17,5 jam di Pengadilan Tipikor Jakarta Pusat. Sidang dimulai Senin, 7 Desember 2026 pukul 09.00 WIB dan baru selesai Selasa, 8 Desember 2026 pukul 02.30 WIB. Terdakwa Yaqut Cholil Qoumas membantah menerima fee dan mengklaim ada tangan tak terlihat di balik kasusnya, lalu meminta majelis hakim membebaskannya. Durasi sidang yang menembus tengah malam itu menjadi salah satu pleidoi terpanjang dalam perkara korupsi yang disidangkan tahun ini.",
+     "Perkara ini menyeret empat terdakwa, yakni Yaqut Cholil Qoumas, Ishfah Abidal Aziz yang dikenal sebagai Gus Alex, Ismail Adham dari Maktour, dan Asrul Aziz Taba dari Kesthuri yang berusia 77 tahun. Kerugian negara yang didakwakan mencapai Rp622.090.207.166,41. Angka kerugian sebesar itu menempatkan perkara kuota haji ini di antara perkara korupsi dengan nilai kerugian terbesar yang ditangani pengadilan tahun ini.",
+     "Dalam pleidoinya, Yaqut membantah menerima 271.500 dolar Amerika Serikat dan membantah menyiapkan 1 juta dolar Amerika Serikat untuk Panitia Khusus Haji DPR 2024. Ia mengklaim ada pihak tak terlihat yang mengatur perkara ini dari belakang layar. Klaim tentang tangan tak terlihat itu menjadi bagian yang paling disorot dari pleidoi maraton tersebut. Yaqut meminta majelis hakim membebaskannya dari seluruh dakwaan jaksa.",
+     "Jaksa penuntut umum sebelumnya menuntut Yaqut dan Gus Alex masing-masing tujuh tahun enam bulan penjara ditambah denda Rp300 juta. Asrul Aziz Taba dituntut empat tahun penjara dengan denda Rp300 juta. Pleidoi Gus Alex sendiri sempat tertunda karena alasan kesehatan dan dijadwalkan dilanjutkan pada Selasa, 8 Desember pukul 11.00 WIB. Tahapan sidang berikutnya adalah replik jaksa pada 9 Desember dan duplik pada 11 Desember 2026.",
+     "Sidang maraton ini menunjukkan betapa panjang dan rumitnya perkara kuota haji. Pleidoi yang dibacakan hingga dini hari memberi gambaran betapa banyak hal yang ingin disampaikan para terdakwa untuk membela diri. Kini giliran jaksa yang akan menyampaikan replik, lalu para terdakwa mendapat kesempatan terakhir lewat duplik sebelum majelis hakim menjatuhkan putusan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pleidoi-maraton-175-jam.jpg"
+   },
+   {
+    "slug": "sby-mengapa-saya-disadap",
+    "title": "SBY: Mengapa Saya Disadap?",
+    "summary": "SMRC membantah terlibat survei pilpres dini pesanan tersangka; penyidik sita 86 senjata api.",
+    "source": "Tribrata News Polri",
+    "sourceUrl": "https://tribratanews.polri.go.id/article/bareskrim-sita-86-senpi-dan-21832-peluru-dalam-penyidikan-kasus-dugaan-makar",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 10,
+    "body": [
+     "Badan Reserse Kriminal Polri menemukan dokumen berisi skema pergantian presiden dan survei pemilihan presiden dini dalam penyidikan kasus dugaan makar. Temuan itu diungkap penyidik setelah menggeledah 42 lokasi di sejumlah daerah dan menyita 86 pucuk senjata api serta 21.832 butir peluru tajam. Lembaga survei Saiful Mujani Research and Consulting membantah terlibat dalam survei pesanan yang ditemukan penyidik tersebut. Di sisi lain, mantan Presiden Susilo Bambang Yudhoyono mempertanyakan mengapa namanya disebut menjadi salah satu sasaran penyadapan.",
+     "Rincian barang bukti yang disita penyidik terbilang besar. Selain 86 senjata api dan 21.832 peluru tajam, penyidik juga menyita 24 butir peluru karet. Senjata itu berasal dari sejumlah pihak yang diperiksa, yakni 19 pucuk dari tersangka berinisial LSP, 16 pucuk dari tersangka TK, tiga pucuk dari tersangka SU, dua pucuk dari tersangka ASN, dan 37 pucuk dari saksi berinisial DM. Penyidik juga menyita uang tunai Rp3,2 miliar, 156.500 dolar Amerika Serikat, 221.200 dolar Singapura, dan 61.264 baht. Lima mobil dan sembilan sepeda motor yang diduga dipakai tim pengintai turut disita sebagai barang bukti.",
+     "Dokumen yang ditemukan penyidik memuat dua skenario pergantian presiden, yakni skenario mangkat dan skenario pemakzulan. Penyidik juga menemukan survei pesanan LSP yang dilakukan pada 14 sampai 24 Juli 2026 dengan pertanyaan berbunyi bagaimana apabila dilakukan pemilihan presiden saat ini. SMRC membantah terlibat dalam survei itu dan menegaskan survei pesanan tersebut bukan produk lembaganya. Bantahan ini penting karena survei pilpres dini menjadi salah satu temuan yang disorot penyidik dalam perkara ini.",
+     "SBY menyampaikan pertanyaan terbuka soal penyadapan yang disebut menyasar dirinya. Ia menyebut namanya berada pada urutan kedua sasaran sadap setelah Presiden Prabowo Subianto, disusul Megawati Soekarnoputri. Jumlah orang yang disebut menjadi korban penyadapan masih diperselisihkan. Ada versi yang menyebut 41 atau 43 orang, ada pula versi yang menyebut angka 2.000 hingga 6.000 orang. Perbedaan angka yang sangat jauh ini menunjukkan penyidikan masih menyisakan pertanyaan yang belum terjawab.",
+     "Sejauh ini penyidik telah menetapkan enam tersangka, yakni LSP, ASN, EH, SU, TK, dan II. Sebanyak 114 saksi dan lima ahli sudah diperiksa. Semua temuan ini masih berstatus dugaan penyidik dan belum menjadi putusan pengadilan. Pemilihan presiden secara konstitusional sendiri baru akan digelar pada 2029. Publik kini menunggu langkah penyidik selanjutnya, termasuk kejelasan soal survei pesanan dan daftar sasaran penyadapan yang masih simpang siur."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sby-mengapa-saya-disadap.jpg"
+   },
    {
     "slug": "14-akun-hoaks-ditangkap",
     "title": "14 Akun Hoaks Papua-Malang Ditangkap",
@@ -589,42 +569,27 @@
      "Atas dugaan perbuatannya, Reza dijerat dengan Pasal 12 huruf a atau huruf b atau Pasal 11 Undang-Undang Pemberantasan Tindak Pidana Korupsi. Penahanan ini menunjukkan bahwa KPK terus menelusuri aliran suap dalam proyek perkeretaapian yang sudah bergulir sejak 2023. Pengembangan perkara ini diharapkan dapat mengungkap pihak lain yang terlibat dalam pengaturan tender proyek jalur kereta api tersebut."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kpk-tahan-eks-ppk-kereta.jpg"
-   },
-   {
-    "slug": "bareskrim-tangkap-penyebar-hoaks-papua",
-    "title": "Bareskrim Tangkap Dua Penyebar Hoaks 18 Mahasiswa Papua Tewas",
-    "summary": "Dittipidsiber Bareskrim Polri menangkap JF dan RV yang diduga menyebarkan hoaks 18 mahasiswa Papua tewas di Kendari, klaim yang sudah dibantah Polda Sulawesi Tenggara. Keduanya ditetapkan sebagai tersangka.",
-    "source": "TribrataNews Polri",
-    "sourceUrl": "https://tribratanews.polri.go.id/article/polri-tangkap-dua-pemilik-akun-penyebar-hoaks-dan-konten-provokatif-terkait-situasi-papua-dan-kendari",
-    "time": "06 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "body": [
-     "Direktorat Tindak Pidana Siber Bareskrim Polri menangkap dua pemilik akun media sosial yang diduga menyebarkan kabar bohong tentang 18 mahasiswa Papua tewas dalam kerusuhan di Kendari, Sulawesi Tenggara. Kabar tersebut sebelumnya sudah dibantah oleh Polda Sulawesi Tenggara karena tidak sesuai dengan fakta di lapangan. Penangkapan ini diumumkan pada Jumat, 4 Desember 2026, oleh Kepala Biro Penerangan Masyarakat Polri Brigjen Trunoyudo Wisnu Andiko.",
-     "Dua orang yang ditangkap berinisial JF dan RV. JF diketahui aktif di Threads dengan nama akun @juanmarpaung99 dan memiliki sekitar 126.401 pengikut. Ia berdomisili di Bekasi Utara. Sementara itu RV aktif di platform X dengan nama akun @VitakurRonaldo dan tinggal di Pondok Labu, Jakarta Selatan. Keduanya diduga menyebarkan informasi yang tidak benar serta konten yang bersifat provokatif terkait situasi di Papua dan Kendari, sehingga penyidik menetapkan keduanya sebagai tersangka.",
-     "Atas perbuatannya, JF dijerat dengan Pasal 246 dan Pasal 247 Kitab Undang-Undang Hukum Pidana, sedangkan RV dijerat dengan Pasal 263 dan Pasal 264 KUHP. Penangkapan ini menjadi pengingat bahwa penyebaran kabar bohong di media sosial dapat berujung pada proses hukum. Polri mengimbau masyarakat untuk memeriksa kebenaran informasi sebelum membagikannya, terutama kabar yang menyangkut isu sensitif seperti kerusuhan dan keselamatan warga."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bareskrim-tangkap-penyebar-hoaks-papua.jpg"
-   },
-   {
-    "slug": "bareskrim-sita-14-kendaraan",
-    "title": "Bareskrim Sita 14 Kendaraan & 58 HP Tim Pengintai Kasus Dugaan Makar",
-    "summary": "Bareskrim Polri menyita 5 mobil, 9 motor, 3 laptop, dan 58 ponsel yang diduga dipakai tim surveilans dalam kasus dugaan makar yang menyeret mantan Kapolri Listyo Sigit dan lima perwira lainnya; kendaraan tanpa pelat nomor itu kini terparkir di Mabes Polri.",
-    "source": "AFU.id",
-    "sourceUrl": "https://afu.id/",
-    "time": "05 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 8,
-    "body": [
-     "Bareskrim Polri menyita 14 kendaraan, 3 laptop, dan 58 ponsel yang diduga dipakai tim surveilans dalam kasus dugaan makar. Barang bukti itu tiba di Bareskrim Polri Jumat, 4 Desember 2026. Direktur Tindak Pidana Umum Bareskrim, Brigjen Susatyo Purnomo Condro, menyebut 58 ponsel itu sebagai ponsel kerja yang diduga dipakai tim surveilans untuk mengintai sejumlah tokoh target penyadapan.",
-     "Kendaraan yang disita terdiri dari 5 mobil, yaitu Toyota Rush, Toyota Corolla Altis, Daihatsu Terios, Nissan Kicks, dan Honda HR-V, serta 9 sepeda motor, yaitu 4 Yamaha Aerox dan 5 Honda Vario Evo. Seluruhnya tanpa pelat nomor dan diangkut dengan derek dari 18 posko. Penyidik masih menelusuri dokumen kepemilikan kendaraan itu, yang kini terparkir di Mabes Polri.",
-     "Penyitaan ini melanjutkan barang bukti yang sudah diumumkan sebelumnya. Pada Senin, 23 November, Bareskrim memamerkan 20 bendera One Piece, 250 kaus bertuliskan all cops are bastard, 251 kaus bertuliskan Sadar Dipalak, Sadar Dibakar, Sadar Dimiskinkan, uang tunai Rp735 juta, 1 buku anev satgas, dan 39 perangkat elektronik, hasil penggeledahan di 14 titik. Pada Rabu, 2 Desember, Propam Polri juga menyerahkan senjata api beserta amunisi.",
-     "Kasus ini menyeret enam tersangka: Listyo Sigit Prabowo, Irjen Slamet Uliandi, Irjen Ahrie Sonta Nasution, Irjen Eko Hadi Santoso, Brigjen Tedjo Kusumo, dan Kombes Iman Imanuddin. Keenamnya sudah dipecat lewat sidang etik. Menurut Bareskrim, dugaan permufakatan bermula dari rapat 3 Oktober 2024, sebelum Prabowo dilantik sebagai presiden. Penyidik sudah memeriksa 71 saksi. Kasus ini masih dalam penyidikan dugaan makar, pengembangan dari dugaan penyadapan ilegal terhadap Presiden Prabowo, dan belum ada putusan pengadilan."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bareskrim-sita-14-kendaraan.jpg"
    }
   ],
   "Entertainment": [
+   {
+    "slug": "wika-salim-resmi-menikah",
+    "title": "Wika Salim Resmi Menikah, Mahar 100 Gram Emas",
+    "summary": "Wika Salim resmi menikah dengan Max Adam Kamil; mahar 100 gram emas.",
+    "source": "KapanLagi",
+    "sourceUrl": "https://www.kapanlagi.com/dangdut/wika-salim-dan-max-adam-kamil-resmi-menikah-mas-kawin-100-gram-emas-364441.html",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 9,
+    "body": [
+     "Penyanyi dangdut Wika Salim resmi menikah dengan Max Adam Kamil pada Selasa, 8 Desember 2026. Akad nikah digelar di The Tribrata, Dharmawangsa, Kebayoran Baru, Jakarta Selatan. Mahar pernikahan itu terdiri dari 100 gram emas, 812 dolar Amerika Serikat, dan Rp2.060.000 tunai. Angka 812 pada mahar itu merujuk pada tanggal pernikahan mereka, 8 Desember.",
+     "Rincian mahar tersebut menjadi sorotan karena angkanya disusun dengan makna khusus. Seratus gram emas menjadi mahar utama, sementara 812 dolar Amerika Serikat menyematkan tanggal 8 Desember dan Rp2.060.000 tunai melengkapi rangkaian mahar. Perpaduan angka-angka itu menunjukkan pernikahan ini dirancang dengan sentuhan personal. Mahar bukan sekadar kewajiban dalam akad, melainkan juga penanda tanggal yang akan selalu diingat pasangan ini.",
+     "Akad nikah dipimpin oleh wali nikah ayah Wika Salim, Agus Salim. Prosesi berlangsung di The Tribrata yang dikenal sebagai tempat acara di kawasan Dharmawangsa, Jakarta Selatan. Setelah akad, resepsi digelar dengan sekitar 200 tamu undangan. Jumlah tamu yang terbatas itu menunjukkan resepsi digelar secara intim, dihadiri keluarga dan kerabat dekat kedua mempelai. Resepsi dengan sekitar 200 tamu undangan itu digelar setelah prosesi akad selesai, dalam suasana yang hangat bersama keluarga dan kerabat dekat.",
+     "Max Adam Kamil menegaskan tidak akan membatasi karier Wika Salim setelah menikah. Pernyataan itu penting karena Wika dikenal sebagai penyanyi dangdut yang aktif tampil di berbagai panggung dan program televisi. Dukungan suami terhadap karier istri menjadi pesan yang disambut hangat oleh para penggemar. Wika pun dipastikan tetap bisa berkarya di dunia hiburan setelah menyandang status baru sebagai istri.",
+     "Pernikahan Wika Salim dan Max Adam Kamil menjadi salah satu kabar hiburan yang paling ramai dibicarakan pada Selasa ini. Kabar bahagia itu menyebar cepat di media sosial dan diberitakan sejumlah media hiburan. Bagi para penggemar, pernikahan ini menandai babak baru dalam kehidupan penyanyi yang selama ini dikenal lewat lagu-lagu dangdut dan penampilannya di layar kaca. Kabar pernikahan ini diberitakan sejumlah media hiburan pada hari yang sama, Selasa, 8 Desember 2026."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wika-salim-resmi-menikah.jpg"
+   },
    {
     "slug": "jaff-2026-pemenang",
     "title": "Desember Jani Raih Best Film, Kampia Siriah Borong 4 Piala di JAFF 2026",
@@ -745,26 +710,27 @@
      "Selain dua konser tersebut, penggemar musik juga menanti penjualan umum konser L'Arc-en-Ciel bertajuk 35th L'Anniversary TOUR di Jakarta pada 27 Maret 2027 di Stadion Madya GBK. Penjualan umum konser band rock legendaris Jepang itu dijadwalkan dibuka pada 12 Desember pukul 14.00 WIB. Para penggemar diimbau membeli tiket hanya melalui kanal resmi promotor agar terhindar dari calo dan tautan penjualan palsu."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/war-tiket-txt-westlife.jpg"
-   },
-   {
-    "slug": "avengers-doomsday-war-tiket",
-    "title": "Avengers: Doomsday, War Tiket Dimulai",
-    "summary": "Presale dibuka Jumat 4 Desember 2026 untuk tayang 16-22 Desember; CGV dan Cinepolis siapkan pemutaran 24 jam di hari pertama.",
-    "source": "Marketing.co.id",
-    "sourceUrl": "https://marketing.co.id/presale-avengers-doomsday/",
-    "time": "04 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/avengers-doomsday-war-tiket.jpg",
-    "body": [
-     "Presale film Avengers: Doomsday dibuka pada Jumat 4 Desember 2026 untuk penayangan 16 sampai 22 Desember. Film ini tayang di Indonesia pada 16 Desember 2026, dua hari lebih cepat dari Amerika Serikat yang dijadwalkan tayang pada 18 Desember. Pembukaan penjualan tiket langsung disambut antusiasme penggemar, dan sejumlah sesi awal dilaporkan habis dalam waktu singkat.",
-     "CGV menyiapkan pemutaran 24 jam di 12 lokasi pada hari pertama, antara lain Grand Indonesia, FX Sudirman, Pacific Place, Central Park, dan Paris Van Java. Cinepolis menyiapkan pemutaran 24 jam di 9 lokasi. Format yang tersedia meliputi Regular 2D, 4DX, 4DX 3D, ScreenX, dan IMAX, sehingga penonton bisa memilih pengalaman menonton sesuai keinginan dan anggaran.",
-     "Kursi Infinity Vision di The Premiere XXI seharga Rp550.000 menjadi yang paling diburu. Sesi pukul 08.00 sampai 10.00 dan pukul 12.00 sampai 14.00 pada 16 Desember langsung ludes. Film ini disutradarai Anthony dan Joe Russo, dengan Robert Downey Jr. yang tampil sebagai Doctor Doom, tokoh yang selama ini dikenal penggemar sebagai penjahat besar dalam semesta Marvel.",
-     "Daftar lokasi yang menayangkan film ini selama 24 jam masih bisa bertambah menurut pengumuman resmi dari pihak bioskop, sehingga penggemar diimbau memantau kanal resmi CGV dan Cinepolis. Tingginya permintaan pada hari pertama presale menunjukkan film ini menjadi salah satu tontonan yang paling ditunggu pada akhir tahun 2026, setelah penantian panjang penggemar sejak film Avengers terakhir."
-    ]
    }
   ],
   "Teknologi": [
+   {
+    "slug": "chrome-edge-tinggalkan-p-256",
+    "title": "Chrome-Edge Tinggalkan P-256, Microsoft Ikut Google",
+    "summary": "Microsoft Edge ikut Google tinggalkan enkripsi P-256 usai peringatan NSA.",
+    "source": "TopToolStack",
+    "sourceUrl": "https://toptoolstack.com/chrome-and-firefox-start-backing-away-from-an-encryption-standard-after-an-nsa-warning/",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 9,
+    "body": [
+     "Setelah Google, Microsoft Edge ikut mengumumkan penghentian kepercayaan pada sertifikat otoritas berbasis enkripsi P-256. Chrome akan berhenti mempercayai kunci otoritas sertifikat ECDSA P-256 mulai 15 Maret 2027, dan situs yang masih memakai sertifikat terkait akan menampilkan peringatan satu halaman penuh. Microsoft mengikuti tenggat yang sama untuk Edge, sementara Windows akan mencabut kepercayaan terhadap root P-256 pada 23 Februari 2027. Langkah beruntun dua perusahaan besar ini menandai berakhirnya era P-256 sebagai standar enkripsi web.",
+     "Peringatan yang memicu langkah ini datang dari Badan Keamanan Nasional Amerika Serikat pada 2 Desember 2026. NSA memperingatkan adanya kemajuan kriptoanalisis berbasis kecerdasan buatan yang berpotensi melemahkan P-256. Sekitar 330 otoritas perantara dan tiga otoritas root terdampak oleh keputusan ini. Para pengelola situs dan otoritas sertifikat kini punya waktu sekitar tiga bulan untuk beralih ke standar yang lebih aman sebelum tenggat diberlakukan.",
+     "Anthropic dan OpenAI mengonfirmasi temuan kelemahan kriptografi tersebut pada 5 Desember 2026. Konfirmasi dari dua perusahaan kecerdasan buatan terkemuka itu memperkuat alasan Google dan Microsoft untuk bergerak cepat. Mozilla, pengembang Firefox, belum menetapkan tanggal pasti untuk langkah serupa. Mozilla menyatakan akan memprioritaskan X25519MLKEM768, lalu P-384, sebagai pengganti P-256. Perbedaan sikap ini menunjukkan tiap pengembang peramban punya jadwal dan prioritas migrasi masing-masing.",
+     "Penting dicatat bahwa tidak ada pihak yang membuktikan P-256 sudah praktis dibobol. Langkah Google, Microsoft, dan Mozilla bersifat pencegahan, bukan keadaan darurat. P-256 masih berfungsi seperti biasa saat ini, dan situs-situs yang memakainya belum berada dalam bahaya langsung. Namun peringatan NSA cukup serius untuk membuat industri tidak mau menunggu sampai kelemahan itu benar-benar dieksploitasi.",
+     "Bagi pengguna biasa, perubahan ini akan berjalan di balik layar. Peramban akan menangani transisi secara otomatis, dan situs yang sudah bermigrasi tidak akan menampilkan peringatan apa pun. Dampak terbesar dirasakan para pengelola situs dan otoritas sertifikat yang harus memperbarui sertifikat mereka sebelum tenggat Maret 2027. Bila tidak, pengunjung situs mereka akan menemui halaman peringatan penuh yang bisa mengusir pengguna."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chrome-edge-tinggalkan-p-256.jpg"
+   },
    {
     "slug": "google-mozilla-tinggalkan-p-256",
     "title": "Google-Mozilla Tinggalkan Enkripsi P-256",
@@ -883,26 +849,27 @@
      "Gemini 4 Live Translate memangkas jeda awal terjemahan dari 3,20 detik menjadi 1,83 detik dan mendukung lebih dari 70 bahasa. Fitur ini tersedia di aplikasi Gemini, lalu menyusul di Search Live. Terjemahan global juga tersedia di Google Translate untuk Android dan iOS serta Google Meet bagi pelanggan Google AI, sehingga percakapan lintas bahasa bisa berjalan lebih alami.",
      "Teknologi ini juga hadir di Samsung Intelligent Eyewear, kacamata pintar Samsung yang dijual pada 10 Desember 2026 di Amerika Serikat dan Korea Selatan. Sementara itu, Google AI Studio menyediakan lebih dari 2.000 suara bawaan yang bisa dipakai pengembang untuk membangun aplikasi berbasis suara dengan Gemini 4 Live."
     ]
-   },
-   {
-    "slug": "chip-nvidia-diselundupkan-china",
-    "title": "Chip Nvidia Diselundupkan ke China",
-    "summary": "CEO Nvidia Jensen Huang mengakui di bawah sumpah di hadapan Komite Perbankan Senat AS, Kamis 3 Desember, bahwa chip AI perusahaannya diselundupkan ke China. Megaspeed, perusahaan komputasi awan Singapura, diduga mengalihkan chip senilai lebih dari 4,6 miliar dolar AS.",
-    "source": "Reuters",
-    "sourceUrl": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
-    "time": "04 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "body": [
-     "CEO Nvidia Jensen Huang mengakui di bawah sumpah di hadapan Komite Perbankan Senat Amerika Serikat pada Kamis, 3 Desember 2026, bahwa chip kecerdasan buatan (AI) perusahaannya diselundupkan ke China. Sidang yang berlangsung sekitar tiga jam itu menjadi titik balik, karena Huang selama bertahun-tahun membantah adanya pengalihan chip Nvidia ke China. Ia berkata, dengan menyesal, saya percaya bahwa komputer-komputer yang berisi chip kami sedang diselundupkan.",
-     "Senator Elizabeth Warren menuding Huang berbohong kepada publik, pemerintah, dan investor. Warren mengingatkan Huang pernah berkata tidak ada bukti pengalihan chip pada Mei 2025, dan menyatakan sudah menelusuri semua kekhawatiran dalam sebuah wawancara pada November 2025. Senator dari dua partai ikut menyoroti kesaksian itu, dan Senat meminta Nvidia mengawetkan semua catatan sejak 1 Januari 2023 serta memberikan konfirmasi tertulis paling lambat 10 Desember 2026.",
-     "Sorotan utama tertuju pada Megaspeed, perusahaan komputasi awan asal Singapura yang menjadi pelanggan Nvidia. Menurut Warren, Megaspeed membeli chip Nvidia senilai lebih dari 4,6 miliar dolar Amerika Serikat dan diduga mengalihkannya ke China. Huang mengaku tahu ada penyelidikan pemerintah Amerika Serikat soal Megaspeed sejak 2024. Ia juga mengaku memiliki hubungan pribadi pada 2024 hingga awal 2026 dengan Alice Huang, mantan eksekutif Megaspeed yang menurut pejabat Amerika Serikat pernah berhubungan dengan dinas intelijen China.",
-     "Sebagai tanggapan, Nvidia membentuk tiga jabatan baru, yaitu chief compliance officer, chief security officer, dan wakil presiden intelijen global, serta mengembangkan teknologi bernama Fleet Intelligence untuk melacak chip. Isu ini ikut menekan perdagangan saham-saham AI pada 3 Desember, termasuk saham Nvidia sendiri. Ada pula seruan agar Senat memanggil dewan direksi Nvidia untuk dimintai keterangan lebih lanjut."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/chip-nvidia-diselundupkan-china.jpg"
    }
   ],
   "Olahraga": [
+   {
+    "slug": "bwf-world-tour-finals-2026",
+    "title": "Tiga Wakil Indonesia Berlaga di BWF World Tour Finals Mulai Besok",
+    "summary": "Alwi Farhan, Fajar/Fikri, dan Tiwi/Fadia menjadi tiga wakil Merah Putih di Hangzhou, 9-13 Desember.",
+    "source": "SuaraGarut",
+    "sourceUrl": "https://suaragarut.id/wakil-indonesia-world-tour-finals",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 7,
+    "body": [
+     "Tiga wakil Indonesia akan berlaga di BWF World Tour Finals 2026 yang digelar di Hangzhou Olympic Sports Centre Gymnasium, China, pada 9 sampai 13 Desember 2026. Ketiga wakil Merah Putih itu adalah Alwi Farhan di tunggal putra, Fajar Alfian dan Muhammad Shohibul Fikri di ganda putra, serta Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti di ganda putri. Turnamen penutup musim ini hanya diikuti delapan pemain atau pasangan terbaik di setiap nomor berdasarkan perolehan poin sepanjang tahun.",
+     "Laga pembuka bagi ketiga wakil Indonesia dijadwalkan pada Rabu, 9 Desember 2026. Alwi Farhan akan menghadapi Victor Lai dari Kanada pada pukul 10.10 WIB. Fajar Alfian dan Muhammad Shohibul Fikri berhadapan dengan Kim Won-ho dan Seo Seung-jae dari Korea Selatan pada pukul 17.40 WIB. Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti menantang Rin Iwanaga dan Kie Nakanishi dari Jepang pada pukul 18.30 WIB. Ketiga laga itu menjadi ujian awal yang berat karena lawan-lawan yang dihadapi merupakan pasangan dan pemain papan atas dunia.",
+     "Alwi Farhan datang ke Hangzhou dengan status unggulan ketiga. Ia menjuarai dua gelar Super 500 tahun ini, yakni Indonesia Masters dan Australian Open. Dua gelar itu menjadi bukti konsistensi Alwi sepanjang musim dan modal penting menghadapi turnamen yang hanya diikuti pemain terbaik dunia. Sementara itu, Fajar dan Fikri punya catatan bagus melawan Kim dan Seo. Pasangan Indonesia itu pernah mengalahkan pasangan Korea Selatan tersebut di dua final tahun ini, yakni Japan Open dan China Open.",
+     "Babak semifinal BWF World Tour Finals 2026 dijadwalkan pada 12 Desember, sedangkan partai final digelar pada 13 Desember 2026. Bagi Indonesia, turnamen ini menjadi penutup musim yang penting setelah setahun penuh berlaga di berbagai turnamen dunia. Tiga wakil yang lolos menunjukkan Indonesia masih punya tempat di level tertinggi bulu tangkis dunia. Hasil di Hangzhou akan menjadi penanda seberapa jauh kesiapan para pemain ini menyongsong musim berikutnya.",
+     "Harapan publik Indonesia tertuju pada ketiga wakil tersebut. Alwi, Fajar dan Fikri, serta Tiwi dan Fadia membawa nama Merah Putih di turnamen yang mempertemukan para juara sepanjang musim. Laga pembuka pada Rabu akan menjadi penentu langkah awal mereka. Bila ketiganya mampu melewati fase grup, peluang Indonesia meraih gelar di turnamen penutup musim ini akan terbuka lebar."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bwf-world-tour-finals-20261208.jpg"
+   },
    {
     "slug": "rans-barito-3-2",
     "title": "RANS Nusantara Taklukkan Barito Putera 3-2 di Kanjuruhan",
@@ -1023,25 +990,27 @@
      "Laga Persik kontra Isenmulang menjadi salah satu dari empat pertandingan yang digelar pada Jumat, 4 Desember. Keempat laga itu menghasilkan total 10 gol dari tujuh pemain berbeda. Hasil akhir 4-2 ini sekaligus mengonfirmasi skor pertandingan, setelah pada malam sebelumnya sempat beredar catatan skor sementara 4-0 pada menit ke-71 yang belum final."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/quattrick-jose-enrique-persik.jpg"
-   },
-   {
-    "slug": "tottenham-imbang-fulham-1-1",
-    "title": "Tottenham 1-1 Fulham: Bergvall Selamatkan Spurs",
-    "summary": "Rodrigo Muniz bawa Fulham unggul di menit 21, Lucas Bergvall samakan skor lewat tembakan defleksi di menit 60; Tottenham naik ke peringkat 8 klasemen Liga Inggris.",
-    "source": "Publisitas",
-    "sourceUrl": "https://publisitas.id/detail/646/tottenham-imbang-1-1-dengan-fulham-dua-gol-dianulir",
-    "time": "04 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tottenham-imbang-fulham-1-1.jpg",
-    "body": [
-     "LONDON, Tottenham Hotspur hanya bermain imbang 1-1 melawan Fulham pada laga pekan ke-13 Liga Inggris yang digelar Jumat dini hari waktu Indonesia Barat di Stadion Tottenham Hotspur. Hasil ini membuat Spurs naik ke peringkat delapan klasemen, sementara Fulham memperpanjang catatan tanpa kemenangan menjadi enam laga beruntun.",
-     "Fulham unggul lebih dulu lewat Rodrigo Muniz pada menit ke-21, memanfaatkan umpan Antonee Robinson. Gol itu menjadi gol keempat Muniz dalam empat laga beruntun. Tottenham menyamakan kedudukan pada menit ke-60 lewat Lucas Bergvall yang masuk sebagai pemain pengganti di babak kedua. Tembakan Bergvall membelok setelah mengenai Calvin Bassey dan mengecoh kiper Bernd Leno, dengan Omar Marmoush sebagai pemberi umpan. Gol tersebut menjadi gol pertama Bergvall pada musim ini.",
-     "Dua gol sempat dianulir pada babak pertama, termasuk gol Sander Berge karena offside. Tottenham kini hanya menelan satu kekalahan dalam delapan laga terakhir Liga Inggris, sedangkan Fulham mencatat empat hasil imbang dan dua kekalahan dalam enam laga terakhirnya. Laga berjalan sengit hingga akhir, tetapi tidak ada gol tambahan yang tercipta setelah skor berubah menjadi 1-1."
-    ]
    }
   ],
   "Kesehatan": [
+   {
+    "slug": "influenza-a-terkendali",
+    "title": "Kemenkes: Influenza A Terkendali, Anak 0-4 Tahun Terbanyak",
+    "summary": "Kemenkes: kenaikan Influenza A terkendali; anak 0-4 tahun kelompok terbanyak.",
+    "source": "Fypmedia",
+    "sourceUrl": "https://fypmedia.id/news/kemenkes-pastikan-kasus-influenza-a-masih-terkendali-anak-jadi-kelompok-terbanyak",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 8,
+    "body": [
+     "Kementerian Kesehatan memastikan kenaikan kasus Influenza A menjelang akhir tahun masih terkendali dan belum membebani layanan kesehatan. Anak usia nol sampai empat tahun menjadi kelompok terbanyak, mencapai 33 persen dari keseluruhan kasus influenza yang terdeteksi. Pernyataan itu disampaikan Aji Muhawarman dari Kementerian Kesehatan. Aktivitas influenza di layanan primer tercatat tingkat sedang, sedangkan di rumah sakit masih rendah. Kondisi ini menunjukkan sistem layanan kesehatan masih mampu menangani lonjakan kasus yang terjadi.",
+     "Influenza A menjadi jenis yang dominan dalam kenaikan kasus kali ini. Sebagian kecil kasus disebabkan Rhinovirus. Positivity rate surveilans sentinel mencapai 56 persen pada pekan ke-38, yakni akhir September 2026. Angka itu disampaikan Menteri Kesehatan Budi Gunadi Sadikin. Meski positivity rate tergolong tinggi, aktivitas influenza di rumah sakit tetap rendah, sehingga layanan kesehatan tidak sampai kewalahan menghadapi pasien flu.",
+     "Istilah superflu yang ramai dibicarakan di media sosial ternyata bukan istilah resmi Organisasi Kesehatan Dunia atau CDC. Istilah itu dikaitkan dengan influenza A H3N2 subclade K. Temuan subclade K di Indonesia hingga pekan ke-38 tahun 2026 hanya tercatat 22 kasus. Jumlah itu jauh di bawah 166 temuan pada 2025. Subtipe yang dominan beredar saat ini adalah A(H1N1)pdm09, bukan subclade K yang dikaitkan dengan istilah superflu.",
+     "Kementerian Kesehatan mengingatkan masyarakat untuk tetap waspada, terutama bagi keluarga yang memiliki anak balita. Kelompok usia nol sampai empat tahun yang menjadi terbanyak menunjukkan anak kecil paling rentan tertular influenza pada musim seperti ini. Pencegahan sederhana seperti menjaga kebersihan tangan, memakai masker saat sakit, dan segera memeriksakan diri bila gejala memburuk tetap menjadi langkah yang dianjurkan.",
+     "Kenaikan kasus influenza menjelang akhir tahun bukan hal baru. Setiap pergantian musim, kasus flu memang cenderung meningkat. Yang membedakan kali ini adalah perhatian publik yang besar terhadap istilah superflu yang beredar di media sosial. Kementerian Kesehatan menegaskan situasi masih terkendali dan meminta masyarakat mengacu pada informasi resmi, bukan istilah yang beredar tanpa dasar dari otoritas kesehatan dunia."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/influenza-a-terkendali.jpg"
+   },
    {
     "slug": "covid-perijove-belum-masuk-ri",
     "title": "Kemenkes: Varian COVID Perijove Belum Masuk RI",
@@ -1146,23 +1115,6 @@
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/heksavalen-nasional.jpg"
    },
    {
-    "slug": "influenza-a-terkendali",
-    "title": "Influenza A Terkendali, Anak 0-4 Tahun Terbanyak",
-    "summary": "Kemenkes memastikan kenaikan kasus influenza A menjelang akhir tahun masih terkendali dan belum membebani layanan kesehatan. Anak usia 0-4 tahun menjadi kelompok terbanyak, dan istilah 'superflu' ditegaskan bukan nama resmi.",
-    "source": "Fypmedia",
-    "sourceUrl": "https://fypmedia.id/news/kemenkes-pastikan-kasus-influenza-a-masih-terkendali-anak-jadi-kelompok-terbanyak",
-    "time": "05 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Kementerian Kesehatan memastikan kenaikan kasus influenza A menjelang akhir tahun masih terkendali dan belum membebani layanan kesehatan. Pernyataan itu disampaikan Kepala Biro Komunikasi Kemenkes Aji Muhawarman bersama Menteri Kesehatan Budi Gunadi Sadikin, dan diberitakan pada 4 Desember 2026. Kemenkes meminta masyarakat waspada tetapi tidak panik, karena kenaikan ini merupakan pola musiman, bukan wabah.",
-     "Kasus influenza yang terdeteksi mayoritas berasal dari kelompok anak usia 0 hingga 4 tahun, dengan proporsi 33 persen menurut pernyataan Aji Muhawarman. Potongan data surveilans minggu ke-46 mencatat proporsi yang sedikit berbeda, yakni 38 persen dari kasus yang terdeteksi. Jenis yang dominan adalah Influenza A, dengan subtipe terbanyak A(H1N1)pdm09, disusul A(H3N2) dan B Victoria.",
-     "Kemenkes juga meluruskan istilah superflu yang ramai di media sosial. Istilah itu bukan nama resmi dari Organisasi Kesehatan Dunia (WHO) maupun Pusat Pengendalian dan Pencegahan Penyakit Amerika Serikat (CDC). Istilah superflu dikaitkan dengan subtipe H3N2 subclade K, yang temuannya di Indonesia hingga pekan ke-38 tahun 2026 hanya 22 kasus, jauh di bawah 166 temuan pada 2025. Positivity rate sentinel pada pekan ke-38 mencapai 53 hingga 56 persen.",
-     "Sepanjang 2026 hingga akhir September, tercatat 1.527 kasus influenza positif, terbanyak di DKI Jakarta, Jawa Barat, dan Banten. Angka 1.527 kasus itu adalah data hingga akhir September, bukan data Desember. Aktivitas influenza di layanan primer tercatat tingkat sedang, sedangkan di rumah sakit masih rendah. Proporsi positif surveilans pada 28 November 2026 tercatat 23 persen, turun dari 25 persen pada pekan sebelumnya. Kelompok yang paling rentan adalah anak kecil, lansia, ibu hamil, dan penyandang komorbid."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/influenza-a-terkendali.jpg"
-   },
-   {
     "slug": "kemenkes-siaga-bencana",
     "title": "Kemenkes Minta RS & Puskesmas Siaga Bencana",
     "summary": "Menjelang puncak musim hujan Desember 2026-Februari 2027, Kemenkes perintahkan seluruh fasilitas kesehatan siaga lewat Surat Edaran Menkes HK.01.07/MENKES/1429/2026 (26 Nov 2026).",
@@ -1180,6 +1132,24 @@
    }
   ],
   "Budaya": [
+   {
+    "slug": "christmas-market-ancol-2026",
+    "title": "Christmas Market Ancol Hadirkan Kehangatan Natal",
+    "summary": "Festival Natal Ancol 5 Desember 2026 hingga 3 Januari 2027 di Pasar Seni Ancol dengan lima daya tarik utama.",
+    "source": "iTodayNews",
+    "sourceUrl": "https://itodaynews.id/megapolitan/christmas-market-ancol-hadirkan-kehangatan-natal-melalui-seni-musik-dan-kebersamaan/",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 6,
+    "body": [
+     "Ancol menghadirkan Christmas Market sebagai festival Natal dan Tahun Baru di Pasar Seni Ancol. Festival bertajuk Christmas Market: A Gift of Joy, Light, and Togetherness ini berlangsung dari 5 Desember 2026 hingga 3 Januari 2027, setiap hari pukul 15.00 sampai 21.00 WIB. Festival ini dirancang sebagai ruang perayaan yang menggabungkan atmosfer Natal dengan kreativitas komunitas dan seni pertunjukan.",
+     "Lima daya tarik utama disiapkan bagi pengunjung. Pertama, Christmas Light Experience yang menghadirkan instalasi cahaya khas Natal. Kedua, Ice Skating x OCA, arena seluncur es luar ruang yang menjadi magnet bagi keluarga dan anak-anak. Ketiga, Live Music and Performing Arts yang menampilkan paduan suara, orkestra, musikal, dan parade. Keempat, Christmas Market yang berisi stan kuliner, produk kreatif, dan tenant musiman. Kelima, Community Activities berupa workshop bersama seniman Pasar Seni Ancol serta berbagai perlombaan.",
+     "Santa Go Around juga hadir setiap hari menyapa pengunjung yang datang. Kehadiran sosok Santa yang berkeliling area festival menjadi hiburan tersendiri, terutama bagi anak-anak yang datang bersama keluarga. Suasana Natal yang hangat coba dibangun lewat kombinasi cahaya, musik, dan interaksi langsung dengan pengunjung. Festival ini tidak hanya menjadi tempat belanja, melainkan juga ruang berkumpul dan berbagi kebahagiaan.",
+     "Pasar Seni Ancol dipilih sebagai lokasi karena tempat ini sudah lama dikenal sebagai pusat kesenian dan kreativitas di kawasan Ancol. Para seniman yang berkarya di sana turut dilibatkan dalam berbagai kegiatan festival, dari workshop hingga perlombaan. Keterlibatan komunitas seni ini memberi warna khas pada perayaan Natal di Ancol, berbeda dengan festival Natal di pusat perbelanjaan biasa.",
+     "Christmas Market Ancol menjadi salah satu destinasi liburan akhir tahun bagi warga Jakarta dan sekitarnya. Festival yang berlangsung hampir sebulan ini memberi banyak pilihan waktu berkunjung, dari sore hingga malam hari. Bagi keluarga yang mencari suasana Natal tanpa harus keluar kota, Pasar Seni Ancol menawarkan perpaduan cahaya, musik, kuliner, dan seni dalam satu kawasan. Festival ini akan berakhir pada 3 Januari 2027, menutup rangkaian liburan Natal dan Tahun Baru di Ancol."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/christmas-market-ancol-20261208.jpg"
+   },
    {
     "slug": "mak-yong-unesco",
     "title": "Teater Mak Yong Resmi Jadi Warisan Budaya Takbenda UNESCO",
@@ -1297,32 +1267,27 @@
      "Ketua DPR Puan Maharani mendesak pemerintah menstabilkan harga kedelai agar perajin tidak semakin tertekan. Perlu dicatat, besaran jumlah perajin yang ikut mogok, yaitu ratusan orang, berasal dari pemberitahuan paguyuban dan belum ada angka resmi dari pemerintah. Aksi mogok ini menjadi sorotan karena terjadi hanya beberapa hari setelah tempe mendapat pengakuan dunia."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tempe-perajin-ancam-mogok.jpg"
-   },
-   {
-    "slug": "budaya-tempe-diakui-unesco",
-    "title": "Budaya Tempe Resmi Diakui UNESCO",
-    "summary": "Budaya tempe resmi masuk Daftar Representatif Warisan Budaya Takbenda UNESCO, diputuskan dalam Sidang ke-21 Komite Antarpemerintah UNESCO di Xiamen, China, Rabu, 2 Desember. Tempe menjadi elemen warisan budaya takbenda Indonesia ke-17 yang diakui UNESCO. Kementerian Luar Negeri menyebut inskripsi ini pengakuan internasional atas nilai budaya tempe bagi ketahanan pangan dan kesejahteraan masyarakat. Pengajuan dilakukan lewat pendekatan bottom-up dengan komunitas pelestari sebagai penggerak utama.",
-    "source": "CNA Indonesia",
-    "sourceUrl": "https://www.cna.id/indonesia/tempe-unesco-warisan-budaya-indonesia-53741",
-    "time": "03 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/budaya-tempe-diakui-unesco.jpg",
-    "body": [
-     "Budaya tempe resmi masuk dalam Daftar Representatif Warisan Budaya Takbenda untuk Kemanusiaan UNESCO. Penetapan ini menjadikan budaya tempe sebagai elemen warisan budaya takbenda ke-17 Indonesia yang mendapat pengakuan dari badan kebudayaan Perserikatan Bangsa-Bangsa (PBB) tersebut.",
-     "Pengakuan internasional itu ditetapkan dalam Sidang ke-21 Komite Antarpemerintah UNESCO untuk Perlindungan Warisan Budaya Takbenda yang berlangsung di Xiamen, China, pada Rabu, 2 Desember. Kementerian Luar Negeri RI dalam siaran pers pada Rabu, 2 Desember, menyatakan bahwa inskripsi ini menjadi pengakuan internasional terhadap nilai budaya tempe yang berkontribusi dalam mendukung pola konsumsi berkelanjutan, ketahanan pangan, serta kesejahteraan masyarakat.",
-     "Pengakuan UNESCO tersebut sekaligus menjadi momentum untuk memperkenalkan kekayaan budaya Indonesia kepada masyarakat internasional. Penetapan ini juga diharapkan memperkuat keterlibatan berbagai elemen masyarakat dalam menjaga kelestarian tradisi pembuatan tempe di Indonesia.",
-     "Tempe telah menjadi bagian yang tak terpisahkan dari kehidupan masyarakat Indonesia selama berabad-abad. Makanan hasil fermentasi yang dikenal kaya gizi dan terjangkau ini juga menyimpan nilai budaya, keterampilan lokal, serta pengetahuan tradisional yang diwariskan dari generasi ke generasi.",
-     "Kementerian Luar Negeri menegaskan bahwa budaya tempe telah hidup di tengah masyarakat Indonesia selama berabad-abad. Selain dikenal sebagai makanan berbasis fermentasi yang kaya gizi dan mudah diakses, tempe juga merupakan bagian dari praktik budaya, pengetahuan tradisional, dan kehidupan sehari-hari masyarakat Indonesia.",
-     "Nilai budaya itu tercermin dalam proses produksi tempe yang melibatkan anggota keluarga dari berbagai kelompok usia dan gender. Praktik pembuatannya tidak hanya mempertahankan keterampilan tradisional, tetapi juga mencerminkan semangat gotong royong dan pengetahuan lokal yang terus berkembang di tengah masyarakat.",
-     "Di luar Indonesia, popularitas tempe juga semakin meluas ke berbagai negara. Kandungan gizinya membuat makanan fermentasi ini semakin dikenal masyarakat internasional. Hal itu membuka peluang bagi Indonesia untuk menjadikan tempe sebagai salah satu instrumen diplomasi budaya. Pengakuan ini menegaskan bahwa tempe bukan sekadar makanan bergizi, melainkan warisan budaya yang diakui dunia berkat nilai gotong royong, pengetahuan tradisional, serta kontribusinya terhadap ketahanan pangan dan konsumsi berkelanjutan.",
-     "Keberhasilan budaya tempe masuk daftar UNESCO tidak terlepas dari peran komunitas pelestari yang menjadi penggerak utama proses nominasi. Pengajuan dilakukan melalui pendekatan dari bawah, dengan menempatkan masyarakat yang menjaga dan mempraktikkan tradisi pembuatan tempe sebagai aktor utama dalam proses tersebut.",
-     "Proses panjang itu melibatkan kolaborasi berbagai pihak, mulai dari komunitas, produsen tempe, akademisi, pemerintah daerah, hingga kementerian dan lembaga terkait. Kerja sama ini mencakup dokumentasi, inventarisasi, konsultasi publik, penyusunan dokumen nominasi, serta pendekatan diplomatik kepada negara-negara anggota UNESCO.",
-     "Dengan pengakuan ini, budaya tempe menjadi elemen ke-17 dari Indonesia yang tercatat dalam daftar Warisan Budaya Takbenda UNESCO. Pencapaian tersebut diharapkan memperkuat pelestarian pengetahuan dan tradisi lokal, sekaligus memperluas peran tempe sebagai bagian dari identitas budaya Indonesia di panggung dunia."
-    ]
    }
   ],
   "Sains": [
+   {
+    "slug": "model-tumor-3d-brin",
+    "title": "BRIN Kembangkan Model Tumor 3D untuk Uji Obat Kanker Kulit",
+    "summary": "Peneliti BRIN kembangkan model kultur sel melanoma 3D yang menyerupai miniatur tumor untuk menguji kandidat obat antikanker.",
+    "source": "SuaraGarut",
+    "sourceUrl": "https://suaragarut.id/brin-kembangkan-model-3d-melanoma",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 8,
+    "body": [
+     "Peneliti Badan Riset dan Inovasi Nasional mengembangkan model kultur sel melanoma tiga dimensi berbasis matriks ekstraseluler yang menyerupai miniatur tumor asli. Model ini dipakai untuk menguji kandidat obat antikanker, khususnya kanker kulit jenis melanoma. Model tersebut diperkenalkan pada acara L'Oréal-UNESCO For Women In Science National Fellowship 2026 Award Ceremony di Wisma Habibie dan Ainun, Jakarta, pada Senin, 7 Desember 2026. Model ini disebut sebagai model tiga dimensi pertama untuk melanoma di Indonesia.",
+     "Peneliti di balik model ini adalah Dr. apt. Endah Puji Septisetyani, M.Sc., dari Pusat Riset Rekayasa Genetika BRIN. Ia mengembangkan model tiga dimensi sebagai alternatif dari kultur sel dua dimensi yang selama ini dipakai dalam riset kanker. Kultur dua dimensi dinilai kurang mampu meniru kondisi tumor yang sebenarnya di dalam tubuh. Model tiga dimensi berbasis matriks ekstraseluler memberi gambaran yang lebih mendekati tumor asli, sehingga hasil pengujian obat diharapkan lebih akurat.",
+     "Melanoma disebut sebagai tipe kanker kulit dengan tingkat kematian tertinggi. Karena itu, ketersediaan model pengujian yang lebih baik menjadi kebutuhan penting dalam riset kanker kulit. Model tiga dimensi ini dipakai untuk menapis kandidat bahan antikanker dari bahan alam Indonesia. Selain itu, model ini juga menekan ketergantungan pada uji hewan dalam tahap awal penelitian obat. Dua manfaat itu, pemanfaatan bahan alam dan pengurangan uji hewan, menjadi nilai tambah dari riset ini.",
+     "Endah menjadi salah satu dari empat penerima For Women In Science 2026. Tiga penerima lainnya adalah Dr. Nuzli Fahdia Mazfufah dari Universitas Indonesia, Dr. Elok Fidiani dari Universitas Katolik Parahyangan, dan Dr. Ary Mauliva Hada Putri dari BRIN. Perjalanan Endah menuju penghargaan ini tidak singkat. Ia mencoba empat kali sejak 2022 sebelum akhirnya lolos pada 2026. Ketekunan itu menjadi bagian dari kisah di balik model tumor tiga dimensi yang kini ia kembangkan.",
+     "Kehadiran model tumor tiga dimensi ini membuka peluang baru bagi riset kanker di Indonesia. Pengujian kandidat obat dari bahan alam Nusantara kini bisa dilakukan dengan model yang lebih menyerupai tumor asli. Bila model ini terbukti andal, riset obat antikanker dalam negeri bisa melangkah lebih jauh tanpa harus bergantung sepenuhnya pada model pengujian dari luar negeri. Penghargaan For Women In Science 2026 menjadi pengakuan atas kerja keras Endah dan timnya di BRIN."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/model-tumor-3d-brin-20261208.jpg"
+   },
    {
     "slug": "kepiting-baru-atambua",
     "title": "BRIN Temukan Spesies Kepiting Baru di Atambua, Timor",
@@ -1441,26 +1406,27 @@
      "Menurut model tersebut, Planet X2 bergerak pada orbit elips dengan sumbu semi-mayor sekitar 350 sampai 500 satuan astronomi, dan tidak pernah lebih dekat dari 200 satuan astronomi dari Matahari. Satu satuan astronomi adalah jarak Bumi ke Matahari, sehingga planet ini berada sangat jauh dan sangat redup untuk diamati dengan teleskop yang ada saat ini.",
      "Planet X2 berbeda dari Planet Nine yang lebih dulu diusulkan, karena Planet Nine diperkirakan bermassa 5 sampai 10 kali Bumi. Rekan penulis Jonti Horner menyebut bisa jadi ada keduanya, salah satu, atau tidak ada sama sekali. Pengujian model ini menanti survei Observatorium Vera C. Rubin. Perlu ditegaskan, Planet X2 adalah hipotesis, bukan penemuan, dan tim sendiri mengakui modelnya belum sepenuhnya cocok dengan pengamatan."
     ]
-   },
-   {
-    "slug": "gaia-dr4-peta-28-miliar-bintang",
-    "title": "Gaia: Peta 2,8 Miliar Bintang",
-    "summary": "Badan Antariksa Eropa merilis Gaia Data Release 4 pada Rabu 2 Desember: katalog langit terbesar yang pernah dibuat, dengan 1,5 triliun pengamatan atas 2,8 miliar bintang dan objek langit, 400 terabyte data, 550 planet raksasa baru, dan 26 lubang hitam dorman.",
-    "source": "ESA",
-    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "time": "04 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 8,
-    "body": [
-     "Badan Antariksa Eropa (ESA) merilis Gaia Data Release 4 atau Gaia DR4 pada Rabu, 2 Desember 2026. Rilis ini disebut ESA sebagai rilis data utama pertama Gaia, dan ilmuwan proyek Johannes Sahlmann menyebutnya sebagai rilis yang menjadi alasan Gaia dibangun. Gaia DR4 memuat lebih dari 400 terabyte data hasil 66 bulan pengamatan, dari 25 Juli 2014 hingga 20 Januari 2020, dengan 1,5 triliun pengamatan atas 2,8 miliar bintang dan objek langit.",
-     "Volume data DR4 sekitar 40 kali lebih besar dari Data Release 3 yang hanya sekitar 10 terabyte. Rilis ini mengungkap sekitar 550 planet raksasa baru yang disebut hampir terkonfirmasi, sekitar 10.000 kandidat eksoplanet baru, dan katalog lubang hitam dorman yang bertambah menjadi 26 objek. Untuk pertama kalinya, data pengukuran individual atau epoch ikut dibuka, sehingga para astronom dapat menelusuri perubahan posisi dan kecerlangan objek dari waktu ke waktu.",
-     "Teleskop antariksa Gaia diluncurkan pada 19 Desember 2013 dan menyelesaikan fase pemindaian langit pada Januari 2025. Lebih dari 17.000 makalah ilmiah sudah memakai data Gaia hingga September 2026. Para ilmuwan memperkirakan DR4 akan memicu gelombang penemuan baru, mulai dari struktur Bima Sakti, sejarah tabrakan antargalaksi, hingga pencarian planet dan lubang hitam yang selama ini tersembunyi.",
-     "Rilis data final Gaia, DR5, yang mencakup seluruh 11 tahun misi, diperkirakan terbit pada 2030. Hingga saat itu, DR4 menjadi katalog langit terbesar dan terlengkap yang pernah dibuat manusia, dan tersedia terbuka bagi para peneliti di seluruh dunia, termasuk Indonesia. Para astronom Indonesia yang mempelajari galaksi dan eksoplanet dapat memanfaatkan data ini tanpa harus menunggu akses teleskop besar."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gaia-dr4-peta-28-miliar-bintang.jpg"
    }
   ],
   "Bencana": [
+   {
+    "slug": "tiga-gunung-api-siaga",
+    "title": "Tiga Gunung Api Berstatus Siaga: Awu, Merapi, Semeru",
+    "summary": "BNPB ingatkan ancaman erupsi dan banjir lahar hujan setelah Awu naik ke Siaga, bergabung dengan Merapi dan Semeru.",
+    "source": "BeritaTren",
+    "sourceUrl": "https://www.beritatren.com/nasional/tiga-gunung-api-berstatus-siaga-sekaligus-bnpb-minta-warga-patuhi-radius-bahaya/",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 8,
+    "body": [
+     "Tiga gunung api di Indonesia kini berstatus Siaga, yakni Level III, berdasarkan pemutakhiran Pusat Vulkanologi dan Mitigasi Bencana Geologi pada Senin, 7 Desember 2026. Ketiga gunung itu adalah Gunung Awu di Kepulauan Sangihe, Sulawesi Utara, Gunung Merapi di perbatasan Daerah Istimewa Yogyakarta dan Jawa Tengah, serta Gunung Semeru di Lumajang dan Malang, Jawa Timur. Badan Nasional Penanggulangan Bencana mengingatkan masyarakat untuk waspada terhadap ancaman erupsi dan banjir lahar hujan.",
+     "Gunung Awu menjadi sorotan karena statusnya baru saja naik. Awu naik dari Level II atau Waspada ke Level III atau Siaga pada Minggu, 6 Desember 2026 pukul 06.00 WITA. Kenaikan status ini dipicu aktivitas kegempaan yang meningkat tajam. Pada 4 sampai 5 Desember tercatat 528 gempa vulkanik dangkal, 72 gempa vulkanik dalam, dan tiga gempa frekuensi rendah. Total 603 gempa dalam dua hari itu menunjukkan gunung tersebut sedang aktif dan perlu diwaspadai.",
+     "Pengamatan pada Senin, 7 Desember 2026 pukul 06.25 WIB mencatat asap putih tipis setinggi 20 sampai 200 meter dari puncak Awu. Tidak teramati adanya awan panas guguran pada pengamatan tersebut. Meski begitu, warga dilarang beraktivitas dalam radius empat kilometer dari kawah Awu. Larangan ini berlaku untuk semua kegiatan, termasuk pendakian dan aktivitas warga di sekitar kaki gunung yang masuk zona bahaya.",
+     "Gunung Awu punya riwayat letusan yang mematikan. Erupsi pada 1711 menewaskan banyak orang, dan letusan besar pada 1966 menewaskan 39 orang. Erupsi magmatik terakhir terjadi pada 2004 dengan kolom abu mencapai 3.000 meter. Riwayat ini menjadi alasan mengapa kenaikan status Awu ditanggapi serius oleh PVMBG dan BNPB. Masyarakat diminta mematuhi radius bahaya yang ditetapkan dan mengikuti arahan petugas di lapangan.",
+     "Selain Awu, Merapi dan Semeru juga masih berstatus Siaga. Ketiganya sama-sama berada di Level III, yang berarti aktivitas vulkaniknya meningkat dan berpotensi erupsi. BNPB mengingatkan ancaman tidak hanya berupa erupsi, melainkan juga banjir lahar hujan yang bisa terjadi saat hujan deras mengguyur kawasan gunung. Warga di sekitar ketiga gunung diminta tetap tenang namun waspada, serta memantau informasi resmi dari PVMBG dan BNPB."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiga-gunung-api-siaga-20261208.jpg"
+   },
    {
     "slug": "bener-meriah-4489-jiwa-terdampak",
     "title": "Bener Meriah: 4.489 Jiwa Terdampak",
@@ -1579,26 +1545,27 @@
      "Hingga Kamis malam, pemerintah pusat belum menetapkan banjir dan longsor di Sumatera sebagai bencana nasional, meski desakan dari berbagai pihak terus menguat. Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (PMK) Pratikno menyatakan penanganan sudah dilakukan secara nasional atas perintah Presiden Prabowo Subianto, dengan seluruh kementerian dan lembaga diperintahkan mengerahkan sumber daya secara maksimal. BNPB menyatakan pencarian korban hilang masih berjalan dan data masih dapat berubah seiring pencarian serta pembukaan akses ke wilayah yang sebelumnya terisolasi."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-770-tewas-pagi.jpg"
-   },
-   {
-    "slug": "banjir-sumatera-770-tewas",
-    "title": "Banjir Sumatera: 770 Tewas, 463 Hilang",
-    "summary": "BNPB mengoreksi korban banjir bandang dan longsor di Aceh, Sumatera Utara, dan Sumatera Barat menjadi 770 orang meninggal dan 463 hilang, setelah dashboard sempat menampilkan 810 tewas. Sebanyak 3,3 juta warga terdampak dan 576 ribu mengungsi; angka masih dinamis.",
-    "source": "NTV News",
-    "sourceUrl": "https://www.ntvnews.id/news/0178042/update-bnpb-korban-tewas-770-jiwa-463-orang-masih-dicari",
-    "time": "03 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 10,
-    "body": [
-     "Badan Nasional Penanggulangan Bencana (BNPB) mengoreksi angka korban banjir dan longsor di Sumatera. Dalam konferensi pers sore Rabu 3 Desember 2026, Kepala Pusat Data, Informasi dan Komunikasi Kebencanaan BNPB Abdul Muhari menyampaikan angka tervalidasi sebanyak 770 orang meninggal dunia dan 463 orang masih hilang. Angka ini menggantikan tampilan dashboard BNPB yang sempat menunjukkan 810 korban tewas.",
-     "Rincian korban meninggal menurut provinsi adalah Aceh 277 orang, Sumatera Utara 299 orang, dan Sumatera Barat 194 orang. Sementara korban hilang tercatat 193 orang di Aceh, 159 orang di Sumatera Utara, dan 111 orang di Sumatera Barat. Selain itu, tercatat 2.600 orang luka-luka, sekitar 3,3 juta jiwa terdampak, dan 576.300 pengungsi di 50 kabupaten dan kota. Sebanyak 9.400 rumah dilaporkan rusak.",
-     "BNPB menjelaskan angka dashboard dapat berubah sepanjang hari karena pendataan masih berjalan, sehingga angka yang dipakai adalah hasil validasi posko terpadu. Angka korban masih dinamis seiring pencarian dan pendataan ulang di lapangan.",
-     "BNPB juga melanjutkan operasi modifikasi cuaca di Aceh dan Sumatera Utara untuk mengurangi hujan di wilayah terdampak. Masyarakat yang membutuhkan bantuan dapat menghubungi hotline BNPB di nomor 081161645500."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-770-tewas.jpg"
    }
   ],
   "Peristiwa": [
+   {
+    "slug": "3664-warga-dievakuasi-wamena",
+    "title": "3.664 Warga Dievakuasi dari Wamena",
+    "summary": "3.664 warga sipil dievakuasi dari Wamena dengan pesawat militer; situasi mulai tenang.",
+    "source": "Reuters",
+    "sourceUrl": "https://bworldonline.com/world/2026/12/08/799459/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua-military-says/",
+    "time": "08 Dec 2026",
+    "read": "3 mnt baca",
+    "score": 9,
+    "body": [
+     "Sebanyak 3.664 warga sipil dievakuasi dari Wamena dengan pesawat militer menyusul kerusuhan pekan lalu yang menewaskan lebih dari 60 orang. Evakuasi itu disampaikan juru bicara TNI Angkatan Udara Feri Yunaldi kepada Reuters pada Senin malam, 7 Desember 2026. Warga diterbangkan keluar dari Wamena menuju sejumlah daerah di Papua, Jawa, dan Sulawesi. Puluhan pengungsi dilaporkan tiba di Padang, Sumatra Barat, pada Senin malam yang sama.",
+     "Kerusuhan di Wamena dipicu rumor yang menyebut mahasiswa Papua tewas di Kendari saat peringatan 1 Desember 1961. Rumor itu menyebar cepat dan memicu amarah warga hingga berujung kerusuhan. Data Polri per 4 Desember 2026 mencatat 62 orang tewas dalam kerusuhan tersebut. Angka itu menunjukkan skala kekerasan yang terjadi jauh melampaui bentrokan biasa dan membuat ribuan warga memilih meninggalkan kota.",
+     "Jumlah warga yang dievakuasi terus bertambah dari hari ke hari. Pada malam 7 Desember, jumlah warga yang sudah diterbangkan keluar dari Wamena baru tercatat 806 orang. Dalam waktu kurang dari sehari, angka itu melonjak menjadi 3.664 orang. Lonjakan ini menunjukkan banyak warga yang masih merasa tidak aman dan memilih mengungsi ke daerah lain meski kerusuhan sudah mereda. Sebagian pengungsi diterbangkan ke daerah yang lebih jauh, termasuk ke Pulau Jawa dan Sulawesi. Evakuasi dengan pesawat militer menjadi cara cepat memindahkan ribuan orang dari kota pegunungan itu.",
+     "Warga di Jayapura menyebut situasi Wamena mulai tenang pada Selasa, 8 Desember 2026. Meski begitu, banyak warga masih takut keluar rumah. Ketakutan itu wajar setelah kerusuhan menewaskan puluhan orang dan merusak rasa aman di kota tersebut. Ketenangan yang mulai terasa belum serta merta memulihkan keberanian warga untuk beraktivitas seperti biasa.",
+     "Evakuasi besar-besaran ini menjadi pekerjaan rumah bagi pemerintah dan aparat keamanan. Ribuan pengungsi yang tersebar di Papua, Jawa, Sulawesi, hingga Sumatra Barat membutuhkan pendataan dan bantuan. Di Wamena sendiri, pemulihan rasa aman warga menjadi kunci agar kehidupan kota bisa kembali normal. Perkembangan evakuasi dan kondisi kota akan terus dipantau dalam beberapa hari ke depan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/3664-warga-dievakuasi-wamena.jpg"
+   },
    {
     "slug": "siswi-smp-bekasi-tewas",
     "title": "Dua Siswi SMP Tewas Terlindas Truk di Bekasi",
@@ -1717,23 +1684,6 @@
      "Jenazah Agus dan Rosida masih berada di RSUD Wamena saat berita ini ditulis. Keluarga, melalui kakak Agus, Holifah, meminta agar jenazah dan kedua anak dipulangkan ke Probolinggo. Kepala Seksi Humas Polres Probolinggo, Ipda Widy Purwa Apriantoro, membenarkan adanya warga Kecamatan Leces yang menjadi korban kerusuhan di Wamena."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pasutri-probolinggo-tewas-wamena.jpg"
-   },
-   {
-    "slug": "16-jenazah-wamena-tiba-sulsel",
-    "title": "16 Jenazah Wamena Tiba di Sulsel, Total 19 Warga Sulsel Tewas",
-    "summary": "Pesawat Hercules TNI AU membawa 16 jenazah warga Sulawesi Selatan korban kerusuhan Wamena dan mendarat di Lanud Sultan Hasanuddin, Maros, Jumat sore. Tiga jenazah sudah tiba Kamis, sehingga total warga Sulsel yang tewas menjadi 19 orang.",
-    "source": "SindoMakassar",
-    "sourceUrl": "https://sindomakassar.com/read/news/30018/16-jenazah-warga-sulsel-korban-kerusuhan-papua-diserahkkan-ke-keluarga-1796393574",
-    "time": "05 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "body": [
-     "Sebanyak 16 jenazah warga Sulawesi Selatan korban kerusuhan Wamena tiba di Lanud Sultan Hasanuddin, Maros, pada Jumat sore, 4 Desember 2026. Jenazah diangkut pesawat Hercules C-130 TNI AU dengan registrasi A-1332 melalui rute Timika, Wamena, Timika, lalu Makassar. Setibanya di Base Ops lanud, jenazah diserahkan Wakil Gubernur Sulawesi Selatan Fatmawati Rusdi kepada pihak keluarga untuk selanjutnya dibawa ke daerah asal masing-masing.",
-     "Tiga jenazah lainnya sudah lebih dulu tiba pada Kamis, 3 Desember, sehingga Pemerintah Provinsi Sulawesi Selatan memutakhirkan total warga Sulsel yang tewas menjadi 19 orang. Angka terbaru ini menggantikan data yang beredar pada Jumat pagi, yang menyebut 15 warga Sulsel tewas. Keenam belas jenazah yang tiba pada Jumat ditempatkan dalam 15 peti, karena satu peti berisi ibu dan anak, Nuradha Fatil beserta putranya Muh. Zaky Naufal yang baru berusia tiga tahun.",
-     "Bersama jenazah, sebanyak 95 anggota keluarga ikut dipulangkan ke Sulawesi Selatan, terdiri dari 64 orang dewasa dan 31 anak. Pemprov Sulsel juga menyalurkan santunan duka kepada ahli waris dari 19 korban yang tewas. Pemulangan jenazah dan keluarga ini merupakan perkembangan dari kerusuhan Wamena yang pada edisi malam sebelumnya tercatat menelan 64 korban tewas dan membuat 11.111 warga mengungsi.",
-     "Kedatangan 16 jenazah pada Jumat sore ini menutup rangkaian pemulangan korban asal Sulawesi Selatan dalam dua tahap, setelah tiga jenazah tiba sehari sebelumnya. Pemprov Sulsel memastikan pendampingan bagi keluarga korban terus berjalan, termasuk penyaluran santunan duka kepada ahli waris. Pemulangan ini menjadi bagian dari penanganan pasca kerusuhan Wamena, dengan harapan situasi di Papua Pegunungan segera pulih dan warga yang mengungsi dapat kembali ke rumah mereka dengan aman."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/16-jenazah-wamena-tiba-sulsel.jpg"
    }
   ]
  },
