@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:07:08",
+  "generated": "2026-12-08T04:43:12",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7200,6 +7200,19 @@
         {
           "file": "img/pool/cara-menjawab-soal-tkp-pilih-sikap-paling-bijak-bukan-paling-ideal.jpg",
           "source_slug": "cara-menjawab-soal-tkp-pilih-sikap-paling-bijak-bukan-paling-ideal",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "album GTA 6 Billboard 200 vinyl": {
+      "aliases": [
+        "album gta 6 billboard 200 vinyl"
+      ],
+      "images": [
+        {
+          "file": "img/pool/album-gta-6-soundtrack-game-pertama-puncaki-billboard-200.jpg",
+          "source_slug": "album-gta-6-soundtrack-game-pertama-puncaki-billboard-200",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
