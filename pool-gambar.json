@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:44:28",
+  "generated": "2026-12-08T23:53:58",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7455,6 +7455,32 @@
         {
           "file": "img/pool/efek-domino-gta-6-ke-industri-game-konsol-laris-steam-sepi.jpg",
           "source_slug": "efek-domino-gta-6-ke-industri-game-konsol-laris-steam-sepi",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "akun penyebar kabar bohong": {
+      "aliases": [
+        "akun penyebar kabar bohong"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-mengenali-akun-yang-memang-menyebar-kabar-bohong.jpg",
+          "source_slug": "cara-mengenali-akun-yang-memang-menyebar-kabar-bohong",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "memotret makanan": {
+      "aliases": [
+        "memotret makanan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memotret-makanan-supaya-terlihat-menggoda.jpg",
+          "source_slug": "cara-memotret-makanan-supaya-terlihat-menggoda",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
