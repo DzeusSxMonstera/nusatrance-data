@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:01:53",
+  "generated": "2026-12-08T20:44:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7442,6 +7442,19 @@
         {
           "file": "tkp-tentang-kerja-sama-tim-cara-menilai-jawaban-terbaik.jpg",
           "source_slug": "tkp-tentang-kerja-sama-tim-cara-menilai-jawaban-terbaik",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "GTA 6 industri game konsol Steam": {
+      "aliases": [
+        "gta 6 industri game konsol steam"
+      ],
+      "images": [
+        {
+          "file": "img/pool/efek-domino-gta-6-ke-industri-game-konsol-laris-steam-sepi.jpg",
+          "source_slug": "efek-domino-gta-6-ke-industri-game-konsol-laris-steam-sepi",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
