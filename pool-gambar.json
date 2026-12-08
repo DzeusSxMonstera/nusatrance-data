@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T12:45:12",
+  "generated": "2026-12-08T16:01:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7431,6 +7431,19 @@
           "source_slug": "sumsel-united",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "kerja sama tim": {
+      "aliases": [
+        "kerja sama tim"
+      ],
+      "images": [
+        {
+          "file": "tkp-tentang-kerja-sama-tim-cara-menilai-jawaban-terbaik.jpg",
+          "source_slug": "tkp-tentang-kerja-sama-tim-cara-menilai-jawaban-terbaik",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     }
