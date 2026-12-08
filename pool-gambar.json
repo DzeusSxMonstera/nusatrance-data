@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T04:46:47",
+  "generated": "2026-12-08T08:01:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7213,6 +7213,19 @@
         {
           "file": "img/pool/apa-kata-kritikus-tentang-gta-6-rangkuman-ulasan-dan-skor.jpg",
           "source_slug": "apa-kata-kritikus-tentang-gta-6-rangkuman-ulasan-dan-skor",
+          "first_used": "2026-12-08",
+          "last_used": "2026-12-08"
+        }
+      ]
+    },
+    "pelayanan publik TKP CPNS": {
+      "aliases": [
+        "pelayanan publik tkp cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tkp-tentang-pelayanan-publik-pola-soal-yang-sering-muncul.jpg",
+          "source_slug": "tkp-tentang-pelayanan-publik-pola-soal-yang-sering-muncul",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
         }
