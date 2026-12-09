@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T12:44:17",
+  "generated": "2026-12-09T16:04:40",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7071,6 +7071,12 @@
           "source_slug": "tkp-cpns-bukan-ujian-benar-salah",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "img/pool/target-rata-rata-369-di-tkp-cara-menghitungnya.jpg",
+          "source_slug": "target-rata-rata-369-di-tkp-cara-menghitungnya",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
         }
       ]
     },
