@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T00:02:43",
+  "generated": "2026-12-09T00:34:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -128,6 +128,12 @@
           "source_slug": "bareskrim-sita-14-kendaraan",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "survei-pesanan-dugaan-makar.jpg",
+          "source_slug": "survei-pesanan-dugaan-makar",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -657,7 +663,7 @@
           "file": "webb-galaksi-primitif-lap1-b.jpg",
           "source_slug": "webb-galaksi-primitif-lap1-b",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-08"
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -1240,7 +1246,7 @@
           "file": "film-3726-mdpl-1-juta-penonton.jpg",
           "source_slug": "film-3726-mdpl-1-juta-penonton",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-08"
+          "last_used": "2026-12-09"
         },
         {
           "file": "danur-film-terlaris-2026.jpg",
@@ -1520,7 +1526,7 @@
           "file": "mpr-3-skenario-pilih-wapres.jpg",
           "source_slug": "mpr-3-skenario-pilih-wapres",
           "first_used": "2026-12-08",
-          "last_used": "2026-12-08"
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -1549,7 +1555,7 @@
           "file": "meteor-20261121.jpg",
           "source_slug": "hujan-meteor-leonid-aktif-hingga-30-november",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-08"
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -1576,6 +1582,12 @@
           "source_slug": "studi-teh-risiko-pembuluh-darah-lebih-rendah",
           "first_used": "2026-11-21",
           "last_used": "2026-11-21"
+        },
+        {
+          "file": "img/pool/brin-limbah-teh-co2.jpg",
+          "source_slug": "brin-limbah-teh-co2",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -1669,6 +1681,12 @@
           "source_slug": "wika-salim-resmi-menikah",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "img/pool/emas-antam-turun.jpg",
+          "source_slug": "emas-antam-turun",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -2833,6 +2851,12 @@
           "source_slug": "geminid",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "img/pool/geminid-puncak-13-desember.jpg",
+          "source_slug": "geminid-puncak-13-desember",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -4841,7 +4865,7 @@
           "file": "gunung-awu-siaga-radius-4-km.jpg",
           "source_slug": "gunung-awu-siaga-radius-4-km",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-07"
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -5629,6 +5653,12 @@
           "source_slug": "xiaomi-18-pro-9-desember",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/xiaomi-18-meluncur-10-desember.jpg",
+          "source_slug": "xiaomi-18-meluncur-10-desember",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -5776,6 +5806,12 @@
           "source_slug": "persija-ditahan-bhayangkara-0-0",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "img/pool/persija-tumbang-isenmulang.jpg",
+          "source_slug": "persija-tumbang-isenmulang",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -6763,6 +6799,12 @@
           "source_slug": "sangiran-run-2026",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "img/pool/sangiran-out-of-nusantara.jpg",
+          "source_slug": "sangiran-out-of-nusantara",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
         }
       ]
     },
@@ -7494,6 +7536,149 @@
         {
           "file": "img/pool/tkp-tentang-integritas-soal-yang-menguji-kejujuran.jpg",
           "source_slug": "tkp-tentang-integritas-soal-yang-menguji-kejujuran",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Kopi": {
+      "aliases": [
+        "kopi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kopi-batik-fest-yogyakarta.jpg",
+          "source_slug": "kopi-batik-fest-yogyakarta",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Vape": {
+      "aliases": [
+        "vape"
+      ],
+      "images": [
+        {
+          "file": "img/pool/brin-vape-toksik.jpg",
+          "source_slug": "brin-vape-toksik",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Madura": {
+      "aliases": [
+        "madura"
+      ],
+      "images": [
+        {
+          "file": "img/pool/madura-united-tiga-besar.jpg",
+          "source_slug": "madura-united-tiga-besar",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "DAcademy": {
+      "aliases": [
+        "dacademy"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dacadademy-top7-result.jpg",
+          "source_slug": "dacadademy-top7-result",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Padi": {
+      "aliases": [
+        "padi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/padi-reborn-gigi-malaysia.jpg",
+          "source_slug": "padi-reborn-gigi-malaysia",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "PSM": {
+      "aliases": [
+        "psm"
+      ],
+      "images": [
+        {
+          "file": "img/pool/psm-comeback-persik.jpg",
+          "source_slug": "psm-comeback-persik",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Kadin": {
+      "aliases": [
+        "kadin"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ruu-kadin-disahkan.jpg",
+          "source_slug": "ruu-kadin-disahkan",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "PHE": {
+      "aliases": [
+        "phe"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dirut-phe-bantah-ite.jpg",
+          "source_slug": "dirut-phe-bantah-ite",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Perlinsos": {
+      "aliases": [
+        "perlinsos"
+      ],
+      "images": [
+        {
+          "file": "img/pool/perlinsos-digital-meluncur.jpg",
+          "source_slug": "perlinsos-digital-meluncur",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Fajar": {
+      "aliases": [
+        "fajar"
+      ],
+      "images": [
+        {
+          "file": "img/pool/fajar-fikri-grup-b-wtf-2026.jpg",
+          "source_slug": "fajar-fikri-grup-b-wtf-2026",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "Nvidia": {
+      "aliases": [
+        "nvidia"
+      ],
+      "images": [
+        {
+          "file": "img/pool/nvidia-digugat-investor-huang.jpg",
+          "source_slug": "nvidia-digugat-investor-huang",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
@@ -10355,6 +10540,41 @@
       "file": "dpr-sahkan-uu-statistik-baru.jpg",
       "title": "DPR Sahkan UU Statistik Baru dan RUU Kadin",
       "first_used": "2026-12-08"
+    },
+    "sby-hasil-sadap-dikasih-ke-siapa": {
+      "file": "sby-hasil-sadap-dikasih-ke-siapa.jpg",
+      "title": "SBY: Hasil Sadap Dikasih ke Siapa?",
+      "first_used": "2026-12-09"
+    },
+    "survei-pesanan-dugaan-makar": {
+      "file": "survei-pesanan-dugaan-makar.jpg",
+      "title": "Bareskrim: Survei Pesanan dalam Dugaan Makar, SMRC Membantah",
+      "first_used": "2026-12-09"
+    },
+    "pleidoi-yaqut-seret-jokowi": {
+      "file": "pleidoi-yaqut-seret-jokowi.jpg",
+      "title": "KPK Cermati Pleidoi Yaqut yang Seret Nama Jokowi soal Kuota Haji",
+      "first_used": "2026-12-09"
+    },
+    "helikopter-jatuh-jayawijaya": {
+      "file": "helikopter-jatuh-jayawijaya.jpg",
+      "title": "Helikopter Jatuh di Jayawijaya, Pilot Tewas, Tiga Selamat",
+      "first_used": "2026-12-09"
+    },
+    "rupiah-tembus-rp18400": {
+      "file": "rupiah-tembus-rp18400.jpg",
+      "title": "Rupiah Tembus Rp18.400, Prabowo Panggil Gubernur BI",
+      "first_used": "2026-12-09"
+    },
+    "bsu-rp600-ribu-cair-14-desember": {
+      "file": "bsu-rp600-ribu-cair-14-desember.jpg",
+      "title": "BSU Rp600 Ribu Cair Setelah 14 Desember, Total Tetap Rp900 Ribu",
+      "first_used": "2026-12-09"
+    },
+    "boyz-ii-men-dewa-19-malam-ini": {
+      "file": "boyz-ii-men-dewa-19-malam-ini.jpg",
+      "title": "Boyz II Men + Dewa 19 Satu Panggung Malam Ini",
+      "first_used": "2026-12-09"
     }
   }
 }
