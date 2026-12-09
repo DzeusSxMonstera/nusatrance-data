@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T04:43:35",
+  "generated": "2026-12-09T08:03:24",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7692,6 +7692,19 @@
         {
           "file": "img/pool/update-ketiga-gta-6-perbaikan-misi-8-desember-2026.jpg",
           "source_slug": "update-ketiga-gta-6-perbaikan-misi-8-desember-2026",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "tkp kepemimpinan pengambilan keputusan": {
+      "aliases": [
+        "tkp kepemimpinan pengambilan keputusan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tkp-tentang-kepemimpinan-dan-pengambilan-keputusan.jpg",
+          "source_slug": "tkp-tentang-kepemimpinan-dan-pengambilan-keputusan",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
