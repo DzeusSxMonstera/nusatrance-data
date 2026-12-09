@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:22:13",
+  "generated": "2026-12-09T12:44:17",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7874,6 +7874,19 @@
         {
           "file": "img/pool/empat-penyakit-musim-hujan.jpg",
           "source_slug": "empat-penyakit-musim-hujan",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "GTA 6 PC": {
+      "aliases": [
+        "gta 6 pc"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-di-pc-apa-yang-diketahui-sejauh-ini.jpg",
+          "source_slug": "gta-6-di-pc-apa-yang-diketahui-sejauh-ini",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
