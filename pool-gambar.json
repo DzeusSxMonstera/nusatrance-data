@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:03:24",
+  "generated": "2026-12-09T10:22:13",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7705,6 +7705,175 @@
         {
           "file": "img/pool/tkp-tentang-kepemimpinan-dan-pengambilan-keputusan.jpg",
           "source_slug": "tkp-tentang-kepemimpinan-dan-pengambilan-keputusan",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "influenza": {
+      "aliases": [
+        "influenza"
+      ],
+      "images": [
+        {
+          "file": "img/pool/flu-anak-melonjak-kemenkes.jpg",
+          "source_slug": "flu-anak-melonjak-kemenkes",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "sangiran": {
+      "aliases": [
+        "sangiran"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pameran-out-of-nusantara.jpg",
+          "source_slug": "pameran-out-of-nusantara",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "bangkalan": {
+      "aliases": [
+        "bangkalan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/api-sumur-bor-bangkalan.jpg",
+          "source_slug": "api-sumur-bor-bangkalan",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "cellebrite": {
+      "aliases": [
+        "cellebrite"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bareskrim-sita-cellebrite-makar.jpg",
+          "source_slug": "bareskrim-sita-cellebrite-makar",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "sugiono": {
+      "aliases": [
+        "sugiono"
+      ],
+      "images": [
+        {
+          "file": "img/pool/peta-dukungan-menguat-sugiono.jpg",
+          "source_slug": "peta-dukungan-menguat-sugiono",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "antam": {
+      "aliases": [
+        "antam"
+      ],
+      "images": [
+        {
+          "file": "img/pool/emas-antam-turun-2510000.jpg",
+          "source_slug": "emas-antam-turun-2510000",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "bener-meriah": {
+      "aliases": [
+        "bener-meriah"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bener-meriah-28460-jiwa.jpg",
+          "source_slug": "bener-meriah-28460-jiwa",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "iman-imanuddin": {
+      "aliases": [
+        "iman-imanuddin"
+      ],
+      "images": [
+        {
+          "file": "img/pool/iman-imanuddin-bantah-makar.jpg",
+          "source_slug": "iman-imanuddin-bantah-makar",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "alwi-farhan": {
+      "aliases": [
+        "alwi-farhan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/alwi-farhan-kalah-debut-wtf.jpg",
+          "source_slug": "alwi-farhan-kalah-debut-wtf",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "canva-cora": {
+      "aliases": [
+        "canva-cora"
+      ],
+      "images": [
+        {
+          "file": "img/pool/canva-luncurkan-cora.jpg",
+          "source_slug": "canva-luncurkan-cora",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "sabu-bengkalis": {
+      "aliases": [
+        "sabu-bengkalis"
+      ],
+      "images": [
+        {
+          "file": "img/pool/sabu-10-kg-bengkalis.jpg",
+          "source_slug": "sabu-10-kg-bengkalis",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "hp-meledak-bekasi": {
+      "aliases": [
+        "hp-meledak-bekasi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/hp-dicas-meledak-bekasi.jpg",
+          "source_slug": "hp-dicas-meledak-bekasi",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "penyakit-musim-hujan": {
+      "aliases": [
+        "penyakit-musim-hujan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/empat-penyakit-musim-hujan.jpg",
+          "source_slug": "empat-penyakit-musim-hujan",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
