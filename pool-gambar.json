@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T00:34:53",
+  "generated": "2026-12-09T04:43:35",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7679,6 +7679,19 @@
         {
           "file": "img/pool/nvidia-digugat-investor-huang.jpg",
           "source_slug": "nvidia-digugat-investor-huang",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "update ketiga GTA 6 patch Desember": {
+      "aliases": [
+        "update ketiga gta 6 patch desember"
+      ],
+      "images": [
+        {
+          "file": "img/pool/update-ketiga-gta-6-perbaikan-misi-8-desember-2026.jpg",
+          "source_slug": "update-ketiga-gta-6-perbaikan-misi-8-desember-2026",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
