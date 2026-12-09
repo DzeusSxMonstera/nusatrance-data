@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T23:53:58",
+  "generated": "2026-12-09T00:02:43",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7481,6 +7481,19 @@
         {
           "file": "img/pool/cara-memotret-makanan-supaya-terlihat-menggoda.jpg",
           "source_slug": "cara-memotret-makanan-supaya-terlihat-menggoda",
+          "first_used": "2026-12-09",
+          "last_used": "2026-12-09"
+        }
+      ]
+    },
+    "integritas": {
+      "aliases": [
+        "integritas"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tkp-tentang-integritas-soal-yang-menguji-kejujuran.jpg",
+          "source_slug": "tkp-tentang-integritas-soal-yang-menguji-kejujuran",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
         }
