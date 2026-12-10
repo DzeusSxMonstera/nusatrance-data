@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:46:15",
+  "generated": "2026-12-10T23:57:47",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8430,6 +8430,32 @@
         {
           "file": "img/pool/gta-6-di-the-game-awards-2026-8-nominasi-termasuk-game-of-the-year.jpg",
           "source_slug": "gta-6-di-the-game-awards-2026-8-nominasi-termasuk-game-of-the-year",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "listening bahasa Inggris": {
+      "aliases": [
+        "listening bahasa inggris"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-melatih-listening-bahasa-inggris-dengan-film-dan-lagu.jpg",
+          "source_slug": "cara-melatih-listening-bahasa-inggris-dengan-film-dan-lagu",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "matahari terbenam": {
+      "aliases": [
+        "matahari terbenam"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memotret-pemandangan-saat-matahari-terbenam.jpg",
+          "source_slug": "cara-memotret-pemandangan-saat-matahari-terbenam",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
