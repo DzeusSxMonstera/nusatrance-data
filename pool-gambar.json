@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T01:10:05",
+  "generated": "2026-12-10T04:48:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8158,6 +8158,19 @@
         {
           "file": "gempa-banda-m52.jpg",
           "source_slug": "gempa-banda-m52",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "saham Take-Two GTA 6": {
+      "aliases": [
+        "saham take-two gta 6"
+      ],
+      "images": [
+        {
+          "file": "saham-take-two-naik-dua-digit-sejak-gta-6-rilis.jpg",
+          "source_slug": "saham-take-two-naik-dua-digit-sejak-gta-6-rilis",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
         }
