@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:48:10",
+  "generated": "2026-12-10T12:50:57",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -846,6 +846,12 @@
           "source_slug": "banjir-longsor-bener-meriah",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "aceh-tengah-terisolasi.jpg",
+          "source_slug": "aceh-tengah-terisolasi",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -1539,6 +1545,12 @@
           "source_slug": "mpr-3-skenario-pilih-wapres",
           "first_used": "2026-12-08",
           "last_used": "2026-12-09"
+        },
+        {
+          "file": "mpr-h-1-sugiono-di-atas-angin.jpg",
+          "source_slug": "mpr-h-1-sugiono-di-atas-angin",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -11327,6 +11339,46 @@
     "kapolri-kendari-62-meninggal": {
       "file": "kapolri-kendari-62-meninggal.jpg",
       "title": "Kapolri: Kerusuhan Kendari Picu 39 Aksi di 5 Provinsi Papua, 62 Meninggal",
+      "first_used": "2026-12-10"
+    },
+    "mpr-h-1-sugiono-di-atas-angin": {
+      "file": "mpr-h-1-sugiono-di-atas-angin.jpg",
+      "title": "H-1 Paripurna MPR: Partai Mengalir ke Sugiono, DPD Lirik Amran",
+      "first_used": "2026-12-10"
+    },
+    "korupsi-motor-listrik-bgn": {
+      "file": "korupsi-motor-listrik-bgn.jpg",
+      "title": "Kejagung Limpahkan 5 Tersangka Korupsi Motor Listrik BGN, Sidang 16 Desember",
+      "first_used": "2026-12-10"
+    },
+    "aceh-tengah-terisolasi": {
+      "file": "aceh-tengah-terisolasi.jpg",
+      "title": "Banjir dan Longsor Terjang Aceh Tengah, Belasan Desa Terisolasi",
+      "first_used": "2026-12-10"
+    },
+    "pasien-terbaring-puskesmas": {
+      "file": "pasien-terbaring-puskesmas.jpg",
+      "title": "Video Pasien Terbaring di Lantai Puskesmas Viral, Dinkes Turun Tangan",
+      "first_used": "2026-12-10"
+    },
+    "mk-ppn-pembalut": {
+      "file": "mk-ppn-pembalut.jpg",
+      "title": "MK Tolak Gugatan Pembebasan PPN Pembalut",
+      "first_used": "2026-12-10"
+    },
+    "kpi-panggil-trans-tv": {
+      "file": "kpi-panggil-trans-tv.jpg",
+      "title": "KPI Panggil Trans TV Buntut Candaan 'Masih Pink' Billy Syahputra",
+      "first_used": "2026-12-10"
+    },
+    "alwi-farhan-menang": {
+      "file": "alwi-farhan-menang.jpg",
+      "title": "Alwi Farhan Bungkam Chou Tien Chen, Asa Semifinal Terjaga",
+      "first_used": "2026-12-10"
+    },
+    "3726-mdpl-2-juta": {
+      "file": "3726-mdpl-2-juta.jpg",
+      "title": "3726 MDPL Tembus 2 Juta Penonton dalam 7 Hari",
       "first_used": "2026-12-10"
     }
   }
