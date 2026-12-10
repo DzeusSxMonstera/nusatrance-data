@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T23:54:47",
+  "generated": "2026-12-10T00:04:31",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -7925,6 +7925,19 @@
         {
           "file": "img/pool/cara-memotret-anak-yang-tidak-bisa-diam.jpg",
           "source_slug": "cara-memotret-anak-yang-tidak-bisa-diam",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "soal latihan TKP CPNS": {
+      "aliases": [
+        "soal latihan tkp cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/contoh-soal-latihan-tkp-cpns-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-tkp-cpns-dan-pembahasannya",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
         }
