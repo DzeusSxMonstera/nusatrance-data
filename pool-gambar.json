@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T04:48:55",
+  "generated": "2026-12-10T08:05:22",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8171,6 +8171,19 @@
         {
           "file": "saham-take-two-naik-dua-digit-sejak-gta-6-rilis.jpg",
           "source_slug": "saham-take-two-naik-dua-digit-sejak-gta-6-rilis",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "SKB CPNS": {
+      "aliases": [
+        "skb cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/skb-cpns-apa-yang-diuji-dan-bedanya-dengan-skd.jpg",
+          "source_slug": "skb-cpns-apa-yang-diuji-dan-bedanya-dengan-skd",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
         }
