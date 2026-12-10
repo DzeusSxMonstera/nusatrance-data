@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:50:57",
+  "generated": "2026-12-10T16:06:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8406,6 +8406,19 @@
           "source_slug": "leonida-vs-florida-tempat-nyata-di-balik-peta-gta-6",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "SKB CPNS persiapan jabatan": {
+      "aliases": [
+        "skb cpns persiapan jabatan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-mempersiapkan-skb-sesuai-jabatan-yang-dilamar.jpg",
+          "source_slug": "cara-mempersiapkan-skb-sesuai-jabatan-yang-dilamar",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     }
