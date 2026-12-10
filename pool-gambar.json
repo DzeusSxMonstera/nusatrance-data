@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T00:04:31",
+  "generated": "2026-12-10T01:10:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -663,7 +663,7 @@
           "file": "webb-galaksi-primitif-lap1-b.jpg",
           "source_slug": "webb-galaksi-primitif-lap1-b",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-09"
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -1253,6 +1253,12 @@
           "source_slug": "danur-film-terlaris-2026",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "pulang-kampung-1-juta.jpg",
+          "source_slug": "pulang-kampung-1-juta",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -1394,6 +1400,12 @@
           "source_slug": "gempa-susulan-sumbawa-m54",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "gempa-m53-selatan-jawa.jpg",
+          "source_slug": "gempa-m53-selatan-jawa",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -1555,7 +1567,7 @@
           "file": "meteor-20261121.jpg",
           "source_slug": "hujan-meteor-leonid-aktif-hingga-30-november",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-09"
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -4871,7 +4883,7 @@
           "file": "gunung-awu-siaga-radius-4-km.jpg",
           "source_slug": "gunung-awu-siaga-radius-4-km",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-09"
+          "last_used": "2026-12-10"
         }
       ]
     },
@@ -7942,6 +7954,214 @@
           "last_used": "2026-12-10"
         }
       ]
+    },
+    "mpr-surat-suara": {
+      "aliases": [
+        "mpr-surat-suara"
+      ],
+      "images": [
+        {
+          "file": "mpr-surat-suara-1464.jpg",
+          "source_slug": "mpr-surat-suara-1464",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "fajar-fikri": {
+      "aliases": [
+        "fajar-fikri"
+      ],
+      "images": [
+        {
+          "file": "fajar-fikri-kalah-kim-seo.jpg",
+          "source_slug": "fajar-fikri-kalah-kim-seo",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "3726-mdpl": {
+      "aliases": [
+        "3726-mdpl"
+      ],
+      "images": [
+        {
+          "file": "3726-mdpl-17-juta.jpg",
+          "source_slug": "3726-mdpl-17-juta",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "ai-tiongkok": {
+      "aliases": [
+        "ai-tiongkok"
+      ],
+      "images": [
+        {
+          "file": "ai-indonesia-tiongkok.jpg",
+          "source_slug": "ai-indonesia-tiongkok",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "kopi-gayo": {
+      "aliases": [
+        "kopi-gayo"
+      ],
+      "images": [
+        {
+          "file": "kopi-gayo-satu-dekade.jpg",
+          "source_slug": "kopi-gayo-satu-dekade",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "antartika": {
+      "aliases": [
+        "antartika"
+      ],
+      "images": [
+        {
+          "file": "ekspedisi-antartika-selat-drake.jpg",
+          "source_slug": "ekspedisi-antartika-selat-drake",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "ketum": {
+      "aliases": [
+        "ketum"
+      ],
+      "images": [
+        {
+          "file": "prabowo-kumpulkan-ketum.jpg",
+          "source_slug": "prabowo-kumpulkan-ketum",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "replik": {
+      "aliases": [
+        "replik"
+      ],
+      "images": [
+        {
+          "file": "replik-yaqut-kpk.jpg",
+          "source_slug": "replik-yaqut-kpk",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "pidana-mati": {
+      "aliases": [
+        "pidana-mati"
+      ],
+      "images": [
+        {
+          "file": "ruu-pidana-mati.jpg",
+          "source_slug": "ruu-pidana-mati",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "kuching": {
+      "aliases": [
+        "kuching"
+      ],
+      "images": [
+        {
+          "file": "borneo-fc-kuching-4-0.jpg",
+          "source_slug": "borneo-fc-kuching-4-0",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "eceran": {
+      "aliases": [
+        "eceran"
+      ],
+      "images": [
+        {
+          "file": "ipr-bi-eceran.jpg",
+          "source_slug": "ipr-bi-eceran",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "scam-alert": {
+      "aliases": [
+        "scam-alert"
+      ],
+      "images": [
+        {
+          "file": "whatsapp-scam-alert.jpg",
+          "source_slug": "whatsapp-scam-alert",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "padang": {
+      "aliases": [
+        "padang"
+      ],
+      "images": [
+        {
+          "file": "banjir-empat-provinsi.jpg",
+          "source_slug": "banjir-empat-provinsi",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "nias": {
+      "aliases": [
+        "nias"
+      ],
+      "images": [
+        {
+          "file": "atlet-nias-toba.jpg",
+          "source_slug": "atlet-nias-toba",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "rhodamin": {
+      "aliases": [
+        "rhodamin"
+      ],
+      "images": [
+        {
+          "file": "bbpom-rhodamin.jpg",
+          "source_slug": "bbpom-rhodamin",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "banda": {
+      "aliases": [
+        "banda"
+      ],
+      "images": [
+        {
+          "file": "gempa-banda-m52.jpg",
+          "source_slug": "gempa-banda-m52",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -10834,6 +11054,46 @@
       "file": "boyz-ii-men-dewa-19-malam-ini.jpg",
       "title": "Boyz II Men + Dewa 19 Satu Panggung Malam Ini",
       "first_used": "2026-12-09"
+    },
+    "the-fed-naikkan-bunga": {
+      "file": "the-fed-naikkan-bunga.jpg",
+      "title": "The Fed Naikkan Bunga, Sinyal Dua Kenaikan Lagi di 2027",
+      "first_used": "2026-12-10"
+    },
+    "tamsil-tolak-aklamasi": {
+      "file": "tamsil-tolak-aklamasi.jpg",
+      "title": "Tamsil Linrung Tolak Aklamasi: Satu Orang Tak Setuju Saja, Interupsi!",
+      "first_used": "2026-12-10"
+    },
+    "dewa-united-bantai-persebaya": {
+      "file": "dewa-united-bantai-persebaya.jpg",
+      "title": "Dewa United Bantai Persebaya 3-0, Rebut Puncak Klasemen",
+      "first_used": "2026-12-10"
+    },
+    "wamenkes-rujukan-bpjs": {
+      "file": "wamenkes-rujukan-bpjs.jpg",
+      "title": "Polemik Rujukan BPJS: Wamenkes Tegaskan Tak Ada Larangan Rujukan",
+      "first_used": "2026-12-10"
+    },
+    "keb-yahukimo-3-jemaat": {
+      "file": "keb-yahukimo-3-jemaat.jpg",
+      "title": "KEB Bunuh 3 Jemaat Gereja di Yahukimo, TNI: Hidup atau Mati Dikejar",
+      "first_used": "2026-12-10"
+    },
+    "gempa-m53-selatan-jawa": {
+      "file": "gempa-m53-selatan-jawa.jpg",
+      "title": "Gempa M5,3 Guncang Selatan Jawa Dini Hari, Terasa hingga Malang",
+      "first_used": "2026-12-10"
+    },
+    "pulang-kampung-1-juta": {
+      "file": "pulang-kampung-1-juta.jpg",
+      "title": "Pulang Kampung Tembus 1 Juta Penonton, Masuk Top 3 Film Musikal Indonesia Terlaris",
+      "first_used": "2026-12-10"
+    },
+    "kapolri-kendari-62-meninggal": {
+      "file": "kapolri-kendari-62-meninggal.jpg",
+      "title": "Kapolri: Kerusuhan Kendari Picu 39 Aksi di 5 Provinsi Papua, 62 Meninggal",
+      "first_used": "2026-12-10"
     }
   }
 }
