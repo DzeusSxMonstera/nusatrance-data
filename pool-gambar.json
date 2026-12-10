@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T16:06:15",
+  "generated": "2026-12-10T20:46:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8417,6 +8417,19 @@
         {
           "file": "img/pool/cara-mempersiapkan-skb-sesuai-jabatan-yang-dilamar.jpg",
           "source_slug": "cara-mempersiapkan-skb-sesuai-jabatan-yang-dilamar",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "The Game Awards GTA 6": {
+      "aliases": [
+        "the game awards gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-di-the-game-awards-2026-8-nominasi-termasuk-game-of-the-year.jpg",
+          "source_slug": "gta-6-di-the-game-awards-2026-8-nominasi-termasuk-game-of-the-year",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
