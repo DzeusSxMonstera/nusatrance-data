@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T08:05:22",
+  "generated": "2026-12-10T12:48:10",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8184,6 +8184,214 @@
         {
           "file": "img/pool/skb-cpns-apa-yang-diuji-dan-bedanya-dengan-skd.jpg",
           "source_slug": "skb-cpns-apa-yang-diuji-dan-bedanya-dengan-skd",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "manufaktur": {
+      "aliases": [
+        "manufaktur"
+      ],
+      "images": [
+        {
+          "file": "manufaktur-587-persen.jpg",
+          "source_slug": "manufaktur-587-persen",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "soetta": {
+      "aliases": [
+        "soetta"
+      ],
+      "images": [
+        {
+          "file": "penumpang-pingsan-soetta.jpg",
+          "source_slug": "penumpang-pingsan-soetta",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "takengon": {
+      "aliases": [
+        "takengon"
+      ],
+      "images": [
+        {
+          "file": "longsor-bireuen-takengon.jpg",
+          "source_slug": "longsor-bireuen-takengon",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "jantho": {
+      "aliases": [
+        "jantho"
+      ],
+      "images": [
+        {
+          "file": "gempa-jantho-m46.jpg",
+          "source_slug": "gempa-jantho-m46",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "hari ham": {
+      "aliases": [
+        "hari ham"
+      ],
+      "images": [
+        {
+          "file": "demo-hari-ham-jakarta.jpg",
+          "source_slug": "demo-hari-ham-jakarta",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "tol fungsional": {
+      "aliases": [
+        "tol fungsional"
+      ],
+      "images": [
+        {
+          "file": "tol-fungsional-gratis-nataru.jpg",
+          "source_slug": "tol-fungsional-gratis-nataru",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "arul": {
+      "aliases": [
+        "arul"
+      ],
+      "images": [
+        {
+          "file": "arul-power-metal-berpulang.jpg",
+          "source_slug": "arul-power-metal-berpulang",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "papua selatan": {
+      "aliases": [
+        "papua selatan"
+      ],
+      "images": [
+        {
+          "file": "festival-budaya-papua-selatan.jpg",
+          "source_slug": "festival-budaya-papua-selatan",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "nemesiis": {
+      "aliases": [
+        "nemesiis"
+      ],
+      "images": [
+        {
+          "file": "celah-nemesiis-dieksploitasi.jpg",
+          "source_slug": "celah-nemesiis-dieksploitasi",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "oecd": {
+      "aliases": [
+        "oecd"
+      ],
+      "images": [
+        {
+          "file": "oecd-adb-bank-dunia-naikkan-proyeksi-ri.jpg",
+          "source_slug": "oecd-adb-bank-dunia-naikkan-proyeksi-ri",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "xiaomi": {
+      "aliases": [
+        "xiaomi"
+      ],
+      "images": [
+        {
+          "file": "xiaomi-18-pro-resmi-indonesia.jpg",
+          "source_slug": "xiaomi-18-pro-resmi-indonesia",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "brin": {
+      "aliases": [
+        "brin"
+      ],
+      "images": [
+        {
+          "file": "brin-karbon-aktif-limbah-teh.jpg",
+          "source_slug": "brin-karbon-aktif-limbah-teh",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "nyala-fest": {
+      "aliases": [
+        "nyala-fest"
+      ],
+      "images": [
+        {
+          "file": "nyala-fest-2026-solo.jpg",
+          "source_slug": "nyala-fest-2026-solo",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "pacitan": {
+      "aliases": [
+        "pacitan"
+      ],
+      "images": [
+        {
+          "file": "gempa-pacitan-revisi-m51.jpg",
+          "source_slug": "gempa-pacitan-revisi-m51",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "perampasan aset": {
+      "aliases": [
+        "perampasan aset"
+      ],
+      "images": [
+        {
+          "file": "uu-perampasan-aset-korban.jpg",
+          "source_slug": "uu-perampasan-aset-korban",
+          "first_used": "2026-12-10",
+          "last_used": "2026-12-10"
+        }
+      ]
+    },
+    "leonida florida": {
+      "aliases": [
+        "leonida florida"
+      ],
+      "images": [
+        {
+          "file": "img/pool/leonida-vs-florida-tempat-nyata-di-balik-peta-gta-6.jpg",
+          "source_slug": "leonida-vs-florida-tempat-nyata-di-balik-peta-gta-6",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
         }
