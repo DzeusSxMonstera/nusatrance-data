@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T23:57:47",
+  "generated": "2026-12-11T00:05:19",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8456,6 +8456,19 @@
         {
           "file": "img/pool/cara-memotret-pemandangan-saat-matahari-terbenam.jpg",
           "source_slug": "cara-memotret-pemandangan-saat-matahari-terbenam",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "bobot nilai akhir SKD SKB": {
+      "aliases": [
+        "bobot nilai akhir skd skb"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bobot-skd-40-persen-dan-skb-60-persen-cara-menghitung-nilai-akhir.jpg",
+          "source_slug": "bobot-skd-40-persen-dan-skb-60-persen-cara-menghitung-nilai-akhir",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
