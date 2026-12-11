@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T04:45:09",
+  "generated": "2026-12-11T08:01:17",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8771,6 +8771,19 @@
         {
           "file": "img/pool/gta-6-sapu-bersih-the-game-awards-2026-game-of-the-year.jpg",
           "source_slug": "gta-6-sapu-bersih-the-game-awards-2026-game-of-the-year",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "peringkat SKB CPNS": {
+      "aliases": [
+        "peringkat skb cpns"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/lolos-ambang-skd-belum-tentu-lanjut-ke-skb.jpg",
+          "source_slug": "lolos-ambang-skd-belum-tentu-lanjut-ke-skb",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
