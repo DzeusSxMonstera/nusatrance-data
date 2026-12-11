@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:05:19",
+  "generated": "2026-12-11T01:02:22",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -614,6 +614,12 @@
           "source_slug": "setahun-herdman-timnas",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "timnas-raih-guinness-world-records.jpg",
+          "source_slug": "timnas-raih-guinness-world-records",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -663,7 +669,7 @@
           "file": "webb-galaksi-primitif-lap1-b.jpg",
           "source_slug": "webb-galaksi-primitif-lap1-b",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-10"
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -852,6 +858,12 @@
           "source_slug": "aceh-tengah-terisolasi",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
+        },
+        {
+          "file": "korban-bencana-sumatera-990-tewas.jpg",
+          "source_slug": "korban-bencana-sumatera-990-tewas",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -1551,6 +1563,12 @@
           "source_slug": "mpr-h-1-sugiono-di-atas-angin",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
+        },
+        {
+          "file": "paripurna-mpr-pilih-wapres-11-desember.jpg",
+          "source_slug": "paripurna-mpr-pilih-wapres-11-desember",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -4895,7 +4913,7 @@
           "file": "gunung-awu-siaga-radius-4-km.jpg",
           "source_slug": "gunung-awu-siaga-radius-4-km",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-10"
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -6465,6 +6483,12 @@
           "source_slug": "bmkg-11-provinsi-siaga-cuaca-ekstrem",
           "first_used": "2026-12-06",
           "last_used": "2026-12-06"
+        },
+        {
+          "file": "img/pool/bmkg-hujan-lebat-11-wilayah-siaga.jpg",
+          "source_slug": "bmkg-hujan-lebat-11-wilayah-siaga",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -7756,6 +7780,12 @@
           "source_slug": "flu-anak-melonjak-kemenkes",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
+        },
+        {
+          "file": "img/pool/influenza-a-terkendali-anak-terbanyak.jpg",
+          "source_slug": "influenza-a-terkendali-anak-terbanyak",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -7821,6 +7851,12 @@
           "source_slug": "emas-antam-turun-2510000",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
+        },
+        {
+          "file": "img/pool/emas-antam-rp253-juta-per-gram.jpg",
+          "source_slug": "emas-antam-rp253-juta-per-gram",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -8341,6 +8377,12 @@
           "source_slug": "xiaomi-18-pro-resmi-indonesia",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
+        },
+        {
+          "file": "img/pool/xiaomi-18-pro-series-masuk-indonesia.jpg",
+          "source_slug": "xiaomi-18-pro-series-masuk-indonesia",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
         }
       ]
     },
@@ -8469,6 +8511,253 @@
         {
           "file": "img/pool/bobot-skd-40-persen-dan-skb-60-persen-cara-menghitung-nilai-akhir.jpg",
           "source_slug": "bobot-skd-40-persen-dan-skb-60-persen-cara-menghitung-nilai-akhir",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "paripurna-mpr": {
+      "aliases": [
+        "paripurna-mpr"
+      ],
+      "images": [
+        {
+          "file": "img/pool/paripurna-mpr-pilih-wapres-11-desember.jpg",
+          "source_slug": "paripurna-mpr-pilih-wapres-11-desember",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "timnas": {
+      "aliases": [
+        "timnas"
+      ],
+      "images": [
+        {
+          "file": "img/pool/timnas-raih-guinness-world-records.jpg",
+          "source_slug": "timnas-raih-guinness-world-records",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "sumatera": {
+      "aliases": [
+        "sumatera"
+      ],
+      "images": [
+        {
+          "file": "img/pool/korban-bencana-sumatera-990-tewas.jpg",
+          "source_slug": "korban-bencana-sumatera-990-tewas",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "yaqut": {
+      "aliases": [
+        "yaqut"
+      ],
+      "images": [
+        {
+          "file": "img/pool/jaksa-minta-pleidoi-yaqut-ditolak.jpg",
+          "source_slug": "jaksa-minta-pleidoi-yaqut-ditolak",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "bwf": {
+      "aliases": [
+        "bwf"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tiga-wakil-ri-menang-bwf-finals.jpg",
+          "source_slug": "tiga-wakil-ri-menang-bwf-finals",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "3726": {
+      "aliases": [
+        "3726"
+      ],
+      "images": [
+        {
+          "file": "img/pool/3726-mdpl-tembus-2-juta-penonton.jpg",
+          "source_slug": "3726-mdpl-tembus-2-juta-penonton",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "wamena": {
+      "aliases": [
+        "wamena"
+      ],
+      "images": [
+        {
+          "file": "img/pool/198-warga-sumut-pulang-dari-wamena.jpg",
+          "source_slug": "198-warga-sumut-pulang-dari-wamena",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "yahukimo": {
+      "aliases": [
+        "yahukimo"
+      ],
+      "images": [
+        {
+          "file": "img/pool/keb-akui-bunuh-3-jemaat-yahukimo.jpg",
+          "source_slug": "keb-akui-bunuh-3-jemaat-yahukimo",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "ihsg": {
+      "aliases": [
+        "ihsg"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ihsg-rebound-5312-akhiri-koreksi.jpg",
+          "source_slug": "ihsg-rebound-5312-akhiri-koreksi",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "keraton-tayan": {
+      "aliases": [
+        "keraton-tayan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/festival-budaya-keraton-tayan-ditutup.jpg",
+          "source_slug": "festival-budaya-keraton-tayan-ditutup",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "brin-karbon": {
+      "aliases": [
+        "brin-karbon"
+      ],
+      "images": [
+        {
+          "file": "img/pool/brin-karbon-aktif-limbah-ranting-teh.jpg",
+          "source_slug": "brin-karbon-aktif-limbah-ranting-teh",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "makar": {
+      "aliases": [
+        "makar"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dugaan-makar-mahfud-prabowo-tak-bela-jokowi.jpg",
+          "source_slug": "dugaan-makar-mahfud-prabowo-tak-bela-jokowi",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "tamsil": {
+      "aliases": [
+        "tamsil"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tamsil-satu-penolak-langsung-voting.jpg",
+          "source_slug": "tamsil-satu-penolak-langsung-voting",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "persita": {
+      "aliases": [
+        "persita"
+      ],
+      "images": [
+        {
+          "file": "img/pool/persita-kudeta-puncak-super-league.jpg",
+          "source_slug": "persita-kudeta-puncak-super-league",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "dwp": {
+      "aliases": [
+        "dwp"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dwp-2026-dimulai-jiexpo-kemayoran.jpg",
+          "source_slug": "dwp-2026-dimulai-jiexpo-kemayoran",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "gemini": {
+      "aliases": [
+        "gemini"
+      ],
+      "images": [
+        {
+          "file": "img/pool/google-gemini-agent-untuk-bisnis.jpg",
+          "source_slug": "google-gemini-agent-untuk-bisnis",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "kepiting": {
+      "aliases": [
+        "kepiting"
+      ],
+      "images": [
+        {
+          "file": "img/pool/brin-kepiting-baru-atambua-ntt.jpg",
+          "source_slug": "brin-kepiting-baru-atambua-ntt",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "ispa": {
+      "aliases": [
+        "ispa"
+      ],
+      "images": [
+        {
+          "file": "img/pool/penyakit-musim-hujan-ispa-dbd.jpg",
+          "source_slug": "penyakit-musim-hujan-ispa-dbd",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "pangkep": {
+      "aliases": [
+        "pangkep"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kontainer-timpa-xpander-pangkep-3-tewas.jpg",
+          "source_slug": "kontainer-timpa-xpander-pangkep-3-tewas",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
@@ -11445,6 +11734,46 @@
       "file": "3726-mdpl-2-juta.jpg",
       "title": "3726 MDPL Tembus 2 Juta Penonton dalam 7 Hari",
       "first_used": "2026-12-10"
+    },
+    "paripurna-mpr-pilih-wapres-11-desember": {
+      "file": "paripurna-mpr-pilih-wapres-11-desember.jpg",
+      "title": "Paripurna MPR Pilih Wapres Hari Ini, Sidang 09.00 WIB",
+      "first_used": "2026-12-11"
+    },
+    "timnas-raih-guinness-world-records": {
+      "file": "timnas-raih-guinness-world-records.jpg",
+      "title": "Timnas Indonesia Raih Guinness World Records sebagai Juara Perdana FIFA ASEAN Cup",
+      "first_used": "2026-12-11"
+    },
+    "korban-bencana-sumatera-990-tewas": {
+      "file": "korban-bencana-sumatera-990-tewas.jpg",
+      "title": "Korban Banjir-Longsor Sumatera Tembus 990 Tewas, 222 Masih Hilang",
+      "first_used": "2026-12-11"
+    },
+    "jaksa-minta-pleidoi-yaqut-ditolak": {
+      "file": "jaksa-minta-pleidoi-yaqut-ditolak.jpg",
+      "title": "Jaksa Minta Pleidoi Yaqut Ditolak, 8.400 Jemaah Tergeser",
+      "first_used": "2026-12-11"
+    },
+    "tiga-wakil-ri-menang-bwf-finals": {
+      "file": "tiga-wakil-ri-menang-bwf-finals.jpg",
+      "title": "Tiga Wakil Indonesia Menang di BWF World Tour Finals 2026",
+      "first_used": "2026-12-11"
+    },
+    "3726-mdpl-tembus-2-juta-penonton": {
+      "file": "3726-mdpl-tembus-2-juta-penonton.jpg",
+      "title": "3726 MDPL Tembus 2 Juta Penonton dalam 7 Hari, Tercepat 2026",
+      "first_used": "2026-12-11"
+    },
+    "198-warga-sumut-pulang-dari-wamena": {
+      "file": "198-warga-sumut-pulang-dari-wamena.jpg",
+      "title": "198 Warga Sumut Pulang dari Wamena, 282 Warga Jatim Dijemput Khofifah",
+      "first_used": "2026-12-11"
+    },
+    "keb-akui-bunuh-3-jemaat-yahukimo": {
+      "file": "keb-akui-bunuh-3-jemaat-yahukimo.jpg",
+      "title": "KEB Akui Bunuh 3 Jemaat Yahukimo, TNI: Dikejar Hidup atau Mati",
+      "first_used": "2026-12-11"
     }
   }
 }
