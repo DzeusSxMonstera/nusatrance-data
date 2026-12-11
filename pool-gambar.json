@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T16:10:46",
+  "generated": "2026-12-11T20:46:41",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8810,6 +8810,19 @@
         {
           "file": "img/pool/tes-tambahan-di-skb-wawancara-praktik-dan-tes-kebugaran.jpg",
           "source_slug": "tes-tambahan-di-skb-wawancara-praktik-dan-tes-kebugaran",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "penjualan GTA 6": {
+      "aliases": [
+        "penjualan gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-tembus-60-juta-kopi-dalam-tiga-pekan.jpg",
+          "source_slug": "gta-6-tembus-60-juta-kopi-dalam-tiga-pekan",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
         }
