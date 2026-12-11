@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T20:46:41",
+  "generated": "2026-12-11T22:06:42",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1424,6 +1424,12 @@
           "source_slug": "gempa-m53-selatan-jawa",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
+        },
+        {
+          "file": "gempa-m5-3-guncang-kepulauan-sangihe.jpg",
+          "source_slug": "gempa-m5-3-guncang-kepulauan-sangihe",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -1729,6 +1735,12 @@
           "source_slug": "emas-antam-turun",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
+        },
+        {
+          "file": "emas-antam-anjlok-rp45-000.jpg",
+          "source_slug": "emas-antam-anjlok-rp45-000",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -4350,6 +4362,12 @@
           "source_slug": "siklon-bertrand-kategori-4",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "230-perantau-sumut-tiba-di-kualanamu.jpg",
+          "source_slug": "230-perantau-sumut-tiba-di-kualanamu",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -4913,7 +4931,7 @@
           "file": "gunung-awu-siaga-radius-4-km.jpg",
           "source_slug": "gunung-awu-siaga-radius-4-km",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-11"
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -4947,7 +4965,7 @@
           "file": "dpr-sahkan-uu-statistik-baru.jpg",
           "source_slug": "dpr-sahkan-uu-statistik-baru",
           "first_used": "2026-12-08",
-          "last_used": "2026-12-08"
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -8827,6 +8845,188 @@
           "last_used": "2026-12-12"
         }
       ]
+    },
+    "xiaomi-18-pro-series-resmi-di-indonesia": {
+      "aliases": [
+        "xiaomi-18-pro-series-resmi-di-indonesia"
+      ],
+      "images": [
+        {
+          "file": "xiaomi-18-pro-series-resmi-di-indonesia.jpg",
+          "source_slug": "xiaomi-18-pro-series-resmi-di-indonesia",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "parade-akbar-barongan-blora": {
+      "aliases": [
+        "parade-akbar-barongan-blora"
+      ],
+      "images": [
+        {
+          "file": "parade-akbar-barongan-blora.jpg",
+          "source_slug": "parade-akbar-barongan-blora",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "brin-temukan-kepiting-baru-atambua": {
+      "aliases": [
+        "brin-temukan-kepiting-baru-atambua"
+      ],
+      "images": [
+        {
+          "file": "brin-temukan-kepiting-baru-atambua.jpg",
+          "source_slug": "brin-temukan-kepiting-baru-atambua",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "kursi-mentan-kosong": {
+      "aliases": [
+        "kursi-mentan-kosong"
+      ],
+      "images": [
+        {
+          "file": "kursi-mentan-kosong.jpg",
+          "source_slug": "kursi-mentan-kosong",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "puncak-harbolnas-12-12": {
+      "aliases": [
+        "puncak-harbolnas-12-12"
+      ],
+      "images": [
+        {
+          "file": "puncak-harbolnas-12-12.jpg",
+          "source_slug": "puncak-harbolnas-12-12",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "spotify-wrapped-fest-m-bloc": {
+      "aliases": [
+        "spotify-wrapped-fest-m-bloc"
+      ],
+      "images": [
+        {
+          "file": "spotify-wrapped-fest-m-bloc.jpg",
+          "source_slug": "spotify-wrapped-fest-m-bloc",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "pbb-buka-suara-demo-thamrin": {
+      "aliases": [
+        "pbb-buka-suara-demo-thamrin"
+      ],
+      "images": [
+        {
+          "file": "pbb-buka-suara-demo-thamrin.jpg",
+          "source_slug": "pbb-buka-suara-demo-thamrin",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "bupati-pemalang-rp8-3-miliar": {
+      "aliases": [
+        "bupati-pemalang-rp8-3-miliar"
+      ],
+      "images": [
+        {
+          "file": "bupati-pemalang-rp8-3-miliar.jpg",
+          "source_slug": "bupati-pemalang-rp8-3-miliar",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "dbd-natuna-113-kasus": {
+      "aliases": [
+        "dbd-natuna-113-kasus"
+      ],
+      "images": [
+        {
+          "file": "dbd-natuna-113-kasus.jpg",
+          "source_slug": "dbd-natuna-113-kasus",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "festival-kilau-kinyang-pangkalpinang": {
+      "aliases": [
+        "festival-kilau-kinyang-pangkalpinang"
+      ],
+      "images": [
+        {
+          "file": "festival-kilau-kinyang-pangkalpinang.jpg",
+          "source_slug": "festival-kilau-kinyang-pangkalpinang",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "hoya-ai-brin": {
+      "aliases": [
+        "hoya-ai-brin"
+      ],
+      "images": [
+        {
+          "file": "hoya-ai-brin.jpg",
+          "source_slug": "hoya-ai-brin",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "perijove-belum-masuk-indonesia-dpr-minta-waspada": {
+      "aliases": [
+        "perijove-belum-masuk-indonesia-dpr-minta-waspada"
+      ],
+      "images": [
+        {
+          "file": "perijove-belum-masuk-indonesia-dpr-minta-waspada.jpg",
+          "source_slug": "perijove-belum-masuk-indonesia-dpr-minta-waspada",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "gemini-ai-3-besar-pencarian-google": {
+      "aliases": [
+        "gemini-ai-3-besar-pencarian-google"
+      ],
+      "images": [
+        {
+          "file": "gemini-ai-3-besar-pencarian-google.jpg",
+          "source_slug": "gemini-ai-3-besar-pencarian-google",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "rdg-bi-15-16-desember": {
+      "aliases": [
+        "rdg-bi-15-16-desember"
+      ],
+      "images": [
+        {
+          "file": "rdg-bi-15-16-desember.jpg",
+          "source_slug": "rdg-bi-15-16-desember",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -11839,6 +12039,51 @@
       "file": "keb-akui-bunuh-3-jemaat-yahukimo.jpg",
       "title": "KEB Akui Bunuh 3 Jemaat Yahukimo, TNI: Dikejar Hidup atau Mati",
       "first_used": "2026-12-11"
+    },
+    "prabowo-titip-pemerintahan-ke-wapres-amran": {
+      "file": "prabowo-titip-pemerintahan-ke-wapres-amran.jpg",
+      "title": "Prabowo Titip Pemerintahan ke Wapres Amran, Bertolak ke KTT G20 Miami",
+      "first_used": "2026-12-12"
+    },
+    "alwi-farhan-singkirkan-christo-popov": {
+      "file": "alwi-farhan-singkirkan-christo-popov.jpg",
+      "title": "Alwi Farhan Singkirkan Juara Bertahan Christo Popov, Lolos Semifinal BWF World Tour Finals 2026",
+      "first_used": "2026-12-12"
+    },
+    "tiwi-fadia-singkirkan-juara-bertahan-korea": {
+      "file": "tiwi-fadia-singkirkan-juara-bertahan-korea.jpg",
+      "title": "Tiwi/Fadia Comeback Singkirkan Juara Bertahan Korea, Lolos Semifinal BWF World Tour Finals 2026",
+      "first_used": "2026-12-12"
+    },
+    "yaqut-duplik-vonis-22-desember": {
+      "file": "yaqut-duplik-vonis-22-desember.jpg",
+      "title": "Yaqut Tolak Semua Replik JPU, Vonis Kasus Kuota Haji Dibacakan 22 Desember",
+      "first_used": "2026-12-12"
+    },
+    "dwp-2026-hari-kedua-axwell-alok": {
+      "file": "dwp-2026-hari-kedua-axwell-alok.jpg",
+      "title": "DWP 2026 Hari Kedua: Axwell B2B Sebastian Ingrosso dan Alok Puncaki Malam Ini di JIExpo",
+      "first_used": "2026-12-12"
+    },
+    "emas-antam-anjlok-rp45-000": {
+      "file": "emas-antam-anjlok-rp45-000.jpg",
+      "title": "Emas Antam Anjlok Rp45.000 ke Rp2.485.000 per Gram, Diprediksi Bisa ke Rp2,42 Juta",
+      "first_used": "2026-12-12"
+    },
+    "gempa-m5-3-guncang-kepulauan-sangihe": {
+      "file": "gempa-m5-3-guncang-kepulauan-sangihe.jpg",
+      "title": "Gempa M5,3 Guncang Kepulauan Sangihe, Sulawesi Utara, Tidak Berpotensi Tsunami",
+      "first_used": "2026-12-12"
+    },
+    "230-perantau-sumut-tiba-di-kualanamu": {
+      "file": "230-perantau-sumut-tiba-di-kualanamu.jpg",
+      "title": "Gelombang Kedua Tiba di Kualanamu, 230 Perantau Sumut Pulang dari Wamena",
+      "first_used": "2026-12-12"
+    },
+    "perijove-belum-masuk-indonesia-dpr-minta-waspada": {
+      "file": "perijove-belum-masuk-indonesia-dpr-minta-waspada.jpg",
+      "title": "Perijove Belum Masuk Indonesia, DPR Minta Kewaspadaan Diperkuat",
+      "first_used": "2026-12-12"
     }
   }
 }

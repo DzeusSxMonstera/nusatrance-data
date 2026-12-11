@@ -1,174 +1,176 @@
 {
  "edition": {
-  "date": "Jumat, 11 Desember 2026",
+  "date": "Sabtu, 12 Desember 2026",
   "label": "Edisi Pagi"
  },
  "ticker": [
-  "Paripurna MPR Pilih Wapres Hari Ini, Sidang 09.00 WIB",
-  "Timnas Indonesia Raih Guinness World Records sebagai Juara Perdana FIFA ASEAN Cup",
-  "Korban Banjir-Longsor Sumatera Tembus 990 Tewas, 222 Masih Hilang",
-  "Jaksa Minta Pleidoi Yaqut Ditolak, 8.400 Jemaah Tergeser",
-  "Tiga Wakil Indonesia Menang di BWF World Tour Finals 2026",
-  "3726 MDPL Tembus 2 Juta Penonton dalam 7 Hari, Tercepat 2026",
-  "198 Warga Sumut Pulang dari Wamena, 282 Warga Jatim Dijemput Khofifah",
-  "KEB Akui Bunuh 3 Jemaat Yahukimo, TNI: Dikejar Hidup atau Mati"
+  "Prabowo Titip Pemerintahan ke Wapres Amran, Bertolak ke KTT G20 Miami",
+  "Alwi Farhan Singkirkan Juara Bertahan Christo Popov, Lolos Semifinal BWF World Tour Finals 2026",
+  "Tiwi/Fadia Comeback Singkirkan Juara Bertahan Korea, Lolos Semifinal BWF World Tour Finals 2026",
+  "Yaqut Tolak Semua Replik JPU, Vonis Kasus Kuota Haji Dibacakan 22 Desember",
+  "DWP 2026 Hari Kedua: Axwell B2B Sebastian Ingrosso dan Alok Puncaki Malam Ini di JIExpo",
+  "Emas Antam Anjlok Rp45.000 ke Rp2.485.000 per Gram, Diprediksi Bisa ke Rp2,42 Juta",
+  "Gempa M5,3 Guncang Kepulauan Sangihe, Sulawesi Utara, Tidak Berpotensi Tsunami",
+  "Gelombang Kedua Tiba di Kualanamu, 230 Perantau Sumut Pulang dari Wamena"
  ],
  "headlines": [
   {
-   "slug": "paripurna-mpr-pilih-wapres-11-desember",
+   "slug": "prabowo-titip-pemerintahan-ke-wapres-amran",
    "cat": "Politik",
-   "title": "Paripurna MPR Pilih Wapres Hari Ini, Sidang 09.00 WIB",
-   "excerpt": "Amran nomor urut 1, Sugiono nomor urut 2; satu penolak saja langsung voting.",
+   "title": "Prabowo Titip Pemerintahan ke Wapres Amran, Bertolak ke KTT G20 Miami",
+   "excerpt": "Sehari setelah dilantik, Amran langsung memegang kendali pemerintahan sementara Prabowo ke KTT G20 14-15 Desember.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/paripurna-mpr-pilih-wapres-11-desember.jpg",
-   "alt": "Ruang sidang paripurna MPR dengan kursi merah dan lambang Garuda emas, cahaya matahari lewat jendela tinggi",
-   "score": 10,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-titip-pemerintahan-ke-wapres-amran.jpg",
+   "alt": "Istana Negara dengan bendera Merah Putih dan kolom putih megah, langit biru cerah",
+   "score": 9,
    "body": [
-    "Sidang Paripurna MPR untuk memilih Wakil Presiden pengganti digelar pada Jumat 11 Desember 2026 pukul 09.00 WIB di Gedung Nusantara, Kompleks Parlemen, Senayan, Jakarta. Registrasi atau absensi anggota dibuka sejak pukul 07.00 WIB. Ketua MPR Muzani memastikan seluruh persiapan sudah rampung setelah rapat gabungan MPR pada Kamis 10 Desember, mulai dari materi sidang, undangan, panitia pemungutan suara, hingga sekretariat. Sidang ini menjadi penentu siapa yang akan mendampingi Presiden setelah kursi Wakil Presiden kosong sejak Gibran Rakabuming Raka mengundurkan diri pada 12 November 2026.",
-    "Dua calon Wakil Presiden akan dipilih dalam sidang ini. Andi Amran Sulaiman mendapat nomor urut 1, sedangkan Sugiono mendapat nomor urut 2. Keduanya diusulkan Presiden melalui Surat Presiden Nomor R-61/Pres/11/2026 tertanggal 23 November 2026. MPR menyiapkan tiga skenario untuk proses pemilihan ini. Skenario pertama adalah musyawarah mufakat atau aklamasi. Skenario kedua adalah pemungutan suara atau voting. Skenario ketiga adalah penunjukan oleh Presiden bila voting dua putaran berakhir imbang. Masing-masing calon diberi waktu sekitar 10 menit untuk menyampaikan kesediaan dan visi mendukung Asta Cita sebelum salat Jumat, sedangkan penentuan pemenang dilakukan setelah salat Jumat.",
-    "Aturan baru yang disepakati dalam rapat gabungan 10 Desember membuat voting hampir pasti terjadi. Wakil Ketua MPR Eddy Soeparno menegaskan bahwa bila ada satu saja anggota sidang paripurna yang menolak hasil musyawarah, proses langsung masuk ke voting. Wakil Ketua DPD Tamsil Linrung menyatakan akan melakukan interupsi bila pimpinan sidang menawarkan penetapan lewat aklamasi. Tamsil berkata, aklamasi tidak ada dan tidak boleh karena inkonstitusional. Pakar hukum tata negara Herdiansyah Hamzah menilai penetapan lewat aklamasi rawan digugat ke Pengadilan Tata Usaha Negara. Tamsil sendiri mendukung Amran secara pribadi, bukan sebagai keputusan resmi DPD.",
-    "Peta dukungan menjelang sidang menunjukkan Sugiono unggul di kalangan fraksi partai. Tiga fraksi sudah terbuka mendukungnya, yakni Gerindra dengan 86 kursi, NasDem dengan 69 kursi, dan PAN dengan 48 kursi, sehingga totalnya 203 kursi menurut pemetaan Metro TV pada 10 Desember. NasDem menyatakan 68 dari 69 anggota fraksinya sudah dikonsolidasikan ke Sugiono, dengan satu anggota belum dilantik, atas arahan Ketua Umum Surya Paloh. Golkar cenderung ke Sugiono, dan PKB memberi sinyal mendukung calon dari Gerindra. PDIP mengisyaratkan suara fraksinya bulat bila memilih nomor urut 2, menurut Ketua DPP Said Abdullah. Demokrat dan PKS masih merahasiakan pilihan mereka. Sementara itu, Ketua DPD Sultan Najamudin menyatakan DPD belum bulat, sehingga 152 suara senator berpotensi menjadi penentu. Angka 132 anggota DPD yang pernah dikumpulkan Tamsil bukan dukungan resmi, melainkan mereka yang mengapresiasi rekam jejak Amran.",
-    "Dari sisi teknis, MPR menyiapkan 732 anggota yang terdiri dari 580 anggota DPR dan 152 anggota DPD. Panitia pemungutan suara beranggotakan 9 orang dan diketuai Bambang Pacul. Sebanyak 10 bilik suara disiapkan, dengan 1.464 kartu suara atau dua kali jumlah anggota sebagai antisipasi putaran kedua. Hasil sidang hari ini akan menentukan pendamping Presiden untuk sisa masa jabatan, dan menjadi ujian bagi mekanisme pemilihan Wakil Presiden pengganti yang baru pertama kali dijalani MPR dalam situasi seperti ini. Bila musyawarah gagal mencapai mufakat, suara di bilik suara yang akan memutuskan."
-   ],
-   "source": "iNews.id",
-   "sourceUrl": "https://beta.inews.co.id/news/nasional/mpr-pastikan-pemilihan-wapres-siap-digelar-besok-sidang-paripurna-dimulai-pukul-0900"
+    "Presiden Prabowo Subianto menitipkan jalannya pemerintahan kepada Wakil Presiden Amran Sulaiman saat ia berangkat menghadiri Konferensi Tingkat Tinggi (KTT) G20 di Amerika Serikat. Penitipan itu disampaikan Prabowo dalam Sidang Kabinet Paripurna di Istana Negara, Jakarta, pada Jumat, 11 Desember 2026, hanya sehari setelah Amran resmi dilantik sebagai wakil presiden. Dalam sidang itu Prabowo berkata, Saya akan berangkat, saya titip ya pemerintah ini dipimpin selama saya enggak ada, wakil presiden ya. Pernyataan tersebut menandai hari pertama Amran memegang kendali pemerintahan sebagai wakil presiden.",
+    "KTT G20 ke-21 akan digelar di Trump National Doral, Miami, Florida, pada 14 sampai 15 Desember 2026. Prabowo menghadiri forum para pemimpin ekonomi terbesar dunia itu di tengah agenda domestik yang padat, termasuk kekosongan kursi Menteri Pertanian yang ditinggalkan Amran. Amran sendiri hadir dalam sidang kabinet paripurna Jumat itu setelah resmi dilantik pada sore harinya sebagai wakil presiden sisa masa jabatan 2024 sampai 2029.",
+    "Dalam kesempatan yang sama, Prabowo sempat melontarkan kemungkinan Amran merangkap jabatan sebagai wakil presiden sekaligus Menteri Pertanian. Kemungkinan itu belum diputuskan secara resmi, tetapi pernyataan tersebut membuka perbincangan tentang siapa yang akan mengisi kursi Kementerian Pertanian. Hingga Jumat malam, belum ada keputusan resmi mengenai penunjukan pelaksana tugas maupun pejabat sementara di kementerian tersebut.",
+    "Kekosongan kursi Menteri Pertanian menjadi pekerjaan rumah pertama bagi pemerintahan setelah pelantikan Amran. Wakil Menteri Pertanian Muhammad Saleh Mustafa mengaku belum menerima arahan apa pun dari Presiden soal pengganti Amran. Menurut Saleh, belum ada arahan penunjukan pelaksana tugas maupun pejabat sementara, dan belum ada instruksi pengambilalihan tugas Amran. Ia menegaskan pekerjaan kementerian tetap berjalan dan berkata, Show must go on. Lanjut aja.",
+    "Amran ditetapkan sebagai Wakil Presiden sisa masa jabatan 2024 sampai 2029 lewat TAP MPR Nomor 5/MPR/2026, dengan masa jabatan sampai 20 Oktober 2029. Pelantikannya pada Kamis sore disusul langsung oleh sidang kabinet paripurna keesokan harinya, tempat Prabowo menitipkan pemerintahan. Bagi Amran, hari-hari pertama ini menjadi ujian awal: memimpin jalannya pemerintahan sementara Presiden berada di luar negeri, menjaga roda kementerian tetap berjalan, dan menunggu keputusan Presiden soal kursi Menteri Pertanian yang masih kosong."
+   ]
   },
   {
-   "slug": "timnas-raih-guinness-world-records",
+   "slug": "alwi-farhan-singkirkan-christo-popov",
    "cat": "Olahraga",
-   "title": "Timnas Indonesia Raih Guinness World Records sebagai Juara Perdana FIFA ASEAN Cup",
-   "excerpt": "Sertifikat rekor dunia diserahkan di Jakarta, Kamis 10 Desember.",
+   "title": "Alwi Farhan Singkirkan Juara Bertahan Christo Popov, Lolos Semifinal BWF World Tour Finals 2026",
+   "excerpt": "Alwi menang rubber game 89 menit atas unggulan pertama Prancis dan keluar sebagai juara Grup A.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/timnas-raih-guinness-world-records.jpg",
-   "alt": "Stadion sepak bola besar dengan tribun penuh warna dan lapangan hijau terang, langit biru cerah",
-   "score": 10,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/alwi-farhan-singkirkan-christo-popov.jpg",
+   "alt": "Arena bulu tangkis terang dengan kok melayang di udara dan tribun penuh, langit biru cerah",
+   "score": 9,
    "body": [
-    "Timnas Indonesia resmi meraih Guinness World Records sebagai juara perdana FIFA ASEAN Cup. Sertifikat rekor dunia itu diserahkan kepada Ketua Umum PSSI Erick Thohir dan pelatih timnas John Herdman di Gerbera Room, Hotel Mulia Senayan, Jakarta, pada Kamis 10 Desember 2026. Penyerahan ini menjadi pengakuan internasional atas pencapaian bersejarah sepak bola Indonesia, yang untuk pertama kalinya menjuarai turnamen resmi FIFA antarnegara Asia Tenggara.",
-    "Kategori rekor yang dicatat adalah First Winners of FIFA ASEAN Cup, yang berarti Indonesia menjadi negara pertama yang menjuarai turnamen tersebut. Gelar itu diraih lewat laga final yang dramatis melawan Thailand di Stadion Utama Gelora Bung Karno, Senayan, pada Senin 5 Oktober 2026. Pertandingan berakhir imbang 2-2 hingga babak tambahan waktu, sebelum Indonesia memenangi adu penalti dengan skor 4-2. Kemenangan di hadapan puluhan ribu pendukung sendiri itu menjadi momen yang akan dikenang lama oleh sepak bola Indonesia.",
-    "Turnamen FIFA ASEAN Cup 2026 merupakan edisi perdana dan berlangsung pada 24 September sampai 5 Oktober 2026 di Bandung dan Jakarta. Perjalanan Indonesia menuju gelar juara dimulai dari fase grup dengan kemenangan 2-0 atas Singapura, hasil imbang 0-0 melawan Malaysia, dan kemenangan besar 9-2 atas Bangladesh. Hasil-hasil itu membawa Indonesia melaju ke babak gugur hingga akhirnya menjuarai turnamen di partai final melawan Thailand.",
-    "Gelar ini memiliki makna lebih dari sekadar trofi. Kemenangan di FIFA ASEAN Cup mengakhiri puasa gelar turnamen resmi level senior yang sudah berlangsung sejak emas SEA Games 1991. Selama lebih dari tiga dekade, timnas senior Indonesia belum pernah lagi mengangkat trofi turnamen resmi, sehingga gelar juara perdana di turnamen FIFA ini menjadi penanda kebangkitan. Rekor dunia dari Guinness menjadi pengakuan formal atas capaian tersebut, sekaligus menempatkan nama Indonesia dalam catatan sejarah sepak bola Asia Tenggara.",
-    "Ke depan, capaian ini diharapkan menjadi modal bagi timnas Indonesia untuk menatap agenda yang lebih besar. Menurut Erick Thohir melalui ANTARA, Kualifikasi Piala Dunia 2030 akan dimulai pada September 2027. Dengan status juara ASEAN dan pemegang rekor dunia, ekspektasi publik terhadap timnas akan semakin tinggi. Tantangannya kini adalah menjaga konsistensi, karena gelar juara dan rekor dunia hanya akan bermakna bila diikuti prestasi berikutnya di level yang lebih tinggi."
-   ],
-   "source": "Kombi.id",
-   "sourceUrl": "https://kombi.id/read/2026/12/10/guinnes-world-records-beri-penghargaan-untuk-timnas-indonesia-dan-pssi-atas-pencapaian-di-fifa-asean-cup-2026/"
+    "Tunggal putra Indonesia Alwi Farhan melaju ke semifinal BWF World Tour Finals 2026 setelah menyingkirkan juara bertahan Christo Popov dalam laga dramatis di Hangzhou, China, pada Jumat, 11 Desember 2026. Alwi menang lewat rubber game dengan skor 21-13, 17-21, 21-17 atas pemain Prancis yang juga unggulan pertama dan peringkat dua dunia itu. Pertandingan di Hangzhou Olympic Sports Centre Gymnasium itu berlangsung selama 89 menit dan menjadi laga penentu Grup A, karena pemenangnya lolos ke semifinal sementara yang kalah harus gugur.",
+    "Alwi memulai laga dengan percaya diri dan merebut gim pertama 21-13. Popov membalas pada gim kedua dengan skor 21-17, sehingga pertandingan harus ditentukan lewat gim ketiga. Pada gim penentuan, Alwi kembali menemukan ritmenya dan menutup laga dengan kemenangan 21-17. Kemenangan itu terasa istimewa karena diraih atas juara bertahan turnamen sekaligus pemain peringkat dua dunia, di hadapan tekanan laga hidup mati fase grup.",
+    "Perjalanan Alwi di fase grup tidak berjalan mulus. Ia membuka turnamen dengan kekalahan 16-21, 15-21 dari Victor Lai asal Kanada. Alwi kemudian bangkit dan menang 21-12, 21-16 atas Chou Tien Chen pada 10 Desember. Kemenangan atas Popov menjadi kemenangan keduanya dan memastikan Alwi finis sebagai juara Grup A dengan catatan dua menang dan satu kalah. Catatan itu sekaligus menempatkannya di semifinal sebagai pemuncak grup.",
+    "Di semifinal pada Sabtu, 12 Desember 2026, Alwi akan kembali bertemu Chou Tien Chen. Pertemuan itu menjadi ulangan duel fase grup yang dimenangi Alwi dua gim langsung. Chou tentu datang dengan tekad membalas kekalahan, sementara Alwi membawa modal kepercayaan diri setelah menyingkirkan juara bertahan. Laga semifinal ini menjadi kesempatan bagi Alwi untuk melangkah lebih jauh dan mendekati partai puncak.",
+    "Partai final BWF World Tour Finals 2026 dijadwalkan berlangsung pada Minggu, 13 Desember pukul 13.00 WIB. Turnamen ini memperebutkan total hadiah 3,5 juta dolar Amerika Serikat dan mempertemukan para pemain terbaik dunia sepanjang musim. Bagi bulu tangkis Indonesia, kelolosan Alwi ke semifinal menjadi kabar baik setelah sebelumnya Fajar dan Fikri gagal melaju, dan kini harapan tertuju pada langkah Alwi serta ganda putri Tiwi dan Fadia di semifinal hari ini."
+   ]
   },
   {
-   "slug": "korban-bencana-sumatera-990-tewas",
-   "cat": "Bencana",
-   "title": "Korban Banjir-Longsor Sumatera Tembus 990 Tewas, 222 Masih Hilang",
-   "excerpt": "BNPB: 21 jenazah baru ditemukan Kamis; pengungsi 884.889 jiwa.",
+   "slug": "tiwi-fadia-singkirkan-juara-bertahan-korea",
+   "cat": "Olahraga",
+   "title": "Tiwi/Fadia Comeback Singkirkan Juara Bertahan Korea, Lolos Semifinal BWF World Tour Finals 2026",
+   "excerpt": "Tiwi/Fadia bangkit setelah kalah gim pertama dan menundukkan Baek Ha-na/Lee So-hee lewat rubber game.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/korban-bencana-sumatera-990-tewas.jpg",
-   "alt": "Lembah sungai Sumatera yang banjir dengan lumpur dan pepohonan tumbang, langit biru cerah",
-   "score": 10,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiwi-fadia-singkirkan-juara-bertahan-korea.jpg",
+   "alt": "Dua raket bulu tangkis bersilang dengan kok di udara dan confetti, arena terang",
+   "score": 9,
    "body": [
-    "Korban meninggal dunia akibat banjir dan longsor di Sumatera menembus 990 jiwa pada Kamis 11 Desember 2026. Angka itu naik dari 969 jiwa pada Rabu 10 Desember, setelah 21 jenazah baru ditemukan. Sementara itu, jumlah korban hilang justru turun dari 252 menjadi 222 jiwa setelah pemutakhiran data bersama pemerintah daerah. Jumlah pengungsi juga turun dari 894.501 menjadi 884.889 jiwa. Data terbaru ini disampaikan Kepala Pusat Data dan Informasi BNPB Abdul Muhari dalam konferensi pers yang disiarkan melalui kanal YouTube BNPB pada Kamis 11 Desember.",
-    "Rincian korban meninggal menunjukkan Aceh menjadi provinsi dengan jumlah korban terbanyak, yakni 407 jiwa. Di Aceh Utara, jumlah korban melonjak dari 128 menjadi 158 jiwa. Sumatera Utara mencatat 343 korban meninggal, dengan rincian Tapanuli Tengah 111 jiwa, Tapanuli Selatan 86 jiwa, dan Sibolga 54 jiwa. Sumatera Barat mencatat 240 korban meninggal. Dari 21 jenazah baru yang ditemukan, 16 berasal dari Aceh, 3 dari Sumatera Utara, dan 2 dari Sumatera Barat. Jenazah-jenazah itu masih dalam proses identifikasi.",
-    "Progresi angka korban menunjukkan bencana ini terus bertambah dalam beberapa hari terakhir. Pada 8 Desember, korban meninggal tercatat 961 jiwa, lalu naik menjadi 969 jiwa pada 10 Desember, dan kini 990 jiwa pada 11 Desember. Pemicu bencana ini adalah hujan ekstrem yang dipicu Siklon Senyar sejak 22 November. Hujan deras yang berlangsung lama membuat sungai meluap dan tanah di lereng-lereng bukit longsor, menghantam permukiman di tiga provinsi sekaligus. Sejak 28 November, sebanyak 498,7 ton bantuan sudah masuk ke daerah terdampak.",
-    "Turunnya jumlah korban hilang dari 252 menjadi 222 jiwa memberi sedikit kabar baik di tengah angka korban meninggal yang terus naik. Penurunan itu terjadi setelah pendataan bersama pemerintah daerah, yang memastikan sebagian orang yang sebelumnya tercatat hilang ternyata sudah ditemukan dalam keadaan selamat atau sudah teridentifikasi. Namun jumlah pengungsi yang masih mencapai 884.889 jiwa menunjukkan bahwa dampak bencana ini masih sangat luas, dengan ratusan ribu warga yang belum bisa kembali ke rumah mereka.",
-    "Ke depan, pencarian terhadap 222 korban hilang masih terus dilakukan, sementara distribusi bantuan dan pemulihan daerah terdampak menjadi pekerjaan besar berikutnya. Pemerintah daerah bersama BNPB harus memastikan kebutuhan pengungsi terpenuhi, mulai dari makanan, air bersih, hingga tempat tinggal sementara. Pemulihan infrastruktur yang rusak akibat banjir dan longsor juga akan membutuhkan waktu lama. Bagi warga di tiga provinsi terdampak, angka 990 jiwa bukan sekadar statistik, melainkan duka yang masih terus dirasakan di banyak keluarga."
-   ],
-   "source": "Perspektif",
-   "sourceUrl": "https://perspektif.co.id/artikel/korban-tewas-bencana-sumatra-tembus-990-orang-222-jiwa-masih-dicari"
+    "Ganda putri Indonesia Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti melaju ke semifinal BWF World Tour Finals 2026 setelah menyingkirkan juara bertahan Baek Ha-na dan Lee So-hee dari Korea Selatan. Tiwi dan Fadia menang lewat rubber game dengan skor 21-23, 21-16, 21-16 dalam pertandingan yang berlangsung 100 menit di Hangzhou pada Jumat malam, 11 Desember 2026. Reli penutup laga itu dilaporkan mencapai 104 pukulan, menutup duel yang menegangkan sampai akhir.",
+    "Tiwi dan Fadia sempat berada dalam posisi sulit setelah kalah pada gim pertama. Mereka unggul 19-17, tetapi pasangan Korea yang merupakan juara bertahan dan peringkat tiga dunia itu membalikkan keadaan dan merebut gim pertama 23-21. Kekalahan tipis itu tidak meruntuhkan permainan pasangan Indonesia. Mereka bangkit pada dua gim berikutnya dan memenangi keduanya dengan skor identik 21-16, memastikan kemenangan dramatis atas juara bertahan.",
+    "Kelolosan Tiwi dan Fadia sebagai juara Grup A baru dipastikan setelah hasil pertandingan lain. Pearly Tan dan Thinaah Muralitharan dari Malaysia mengalahkan Rin Iwanaga dan Kie Nakanishi dari Jepang dengan skor 21-15, 18-21, 21-18. Hasil itu mengunci posisi Tiwi dan Fadia di puncak Grup A. Perjalanan mereka di fase grup juga penuh lika liku: kalah 16-21, 14-21 dari Iwanaga dan Nakanishi, lalu menang 20-22, 21-9, 21-19 atas Tan dan Thinaah, sebelum menutup grup dengan kemenangan atas Baek dan Lee.",
+    "Di semifinal pada Sabtu, 12 Desember, Tiwi dan Fadia akan menghadapi pasangan tuan rumah Liu Shengshu dan Tan Ning dari China. Pasangan China itu merupakan unggulan tuan rumah dan lawan yang berat. Menurut catatan, Tiwi dan Fadia belum pernah menang dalam dua pertemuan sebelumnya melawan Liu dan Tan. Semifinal ini menjadi kesempatan bagi pasangan Indonesia untuk memutus catatan buruk tersebut sekaligus melangkah ke partai final.",
+    "Bagi bulu tangkis Indonesia, kelolosan Tiwi dan Fadia melengkapi kabar baik dari Hangzhou setelah Alwi Farhan lebih dulu memastikan tempat di semifinal tunggal putra. Dua wakil Indonesia kini sama sama berstatus juara Grup A dan sama sama akan bertanding pada Sabtu ini. Final turnamen dijadwalkan pada Minggu, 13 Desember, dan kedua wakil Indonesia kini hanya berjarak dua kemenangan dari gelar juara BWF World Tour Finals 2026."
+   ]
   },
   {
-   "slug": "jaksa-minta-pleidoi-yaqut-ditolak",
+   "slug": "yaqut-duplik-vonis-22-desember",
    "cat": "Hukum",
-   "title": "Jaksa Minta Pleidoi Yaqut Ditolak, 8.400 Jemaah Tergeser",
-   "excerpt": "Replik KPK 9 Desember: tuntutan 7,5 tahun penjara dan denda Rp300 juta.",
+   "title": "Yaqut Tolak Semua Replik JPU, Vonis Kasus Kuota Haji Dibacakan 22 Desember",
+   "excerpt": "Sidang duplik jadi tahapan akhir perkara kuota haji; Yaqut minta dibebaskan dan nama baiknya dipulihkan.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jaksa-minta-pleidoi-yaqut-ditolak.jpg",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/yaqut-duplik-vonis-22-desember.jpg",
    "alt": "Gedung Pengadilan Tipikor Jakarta Pusat dengan kolom tinggi dan palu keadilan, langit biru cerah",
    "score": 9,
    "body": [
-    "Jaksa Penuntut Umum Komisi Pemberantasan Korupsi meminta majelis hakim menolak seluruh pleidoi atau nota pembelaan mantan Menteri Agama Yaqut Cholil Qoumas beserta penasihat hukumnya. Replik jaksa itu dibacakan pada Selasa 9 Desember 2026 di Pengadilan Tindak Pidana Korupsi Jakarta Pusat. Jaksa meminta Yaqut divonis sesuai tuntutan yang sudah dibacakan pada 30 November 2026, karena menurut jaksa, pembelaan yang diajukan tidak membantah fakta-fakta yang terungkap di persidangan.",
-    "Tuntutan yang diajukan jaksa terbilang berat. Yaqut dituntut 7 tahun 6 bulan penjara dan denda Rp300 juta dengan subsider 100 hari kurungan. Dakwaan jaksa menyebut kerugian negara dalam perkara ini mencapai Rp622,09 miliar. Angka itu menjadi dasar bagi jaksa untuk meminta hukuman penjara yang panjang, dan menjadi salah satu poin utama yang diperdebatkan antara jaksa dan pihak pembela selama persidangan.",
-    "Inti perkara ini adalah pembagian tambahan 20.000 kuota haji tahun 2024. Menurut dakwaan, tambahan kuota itu seharusnya dibagi 92 persen untuk haji reguler atau 18.400 kuota, dan 8 persen untuk haji khusus atau 1.600 kuota. Namun pembagiannya diubah menjadi 50 berbanding 50, yakni 10.000 kuota reguler dan 10.000 kuota khusus. Akibatnya, 8.400 kuota reguler dialihkan ke haji khusus. Dari data Siskohat, 8.400 jemaah reguler yang sudah melunasi Biaya Perjalanan Ibadah Haji 2024 tergeser menjadi cadangan dan tertunda keberangkatannya ke tahun 2025. Sebanyak 32 di antara mereka meninggal dunia sebelum sempat berangkat.",
-    "Dalam pleidoinya pada 7 Desember, Yaqut mengklaim pembagian 50 berbanding 50 itu merupakan arahan Presiden ke-7 Joko Widodo, setelah ia menghadap Jokowi pada 27 November 2023. Ia juga menduga ada tangan tak terlihat atau invisible hand di balik penetapan tersebut. Perlu ditegaskan bahwa klaim itu adalah versi pembelaan Yaqut, bukan fakta yang sudah diputus pengadilan. Juru Bicara KPK Budi Prasetyo pada 8 Desember menilai pleidoi Yaqut tidak menggugurkan fakta-fakta yang sudah terungkap di persidangan.",
-    "Sidang perkara ini akan berlanjut ke agenda duplik atau tanggapan pihak terdakwa atas replik jaksa, sebelum majelis hakim bermusyawarah untuk memutus perkara. Putusan nantinya akan menentukan apakah dakwaan jaksa terbukti dan berapa hukuman yang dijatuhkan kepada Yaqut. Perkara kuota haji ini menjadi perhatian publik karena menyangkut nasib ribuan jemaah reguler yang sudah melunasi biaya namun tertunda berangkat, termasuk 32 jemaah yang meninggal sebelum sempat menunaikan ibadah haji."
-   ],
-   "source": "NTV News",
-   "sourceUrl": "https://www.ntvnews.id/news/01130198/jaksa-kpk-minta-hakim-tolak-pleidoi-yaqut-di-kasus-korupsi-kuota-haji"
+    "Mantan Menteri Agama Yaqut Cholil Qoumas menolak seluruh replik Jaksa Penuntut Umum (JPU) Komisi Pemberantasan Korupsi (KPK) dalam sidang duplik di Pengadilan Tindak Pidana Korupsi (Tipikor) Jakarta Pusat pada Jumat, 11 Desember 2026. Sidang duplik itu menjadi tahapan akhir perkara dugaan korupsi kuota haji tambahan tahun 2023 sampai 2024 sebelum majelis hakim membacakan putusan. Yaqut meminta hakim memutus perkara dengan hati nurani serta membebaskannya dan memulihkan nama baiknya.",
+    "Ketua majelis hakim Ni Kadek Susantiani menetapkan putusan akan dibacakan pada Selasa, 22 Desember 2026. Yaqut menyampaikan sikapnya usai sidang dengan kalimat, Semua pembelaan sudah saya sampaikan pada tanggal 7 Desember. Selebihnya kita serahkan kepada hati nurani Yang Mulia. Pernyataan itu menutup rangkaian pembelaan Yaqut setelah sebelumnya ia menyampaikan pledoi pada 7 Desember dan JPU membalasnya lewat replik.",
+    "JPU KPK menuntut Yaqut hukuman 7 tahun 6 bulan penjara dan denda Rp300 juta subsider 100 hari kurungan. Tuntutan itu dibacakan pada 30 November. Kerugian negara dalam perkara ini menurut Badan Pemeriksa Keuangan (BPK) mencapai Rp622.090.207.166,41 atau sekitar Rp622,09 miliar. Kerugian itu dihitung dari selisih dana kuota khusus 2024 terkait 8.151 jemaah yang dinilai tidak berhak berangkat, biaya percepatan kuota 2023 sampai 2024, dan penjualan kuota petugas haji khusus 2024.",
+    "Inti dakwaan dalam perkara ini adalah pembagian 20.000 kursi haji tambahan tahun 2024, yang terdiri atas 10.000 kursi reguler dan 10.000 kursi khusus, lewat Keputusan Menteri Agama Nomor 130 Tahun 2024. Jaksa menilai pembagian kuota tambahan itu menyalahi aturan dan merugikan negara. Yaqut dalam pembelaannya menolak dakwaan tersebut dan meminta dibebaskan, sementara JPU dalam repliknya meminta hakim tetap menjatuhkan hukuman sesuai tuntutan.",
+    "Selain Yaqut, perkara ini juga menyeret tiga terdakwa lain. Ishfah Abidal Aziz atau Gus Alex dituntut hukuman yang sama dengan Yaqut ditambah uang pengganti 71.000 dolar Amerika Serikat. Ismail Adham dari Maktour dituntut 5 tahun penjara, sementara Asrul Aziz Taba dari Kesthuri dituntut 4 tahun penjara. Dengan berakhirnya sidang duplik, seluruh mata kini tertuju pada 22 Desember, ketika majelis hakim akan membacakan putusan yang menentukan nasib Yaqut dan para terdakwa lain dalam perkara kuota haji ini."
+   ]
   },
   {
-   "slug": "tiga-wakil-ri-menang-bwf-finals",
-   "cat": "Olahraga",
-   "title": "Tiga Wakil Indonesia Menang di BWF World Tour Finals 2026",
-   "excerpt": "Alwi, Fajar/Fikri, dan Tiwi/Fadia menang di Hangzhou, Kamis 10 Desember.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiga-wakil-ri-menang-bwf-finals.jpg",
-   "alt": "Arena bulu tangkis besar dengan tribun penuh warna dan lapangan hijau terang, langit biru cerah",
-   "score": 9,
-   "body": [
-    "Tiga wakil Indonesia sama-sama meraih kemenangan pada laga kedua fase grup BWF World Tour Finals 2026 di Hangzhou, Kamis 10 Desember. Alwi Farhan, pasangan ganda putra Fajar Alfian dan Muhammad Shohibul Fikri, serta pasangan ganda putri Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti, kompak menang dan menjaga peluang mereka lolos ke semifinal. Hasil ini menjadi kebangkitan setelah ketiganya sama-sama kalah pada laga pembuka sehari sebelumnya.",
-    "Alwi Farhan mengalahkan Chou Tien Chen dari Taiwan dengan skor 21-12 dan 21-16 dalam waktu 50 menit. Kemenangan ini penting karena Alwi sebelumnya kalah pada 9 Desember dari Victor Lai asal Kanada dengan skor 16-21 dan 15-21. Dengan kemenangan atas Chou, Alwi menjaga asa untuk lolos dari fase grup, dan nasibnya akan ditentukan pada laga terakhir grup melawan Christo Popov dari Prancis pada Jumat 11 Desember.",
-    "Di ganda putra, Fajar Alfian dan Muhammad Shohibul Fikri mengalahkan pasangan Tiongkok Liang Wei Keng dan Wang Chang dengan skor ketat 27-25 dan 23-21. Kemenangan ini juga menjadi kebangkitan, karena sehari sebelumnya mereka kalah rubber game dari pasangan Korea Selatan Kim Won Ho dan Seo Seung Jae dengan skor 20-22, 21-19, dan 14-21. Laga penentu bagi Fajar dan Fikri akan berlangsung Jumat 11 Desember melawan pasangan Chen Bo Yang dan Liu Yi.",
-    "Kemenangan paling mengejutkan datang dari ganda putri. Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti mengalahkan unggulan pertama asal Malaysia, Pearly Tan dan Thinaah Muralitharan, dengan skor 20-22, 21-9, dan 21-19. Setelah kalah tipis pada gim pertama, Tiwi dan Fadia bangkit dan memenangi dua gim berikutnya dengan meyakinkan. Laga penentu grup mereka akan digelar Jumat 11 Desember melawan pasangan Korea Selatan Baek Ha Na dan Lee So Hee.",
-    "Turnamen BWF World Tour Finals 2026 berlangsung pada 9 sampai 13 Desember 2026 di Hangzhou Olympic Sports Centre Gymnasium, dengan total hadiah 3,5 juta dolar Amerika Serikat. Semifinal dijadwalkan pada Sabtu 12 Desember dan final pada Minggu 13 Desember. Tiga kemenangan pada Kamis ini membuat peluang Indonesia di turnamen penutup tahun ini tetap terbuka lebar, dan laga Jumat akan menjadi penentu apakah ketiga wakil itu melaju ke semifinal atau harus pulang lebih awal."
-   ],
-   "source": "iNews.id",
-   "sourceUrl": "https://beta.inews.co.id/sport/all-sport/hasil-bwf-world-tour-finals-2026-alwi-farhan-taklukkan-chou-tien-chen"
-  },
-  {
-   "slug": "3726-mdpl-tembus-2-juta-penonton",
+   "slug": "dwp-2026-hari-kedua-axwell-alok",
    "cat": "Entertainment",
-   "title": "3726 MDPL Tembus 2 Juta Penonton dalam 7 Hari, Tercepat 2026",
-   "excerpt": "Data Cinepoint: 2.179.213 penonton per Kamis 10 Desember.",
+   "title": "DWP 2026 Hari Kedua: Axwell B2B Sebastian Ingrosso dan Alok Puncaki Malam Ini di JIExpo",
+   "excerpt": "Reuni dua personel Swedish House Mafia dan comeback Angger Dimas di JIExpo Kemayoran malam ini.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/3726-mdpl-tembus-2-juta-penonton.jpg",
-   "alt": "Danau Segara Anak di kaki Gunung Rinjani dengan air biru jernih dan kabut tipis di pagi hari",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dwp-2026-hari-kedua-axwell-alok.jpg",
+   "alt": "Panggung festival musik elektronik raksasa dengan lampu warna-warni dan patung Garuda emas, langit cerah",
    "score": 9,
    "body": [
-    "Film 3726 MDPL resmi menembus 2 juta penonton hanya dalam tujuh hari penayangan. Data Cinepoint per Kamis 10 Desember 2026 pukul 11.15 WIB mencatat jumlah penonton mencapai 2.179.213 orang. Capaian ini menjadikan 3726 MDPL sebagai film Indonesia ketujuh sepanjang tahun 2026 yang menembus angka 2 juta penonton, sekaligus yang tercepat, karena hanya membutuhkan waktu sepekan sejak tayang perdana pada 3 Desember 2026.",
-    "Laju penonton film ini memang terbilang kencang sejak awal. Dalam tiga hari pertama, 3726 MDPL sudah menembus 1 juta penonton dengan catatan 1.077.917 penonton. Pengumuman capaian 2 juta penonton pertama kali disampaikan Cinepoint melalui Instagram pada Rabu 9 Desember, sebelum angka resminya diperbarui keesokan harinya. Kecepatan ini menempatkan film tersebut di atas sejumlah film Indonesia lain yang membutuhkan waktu lebih lama untuk mencapai angka yang sama.",
-    "3726 MDPL merupakan drama romantis berlatar pendakian Gunung Rinjani. Film ini disutradarai Fajar Bustomi dan dibintangi Abun Sungkar sebagai Rangga serta Callista Arum sebagai Andini. Ceritanya diadaptasi dari novel karya Nurwina Sari dan diproduksi oleh Falcon Pictures. Perpaduan latar pendakian, kisah cinta, dan visual pegunungan menjadi daya tarik utama yang membawa penonton datang ke bioskop.",
-    "Capaian penonton ini juga mengubah posisi film tersebut di daftar film Indonesia terlaris 2026. 3726 MDPL kini menempati peringkat ketujuh, dan sudah menyalip Sekawan Limo 2 yang mencatat 2.125.006 penonton saat angka 3726 MDPL menembus 2,17 juta. Angka itu masih bisa bertambah karena film tersebut masih tayang di bioskop, sehingga posisinya di daftar film terlaris tahun ini belum final.",
-    "Keberhasilan 3726 MDPL menjadi kabar baik bagi industri film Indonesia di penghujung 2026. Film yang menembus 2 juta penonton dalam tujuh hari menunjukkan bahwa penonton bioskop masih antusias terhadap cerita lokal yang dikemas dengan latar alam Indonesia. Bagi Falcon Pictures dan para pemainnya, capaian ini menjadi bukti bahwa adaptasi novel dengan latar pendakian bisa bersaing dengan film-film besar lainnya. Perkembangan jumlah penontonnya pada pekan kedua penayangan akan menjadi penanda apakah film ini masih bisa naik lebih tinggi di daftar film terlaris tahun ini."
-   ],
-   "source": "Lapor.co.id",
-   "sourceUrl": "https://lapor.co.id/berita/3726-mdpl-tembus-2-juta-penonton-dalam-7-hari"
+    "Djakarta Warehouse Project (DWP) 2026 memasuki hari kedua pada Sabtu, 12 Desember 2026, dengan line up yang disebut paling ditunggu sepanjang festival. Setelah malam pembuka pada Jumat, festival musik elektronik terbesar di Indonesia itu berlanjut di JIExpo Kemayoran, Jakarta, dengan Axwell yang tampil back to back bersama Sebastian Ingrosso serta Alok sebagai penampil puncak malam ini. Keduanya menjadi magnet utama bagi penonton yang memadati panggung utama Garuda Land.",
+    "DWP 2026 berlangsung selama tiga hari, 11 sampai 13 Desember 2026, dengan promotor Ismaya Live dan total sekitar 74 musisi dan kolektif. Festival ini dimulai sekitar pukul 18.00 WIB setiap harinya dan hanya terbuka bagi penonton berusia 18 tahun ke atas. Hari kedua menghadirkan deretan nama internasional lain seperti Cosmic Gate, Maddix, Billy Gillies, Ely Oaks, dan Tye Turner, serta penampil lokal Dipha Barus, Angger Dimas, Adnan Veron bersama HBRP, dan lebih dari 15 talenta lain. SYBER menjadi stage host, sementara VIP Park Session diisi Bobby Suryadi.",
+    "Salah satu penampilan yang paling dinanti malam ini adalah reuni dua personel Swedish House Mafia, Axwell dan Sebastian Ingrosso, yang tampil dalam format back to back. Kehadiran Alok, DJ asal Brasil yang dikenal dengan penampilan energiknya, menambah daya tarik hari kedua. Di sisi lain, Angger Dimas menjadi sorotan tersendiri karena tampil comeback setelah dua tahun menepi dari industri musik. Kembalinya Angger Dimas ke panggung DWP menjadi momen emosional bagi para penggemarnya.",
+    "Hari pertama DWP 2026 pada Jumat, 11 Desember, telah dibuka dengan penampilan ARTBAT back to back R3HAB, Dimitri Vegas, Agents of Time, Dimension, MaRLo, ONFAYA, dan Whisnu Santika. Malam pembuka itu menjadi pemanasan sebelum hari kedua yang disebut paling padat. Festival akan ditutup pada Minggu, 13 Desember, dengan penampilan Afrojack, Eli dan Fur, Lilly Palmer, Ian Asher, Mandy, dan Plastik Funk sebagai penutup rangkaian tiga hari.",
+    "Bagi penonton yang masih ingin datang, tiket Daily Pass tersedia mulai Rp850.000 untuk Early Entry, Rp950.000 untuk General Admission, dan Rp1.650.000 untuk VIP, belum termasuk pajak dan biaya layanan. DWP 2026 menjadi akhir pekan yang padat bagi Jakarta, karena di saat yang sama Spotify Wrapped Fest juga digelar di M Bloc. Namun bagi pencinta musik elektronik, Garuda Land di JIExpo Kemayoran tetap menjadi tujuan utama malam ini, dengan Axwell, Sebastian Ingrosso, dan Alok sebagai penutup hari kedua."
+   ]
   },
   {
-   "slug": "198-warga-sumut-pulang-dari-wamena",
-   "cat": "Peristiwa",
-   "title": "198 Warga Sumut Pulang dari Wamena, 282 Warga Jatim Dijemput Khofifah",
-   "excerpt": "Kloter pertama tiba di Silangit disambut Gubernur Bobby Nasution.",
+   "slug": "emas-antam-anjlok-rp45-000",
+   "cat": "Ekonomi",
+   "title": "Emas Antam Anjlok Rp45.000 ke Rp2.485.000 per Gram, Diprediksi Bisa ke Rp2,42 Juta",
+   "excerpt": "Harga buyback ikut turun Rp80.000 ke Rp2.195.000 per gram imbas data inflasi AS.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/198-warga-sumut-pulang-dari-wamena.jpg",
-   "alt": "Bandara Silangit dengan pesawat Lion Air dan pegunungan hijau di latar, langit biru cerah",
-   "score": 9,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/emas-antam-anjlok-rp45-000.jpg",
+   "alt": "Batang emas Antam berkilau dengan grafik harga turun, latar terang",
+   "score": 8,
    "body": [
-    "198 warga Sumatera Utara tiba di Bandara Silangit, Siborong-borong, Kabupaten Tapanuli Utara, pada Kamis 10 Desember 2026, setelah dipulangkan dari Wamena, Papua Pegunungan. Mereka disambut langsung oleh Gubernur Sumatera Utara Bobby Nasution setibanya di bandara. Para warga ini berasal dari enam daerah, yakni Tapanuli Utara, Toba, Samosir, Tapanuli Tengah, Humbang Hasundutan, dan Dairi. Kepulangan mereka menjadi bagian dari proses evakuasi warga perantau yang terdampak kerusuhan di Wamena.",
-    "Rute pemulangan ditempuh dalam dua tahap. Dari Wamena, para warga lebih dulu dibawa ke Jayapura dan ditampung di Sentani sejak 8 Desember, menggunakan pesawat Hercules dan pesawat komersial. Dari Jayapura, mereka diterbangkan ke Bandara Silangit dengan pesawat Lion Air nomor penerbangan JT739 yang berangkat pukul 06.00 WIT. Skema bertahap ini ditempuh karena akses langsung dari Wamena terbatas, sehingga Jayapura menjadi titik kumpul sebelum para warga diterbangkan ke daerah asal masing-masing.",
-    "Sementara itu, 282 warga Jawa Timur dijadwalkan menyusul pulang dari Wamena. Rinciannya, 150 orang diangkut dengan pesawat Hercules dari Wamena ke Jayapura, sedangkan 132 orang lainnya diterbangkan dengan Sriwijaya Air menuju Bandara Juanda. Gubernur Jawa Timur Khofifah Indar Parawansa dijadwalkan melepas rombongan tersebut dari Jayapura pada Jumat 11 Desember pukul 05.00 WIT. Sebelumnya, 50 warga Jawa Timur sudah lebih dulu pulang pada 9 Desember dengan pesawat Hercules menuju Lanud Abdulrachman Saleh, Malang.",
-    "Proses pemulangan ini melibatkan koordinasi pemerintah daerah asal, pemerintah daerah di Papua, dan aparat keamanan. Penampungan sementara di Sentani menjadi simpul penting agar para warga yang datang dari Wamena bisa didata dan diatur keberangkatannya secara tertib. Kehadiran gubernur di bandara tujuan juga menjadi penanda bahwa pemerintah daerah asal mengambil tanggung jawab langsung atas warganya yang terdampak, termasuk memastikan mereka tiba dengan selamat dan bisa segera kembali ke keluarga masing-masing.",
-    "Perlu dicatat bahwa angka-angka pendataan pengungsi yang beredar berbeda-beda karena tanggal dan cakupan pendataannya berbeda, sehingga tidak bisa dijumlahkan begitu saja. Pemerintah Kabupaten Jayawijaya mencatat 14.855 pengungsi terdaftar per 9 Desember, sementara data Polri per 4 Desember mencatat 11.111 pengungsi. Perbedaan itu menunjukkan bahwa pendataan di lapangan terus bergerak seiring proses evakuasi yang berjalan. Ke depan, pemulangan warga dari Wamena diperkirakan masih berlanjut, dan pemerintah daerah diharapkan terus memantau kondisi warganya hingga seluruh proses evakuasi selesai."
-   ],
-   "source": "Diskominfo Sumut",
-   "sourceUrl": "https://diskominfo.sumutprov.go.id/page/berita/tiba-di-sumut-198-warga-korban-kerusuhan-wamena-disambut-langsung-gubernur-bobby-nasution"
+    "Harga emas batangan Antam anjlok Rp45.000 per gram pada Jumat, 11 Desember 2026, dan jatuh ke bawah level Rp2,5 juta per gram. Harga jual emas Antam tercatat Rp2.485.000 per gram, turun dari Rp2.530.000 per gram pada Kamis, 10 Desember. Penurunan tajam ini menjadi perhatian para pemegang emas dan investor, karena harga emas sempat bertahan di atas Rp2,5 juta per gram dalam beberapa hari terakhir sebelum akhirnya jebol pada akhir pekan.",
+    "Harga buyback atau harga beli kembali emas Antam juga ikut turun lebih dalam. Buyback tercatat Rp2.195.000 per gram, turun Rp80.000 dari Rp2.275.000 per gram pada hari sebelumnya. Penurunan buyback yang lebih besar dari penurunan harga jual membuat selisih antara harga jual dan harga beli kembali semakin lebar. Bagi masyarakat yang berniat menjual emasnya, penurunan buyback ini berarti nilai yang diterima menjadi lebih kecil dibandingkan hari sebelumnya.",
+    "Menurut laporan, pemicu utama pelemahan harga emas Antam adalah data inflasi Amerika Serikat yang masih tinggi. Data inflasi yang tinggi itu memengaruhi pergerakan harga emas dunia dan berdampak langsung pada harga emas di dalam negeri. Emas yang selama ini menjadi aset lindung nilai ikut tertekan ketika sentimen pasar global berubah. Kondisi ini sejalan dengan tekanan yang juga dirasakan pasar saham dan nilai tukar rupiah pada pekan yang sama.",
+    "Direktur PT Traze Andalan Futures Ibrahim Assuaibi memprediksi pelemahan harga emas masih bisa berlanjut pada Sabtu ini. Menurut Ibrahim, bila harga emas kembali melemah, ada peluang terkoreksi ke Rp2.420.000 per gram. Sebaliknya, bila harga berbalik menguat, peluang kembali ke Rp2.630.000 per gram tetap terbuka. Rentang harga emas Antam dalam sepekan terakhir tercatat Rp2.485.000 sampai Rp2.530.000 per gram, sehingga pergerakan akhir pekan ini akan menentukan arah selanjutnya.",
+    "Penurunan harga emas ini menjadi kabar yang berbeda bagi dua kelompok. Bagi pembeli, harga yang lebih murah bisa menjadi kesempatan untuk membeli emas dengan harga lebih rendah. Bagi pemegang emas yang sudah membeli di harga tinggi, penurunan ini berarti nilai investasinya berkurang untuk sementara. Perkembangan harga emas pada Sabtu ini akan diawasi, terutama apakah prediksi koreksi ke Rp2,42 juta benar terjadi atau justru harga berbalik menguat seperti skenario yang disampaikan analis."
+   ]
   },
   {
-   "slug": "keb-akui-bunuh-3-jemaat-yahukimo",
-   "cat": "Peristiwa",
-   "title": "KEB Akui Bunuh 3 Jemaat Yahukimo, TNI: Dikejar Hidup atau Mati",
-   "excerpt": "Menurut Pangkogabwilhan III, KEB Kodap XVI Beres Murib mengakui perbuatannya.",
+   "slug": "gempa-m5-3-guncang-kepulauan-sangihe",
+   "cat": "Bencana",
+   "title": "Gempa M5,3 Guncang Kepulauan Sangihe, Sulawesi Utara, Tidak Berpotensi Tsunami",
+   "excerpt": "Gempa tektonik Jumat malam dirasakan hingga skala IV MMI; BMKG: tidak berpotensi tsunami.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/keb-akui-bunuh-3-jemaat-yahukimo.jpg",
-   "alt": "Lembah pegunungan Papua yang hijau dengan gereja kecil di lereng, langit biru cerah",
-   "score": 9,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-m5-3-guncang-kepulauan-sangihe.jpg",
+   "alt": "Pesisir Kepulauan Sangihe dengan laut biru dan perahu nelayan, langit cerah",
+   "score": 8,
    "body": [
-    "Tiga jemaat Gereja GIDI Asia Belegesibun di Dekai, Kabupaten Yahukimo, ditemukan tewas pada Selasa 8 Desember 2026. Ketiga korban adalah Ermin Nepsan, Toni Odban, dan Ice Ossu, yang hilang sejak Jumat 27 November 2026. Jasad mereka ditemukan di Jalan Gunung Dekai, di belakang halaman gereja. Penemuan ini mengakhiri pencarian selama lebih dari satu pekan terhadap ketiga jemaat yang sebelumnya dilaporkan hilang.",
-    "Menurut keterangan Letnan Jenderal TNI Lucky Avianto, Panglima Komando Gabungan Wilayah Pertahanan III, pada Kamis 10 Desember, jasad ketiga korban dimasukkan ke dalam karung, dibiarkan lebih dari satu minggu hingga membusuk, lalu dibuang ke Kali Bele. Lucky juga menyatakan bahwa korban diduga disiksa sebelum dibunuh. Menurut Lucky, kelompok bersenjata itu beralasan bahwa para korban adalah mata-mata pemerintah. Video pembunuhan dan pernyataan tanggung jawab atas perbuatan itu disebut disebar di media sosial sebagai teror.",
-    "Perlu ditegaskan bahwa penyebutan pelaku sebagai KEB Kodap XVI pimpinan Beres Murib adalah pernyataan TNI, bukan fakta yang sudah dibuktikan melalui penyidikan independen. Keluarga korban dan sejumlah pihak sempat menduga keterlibatan oknum Marinir dalam peristiwa ini. Lembaga Penelitian, Pengkajian dan Pengembangan Bantuan Hukum atau LP3BH Manokwari mendesak Komisi Nasional Hak Asasi Manusia untuk menyelidiki kasus ini secara independen. Tanggal penemuan jasad juga diperselisihkan, karena sebagian media lokal menyebut 5 Desember, bukan 8 Desember. Laporan ini memakai tanggal 8 Desember sesuai versi TNI, dengan catatan bahwa ada versi lain yang berbeda.",
-    "Menanggapi peristiwa ini, Lucky Avianto memimpin apel TNI dan Polri di Polres Yahukimo dan memerintahkan pengejaran terhadap para pelaku dengan perintah hidup atau mati. Ia juga meminta anggota kelompok bersenjata itu untuk menyerahkan diri. Perintah pengejaran tersebut menunjukkan keseriusan aparat dalam merespons pembunuhan tiga warga sipil yang merupakan jemaat gereja di Dekai.",
-    "Kasus ini menambah daftar panjang kekerasan di Yahukimo dan menjadi ujian bagi upaya penegakan hukum di Papua Pegunungan. Desakan agar Komnas HAM menyelidiki secara independen menunjukkan bahwa publik menuntut kejelasan tentang siapa pelaku sebenarnya dan bagaimana proses hukumnya berjalan. Ke depan, hasil penyelidikan independen dan proses pengejaran aparat akan menentukan apakah kasus ini berujung pada penangkapan pelaku dan keadilan bagi keluarga ketiga korban."
-   ],
-   "source": "LinkPapua",
-   "sourceUrl": "https://linkpapua.id/3-jemaat-gereja-di-yahukimo-dibunuh-keb-jasad-dimasukkan-ke-karung-dikubur/"
+    "Gempa bumi tektonik mengguncang Kepulauan Sangihe, Sulawesi Utara, pada Jumat malam, 11 Desember 2026. Gempa itu terjadi pukul 23.24.56 WIB atau 00.24 WITA pada Sabtu, 12 Desember, sehingga masih masuk dalam jendela pemberitaan pagi ini. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyatakan gempa tersebut tidak berpotensi tsunami, sehingga masyarakat diimbau tetap tenang dan tidak panik.",
+    "Berdasarkan analisis terbaru BMKG, gempa berkekuatan magnitudo 5,2 dengan kedalaman 76 kilometer dan episenter di laut, 89 kilometer timur laut Tahuna, pada koordinat 4,32 derajat Lintang Utara dan 125,88 derajat Bujur Timur. Pada rilis awal, gempa ini dilaporkan bermagnitudo 5,3 dengan kedalaman 43 kilometer dan jarak 92 kilometer timur laut Tahuna. Perbedaan angka itu terjadi karena BMKG memperbarui analisis setelah data yang lebih lengkap masuk, dan angka terbaru menjadi acuan yang dipakai.",
+    "Gempa ini dirasakan cukup kuat di sejumlah wilayah Kepulauan Sangihe. Skala intensitas IV MMI tercatat di Kepulauan Marore, Kendahe, dan Nusa Tabukan. Pada skala IV MMI, getaran dirasakan oleh banyak orang di dalam rumah, dan benda benda yang digantung dapat bergoyang. Hingga pukul 23.55 WIB, BMKG belum mencatat adanya gempa susulan setelah gempa utama tersebut.",
+    "BMKG menjelaskan gempa ini merupakan jenis gempa menengah yang terjadi akibat deformasi batuan di dalam Lempeng Laut Maluku, dengan mekanisme geser turun atau oblique normal. Episenter yang berada di laut dan kedalaman yang cukup dalam menjadi salah satu alasan gempa ini tidak berpotensi menimbulkan tsunami. Hingga rilis BMKG diterbitkan, belum ada laporan kerusakan maupun korban akibat gempa ini.",
+    "Gempa Sangihe terjadi di tengah kewaspadaan cuaca dan bencana di berbagai wilayah Indonesia. BMKG juga telah mengeluarkan peringatan hujan lebat untuk 23 wilayah pada Sabtu ini, dengan 14 provinsi berstatus siaga. Masyarakat di Kepulauan Sangihe dan wilayah sekitarnya diimbau tetap waspada terhadap kemungkinan gempa susulan, mengikuti informasi resmi dari BMKG, dan tidak mempercayai informasi yang tidak bersumber dari lembaga resmi."
+   ]
+  },
+  {
+   "slug": "230-perantau-sumut-tiba-di-kualanamu",
+   "cat": "Peristiwa",
+   "title": "Gelombang Kedua Tiba di Kualanamu, 230 Perantau Sumut Pulang dari Wamena",
+   "excerpt": "Rombongan 215 dewasa + 15 balita diterbangkan Lion Air dari Sentani; total 413 warga sudah dipulangkan.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/230-perantau-sumut-tiba-di-kualanamu.jpg",
+   "alt": "Bandara Kualanamu dengan pesawat Lion Air dan pegunungan hijau di latar, langit biru cerah",
+   "score": 8,
+   "body": [
+    "Sebanyak 230 perantau asal Sumatera Utara tiba di Bandara Kualanamu, Deli Serdang, pada Jumat, 11 Desember 2026, setelah dipulangkan dari Wamena, Papua Pegunungan. Rombongan gelombang kedua ini menumpang pesawat Lion Air JT-3879 dari Bandara Sentani, Jayapura, dan mendarat sekitar pukul 13.45 sampai 14.00 WIB. Kedatangan mereka menandai berlanjutnya pemulangan warga Sumatera Utara yang menjadi korban kerusuhan di Wamena.",
+    "Rombongan gelombang kedua ini terdiri atas 215 orang dewasa dan 15 balita, sehingga totalnya 230 orang. Angka 215 yang sempat beredar pada pemberitaan sebelumnya adalah jumlah orang dewasa saja, bukan total rombongan. Dengan tambahan gelombang kedua ini, total warga Sumatera Utara yang sudah dipulangkan dalam dua hari mencapai 413 orang. Gelombang pertama pada Kamis, 10 Desember, membawa 198 orang yang tiba di Silangit dan disambut langsung oleh Gubernur Bobby Nasution.",
+    "Pemerintah Provinsi Sumatera Utara menyiapkan pemulangan bertahap bagi seluruh perantau yang masih berada di Papua. Pemulangan direncanakan setiap hari minimal satu kali penerbangan, dan seluruh biaya ditanggung oleh Pemprov Sumatera Utara. Setibanya di Sumatera Utara, warga menjalani pemeriksaan kesehatan serta konseling dan pendampingan psikolog untuk membantu mereka pulih dari pengalaman selama kerusuhan di Wamena.",
+    "Meski dua gelombang sudah tiba, masih banyak warga yang menunggu giliran pulang. Sekitar 256 warga masih berada di tiga titik pengungsian di Sentani, yaitu Mess Lanud Silas Papare, Hotel Tabita, dan Masjid Agung Al-Aqsha. Selain itu, sekitar 500 orang masih berada di Wamena menurut Badan Penanggulangan Bencana Daerah (BPBD). Pemerintah provinsi menargetkan pemulangan bertahap hingga seluruh perantau kembali, meski angka target total pemulangan masih diperselisihkan antara sekitar 1.200 menurut BPBD dan lebih dari 1.400 menurut Penjabat Sekretaris Daerah Sumatera Utara.",
+    "Pemulangan paralel juga dilakukan oleh Pemerintah Provinsi Sumatera Barat. Sebanyak 188 perantau Minang sudah pulang pada 7 sampai 9 Desember, dan tambahan 110 orang dijadwalkan pulang pada 11 sampai 12 Desember, sehingga totalnya 298 orang. Pemulangan warga Sumatera Utara dan Sumatera Barat ini menjadi bagian dari upaya pemerintah daerah membantu warganya kembali ke kampung halaman dengan aman setelah kerusuhan di Wamena, sekaligus memastikan mereka mendapat pendampingan kesehatan dan psikologis setibanya di daerah asal."
+   ]
   }
  ],
  "categories": {
   "Politik": [
+   {
+    "slug": "prabowo-titip-pemerintahan-ke-wapres-amran",
+    "title": "Prabowo Titip Pemerintahan ke Wapres Amran, Bertolak ke KTT G20 Miami",
+    "summary": "Prabowo titip pemerintahan ke Wapres Amran selama menghadiri KTT G20 di Miami 14-15 Desember; Amran dilantik sehari sebelumnya dan kemungkinan merangkap Mentan.",
+    "source": "Investor.id",
+    "sourceUrl": "https://investor.id/national/465483/prabowo-ke-ktt-g20-di-as-wapres-amran-pimpin-pemerintahan",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Presiden Prabowo Subianto menitipkan jalannya pemerintahan kepada Wakil Presiden Amran Sulaiman saat ia berangkat menghadiri Konferensi Tingkat Tinggi (KTT) G20 di Amerika Serikat. Penitipan itu disampaikan Prabowo dalam Sidang Kabinet Paripurna di Istana Negara, Jakarta, pada Jumat, 11 Desember 2026, hanya sehari setelah Amran resmi dilantik sebagai wakil presiden. Dalam sidang itu Prabowo berkata, Saya akan berangkat, saya titip ya pemerintah ini dipimpin selama saya enggak ada, wakil presiden ya. Pernyataan tersebut menandai hari pertama Amran memegang kendali pemerintahan sebagai wakil presiden.",
+     "KTT G20 ke-21 akan digelar di Trump National Doral, Miami, Florida, pada 14 sampai 15 Desember 2026. Prabowo menghadiri forum para pemimpin ekonomi terbesar dunia itu di tengah agenda domestik yang padat, termasuk kekosongan kursi Menteri Pertanian yang ditinggalkan Amran. Amran sendiri hadir dalam sidang kabinet paripurna Jumat itu setelah resmi dilantik pada sore harinya sebagai wakil presiden sisa masa jabatan 2024 sampai 2029.",
+     "Dalam kesempatan yang sama, Prabowo sempat melontarkan kemungkinan Amran merangkap jabatan sebagai wakil presiden sekaligus Menteri Pertanian. Kemungkinan itu belum diputuskan secara resmi, tetapi pernyataan tersebut membuka perbincangan tentang siapa yang akan mengisi kursi Kementerian Pertanian. Hingga Jumat malam, belum ada keputusan resmi mengenai penunjukan pelaksana tugas maupun pejabat sementara di kementerian tersebut.",
+     "Kekosongan kursi Menteri Pertanian menjadi pekerjaan rumah pertama bagi pemerintahan setelah pelantikan Amran. Wakil Menteri Pertanian Muhammad Saleh Mustafa mengaku belum menerima arahan apa pun dari Presiden soal pengganti Amran. Menurut Saleh, belum ada arahan penunjukan pelaksana tugas maupun pejabat sementara, dan belum ada instruksi pengambilalihan tugas Amran. Ia menegaskan pekerjaan kementerian tetap berjalan dan berkata, Show must go on. Lanjut aja.",
+     "Amran ditetapkan sebagai Wakil Presiden sisa masa jabatan 2024 sampai 2029 lewat TAP MPR Nomor 5/MPR/2026, dengan masa jabatan sampai 20 Oktober 2029. Pelantikannya pada Kamis sore disusul langsung oleh sidang kabinet paripurna keesokan harinya, tempat Prabowo menitipkan pemerintahan. Bagi Amran, hari-hari pertama ini menjadi ujian awal: memimpin jalannya pemerintahan sementara Presiden berada di luar negeri, menjaga roda kementerian tetap berjalan, dan menunggu keputusan Presiden soal kursi Menteri Pertanian yang masih kosong."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-titip-pemerintahan-ke-wapres-amran.jpg"
+   },
    {
     "slug": "paripurna-mpr-pilih-wapres-11-desember",
     "title": "Paripurna MPR Pilih Wapres Hari Ini, Sidang 09.00 WIB",
@@ -291,27 +293,27 @@
      "SBY menegaskan bahwa dirinya tidak menghakimi sebelum proses hukum berjalan. Ia menuntut penegakan hukum tanpa deal politik, sehingga dugaan penyadapan ini ditangani berdasarkan aturan yang berlaku dan bukan melalui kesepakatan di balik layar. Pernyataan itu menegaskan sikapnya bahwa persoalan hukum harus diselesaikan lewat jalur hukum. Hingga berita ini ditulis, belum ada putusan hukum mengenai dugaan penyadapan tersebut, dan proses yang berjalan masih menjadi perhatian publik. Aparat penegak hukum kini diharapkan memberi penjelasan yang dapat dipertanggungjawabkan, agar dugaan ini tidak berkembang menjadi spekulasi yang merugikan banyak pihak. Publik menanti langkah nyata dari penegak hukum dalam menangani dugaan ini."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sby-hasil-sadap-dikasih-ke-siapa.jpg"
-   },
-   {
-    "slug": "dpr-sahkan-uu-statistik-baru",
-    "title": "DPR Sahkan UU Statistik Baru dan RUU Kadin",
-    "summary": "DPR sahkan UU Statistik baru gantikan UU 16/1997; RUU Kadin juga disahkan.",
-    "source": "Ifakta",
-    "sourceUrl": "https://ifakta.co/2026/12/08/dpr-sahkan-uu-statistik-baru-pengelolaan-data-nasional/",
-    "time": "08 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 8,
-    "body": [
-     "DPR mengesahkan Rancangan Undang-Undang Statistik menjadi undang-undang dalam rapat paripurna ke-14 Masa Persidangan II pada Selasa, 8 Desember 2026. Rapat dipimpin Ketua DPR Puan Maharani dengan kuorum 327 anggota hadir. Undang-undang baru ini menggantikan Undang-Undang Nomor 16 Tahun 1997 yang berlaku hampir 30 tahun. Dalam paripurna yang sama, DPR juga mengesahkan Rancangan Undang-Undang Kadin.",
-     "Undang-Undang Nomor 16 Tahun 1997 sudah berlaku sejak hampir tiga dekade lalu, jauh sebelum era data digital seperti sekarang. Selama itu, undang-undang tersebut menjadi payung hukum penyelenggaraan statistik nasional. Pengesahan undang-undang baru ini menandai pembaruan menyeluruh terhadap aturan pengelolaan data dan statistik negara. DPR menilai aturan lama sudah tidak lagi memadai untuk menjawab kebutuhan penyelenggaraan statistik di tengah pesatnya perkembangan teknologi dan kebutuhan data. Kebutuhan akan data yang akurat dan mutakhir semakin besar seiring berkembangnya kebijakan berbasis bukti di berbagai sektor. Undang-undang baru diharapkan memberi kepastian hukum bagi Badan Pusat Statistik dan lembaga lain yang mengelola data nasional.",
-     "Rancangan Undang-Undang Kadin yang disahkan dalam paripurna yang sama juga punya sejarah pembahasan tersendiri. RUU Kadin telah disepakati Komisi VI DPR pada 26 November 2026. Rancangan undang-undang itu terdiri dari 11 bab dan 23 pasal. Pengesahan dua rancangan undang-undang sekaligus dalam satu paripurna menunjukkan agenda legislasi DPR yang padat pada masa persidangan kali ini.",
-     "Kehadiran 327 anggota DPR dalam paripurna ini memenuhi kuorum pengambilan keputusan. Puan Maharani yang memimpin rapat meminta persetujuan peserta sidang sebelum mengetuk palu pengesahan. Mekanisme paripurna seperti ini menjadi penanda bahwa kedua rancangan undang-undang telah melewati pembahasan di tingkat komisi dan dinyatakan siap untuk disahkan menjadi undang-undang.",
-     "Dengan disahkannya kedua undang-undang ini, pemerintah dan DPR kini punya landasan hukum baru di dua bidang sekaligus, yakni penyelenggaraan statistik nasional dan kelembagaan Kamar Dagang dan Industri. Tahap berikutnya adalah implementasi aturan turunan yang akan mengatur pelaksanaan kedua undang-undang tersebut di lapangan. Publik dan pelaku usaha akan menunggu bagaimana aturan baru ini diterjemahkan dalam kebijakan yang lebih teknis."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-statistik-baru.jpg"
    }
   ],
   "Ekonomi": [
+   {
+    "slug": "emas-antam-anjlok-rp45-000",
+    "title": "Emas Antam Anjlok Rp45.000 ke Rp2.485.000 per Gram, Diprediksi Bisa ke Rp2,42 Juta",
+    "summary": "Emas Antam anjlok Rp45.000 ke Rp2.485.000 per gram, jebol di bawah Rp2,5 juta; buyback turun Rp80.000 ke Rp2.195.000 per gram.",
+    "source": "Investor.id",
+    "sourceUrl": "https://investor.id/market/465333/harga-emas-antam-antm-di-akhir-pekan-bisa-berubah-arah",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Harga emas batangan Antam anjlok Rp45.000 per gram pada Jumat, 11 Desember 2026, dan jatuh ke bawah level Rp2,5 juta per gram. Harga jual emas Antam tercatat Rp2.485.000 per gram, turun dari Rp2.530.000 per gram pada Kamis, 10 Desember. Penurunan tajam ini menjadi perhatian para pemegang emas dan investor, karena harga emas sempat bertahan di atas Rp2,5 juta per gram dalam beberapa hari terakhir sebelum akhirnya jebol pada akhir pekan.",
+     "Harga buyback atau harga beli kembali emas Antam juga ikut turun lebih dalam. Buyback tercatat Rp2.195.000 per gram, turun Rp80.000 dari Rp2.275.000 per gram pada hari sebelumnya. Penurunan buyback yang lebih besar dari penurunan harga jual membuat selisih antara harga jual dan harga beli kembali semakin lebar. Bagi masyarakat yang berniat menjual emasnya, penurunan buyback ini berarti nilai yang diterima menjadi lebih kecil dibandingkan hari sebelumnya.",
+     "Menurut laporan, pemicu utama pelemahan harga emas Antam adalah data inflasi Amerika Serikat yang masih tinggi. Data inflasi yang tinggi itu memengaruhi pergerakan harga emas dunia dan berdampak langsung pada harga emas di dalam negeri. Emas yang selama ini menjadi aset lindung nilai ikut tertekan ketika sentimen pasar global berubah. Kondisi ini sejalan dengan tekanan yang juga dirasakan pasar saham dan nilai tukar rupiah pada pekan yang sama.",
+     "Direktur PT Traze Andalan Futures Ibrahim Assuaibi memprediksi pelemahan harga emas masih bisa berlanjut pada Sabtu ini. Menurut Ibrahim, bila harga emas kembali melemah, ada peluang terkoreksi ke Rp2.420.000 per gram. Sebaliknya, bila harga berbalik menguat, peluang kembali ke Rp2.630.000 per gram tetap terbuka. Rentang harga emas Antam dalam sepekan terakhir tercatat Rp2.485.000 sampai Rp2.530.000 per gram, sehingga pergerakan akhir pekan ini akan menentukan arah selanjutnya.",
+     "Penurunan harga emas ini menjadi kabar yang berbeda bagi dua kelompok. Bagi pembeli, harga yang lebih murah bisa menjadi kesempatan untuk membeli emas dengan harga lebih rendah. Bagi pemegang emas yang sudah membeli di harga tinggi, penurunan ini berarti nilai investasinya berkurang untuk sementara. Perkembangan harga emas pada Sabtu ini akan diawasi, terutama apakah prediksi koreksi ke Rp2,42 juta benar terjadi atau justru harga berbalik menguat seperti skenario yang disampaikan analis."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/emas-antam-anjlok-rp45-000.jpg"
+   },
    {
     "slug": "ihsg-rebound-5312-akhiri-koreksi",
     "title": "IHSG Rebound 0,95% ke 5.312, Akhiri Koreksi Beruntun",
@@ -434,27 +436,27 @@
      "Pelaku pasar kini menanti keputusan suku bunga bank sentral Amerika Serikat yang menjadi penentu arah pasar dalam beberapa hari ke depan. Selama kepastian itu belum muncul, pasar saham Indonesia diperkirakan masih bergerak hati-hati. Nilai transaksi yang rendah sejak awal 2023 menjadi pengingat bahwa minat beli investor belum pulih sepenuhnya. Penutupan di 5.352,62 menjadi level yang akan diuji lagi pada perdagangan berikutnya."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-melemah-5352.jpg"
-   },
-   {
-    "slug": "tahu-tempe-mogok-3-hari",
-    "title": "Perajin Tahu-Tempe Mogok 3 Hari",
-    "summary": "Perajin Jabar mogok 8-10 Desember; Mentan janji harga kedelai beres 2 hari.",
-    "source": "Bloomberg Technoz",
-    "sourceUrl": "https://www.bloombergtechnoz.com/detail-news/129950/perajin-tahu-tempe-jabar-serukan-mogok-3-hari-mulai-besok",
-    "time": "08 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Perajin tahu dan tempe di Jawa Barat memulai mogok produksi selama tiga hari, dari 8 sampai 10 Desember 2026, sebagai protes atas melonjaknya harga kedelai. Mogok ini diperkirakan berdampak pada pasokan tahu dan tempe di pasar-pasar Jawa Barat, karena lebih dari 200 dari 700 sampai 1.000 pabrik di provinsi itu diprediksi berhenti berproduksi selama mogok berlangsung. Mogok ini merupakan bentuk protes perajin terhadap harga kedelai yang melonjak dan menekan usaha mereka. Perajin di DKI Jakarta akan menyusul dengan mogok pada 14 sampai 16 Desember 2026.",
-     "Harga kedelai di tingkat perajin rata-rata mencapai Rp12.405 per kilogram per 4 Desember 2026. Angka itu naik jauh dari kisaran normal sekitar Rp8.000 per kilogram. Di pasar tradisional, harga eceran kedelai bahkan mencapai Rp16.000 sampai Rp20.000 per kilogram. Kenaikan harga bahan baku ini menekan margin perajin kecil yang selama ini mengandalkan kedelai impor dengan harga stabil.",
-     "Di DKI Jakarta, tahapan mogok dilakukan bertahap. Perajin tidak merebus kedelai pada 11 sampai 13 Desember 2026, lalu berhenti berjualan pada 14 sampai 16 Desember 2026. Pola ini menunjukkan protes dirancang agar dampaknya terasa luas, tidak hanya di Jawa Barat tetapi juga di ibu kota. Ketua DPR Puan Maharani mendesak pemerintah segera berdialog dengan perajin agar persoalan ini tidak berlarut-larut.",
-     "Menteri Pertanian Andi Amran Sulaiman merespons protes itu pada Senin, 7 Desember 2026. Ia menyatakan, kalau bermain-main izin impornya, saya cabut. Amran juga menyatakan keyakinannya bahwa persoalan ini bisa selesai dalam 1 sampai 2 hari ke depan. Pernyataan itu memberi harapan bahwa pemerintah akan menindak importir yang diduga memainkan harga kedelai.",
-     "Mogok perajin tahu dan tempe menjadi ujian bagi pemerintah dalam menjaga stabilitas harga pangan. Tahu dan tempe adalah makanan sehari-hari jutaan keluarga Indonesia, sehingga gangguan pasokan bisa langsung terasa di dapur rumah tangga. Publik kini menanti apakah janji Menteri Pertanian untuk menyelesaikan persoalan dalam dua hari benar-benar terwujud, dan apakah harga kedelai di tingkat perajin segera turun ke kisaran normal."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tahu-tempe-mogok-3-hari.jpg"
    }
   ],
   "Hukum": [
+   {
+    "slug": "yaqut-duplik-vonis-22-desember",
+    "title": "Yaqut Tolak Semua Replik JPU, Vonis Kasus Kuota Haji Dibacakan 22 Desember",
+    "summary": "Yaqut menolak seluruh replik JPU KPK dalam sidang duplik 11 Desember; vonis dibacakan Selasa 22 Desember. Tuntutan 7 tahun 6 bulan penjara.",
+    "source": "iNews.id",
+    "sourceUrl": "https://beta.inews.co.id/news/nasional/tolak-replik-jpu-gus-yaqut-minta-hakim-pakai-nurani-putus-perkara-kuota-haji",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Mantan Menteri Agama Yaqut Cholil Qoumas menolak seluruh replik Jaksa Penuntut Umum (JPU) Komisi Pemberantasan Korupsi (KPK) dalam sidang duplik di Pengadilan Tindak Pidana Korupsi (Tipikor) Jakarta Pusat pada Jumat, 11 Desember 2026. Sidang duplik itu menjadi tahapan akhir perkara dugaan korupsi kuota haji tambahan tahun 2023 sampai 2024 sebelum majelis hakim membacakan putusan. Yaqut meminta hakim memutus perkara dengan hati nurani serta membebaskannya dan memulihkan nama baiknya.",
+     "Ketua majelis hakim Ni Kadek Susantiani menetapkan putusan akan dibacakan pada Selasa, 22 Desember 2026. Yaqut menyampaikan sikapnya usai sidang dengan kalimat, Semua pembelaan sudah saya sampaikan pada tanggal 7 Desember. Selebihnya kita serahkan kepada hati nurani Yang Mulia. Pernyataan itu menutup rangkaian pembelaan Yaqut setelah sebelumnya ia menyampaikan pledoi pada 7 Desember dan JPU membalasnya lewat replik.",
+     "JPU KPK menuntut Yaqut hukuman 7 tahun 6 bulan penjara dan denda Rp300 juta subsider 100 hari kurungan. Tuntutan itu dibacakan pada 30 November. Kerugian negara dalam perkara ini menurut Badan Pemeriksa Keuangan (BPK) mencapai Rp622.090.207.166,41 atau sekitar Rp622,09 miliar. Kerugian itu dihitung dari selisih dana kuota khusus 2024 terkait 8.151 jemaah yang dinilai tidak berhak berangkat, biaya percepatan kuota 2023 sampai 2024, dan penjualan kuota petugas haji khusus 2024.",
+     "Inti dakwaan dalam perkara ini adalah pembagian 20.000 kursi haji tambahan tahun 2024, yang terdiri atas 10.000 kursi reguler dan 10.000 kursi khusus, lewat Keputusan Menteri Agama Nomor 130 Tahun 2024. Jaksa menilai pembagian kuota tambahan itu menyalahi aturan dan merugikan negara. Yaqut dalam pembelaannya menolak dakwaan tersebut dan meminta dibebaskan, sementara JPU dalam repliknya meminta hakim tetap menjatuhkan hukuman sesuai tuntutan.",
+     "Selain Yaqut, perkara ini juga menyeret tiga terdakwa lain. Ishfah Abidal Aziz atau Gus Alex dituntut hukuman yang sama dengan Yaqut ditambah uang pengganti 71.000 dolar Amerika Serikat. Ismail Adham dari Maktour dituntut 5 tahun penjara, sementara Asrul Aziz Taba dari Kesthuri dituntut 4 tahun penjara. Dengan berakhirnya sidang duplik, seluruh mata kini tertuju pada 22 Desember, ketika majelis hakim akan membacakan putusan yang menentukan nasib Yaqut dan para terdakwa lain dalam perkara kuota haji ini."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/yaqut-duplik-vonis-22-desember.jpg"
+   },
    {
     "slug": "jaksa-minta-pleidoi-yaqut-ditolak",
     "title": "Jaksa Minta Pleidoi Yaqut Ditolak, 8.400 Jemaah Tergeser",
@@ -577,27 +579,27 @@
      "Lembaga survei SMRC membantah terlibat dalam pembuatan dokumen survei yang dimaksud. Identitas lembaga survei yang dimaksud penyidik tidak diungkap oleh Bareskrim, sehingga kaitan temuan ini dengan SMRC atau lembaga survei lain hanya berupa spekulasi publik. Gubernur Lemhannas Ace Hasan Syadzily pada Selasa, 8 Desember 2026, mendukung pengusutan kasus ini secara transparan. Semua yang disampaikan penyidik masih merupakan dugaan, dan belum ada putusan pengadilan yang menyatakan para tersangka bersalah. Proses hukum yang transparan diharapkan dapat menjawab berbagai pertanyaan publik mengenai temuan penyidik ini."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/survei-pesanan-dugaan-makar.jpg"
-   },
-   {
-    "slug": "pleidoi-maraton-175-jam",
-    "title": "Pleidoi Maraton 17,5 Jam: Yaqut Klaim Ada Invisible Hand",
-    "summary": "Sidang pleidoi kuota haji berjalan 17,5 jam; Yaqut membantah menerima fee.",
-    "source": "Samudra Fakta",
-    "sourceUrl": "https://samudrafakta.com/pleidoi-maraton-175-jam-yaqut-membantah-menerima-fee-kuota-haji/",
-    "time": "08 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "body": [
-     "Sidang pleidoi kasus dugaan korupsi kuota haji berakhir pada Selasa dini hari setelah berjalan selama 17,5 jam di Pengadilan Tipikor Jakarta Pusat. Sidang dimulai Senin, 7 Desember 2026 pukul 09.00 WIB dan baru selesai Selasa, 8 Desember 2026 pukul 02.30 WIB. Terdakwa Yaqut Cholil Qoumas membantah menerima fee dan mengklaim ada tangan tak terlihat di balik kasusnya, lalu meminta majelis hakim membebaskannya. Durasi sidang yang menembus tengah malam itu menjadi salah satu pleidoi terpanjang dalam perkara korupsi yang disidangkan tahun ini.",
-     "Perkara ini menyeret empat terdakwa, yakni Yaqut Cholil Qoumas, Ishfah Abidal Aziz yang dikenal sebagai Gus Alex, Ismail Adham dari Maktour, dan Asrul Aziz Taba dari Kesthuri yang berusia 77 tahun. Kerugian negara yang didakwakan mencapai Rp622.090.207.166,41. Angka kerugian sebesar itu menempatkan perkara kuota haji ini di antara perkara korupsi dengan nilai kerugian terbesar yang ditangani pengadilan tahun ini.",
-     "Dalam pleidoinya, Yaqut membantah menerima 271.500 dolar Amerika Serikat dan membantah menyiapkan 1 juta dolar Amerika Serikat untuk Panitia Khusus Haji DPR 2024. Ia mengklaim ada pihak tak terlihat yang mengatur perkara ini dari belakang layar. Klaim tentang tangan tak terlihat itu menjadi bagian yang paling disorot dari pleidoi maraton tersebut. Yaqut meminta majelis hakim membebaskannya dari seluruh dakwaan jaksa.",
-     "Jaksa penuntut umum sebelumnya menuntut Yaqut dan Gus Alex masing-masing tujuh tahun enam bulan penjara ditambah denda Rp300 juta. Asrul Aziz Taba dituntut empat tahun penjara dengan denda Rp300 juta. Pleidoi Gus Alex sendiri sempat tertunda karena alasan kesehatan dan dijadwalkan dilanjutkan pada Selasa, 8 Desember pukul 11.00 WIB. Tahapan sidang berikutnya adalah replik jaksa pada 9 Desember dan duplik pada 11 Desember 2026.",
-     "Sidang maraton ini menunjukkan betapa panjang dan rumitnya perkara kuota haji. Pleidoi yang dibacakan hingga dini hari memberi gambaran betapa banyak hal yang ingin disampaikan para terdakwa untuk membela diri. Kini giliran jaksa yang akan menyampaikan replik, lalu para terdakwa mendapat kesempatan terakhir lewat duplik sebelum majelis hakim menjatuhkan putusan."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pleidoi-maraton-175-jam.jpg"
    }
   ],
   "Entertainment": [
+   {
+    "slug": "dwp-2026-hari-kedua-axwell-alok",
+    "title": "DWP 2026 Hari Kedua: Axwell B2B Sebastian Ingrosso dan Alok Puncaki Malam Ini di JIExpo",
+    "summary": "DWP 2026 hari kedua di JIExpo Kemayoran: Axwell B2B Sebastian Ingrosso dan Alok memuncaki malam ini; sekitar 74 musisi tampil hingga Minggu.",
+    "source": "EventGuide",
+    "sourceUrl": "https://eventguide.id/2026/12/11/dwp-2026-siap-hentakan-jiexpo-mulai-hari-ini-hingga-minggu-ini-jadwal-lengkapnya/",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Djakarta Warehouse Project (DWP) 2026 memasuki hari kedua pada Sabtu, 12 Desember 2026, dengan line up yang disebut paling ditunggu sepanjang festival. Setelah malam pembuka pada Jumat, festival musik elektronik terbesar di Indonesia itu berlanjut di JIExpo Kemayoran, Jakarta, dengan Axwell yang tampil back to back bersama Sebastian Ingrosso serta Alok sebagai penampil puncak malam ini. Keduanya menjadi magnet utama bagi penonton yang memadati panggung utama Garuda Land.",
+     "DWP 2026 berlangsung selama tiga hari, 11 sampai 13 Desember 2026, dengan promotor Ismaya Live dan total sekitar 74 musisi dan kolektif. Festival ini dimulai sekitar pukul 18.00 WIB setiap harinya dan hanya terbuka bagi penonton berusia 18 tahun ke atas. Hari kedua menghadirkan deretan nama internasional lain seperti Cosmic Gate, Maddix, Billy Gillies, Ely Oaks, dan Tye Turner, serta penampil lokal Dipha Barus, Angger Dimas, Adnan Veron bersama HBRP, dan lebih dari 15 talenta lain. SYBER menjadi stage host, sementara VIP Park Session diisi Bobby Suryadi.",
+     "Salah satu penampilan yang paling dinanti malam ini adalah reuni dua personel Swedish House Mafia, Axwell dan Sebastian Ingrosso, yang tampil dalam format back to back. Kehadiran Alok, DJ asal Brasil yang dikenal dengan penampilan energiknya, menambah daya tarik hari kedua. Di sisi lain, Angger Dimas menjadi sorotan tersendiri karena tampil comeback setelah dua tahun menepi dari industri musik. Kembalinya Angger Dimas ke panggung DWP menjadi momen emosional bagi para penggemarnya.",
+     "Hari pertama DWP 2026 pada Jumat, 11 Desember, telah dibuka dengan penampilan ARTBAT back to back R3HAB, Dimitri Vegas, Agents of Time, Dimension, MaRLo, ONFAYA, dan Whisnu Santika. Malam pembuka itu menjadi pemanasan sebelum hari kedua yang disebut paling padat. Festival akan ditutup pada Minggu, 13 Desember, dengan penampilan Afrojack, Eli dan Fur, Lilly Palmer, Ian Asher, Mandy, dan Plastik Funk sebagai penutup rangkaian tiga hari.",
+     "Bagi penonton yang masih ingin datang, tiket Daily Pass tersedia mulai Rp850.000 untuk Early Entry, Rp950.000 untuk General Admission, dan Rp1.650.000 untuk VIP, belum termasuk pajak dan biaya layanan. DWP 2026 menjadi akhir pekan yang padat bagi Jakarta, karena di saat yang sama Spotify Wrapped Fest juga digelar di M Bloc. Namun bagi pencinta musik elektronik, Garuda Land di JIExpo Kemayoran tetap menjadi tujuan utama malam ini, dengan Axwell, Sebastian Ingrosso, dan Alok sebagai penutup hari kedua."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dwp-2026-hari-kedua-axwell-alok.jpg"
+   },
    {
     "slug": "3726-mdpl-tembus-2-juta-penonton",
     "title": "3726 MDPL Tembus 2 Juta Penonton dalam 7 Hari, Tercepat 2026",
@@ -721,27 +723,27 @@
      "Bagi penggemar Dewa 19 dan Boyz II Men, konser ini menawarkan kesempatan langka menyaksikan kedua grup tampil dalam satu panggung yang sama. Kehadiran Ari Lasso dan Virzha menambah daya tarik pertunjukan, karena keduanya memiliki keterkaitan panjang dengan perjalanan Dewa 19. Konser berdurasi empat jam ini diharapkan menjadi malam yang berkesan bagi penonton yang hadir, dengan lagu-lagu dari kedua grup yang telah dikenal luas lintas generasi. Penonton yang sudah memegang tiket diharapkan datang lebih awal dan memperhatikan informasi resmi dari promotor mengenai jadwal dan lokasi konser."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/boyz-ii-men-dewa-19-malam-ini.jpg"
-   },
-   {
-    "slug": "wika-salim-resmi-menikah",
-    "title": "Wika Salim Resmi Menikah, Mahar 100 Gram Emas",
-    "summary": "Wika Salim resmi menikah dengan Max Adam Kamil; mahar 100 gram emas.",
-    "source": "KapanLagi",
-    "sourceUrl": "https://www.kapanlagi.com/dangdut/wika-salim-dan-max-adam-kamil-resmi-menikah-mas-kawin-100-gram-emas-364441.html",
-    "time": "08 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "body": [
-     "Penyanyi dangdut Wika Salim resmi menikah dengan Max Adam Kamil pada Selasa, 8 Desember 2026. Akad nikah digelar di The Tribrata, Dharmawangsa, Kebayoran Baru, Jakarta Selatan. Mahar pernikahan itu terdiri dari 100 gram emas, 812 dolar Amerika Serikat, dan Rp2.060.000 tunai. Angka 812 pada mahar itu merujuk pada tanggal pernikahan mereka, 8 Desember.",
-     "Rincian mahar tersebut menjadi sorotan karena angkanya disusun dengan makna khusus. Seratus gram emas menjadi mahar utama, sementara 812 dolar Amerika Serikat menyematkan tanggal 8 Desember dan Rp2.060.000 tunai melengkapi rangkaian mahar. Perpaduan angka-angka itu menunjukkan pernikahan ini dirancang dengan sentuhan personal. Mahar bukan sekadar kewajiban dalam akad, melainkan juga penanda tanggal yang akan selalu diingat pasangan ini.",
-     "Akad nikah dipimpin oleh wali nikah ayah Wika Salim, Agus Salim. Prosesi berlangsung di The Tribrata yang dikenal sebagai tempat acara di kawasan Dharmawangsa, Jakarta Selatan. Setelah akad, resepsi digelar dengan sekitar 200 tamu undangan. Jumlah tamu yang terbatas itu menunjukkan resepsi digelar secara intim, dihadiri keluarga dan kerabat dekat kedua mempelai. Resepsi dengan sekitar 200 tamu undangan itu digelar setelah prosesi akad selesai, dalam suasana yang hangat bersama keluarga dan kerabat dekat.",
-     "Max Adam Kamil menegaskan tidak akan membatasi karier Wika Salim setelah menikah. Pernyataan itu penting karena Wika dikenal sebagai penyanyi dangdut yang aktif tampil di berbagai panggung dan program televisi. Dukungan suami terhadap karier istri menjadi pesan yang disambut hangat oleh para penggemar. Wika pun dipastikan tetap bisa berkarya di dunia hiburan setelah menyandang status baru sebagai istri.",
-     "Pernikahan Wika Salim dan Max Adam Kamil menjadi salah satu kabar hiburan yang paling ramai dibicarakan pada Selasa ini. Kabar bahagia itu menyebar cepat di media sosial dan diberitakan sejumlah media hiburan. Bagi para penggemar, pernikahan ini menandai babak baru dalam kehidupan penyanyi yang selama ini dikenal lewat lagu-lagu dangdut dan penampilannya di layar kaca. Kabar pernikahan ini diberitakan sejumlah media hiburan pada hari yang sama, Selasa, 8 Desember 2026."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wika-salim-resmi-menikah.jpg"
    }
   ],
   "Teknologi": [
+   {
+    "slug": "xiaomi-18-pro-series-resmi-di-indonesia",
+    "title": "Xiaomi 18 Pro Series Resmi di Indonesia — Kamera Leica Dual-200MP, Harga Promo Mulai Rp18,49 Juta",
+    "summary": "Xiaomi 18 Pro dan Pro Max resmi di Indonesia dengan kamera Leica 200MP ganda dan chip 2nm; pre-order hingga 17 Desember.",
+    "source": "Selular.id",
+    "sourceUrl": "https://selular.id/2026/12/xiaomi-18-pro-series-sah-jadi-flagship-termurah-saat-ini-harga-mulai-belasan-juta/",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Xiaomi resmi meluncurkan 18 Pro Series di Indonesia pada Rabu, 9 Desember 2026, lewat acara peluncuran di Jakarta. Dua flagship yang diperkenalkan adalah Xiaomi 18 Pro dan 18 Pro Max, yang diposisikan sebagai flagship dengan harga paling terjangkau di kelasnya saat ini. Peluncuran ini menjadi salah satu yang paling diperhatikan di pasar ponsel Indonesia pada akhir tahun, karena membawa kamera dan chip kelas atas dengan harga yang bersaing.",
+     "Harga normal Xiaomi 18 Pro varian 12GB RAM dan 256GB penyimpanan adalah Rp20.999.000, sedangkan varian 12GB dan 512GB dibanderol Rp22.999.000. Untuk 18 Pro Max, varian 12GB dan 256GB dihargai Rp24.999.000 dan varian 12GB dan 512GB Rp27.999.000. Pada masa promo, 18 Pro varian 12GB dan 256GB dijual Rp18.499.000 secara eksklusif di Shopee pada 9 sampai 13 Desember, sementara 18 Pro Max varian 12GB dan 256GB dijual Rp21.999.000 lewat New Arrival Day di TikTok Shop dan Tokopedia.",
+     "Masa pre-order berlangsung 9 sampai 17 Desember 2026, dengan pengiriman mulai 18 Desember 2026. Konsumen yang memesan pada masa pre-order mendapatkan harga promo serta berbagai penawaran yang menyertainya. Skema pre-order ini memberi waktu bagi calon pembeli untuk mempertimbangkan varian yang sesuai dengan kebutuhan dan anggaran, sebelum unit dikirimkan mulai pekan depan.",
+     "Dari sisi spesifikasi, kedua ponsel ini membawa kamera Leica Dual-200MP, yang terdiri atas kamera utama dan kamera periskop telephoto. Chip yang digunakan adalah Snapdragon 8 Elite Gen 6 untuk 18 Pro dan Snapdragon 8 Elite Extreme Gen 6 untuk 18 Pro Max, dengan fabrikasi TSMC 2 nanometer. Kedua ponsel juga dilengkapi Back Display AI, sistem operasi HyperOS 4 berbasis Android 17, dan baterai 6.000 mAh untuk 18 Pro serta 7.050 mAh untuk 18 Pro Max.",
+     "Layar 18 Pro berukuran 6,4 inci, sedangkan 18 Pro Max membawa layar 6,9 inci. Kombinasi kamera Leica 200MP ganda, chip 2 nanometer, dan layar belakang berbasis kecerdasan buatan menjadi daya tarik utama seri ini. Bagi pasar Indonesia, kehadiran Xiaomi 18 Pro Series menambah pilihan flagship di akhir tahun, terutama bagi pengguna yang menginginkan kamera dan performa kelas atas tanpa harus membayar harga tertinggi di kelasnya."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/xiaomi-18-pro-series-resmi-di-indonesia.jpg"
+   },
    {
     "slug": "xiaomi-18-pro-series-masuk-indonesia",
     "title": "Xiaomi 18 Pro Series Masuk Indonesia, Harga Mulai Rp20,9 Juta",
@@ -866,26 +868,45 @@
      "Keputusan Google dan Mozilla ini menandai babak baru dalam keamanan internet, di mana ancaman dari kecerdasan buatan mulai mengubah standar enkripsi yang sudah lama dipakai. Para pengelola situs perlu segera memeriksa sertifikat yang mereka pakai dan menyiapkan migrasi sebelum batas waktu 15 Maret 2027. Migrasi ke kriptografi pasca-kuantum diperkirakan akan menjadi pekerjaan besar bagi industri teknologi dalam beberapa tahun ke depan. Pengguna internet diimbau tidak perlu panik, namun pengelola situs perlu segera menyesuaikan diri dengan standar baru tersebut."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/google-mozilla-tinggalkan-p-256.jpg"
-   },
-   {
-    "slug": "android-18-beta-1",
-    "title": "Google Rilis Android 18 Beta 1, Update Lebih Cepat",
-    "summary": "Google merilis Android 18 Beta 1 pada 4 Desember 2026 untuk Pixel 7 ke atas, dengan siklus update beta dua mingguan.",
-    "source": "Neowin",
-    "sourceUrl": "https://www.neowin.net/news/google-releases-android-18-beta-1-early-and-shifts-to-a-faster-biweekly-update-schedule/",
-    "time": "07 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Google merilis Android 18 Beta 1 pada 4 Desember 2026 dengan nomor build DP21.261120.006 dan API level 38. Nama kode internalnya adalah daifuku. Rilis ini tersedia untuk Pixel 7 hingga Pixel 11 series, ditambah Pixel Fold dan Pixel Tablet, total 22 perangkat. Pixel 6 tidak lagi didukung pada generasi ini.",
-     "Fokus Beta 1 adalah manajemen RAM, termasuk soft memory limit untuk background service, serta Photo Picker dan efisiensi sistem. Rilis ini bukan perubahan visual besar, melainkan fondasi teknis untuk fitur-fitur berikutnya.",
-     "Siklus update beta kini berjalan dua mingguan, lebih cepat dari jadwal biasanya. Platform Stability ditargetkan tercapai pada Februari 2027, dan versi stabil ditargetkan pada kuartal kedua 2027. Rilis ini datang sekitar dua bulan lebih awal dibanding program Beta Android 17 yang baru dimulai pada Februari 2026.",
-     "Program beta Android 18 dimulai sekitar dua bulan lebih awal dibanding program Beta Android 17, yang baru dimulai pada Februari 2026. Dengan jadwal yang lebih cepat ini, pengembang mendapat waktu lebih panjang untuk menguji aplikasi mereka pada API level 38, sebelum Platform Stability ditargetkan pada Februari 2027 dan versi stabil menyusul pada kuartal kedua 2027."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/android-18-beta-1.jpg"
    }
   ],
   "Olahraga": [
+   {
+    "slug": "tiwi-fadia-singkirkan-juara-bertahan-korea",
+    "title": "Tiwi/Fadia Comeback Singkirkan Juara Bertahan Korea, Lolos Semifinal BWF World Tour Finals 2026",
+    "summary": "Tiwi/Fadia menang comeback 21-23, 21-16, 21-16 atas Baek Ha-na/Lee So-hee dalam 100 menit dan lolos semifinal sebagai juara Grup A.",
+    "source": "TentangBola",
+    "sourceUrl": "https://tentangbola.com/tiwi-fadia-baek-lee-lolos-semifinal-bwf-world-tour-finals-2026/",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Ganda putri Indonesia Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti melaju ke semifinal BWF World Tour Finals 2026 setelah menyingkirkan juara bertahan Baek Ha-na dan Lee So-hee dari Korea Selatan. Tiwi dan Fadia menang lewat rubber game dengan skor 21-23, 21-16, 21-16 dalam pertandingan yang berlangsung 100 menit di Hangzhou pada Jumat malam, 11 Desember 2026. Reli penutup laga itu dilaporkan mencapai 104 pukulan, menutup duel yang menegangkan sampai akhir.",
+     "Tiwi dan Fadia sempat berada dalam posisi sulit setelah kalah pada gim pertama. Mereka unggul 19-17, tetapi pasangan Korea yang merupakan juara bertahan dan peringkat tiga dunia itu membalikkan keadaan dan merebut gim pertama 23-21. Kekalahan tipis itu tidak meruntuhkan permainan pasangan Indonesia. Mereka bangkit pada dua gim berikutnya dan memenangi keduanya dengan skor identik 21-16, memastikan kemenangan dramatis atas juara bertahan.",
+     "Kelolosan Tiwi dan Fadia sebagai juara Grup A baru dipastikan setelah hasil pertandingan lain. Pearly Tan dan Thinaah Muralitharan dari Malaysia mengalahkan Rin Iwanaga dan Kie Nakanishi dari Jepang dengan skor 21-15, 18-21, 21-18. Hasil itu mengunci posisi Tiwi dan Fadia di puncak Grup A. Perjalanan mereka di fase grup juga penuh lika liku: kalah 16-21, 14-21 dari Iwanaga dan Nakanishi, lalu menang 20-22, 21-9, 21-19 atas Tan dan Thinaah, sebelum menutup grup dengan kemenangan atas Baek dan Lee.",
+     "Di semifinal pada Sabtu, 12 Desember, Tiwi dan Fadia akan menghadapi pasangan tuan rumah Liu Shengshu dan Tan Ning dari China. Pasangan China itu merupakan unggulan tuan rumah dan lawan yang berat. Menurut catatan, Tiwi dan Fadia belum pernah menang dalam dua pertemuan sebelumnya melawan Liu dan Tan. Semifinal ini menjadi kesempatan bagi pasangan Indonesia untuk memutus catatan buruk tersebut sekaligus melangkah ke partai final.",
+     "Bagi bulu tangkis Indonesia, kelolosan Tiwi dan Fadia melengkapi kabar baik dari Hangzhou setelah Alwi Farhan lebih dulu memastikan tempat di semifinal tunggal putra. Dua wakil Indonesia kini sama sama berstatus juara Grup A dan sama sama akan bertanding pada Sabtu ini. Final turnamen dijadwalkan pada Minggu, 13 Desember, dan kedua wakil Indonesia kini hanya berjarak dua kemenangan dari gelar juara BWF World Tour Finals 2026."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiwi-fadia-singkirkan-juara-bertahan-korea.jpg"
+   },
+   {
+    "slug": "alwi-farhan-singkirkan-christo-popov",
+    "title": "Alwi Farhan Singkirkan Juara Bertahan Christo Popov, Lolos Semifinal BWF World Tour Finals 2026",
+    "summary": "Alwi Farhan menang rubber game 21-13, 17-21, 21-17 atas Christo Popov dalam 89 menit dan lolos semifinal sebagai juara Grup A.",
+    "source": "iNews.id",
+    "sourceUrl": "https://beta.inews.co.id/sport/all-sport/alwi-farhan-lolos-semifinal-bwf-world-tour-finals-2026-usai-kalahkan-christo-popov",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Tunggal putra Indonesia Alwi Farhan melaju ke semifinal BWF World Tour Finals 2026 setelah menyingkirkan juara bertahan Christo Popov dalam laga dramatis di Hangzhou, China, pada Jumat, 11 Desember 2026. Alwi menang lewat rubber game dengan skor 21-13, 17-21, 21-17 atas pemain Prancis yang juga unggulan pertama dan peringkat dua dunia itu. Pertandingan di Hangzhou Olympic Sports Centre Gymnasium itu berlangsung selama 89 menit dan menjadi laga penentu Grup A, karena pemenangnya lolos ke semifinal sementara yang kalah harus gugur.",
+     "Alwi memulai laga dengan percaya diri dan merebut gim pertama 21-13. Popov membalas pada gim kedua dengan skor 21-17, sehingga pertandingan harus ditentukan lewat gim ketiga. Pada gim penentuan, Alwi kembali menemukan ritmenya dan menutup laga dengan kemenangan 21-17. Kemenangan itu terasa istimewa karena diraih atas juara bertahan turnamen sekaligus pemain peringkat dua dunia, di hadapan tekanan laga hidup mati fase grup.",
+     "Perjalanan Alwi di fase grup tidak berjalan mulus. Ia membuka turnamen dengan kekalahan 16-21, 15-21 dari Victor Lai asal Kanada. Alwi kemudian bangkit dan menang 21-12, 21-16 atas Chou Tien Chen pada 10 Desember. Kemenangan atas Popov menjadi kemenangan keduanya dan memastikan Alwi finis sebagai juara Grup A dengan catatan dua menang dan satu kalah. Catatan itu sekaligus menempatkannya di semifinal sebagai pemuncak grup.",
+     "Di semifinal pada Sabtu, 12 Desember 2026, Alwi akan kembali bertemu Chou Tien Chen. Pertemuan itu menjadi ulangan duel fase grup yang dimenangi Alwi dua gim langsung. Chou tentu datang dengan tekad membalas kekalahan, sementara Alwi membawa modal kepercayaan diri setelah menyingkirkan juara bertahan. Laga semifinal ini menjadi kesempatan bagi Alwi untuk melangkah lebih jauh dan mendekati partai puncak.",
+     "Partai final BWF World Tour Finals 2026 dijadwalkan berlangsung pada Minggu, 13 Desember pukul 13.00 WIB. Turnamen ini memperebutkan total hadiah 3,5 juta dolar Amerika Serikat dan mempertemukan para pemain terbaik dunia sepanjang musim. Bagi bulu tangkis Indonesia, kelolosan Alwi ke semifinal menjadi kabar baik setelah sebelumnya Fajar dan Fikri gagal melaju, dan kini harapan tertuju pada langkah Alwi serta ganda putri Tiwi dan Fadia di semifinal hari ini."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/alwi-farhan-singkirkan-christo-popov.jpg"
+   },
    {
     "slug": "tiga-wakil-ri-menang-bwf-finals",
     "title": "Tiga Wakil Indonesia Menang di BWF World Tour Finals 2026",
@@ -992,44 +1013,27 @@
      "Pada hari yang sama, wakil Indonesia lainnya juga dijadwalkan bertanding. Pasangan ganda putri Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti, yang akrab disapa Tiwi dan Fadia, dijadwalkan menghadapi pasangan Jepang, Rin Iwanaga dan Kie Nakanishi, pada pukul 18.30 WIB. Dengan tiga wakil Indonesia yang turun bertanding pada hari pertama, para pendukung bulu tangkis Tanah Air menanti hasil dari Hangzhou dengan penuh harap."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/fajar-fikri-vs-ganda-nomor-satu-dunia.jpg"
-   },
-   {
-    "slug": "persija-tumbang-isenmulang",
-    "title": "Persija Tumbang 0-1 di Kandang Isenmulang, Posisi Terancam",
-    "summary": "Gol Brayen Pondaag di pengujung laga membuat Macan Kemayoran kalah di pekan ke-13 Super League.",
-    "source": "Topik.id",
-    "sourceUrl": "https://www.topik.id/persija-takluk-0-1-di-markas-isenmulang-kalteng",
-    "time": "09 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Persija Jakarta menelan kekalahan 0-1 dari Isenmulang Kalteng FC pada laga pekan ke-13 BRI Super League 2026/27 yang digelar di Stadion Tuah Pahoe, Palangka Raya, pada Selasa, 8 Desember 2026, malam WIB. Kekalahan ini menjadi hasil yang mengecewakan bagi Persija, yang datang sebagai tim tamu dan berambisi membawa pulang poin. Isenmulang sebagai tuan rumah berhasil memanfaatkan dukungan penontonnya untuk mengamankan kemenangan. Laga tandang ke Palangka Raya memang bukan perjalanan mudah, dan cuaca buruk pada malam itu menambah sulitnya pertandingan bagi kedua tim. Kekalahan di kandang lawan menjadi pelajaran bagi Persija, yang harus segera memperbaiki penampilan agar tetap berada di jalur perebutan gelar juara.",
-     "Gol tunggal kemenangan Isenmulang dicetak Brayen Pondaag pada menit ke-86, dengan catatan sebagian sumber mencatat gol itu terjadi pada menit ke-87. Gol tersebut lahir dari bola liar hasil sepak pojok, yang dimanfaatkan Pondaag untuk membobol gawang Persija di pengujung laga. Gol di menit akhir ini memastikan tiga poin bagi tuan rumah dan membuat Persija pulang tanpa poin. Gol di pengujung laga ini menunjukkan bahwa pertandingan sepak bola dapat berubah hingga menit-menit terakhir.",
-     "Laga ini sempat dihentikan hampir satu jam pada menit ke-53 karena hujan deras disertai petir. Penghentian pertandingan dilakukan demi keselamatan pemain dan ofisial di lapangan. Setelah kondisi membaik, pertandingan dilanjutkan kembali. Persija sebenarnya dua kali mencetak gol, namun keduanya dianulir setelah peninjauan VAR. Gol Kwon Chang-hoon dianulir karena offside, sedangkan gol Ivan Mamut dianulir karena dinilai mengganggu kiper. Keputusan VAR yang menganulir dua gol Persija menjadi bahan pembicaraan, karena kedua momen itu bisa mengubah jalannya pertandingan.",
-     "Meski kalah, Persija tetap berada di puncak klasemen sementara. Namun, posisi itu terancam karena Persita berpeluang menggeser Persija saat bertanding melawan Persijap pada 10 Desember 2026. Sementara itu, Isenmulang mengoleksi 13 poin dari hasil kemenangan ini. Persija kini harus segera bangkit pada laga berikutnya agar tidak kehilangan posisi puncak yang sudah mereka jaga. Laga berikutnya menjadi kesempatan bagi Persija untuk kembali ke jalur kemenangan dan menjaga jarak dengan para pesaing di klasemen."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persija-tumbang-isenmulang.jpg"
-   },
-   {
-    "slug": "bwf-world-tour-finals-2026",
-    "title": "Tiga Wakil Indonesia Berlaga di BWF World Tour Finals Mulai Besok",
-    "summary": "Alwi Farhan, Fajar/Fikri, dan Tiwi/Fadia menjadi tiga wakil Merah Putih di Hangzhou, 9-13 Desember.",
-    "source": "SuaraGarut",
-    "sourceUrl": "https://suaragarut.id/wakil-indonesia-world-tour-finals",
-    "time": "08 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 7,
-    "body": [
-     "Tiga wakil Indonesia akan berlaga di BWF World Tour Finals 2026 yang digelar di Hangzhou Olympic Sports Centre Gymnasium, China, pada 9 sampai 13 Desember 2026. Ketiga wakil Merah Putih itu adalah Alwi Farhan di tunggal putra, Fajar Alfian dan Muhammad Shohibul Fikri di ganda putra, serta Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti di ganda putri. Turnamen penutup musim ini hanya diikuti delapan pemain atau pasangan terbaik di setiap nomor berdasarkan perolehan poin sepanjang tahun.",
-     "Laga pembuka bagi ketiga wakil Indonesia dijadwalkan pada Rabu, 9 Desember 2026. Alwi Farhan akan menghadapi Victor Lai dari Kanada pada pukul 10.10 WIB. Fajar Alfian dan Muhammad Shohibul Fikri berhadapan dengan Kim Won-ho dan Seo Seung-jae dari Korea Selatan pada pukul 17.40 WIB. Amallia Cahaya Pratiwi dan Siti Fadia Silva Ramadhanti menantang Rin Iwanaga dan Kie Nakanishi dari Jepang pada pukul 18.30 WIB. Ketiga laga itu menjadi ujian awal yang berat karena lawan-lawan yang dihadapi merupakan pasangan dan pemain papan atas dunia.",
-     "Alwi Farhan datang ke Hangzhou dengan status unggulan ketiga. Ia menjuarai dua gelar Super 500 tahun ini, yakni Indonesia Masters dan Australian Open. Dua gelar itu menjadi bukti konsistensi Alwi sepanjang musim dan modal penting menghadapi turnamen yang hanya diikuti pemain terbaik dunia. Sementara itu, Fajar dan Fikri punya catatan bagus melawan Kim dan Seo. Pasangan Indonesia itu pernah mengalahkan pasangan Korea Selatan tersebut di dua final tahun ini, yakni Japan Open dan China Open.",
-     "Babak semifinal BWF World Tour Finals 2026 dijadwalkan pada 12 Desember, sedangkan partai final digelar pada 13 Desember 2026. Bagi Indonesia, turnamen ini menjadi penutup musim yang penting setelah setahun penuh berlaga di berbagai turnamen dunia. Tiga wakil yang lolos menunjukkan Indonesia masih punya tempat di level tertinggi bulu tangkis dunia. Hasil di Hangzhou akan menjadi penanda seberapa jauh kesiapan para pemain ini menyongsong musim berikutnya.",
-     "Harapan publik Indonesia tertuju pada ketiga wakil tersebut. Alwi, Fajar dan Fikri, serta Tiwi dan Fadia membawa nama Merah Putih di turnamen yang mempertemukan para juara sepanjang musim. Laga pembuka pada Rabu akan menjadi penentu langkah awal mereka. Bila ketiganya mampu melewati fase grup, peluang Indonesia meraih gelar di turnamen penutup musim ini akan terbuka lebar."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bwf-world-tour-finals-20261208.jpg"
    }
   ],
   "Kesehatan": [
+   {
+    "slug": "perijove-belum-masuk-indonesia-dpr-minta-waspada",
+    "title": "Perijove Belum Masuk Indonesia, DPR Minta Kewaspadaan Diperkuat",
+    "summary": "Kemenkes memastikan subvarian COVID-19 Perijove belum terdeteksi di Indonesia; Komisi IX DPR minta pengawasan diperketat.",
+    "source": "LensaHukum",
+    "sourceUrl": "https://lensahukum.co.id/kemenkes-covid-ri-terkendali-perijove",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Kementerian Kesehatan memastikan subvarian COVID-19 Perijove belum terdeteksi di Indonesia hingga Jumat, 11 Desember 2026. Kepastian itu disampaikan di tengah meningkatnya perhatian publik terhadap subvarian baru tersebut, yang telah teridentifikasi di Malaysia dan ditetapkan Organisasi Kesehatan Dunia (WHO) sebagai Variant Under Monitoring. Kemenkes menegaskan situasi influenza dan COVID-19 di Indonesia masih terkendali, tetapi pengawasan di pintu masuk terus diperketat.",
+     "Perijove adalah subvarian SARS-CoV-2 dengan kode P.J.2.1, turunan dari Omicron JN.1. Subvarian ini pertama kali teridentifikasi dari satu sampel klinis di Malaysia pada 5 November 2026 melalui Whole Genome Sequencing di Laboratorium Kesehatan Awam Kebangsaan Malaysia. WHO memasukkannya sebagai Variant Under Monitoring sejak 19 November 2026. Menurut otoritas Malaysia, Perijove bukan subvarian dominan di Malaysia, dan WHO menilai risiko tambahan Perijove terhadap kesehatan masyarakat global saat ini tergolong rendah.",
+     "Kepala Biro Komunikasi dan Pelayanan Publik Kementerian Kesehatan Aji Muhawarman menyatakan pada Jumat, 11 Desember 2026, bahwa hingga saat ini belum ditemukan varian atau subvarian baru di Indonesia. Subvarian dominan yang beredar di Indonesia saat ini adalah XFG.5.1.7 dan RF.5, masing-masing dengan proporsi 50 persen. Pengawasan di pintu masuk dilakukan lewat deklarasi kesehatan digital All Indonesia, pemindai suhu tubuh, dan observasi fisik terhadap pelaku perjalanan yang masuk ke Indonesia.",
+     "Di sisi lain, Komisi IX DPR meminta kewaspadaan diperkuat. Anggota Komisi IX DPR Netty Prasetiyani pada 11 Desember pukul 19.39 menyampaikan permintaan agar pengawasan diperketat. Netty menyebut laporan seorang warga Taiwan dinyatakan positif PJ.2.1 setelah melakukan perjalanan dari Indonesia. Laporan tersebut merupakan klaim yang disampaikan Netty dan perlu ditindaklanjuti lewat koordinasi kesehatan internasional, bukan konfirmasi bahwa penularan terjadi di Indonesia.",
+     "Perbedaan antara pernyataan Kemenkes dan permintaan DPR itu menunjukkan dua sisi penanganan yang sama. Kemenkes menekankan situasi yang terkendali dan belum adanya deteksi Perijove di dalam negeri, sementara DPR menekankan pentingnya kewaspadaan dini menyusul laporan kasus terkait perjalanan dari Indonesia. Bagi masyarakat, pesan yang bisa diambil adalah tetap tenang, tetapi tetap menjaga kewaspadaan, mengikuti perkembangan informasi resmi dari Kemenkes, dan menjaga protokol kesehatan dasar terutama saat bepergian dan berada di keramaian."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perijove-belum-masuk-indonesia-dpr-minta-waspada.jpg"
+   },
    {
     "slug": "influenza-a-terkendali-anak-terbanyak",
     "title": "Influenza A Terkendali, Anak 0-4 Tahun Terbanyak 33 Persen",
@@ -1153,26 +1157,27 @@
      "Kemenkes meminta masyarakat tetap tenang dan tidak panik menghadapi kabar varian baru ini. Surveilans genomik akan terus berjalan untuk memantau subvarian yang beredar di Indonesia. Masyarakat diimbau tetap menjaga perilaku hidup bersih dan sehat serta mengikuti anjuran kesehatan yang berlaku. Perkembangan penyelidikan epidemiologi atas kasus Taiwan itu akan menentukan apakah ada langkah lanjutan yang perlu diambil pemerintah Indonesia."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/covid-perijove-belum-masuk-ri.jpg"
-   },
-   {
-    "slug": "pusat-kanker-rsmh-palembang",
-    "title": "Pusat Kanker RSMH Resmi Dibuka",
-    "summary": "Prabowo resmikan pusat kanker rujukan Sumatera; layani lima provinsi.",
-    "source": "ValidNews",
-    "sourceUrl": "https://validnews.id/nasional/2026/12/07/prabowo-indonesia-perkuat-pelayanan-kanker-di-rs-162100289",
-    "time": "07 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Presiden Prabowo Subianto meresmikan Gedung Pusat Pelayanan Kanker RSUP Dr. Mohammad Hoesin Palembang pada Senin 7 Desember 2026. Gedung ini menjadi pusat rujukan kanker untuk wilayah Sumatera.",
-     "Gedung delapan lantai ini memiliki 204 tempat tidur onkologi, dengan total 237 ranjang termasuk ICU, PICU, dan ruang isolasi radioaktif. Pusat kanker ini melayani lima provinsi, yakni Sumatera Selatan, Jambi, Lampung, Bengkulu, dan Bangka Belitung.",
-     "Wakil Menteri Kesehatan Dante menyebut sekitar 487 ribu kasus baru kanker per tahun di Indonesia. Kanker menjadi penyebab kematian ketiga setelah stroke dan jantung. Menurut Wamenkes, sekitar satu juta warga berobat ke luar negeri setiap tahun, dengan devisa keluar sekitar Rp200 triliun per tahun. BPJS membiayai sekitar tujuh juta layanan kanker senilai Rp10,3 triliun sepanjang 2025. Antrean radioterapi ditargetkan turun dari 14 hari menjadi tujuh hari, dan terapi nuklir ditargetkan tersedia sekitar sebulan lagi.",
-     "Pusat kanker ini diharapkan menekan jumlah warga Sumatera yang berobat ke luar negeri. Menurut Wamenkes, sekitar satu juta warga berobat ke luar negeri setiap tahun, dengan devisa keluar sekitar Rp200 triliun per tahun. Dengan layanan kanker yang tersedia di Palembang, antrean radioterapi ditargetkan turun dari 14 hari menjadi tujuh hari, dan terapi nuklir ditargetkan tersedia sekitar sebulan lagi."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pusat-kanker-rsmh-palembang.jpg"
    }
   ],
   "Budaya": [
+   {
+    "slug": "parade-akbar-barongan-blora",
+    "title": "Parade Akbar Barongan Blora: 16 Kecamatan Arak 800+ Barongan, Dorong UNESCO",
+    "summary": "Perayaan HUT ke-277 Blora jadi panggung dukungan seniman agar Barongan Blora diakui UNESCO sebagai Warisan Budaya Takbenda.",
+    "source": "Espos Regional",
+    "sourceUrl": "https://regional.espos.id/semarakkan-hut-ke-277-blora-parade-akbar-dukung-barongan-goes-to-unesco-2274889/amp",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Parade Akbar Barongan Blora digelar pada Jumat, 11 Desember 2026, sebagai bagian dari perayaan Hari Ulang Tahun ke-277 Kabupaten Blora. Parade ini menjadi panggung dukungan para seniman agar Barongan Blora diakui UNESCO sebagai Warisan Budaya Takbenda dunia. Kegiatan ini merupakan kolaborasi Paguyuban Seniman Blora dan Pemerintah Kabupaten Blora, dan digelar setelah Salat Jumat, mulai sekitar pukul 13.00 WIB.",
+     "Parade diikuti 16 kelompok atau delegasi perwakilan tiap kecamatan di Kabupaten Blora. Setiap kecamatan membawa sedikitnya 50 Barongan, sehingga totalnya mencapai minimal sekitar 800 Barongan, ditambah Komunitas Bolo Reog Blora. Rombongan menempuh rute sekitar 2 kilometer, dari Alun-Alun Blora menuju Jalan Pemuda, lalu Jalan Ahmad Yani, dan berakhir di Lapangan Kridosono. Setelah parade, acara dilanjutkan dengan tari kolosal yang menampilkan rampak barongan, Reog Ponorogo, tari jaranan, dan tari Joko Lodra, serta pentas malam.",
+     "Bupati Blora Arief Rohman menyatakan parade ini sebagai bukti dukungan agar Barongan Blora yang sedang dalam proses tahapan pendaftaran ke UNESCO berjalan lancar. Dukungan itu datang dari para seniman, pemerintah daerah, dan masyarakat yang memadati rute parade. Barongan Blora sendiri merupakan kesenian tradisional yang menjadi identitas budaya Kabupaten Blora, dan pengakuan UNESCO diharapkan dapat memperkuat pelestarian serta kebanggaan masyarakat terhadap kesenian tersebut.",
+     "Perayaan HUT ke-277 Kabupaten Blora berlangsung 11 sampai 13 Desember 2026 dengan tema Nunggal Sedya, Murih Raharjaning Blora. Pada pagi hari Jumat, 11 Desember, juga digelar Grebeg Gunungan dengan 110 gunungan hasil bumi di Alun-Alun Blora. Rangkaian perayaan berlanjut pada Sabtu, 12 Desember, dengan Kirab Budaya pukul 08.00 sampai 17.00 WIB, dari Pendapa Rumah Dinas Bupati menuju Alun-Alun, Jalan Pemuda, Tugu Pancasila, Jalan Ahmad Yani, dan Tugu Adipura.",
+     "Parade Akbar Barongan Blora menunjukkan bahwa kesenian tradisional masih hidup dan mendapat tempat di tengah masyarakat. Ratusan Barongan yang diarak bersama menjadi pemandangan yang jarang terjadi, sekaligus menjadi bukti bahwa dukungan terhadap pengakuan UNESCO datang dari akar rumput, bukan hanya dari pemerintah. Bagi Kabupaten Blora, perayaan HUT ke-277 ini bukan sekadar seremoni tahunan, tetapi juga momentum untuk memperkenalkan Barongan Blora ke panggung yang lebih luas."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/parade-akbar-barongan-blora.jpg"
+   },
    {
     "slug": "festival-budaya-keraton-tayan-ditutup",
     "title": "Festival Budaya Keraton Tayan ke-13 Ditutup 10 Desember",
@@ -1297,26 +1302,27 @@
      "Pengakuan sebagai warisan bersama membawa dampak bagi pelindungan dan pengembangan Mak Yong ke depan. Komunitas pelaku dan pemerintah di kedua negara kini berbagi tanggung jawab untuk menjaga kesenian ini tetap hidup, termasuk melalui pembinaan generasi muda dan pendokumentasian pertunjukan. Bagi masyarakat Kepulauan Riau, penetapan ini menjadi kebanggaan sekaligus dorongan agar Mak Yong makin dikenal, dipelajari, dan dipentaskan secara berkelanjutan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mak-yong-unesco.jpg"
-   },
-   {
-    "slug": "hari-kolintang-nasional",
-    "title": "Hari Kolintang Nasional: Regenerasi lewat Kurikulum Sekolah",
-    "summary": "Peringatan Hari Kolintang Nasional 2026 digelar di Kota Tua Jakarta, Minggu 6 Des 2026, dengan 26 grup tampil.",
-    "source": "BeritaKota.id",
-    "sourceUrl": "https://beritakota.id/kolintang-diakui-unesco-pinkan-perlu-regenerasi-lewat-kurikulum-sekolah/",
-    "time": "07 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Peringatan Hari Kolintang Nasional 2026 digelar di Kota Tua Jakarta pada Minggu 6 Desember 2026. Sebanyak 26 grup kolintang, dari remaja hingga senior, tampil dalam peringatan itu. Perhimpunan Insan Kolintang Nasional atau PINKAN mendesak regenerasi lewat kurikulum sekolah agar warisan UNESCO ini tidak punah.",
-     "Tanggal 5 Desember ditetapkan sebagai Hari Kolintang Nasional lewat Keputusan Menteri Kebudayaan Nomor 159 Tahun 2026, yang ditandatangani Fadli Zon pada 8 Juli 2026. Tanggal itu dipilih karena UNESCO mengakui kolintang sebagai Warisan Budaya Takbenda pada 5 Desember 2024.",
-     "Kolintang sudah ditetapkan sebagai Warisan Budaya Takbenda Indonesia sejak 2013. Gubernur Sulawesi Utara Yulius Selvanus disebut menyiapkan pengadaan 100 unit kolintang untuk kecamatan-kecamatan di Minahasa Raya. Ketua IPKOLINDO Ferdinand Adolf Soputan menegaskan Hari Kolintang bukan sekadar perayaan, melainkan momentum komitmen pelestarian.",
-     "Peringatan tahun ini menjadi yang pertama sejak 5 Desember ditetapkan sebagai Hari Kolintang Nasional. Penetapan itu tertuang dalam Keputusan Menteri Kebudayaan Nomor 159 Tahun 2026, yang ditandatangani pada 8 Juli 2026. Peringatan di Kota Tua Jakarta menghadirkan 26 grup kolintang dari berbagai usia, dari remaja hingga senior, sebagai wujud komitmen pelestarian warisan yang diakui UNESCO pada 5 Desember 2024."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hari-kolintang-nasional.jpg"
    }
   ],
   "Sains": [
+   {
+    "slug": "brin-temukan-kepiting-baru-atambua",
+    "title": "BRIN Temukan Spesies Kepiting Baru Macrophthalmus atambua di Atambua, NTT",
+    "summary": "Kepiting bercangkang superlebar dari pesisir Timor menambah daftar kekayaan hayati Indonesia yang belum terungkap.",
+    "source": "Satu Indonesia",
+    "sourceUrl": "https://satuindonesia.co.id/2026/12/06/brin-ungkap-temuan-satu-spesies-baru-kepiting-di-atambua-dua-jenis-tercatat-pertama-kali-di-indonesia/",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Badan Riset dan Inovasi Nasional (BRIN) mengungkap temuan satu spesies baru kepiting dari Atambua, Nusa Tenggara Timur, yang diberi nama Macrophthalmus atambua. Temuan ini menambah daftar kekayaan hayati Indonesia yang belum terungkap, khususnya dari pesisir Pulau Timor. Penelitian ini dilakukan oleh Dharma Arif Nugroho dan Dwi Listyo Rahayu dari Pusat Riset Biosistematika dan Evolusi BRIN, dan hasil penelitiannya dipublikasikan di jurnal Raffles Bulletin of Zoology, Volume 74, halaman 252 sampai 265, pada 21 April 2026.",
+     "Spesies baru ini memiliki ciri yang mudah dikenali. Karapas atau cangkangnya sangat lebar, dengan rasio lebar dibanding panjang mencapai 2,4 kali. Permukaan karapasnya dipenuhi tonjolan kecil atau tuberkel, kakinya yang bercapit panjang dan ramping, serta terdapat duri di tepi pemotong jari capit. Spesimen tipe yang menjadi acuan adalah seekor kepiting jantan dengan lebar karapas 20,1 milimeter dan panjang 8,4 milimeter, yang dikoleksi di Atambua pada 5 Mei 2024 dan kini disimpan di Museum Zoologicum Bogoriense milik BRIN di Cibinong.",
+     "Selain spesies baru tersebut, penelitian ini juga mencatat dua spesies sebagai rekor baru persebaran di perairan Indonesia, yaitu Paramoguai kavieng dan Metaplax tredecim. Secara keseluruhan, penelitian ini mendata 15 spesies kepiting dari tiga famili, yaitu Camptandriidae, Macrophthalmidae, dan Varunidae. Pengumpulan sampel dilakukan dalam rentang panjang, dari tahun 2004 sampai 2025, di Kepulauan Sunda Kecil yang meliputi Lombok, Sumbawa, dan Timor.",
+     "Perlu dicatat bahwa yang baru pada awal Desember 2026 adalah gelombang pemberitaan dan penyebarluasan BRIN atas temuan ini, bukan penemuan spesiesnya yang terjadi minggu ini. Penelitian ini terbit pada April 2026, dan media mulai memberitakannya secara luas pada awal Desember, antara lain pada 4 Desember, 6 Desember, dan 9 Desember. Klarifikasi ini penting agar publik tidak salah memahami waktu penemuan spesies tersebut.",
+     "Temuan Macrophthalmus atambua menunjukkan betapa banyak kekayaan hayati Indonesia yang masih belum terungkap, bahkan dari wilayah yang sudah lama diteliti. Pengumpulan sampel selama lebih dari dua dekade di Kepulauan Sunda Kecil membuahkan spesies baru dan rekor persebaran baru yang memperkaya pengetahuan tentang keanekaragaman hayati laut Indonesia. Bagi BRIN, temuan ini menjadi bukti pentingnya riset taksonomi yang berkelanjutan, karena setiap spesies baru yang teridentifikasi menambah pemahaman tentang ekosistem pesisir dan menjadi dasar bagi upaya pelestariannya."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-temukan-kepiting-baru-atambua.jpg"
+   },
    {
     "slug": "brin-karbon-aktif-limbah-ranting-teh",
     "title": "BRIN Ciptakan Karbon Aktif dari Limbah Ranting Teh, Tangkap CO2 5 Kali Lebih Kuat",
@@ -1441,26 +1447,27 @@
      "Ke depan, temuan dari Atambua ini dapat menjadi pijakan bagi riset taksonomi dan konservasi perairan di kawasan timur Indonesia. Wilayah Lombok, Sumbawa, dan Timor yang menjadi lokasi pengumpulan sampel menunjukkan bahwa masih banyak kekayaan hayati yang menunggu didokumentasikan. Bagi BRIN, publikasi di jurnal ilmiah internasional menjadi bukti bahwa riset lapangan di Indonesia terus menghasilkan temuan yang diakui dunia."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kepiting-baru-atambua.jpg"
-   },
-   {
-    "slug": "helium-webb",
-    "title": "HARI INI: Bumi Melintasi Kerucut Helium Antarbintang, Webb Melihatnya Bercahaya",
-    "summary": "Bumi melintasi pusat kerucut helium antarbintang sekitar 08:00 WITA hari ini; teleskop James Webb menangkap cahaya gas dari luar tata surya itu, yang intensitasnya bisa berlipat ganda dalam 1–2 hari tanpa penjelasan.",
-    "source": "NASASpaceNews",
-    "sourceUrl": "https://nasaspacenews.com/2026/12/interstellar-helium-webb/",
-    "time": "07 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Setiap tahun Bumi terbang menembus jejak helium dari antarbintang, dan teleskop James Webb menangkap cahayanya. Studi yang dipimpin Jane Rigby, ilmuwan proyek senior Webb di NASA Goddard, berjudul Ubiquitous Interstellar Neutral Helium Detected with JWST, diunggah ke arXiv pada Agustus 2026 dan diajukan ke The Astrophysical Journal. Studi itu belum menjalani peer review.",
-     "Temuan utamanya adalah garis inframerah helium netral pada panjang gelombang 1,0833 mikron yang terdeteksi pada 80 persen pengamatan dan 53 persen eksposur individual dari arsip NIRSpec Webb. Total waktu eksposur yang dipakai mencapai 22 hari, yang dikumpulkan untuk program sains lain. Angin antarbintang bertiup ke tata surya dengan kecepatan sekitar 26 kilometer per detik. Gravitasi Matahari membengkokkan atom helium netral itu menjadi kerucut pemusatan, yang disebut helium focusing cone, di sisi jauh Matahari.",
-     "Bumi melintasi pusat kerucut itu sekitar pukul 00.00 UT pada 7 Desember 2026, atau pukul 08.00 WITA hari ini. Jendela pengamatan yang terang berlangsung dari 17 November sampai 24 Desember. Gas helium itu tidak berbahaya dan tidak memengaruhi Bumi.",
-     "Ada misteri yang belum terjawab dalam temuan ini. Intensitas cahaya itu bisa berlipat dua sampai tiga kali dalam satu sampai dua hari, dan para ilmuwan belum memiliki penjelasan. Intensitasnya juga berkorelasi negatif kuat dengan aktivitas Matahari, dengan koefisien Pearson minus 0,985. Temuan ini menunjukkan bahwa cahaya helium antarbintang hadir di mana-mana dalam data Webb, dan para peneliti masih mencari penyebab perubahan cepat itu."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/webb-galaksi-primitif-lap1-b.jpg"
    }
   ],
   "Bencana": [
+   {
+    "slug": "gempa-m5-3-guncang-kepulauan-sangihe",
+    "title": "Gempa M5,3 Guncang Kepulauan Sangihe, Sulawesi Utara, Tidak Berpotensi Tsunami",
+    "summary": "Gempa M5,3 (diperbarui M5,2) guncang Kepulauan Sangihe Jumat 23.24 WIB; dirasakan hingga IV MMI, tidak berpotensi tsunami.",
+    "source": "BMKG",
+    "sourceUrl": "https://www.bmkg.go.id/gempabumi/20261211232746",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Gempa bumi tektonik mengguncang Kepulauan Sangihe, Sulawesi Utara, pada Jumat malam, 11 Desember 2026. Gempa itu terjadi pukul 23.24.56 WIB atau 00.24 WITA pada Sabtu, 12 Desember, sehingga masih masuk dalam jendela pemberitaan pagi ini. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyatakan gempa tersebut tidak berpotensi tsunami, sehingga masyarakat diimbau tetap tenang dan tidak panik.",
+     "Berdasarkan analisis terbaru BMKG, gempa berkekuatan magnitudo 5,2 dengan kedalaman 76 kilometer dan episenter di laut, 89 kilometer timur laut Tahuna, pada koordinat 4,32 derajat Lintang Utara dan 125,88 derajat Bujur Timur. Pada rilis awal, gempa ini dilaporkan bermagnitudo 5,3 dengan kedalaman 43 kilometer dan jarak 92 kilometer timur laut Tahuna. Perbedaan angka itu terjadi karena BMKG memperbarui analisis setelah data yang lebih lengkap masuk, dan angka terbaru menjadi acuan yang dipakai.",
+     "Gempa ini dirasakan cukup kuat di sejumlah wilayah Kepulauan Sangihe. Skala intensitas IV MMI tercatat di Kepulauan Marore, Kendahe, dan Nusa Tabukan. Pada skala IV MMI, getaran dirasakan oleh banyak orang di dalam rumah, dan benda benda yang digantung dapat bergoyang. Hingga pukul 23.55 WIB, BMKG belum mencatat adanya gempa susulan setelah gempa utama tersebut.",
+     "BMKG menjelaskan gempa ini merupakan jenis gempa menengah yang terjadi akibat deformasi batuan di dalam Lempeng Laut Maluku, dengan mekanisme geser turun atau oblique normal. Episenter yang berada di laut dan kedalaman yang cukup dalam menjadi salah satu alasan gempa ini tidak berpotensi menimbulkan tsunami. Hingga rilis BMKG diterbitkan, belum ada laporan kerusakan maupun korban akibat gempa ini.",
+     "Gempa Sangihe terjadi di tengah kewaspadaan cuaca dan bencana di berbagai wilayah Indonesia. BMKG juga telah mengeluarkan peringatan hujan lebat untuk 23 wilayah pada Sabtu ini, dengan 14 provinsi berstatus siaga. Masyarakat di Kepulauan Sangihe dan wilayah sekitarnya diimbau tetap waspada terhadap kemungkinan gempa susulan, mengikuti informasi resmi dari BMKG, dan tidak mempercayai informasi yang tidak bersumber dari lembaga resmi."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-m5-3-guncang-kepulauan-sangihe.jpg"
+   },
    {
     "slug": "korban-bencana-sumatera-990-tewas",
     "title": "Korban Banjir-Longsor Sumatera Tembus 990 Tewas, 222 Masih Hilang",
@@ -1583,25 +1590,27 @@
      "Pemerintah Kabupaten Bener Meriah menetapkan status tanggap darurat bencana pada Minggu 6 Desember 2026. Status itu berlaku selama 14 hari sampai 19 Desember 2026. Penetapan status darurat itu menjadi dasar penanganan, pendataan kerusakan, dan penyaluran bantuan bagi warga di tujuh kecamatan terdampak."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-longsor-bener-meriah.jpg"
-   },
-   {
-    "slug": "semeru-erupsi-7-kali",
-    "title": "Semeru Erupsi 7 Kali, Awan Panas Meluncur 5 Km",
-    "summary": "Gunung Semeru erupsi tujuh kali pada Sabtu 5 Desember, dengan kolom abu setinggi 800 hingga 1.000 meter di atas puncak. Erupsi pertama disertai awan panas guguran yang meluncur sejauh lima kilometer ke Besuk Kobokan; status tetap Level III atau Siaga.",
-    "source": "EX-POSE.NET",
-    "sourceUrl": "https://ex-pose.net/semeru-masih-siaga-erupsi-berulang-dan-abu-bergerak-ke-lumajang/",
-    "time": "06 Dec 2026",
-    "read": "3 mnt baca",
-    "score": 9,
-    "body": [
-     "Gunung Semeru di Jawa Timur kembali erupsi tujuh kali pada Sabtu 5 Desember 2026, pukul 03.37 hingga 18.30 WIB. Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) mencatat kolom abu mencapai 800 hingga 1.000 meter di atas puncak pada rangkaian erupsi tersebut. Erupsi pertama yang terjadi pukul 03.37 WIB disertai awan panas guguran yang meluncur sejauh lima kilometer ke arah tenggara, menuju Besuk Kobokan, dengan amplitudo maksimum 22 milimeter dan durasi sekitar lima menit sembilan detik.",
-     "Citra satelit Himawari-9 milik BMKG menunjukkan sebaran abu vulkanik bergerak ke arah tenggara hingga mencapai sebagian wilayah Kabupaten Lumajang. Meski begitu, BPBD Lumajang memastikan tidak ada dampak signifikan ke permukiman karena jalur awan panas merupakan zona merah yang sudah steril dari aktivitas warga.",
-     "Status Gunung Semeru tetap berada di Level III atau Siaga. PVMBG melarang segala aktivitas di sektor tenggara Besuk Kobokan sejauh 13 kilometer dari puncak, serta dalam radius lima kilometer dari kawah karena bahaya lontaran batu pijar. Warga diimbau tetap waspada, mengikuti arahan petugas, dan tidak mendekati kawasan yang dilarang demi keselamatan."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/semeru-erupsi-7-kali.jpg"
    }
   ],
   "Peristiwa": [
+   {
+    "slug": "230-perantau-sumut-tiba-di-kualanamu",
+    "title": "Gelombang Kedua Tiba di Kualanamu, 230 Perantau Sumut Pulang dari Wamena",
+    "summary": "230 perantau Sumut tiba di Kualanamu dalam gelombang kedua dari Wamena; total 413 warga sudah dipulangkan dalam dua hari.",
+    "source": "Diskominfo Sumut",
+    "sourceUrl": "https://diskominfo.sumutprov.go.id/page/berita/penerbangan-kedua-ratusan-warga-sumut-korban-kerusuhan-wamena-tiba-di-kualanamu",
+    "time": "12 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Sebanyak 230 perantau asal Sumatera Utara tiba di Bandara Kualanamu, Deli Serdang, pada Jumat, 11 Desember 2026, setelah dipulangkan dari Wamena, Papua Pegunungan. Rombongan gelombang kedua ini menumpang pesawat Lion Air JT-3879 dari Bandara Sentani, Jayapura, dan mendarat sekitar pukul 13.45 sampai 14.00 WIB. Kedatangan mereka menandai berlanjutnya pemulangan warga Sumatera Utara yang menjadi korban kerusuhan di Wamena.",
+     "Rombongan gelombang kedua ini terdiri atas 215 orang dewasa dan 15 balita, sehingga totalnya 230 orang. Angka 215 yang sempat beredar pada pemberitaan sebelumnya adalah jumlah orang dewasa saja, bukan total rombongan. Dengan tambahan gelombang kedua ini, total warga Sumatera Utara yang sudah dipulangkan dalam dua hari mencapai 413 orang. Gelombang pertama pada Kamis, 10 Desember, membawa 198 orang yang tiba di Silangit dan disambut langsung oleh Gubernur Bobby Nasution.",
+     "Pemerintah Provinsi Sumatera Utara menyiapkan pemulangan bertahap bagi seluruh perantau yang masih berada di Papua. Pemulangan direncanakan setiap hari minimal satu kali penerbangan, dan seluruh biaya ditanggung oleh Pemprov Sumatera Utara. Setibanya di Sumatera Utara, warga menjalani pemeriksaan kesehatan serta konseling dan pendampingan psikolog untuk membantu mereka pulih dari pengalaman selama kerusuhan di Wamena.",
+     "Meski dua gelombang sudah tiba, masih banyak warga yang menunggu giliran pulang. Sekitar 256 warga masih berada di tiga titik pengungsian di Sentani, yaitu Mess Lanud Silas Papare, Hotel Tabita, dan Masjid Agung Al-Aqsha. Selain itu, sekitar 500 orang masih berada di Wamena menurut Badan Penanggulangan Bencana Daerah (BPBD). Pemerintah provinsi menargetkan pemulangan bertahap hingga seluruh perantau kembali, meski angka target total pemulangan masih diperselisihkan antara sekitar 1.200 menurut BPBD dan lebih dari 1.400 menurut Penjabat Sekretaris Daerah Sumatera Utara.",
+     "Pemulangan paralel juga dilakukan oleh Pemerintah Provinsi Sumatera Barat. Sebanyak 188 perantau Minang sudah pulang pada 7 sampai 9 Desember, dan tambahan 110 orang dijadwalkan pulang pada 11 sampai 12 Desember, sehingga totalnya 298 orang. Pemulangan warga Sumatera Utara dan Sumatera Barat ini menjadi bagian dari upaya pemerintah daerah membantu warganya kembali ke kampung halaman dengan aman setelah kerusuhan di Wamena, sekaligus memastikan mereka mendapat pendampingan kesehatan dan psikologis setibanya di daerah asal."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/230-perantau-sumut-tiba-di-kualanamu.jpg"
+   },
    {
     "slug": "keb-akui-bunuh-3-jemaat-yahukimo",
     "title": "KEB Akui Bunuh 3 Jemaat Yahukimo, TNI: Dikejar Hidup atau Mati",
@@ -1725,24 +1734,6 @@
      "Evakuasi besar-besaran ini menjadi pekerjaan rumah bagi pemerintah dan aparat keamanan. Ribuan pengungsi yang tersebar di Papua, Jawa, Sulawesi, hingga Sumatra Barat membutuhkan pendataan dan bantuan. Di Wamena sendiri, pemulihan rasa aman warga menjadi kunci agar kehidupan kota bisa kembali normal. Perkembangan evakuasi dan kondisi kota akan terus dipantau dalam beberapa hari ke depan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/3664-warga-dievakuasi-wamena.jpg"
-   },
-   {
-    "slug": "siswi-smp-bekasi-tewas",
-    "title": "Dua Siswi SMP Tewas Terlindas Truk di Bekasi",
-    "summary": "Dua siswi SMP Negeri 8 Kota Bekasi tewas setelah motornya diduga tergelincir di jalan licin dan masuk kolong truk wing box.",
-    "source": "Gensa.club",
-    "sourceUrl": "https://gensa.club/berita/dua-siswi-smp-tewas-kecelakaan-di-rawalumbu-bekasi-kondisi-jalan-disorot/",
-    "time": "08 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Dua siswi SMP Negeri 8 Kota Bekasi tewas setelah motor yang mereka tumpangi diduga tergelincir di jalan licin dan masuk ke kolong truk wing box. Kecelakaan itu terjadi pada Senin, 7 Desember 2026, sekitar pukul 06.30 WIB, di Jalan Cipendawa Lama, Kelurahan Bojong Menteng, Kecamatan Rawalumbu, Kota Bekasi. Kedua korban sedang berboncengan menuju sekolah ketika peristiwa itu terjadi.",
-     "Korban berinisial APM sebagai pengendara dan O sebagai penumpang, keduanya siswi SMP Negeri 8 Kota Bekasi. Motor yang mereka kendarai adalah Honda Beat bernomor polisi B-3401-KDD. Truk wing box bernomor polisi B-9824-TEW melaju dari arah Flyover Cipendawa menuju Caringin. Menurut Kanit Gakkum Satlantas Polres Metro Bekasi Kota, Iptu Iswahyudi, motor diduga kehilangan keseimbangan di jalan yang licin usai hujan, lalu kedua korban terjatuh ke kolong truk dan terbentur ban belakang kanan.",
-     "Kedua korban meninggal di lokasi kejadian. Proses evakuasi berlangsung sekitar tiga jam karena posisi korban terjepit di roda truk, dan petugas dibantu dua forklift untuk mengevakuasi. Lamanya evakuasi menunjukkan sulitnya posisi korban di bawah kendaraan besar tersebut. Penyebab pasti kecelakaan masih diselidiki polisi, sehingga dugaan jalan licin masih berstatus dugaan dan belum menjadi kesimpulan akhir.",
-     "Kecelakaan ini menyoroti kondisi jalan di lokasi kejadian. Warga menyoroti lubang dan sambungan jalan di ruas tersebut, dan muncul desakan agar Pemerintah Kota Bekasi mengevaluasi jam operasional truk di kawasan itu. Sorotan warga menunjukkan bahwa keselamatan pengguna jalan, terutama pelajar yang berangkat sekolah pada pagi hari, menjadi perhatian setelah peristiwa ini.",
-     "Peristiwa ini menjadi pengingat tentang risiko perjalanan pagi di musim hujan, ketika permukaan jalan yang basah dapat mengurangi kendali pengendara sepeda motor. Polisi masih mendalami rangkaian kejadian untuk memastikan apa yang sebenarnya terjadi sebelum motor tergelincir. Hasil penyelidikan itu nantinya diharapkan memberi kejelasan bagi keluarga korban dan menjadi bahan evaluasi keselamatan lalu lintas di Rawalumbu. Dukungan dan doa bagi keluarga kedua korban mengalir dari warga sekitar yang mengenal mereka sebagai pelajar yang setiap pagi berangkat sekolah bersama."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/siswi-smp-bekasi-tewas.jpg"
    }
   ]
  },
