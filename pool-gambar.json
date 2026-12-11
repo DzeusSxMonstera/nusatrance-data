@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T01:02:22",
+  "generated": "2026-12-11T04:45:09",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8758,6 +8758,19 @@
         {
           "file": "img/pool/kontainer-timpa-xpander-pangkep-3-tewas.jpg",
           "source_slug": "kontainer-timpa-xpander-pangkep-3-tewas",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "game awards gta 6 piala": {
+      "aliases": [
+        "game awards gta 6 piala"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-sapu-bersih-the-game-awards-2026-game-of-the-year.jpg",
+          "source_slug": "gta-6-sapu-bersih-the-game-awards-2026-game-of-the-year",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
