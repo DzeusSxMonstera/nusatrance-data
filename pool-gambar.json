@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:06:42",
+  "generated": "2026-12-11T23:55:33",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9023,6 +9023,32 @@
         {
           "file": "rdg-bi-15-16-desember.jpg",
           "source_slug": "rdg-bi-15-16-desember",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "berita lokal": {
+      "aliases": [
+        "berita lokal"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-menemukan-berita-lokal-yang-bisa-dipercaya.jpg",
+          "source_slug": "cara-menemukan-berita-lokal-yang-bisa-dipercaya",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "foto malam": {
+      "aliases": [
+        "foto malam"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kenapa-foto-malam-sering-buram-dan-cara-mengatasinya.jpg",
+          "source_slug": "kenapa-foto-malam-sering-buram-dan-cara-mengatasinya",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
         }
