@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T08:01:17",
+  "generated": "2026-12-11T12:45:25",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -8784,6 +8784,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/lolos-ambang-skd-belum-tentu-lanjut-ke-skb.jpg",
           "source_slug": "lolos-ambang-skd-belum-tentu-lanjut-ke-skb",
+          "first_used": "2026-12-11",
+          "last_used": "2026-12-11"
+        }
+      ]
+    },
+    "GTA 6 PS5 PS5 Pro Xbox Series X Series S konsol": {
+      "aliases": [
+        "gta 6 ps5 ps5 pro xbox series x series s konsol"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-di-ps5-ps5-pro-xbox-series-x-dan-series-s-konsol-mana-paling-layak.jpg",
+          "source_slug": "gta-6-di-ps5-ps5-pro-xbox-series-x-dan-series-s-konsol-mana-paling-layak",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
         }
