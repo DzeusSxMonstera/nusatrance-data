@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T20:44:10",
+  "generated": "2026-12-12T21:44:56",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1454,6 +1454,12 @@
           "source_slug": "gempa-m5-3-guncang-kepulauan-sangihe",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "dua-gempa-talaud-sabtu-petang.jpg",
+          "source_slug": "dua-gempa-talaud-sabtu-petang",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
         }
       ]
     },
@@ -12264,6 +12270,46 @@
       "file": "google-mitra-ai-timnas-tiga-tahun.jpg",
       "title": "Google Jadi Mitra AI dan Pencarian Timnas Indonesia Selama Tiga Tahun",
       "first_used": "2026-12-12"
+    },
+    "alwi-farhan-final-bwf-debut": {
+      "file": "alwi-farhan-final-bwf-debut.jpg",
+      "title": "Alwi Farhan Comeback, Tembus Final BWF World Tour Finals di Debutnya",
+      "first_used": "2026-12-13"
+    },
+    "persija-libas-bali-united-3-0": {
+      "file": "persija-libas-bali-united-3-0.jpg",
+      "title": "Persija Libas Bali United 3-0 di JIS, Rebut Lagi Puncak Klasemen",
+      "first_used": "2026-12-13"
+    },
+    "prabowo-ktt-g20-miami": {
+      "file": "prabowo-ktt-g20-miami.jpg",
+      "title": "Prabowo Menuju KTT G20 Miami, Indonesia Bawa Agenda Ruang Kebijakan Negara Berkembang",
+      "first_used": "2026-12-13"
+    },
+    "buron-narkoba-lintas-negara-maboy-devid": {
+      "file": "buron-narkoba-lintas-negara-maboy-devid.jpg",
+      "title": "Buron Narkoba Lintas Negara Ditangkap: Maboy di Jakarta, Devid di Kaltara, Bukti Rp2,9 Triliun",
+      "first_used": "2026-12-13"
+    },
+    "dua-gempa-talaud-sabtu-petang": {
+      "file": "dua-gempa-talaud-sabtu-petang.jpg",
+      "title": "Dua Gempa Guncang Kepulauan Talaud Sabtu Petang, BMKG: Tak Berpotensi Tsunami",
+      "first_used": "2026-12-13"
+    },
+    "ledakan-pabrik-peledak-serbia-11-tewas": {
+      "file": "ledakan-pabrik-peledak-serbia-11-tewas.jpg",
+      "title": "Korban Ledakan Pabrik Bahan Peledak Serbia Bertambah: 11 Tewas, Lebih dari 1.600 Luka",
+      "first_used": "2026-12-13"
+    },
+    "nintendo-switch-2-resmi-indonesia": {
+      "file": "nintendo-switch-2-resmi-indonesia.jpg",
+      "title": "Nintendo Switch 2 Resmi Dijual di Indonesia Rp9,999 Juta, Experience Jakarta hingga 3 Januari",
+      "first_used": "2026-12-13"
+    },
+    "subvarian-perijove-malaysia-indonesia-terkendali": {
+      "file": "subvarian-perijove-malaysia-indonesia-terkendali.jpg",
+      "title": "Subvarian COVID Perijove Terdeteksi di Malaysia, Kemenkes: Indonesia Masih Terkendali",
+      "first_used": "2026-12-13"
     }
   }
 }
