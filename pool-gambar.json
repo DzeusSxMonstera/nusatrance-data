@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:44:33",
+  "generated": "2026-12-12T16:01:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9139,6 +9139,19 @@
           "source_slug": "skor-orisinal-gta-6-justice-rilis-tiga-jam-musik-leonida",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "strategi skb cpns": {
+      "aliases": [
+        "strategi skb cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/strategi-setelah-lolos-skd-fokus-belajar-skb-sejak-dini.jpg",
+          "source_slug": "strategi-setelah-lolos-skd-fokus-belajar-skb-sejak-dini",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
         }
       ]
     }
