@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T16:01:05",
+  "generated": "2026-12-12T20:44:10",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9150,6 +9150,19 @@
         {
           "file": "img/pool/strategi-setelah-lolos-skd-fokus-belajar-skb-sejak-dini.jpg",
           "source_slug": "strategi-setelah-lolos-skd-fokus-belajar-skb-sejak-dini",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
+        }
+      ]
+    },
+    "GTA 6 TV Samsung": {
+      "aliases": [
+        "gta 6 tv samsung"
+      ],
+      "images": [
+        {
+          "file": "gta-6-bisa-dimainkan-di-tv-samsung-tanpa-konsol-xbox-cloud-gaming.jpg",
+          "source_slug": "gta-6-bisa-dimainkan-di-tv-samsung-tanpa-konsol-xbox-cloud-gaming",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
         }
