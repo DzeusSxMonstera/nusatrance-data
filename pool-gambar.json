@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T08:01:59",
+  "generated": "2026-12-12T10:06:32",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -264,6 +264,12 @@
           "source_slug": "ihsg-melemah-5352",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "ihsg-anjlok-rupiah-18408.jpg",
+          "source_slug": "ihsg-anjlok-rupiah-18408",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -421,6 +427,12 @@
           "source_slug": "chrome-edge-tinggalkan-p-256",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "google-mitra-ai-timnas-tiga-tahun.jpg",
+          "source_slug": "google-mitra-ai-timnas-tiga-tahun",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -1159,6 +1171,18 @@
           "source_slug": "kpk-periksa-rustian",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "korban-sumatera-990-gugatan-bencana-nasional.jpg",
+          "source_slug": "korban-sumatera-990-gugatan-bencana-nasional",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        },
+        {
+          "file": "kpk-jet-pribadi-dana-bencana-bnpb.jpg",
+          "source_slug": "kpk-jet-pribadi-dana-bencana-bnpb",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -4837,6 +4861,18 @@
           "source_slug": "mbg-klaim-vs-data",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "prabowo-keracunan-mbg-listyo.jpg",
+          "source_slug": "prabowo-keracunan-mbg-listyo",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        },
+        {
+          "file": "112-siswa-guru-landak-diduga-keracunan-mbg.jpg",
+          "source_slug": "112-siswa-guru-landak-diduga-keracunan-mbg",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
         }
       ]
     },
@@ -12148,6 +12184,46 @@
     "perijove-belum-masuk-indonesia-dpr-minta-waspada": {
       "file": "perijove-belum-masuk-indonesia-dpr-minta-waspada.jpg",
       "title": "Perijove Belum Masuk Indonesia, DPR Minta Kewaspadaan Diperkuat",
+      "first_used": "2026-12-12"
+    },
+    "amran-makassar-bone-papua": {
+      "file": "amran-makassar-bone-papua.jpg",
+      "title": "Sehari Jadi Wapres, Amran Pulang ke Makassar, Ziarah ke Bone, Lalu Lanjut ke Papua",
+      "first_used": "2026-12-12"
+    },
+    "prabowo-keracunan-mbg-listyo": {
+      "file": "prabowo-keracunan-mbg-listyo.jpg",
+      "title": "Prabowo: Keracunan MBG Turun Drastis Usai Listyo Ditangkap, Polisi Diminta Dalami Korelasinya",
+      "first_used": "2026-12-12"
+    },
+    "112-siswa-guru-landak-diduga-keracunan-mbg": {
+      "file": "112-siswa-guru-landak-diduga-keracunan-mbg.jpg",
+      "title": "112 Siswa dan Guru di Landak Diduga Keracunan Usai Santap Menu MBG, 27 Masih Diobservasi",
+      "first_used": "2026-12-12"
+    },
+    "korban-sumatera-990-gugatan-bencana-nasional": {
+      "file": "korban-sumatera-990-gugatan-bencana-nasional.jpg",
+      "title": "Korban Bencana Sumatera 990 Jiwa Versi BNPB, Warga Gugat Penetapan Bencana Nasional",
+      "first_used": "2026-12-12"
+    },
+    "dua-wakil-indonesia-semifinal-bwf-malam-ini": {
+      "file": "dua-wakil-indonesia-semifinal-bwf-malam-ini.jpg",
+      "title": "Dua Wakil Indonesia Buru Tiket Final BWF World Tour Finals Malam Ini",
+      "first_used": "2026-12-12"
+    },
+    "ihsg-anjlok-rupiah-18408": {
+      "file": "ihsg-anjlok-rupiah-18408.jpg",
+      "title": "IHSG Anjlok 2,22% ke 5.194, Rupiah Rp18.408 Jelang RDG BI",
+      "first_used": "2026-12-12"
+    },
+    "kpk-jet-pribadi-dana-bencana-bnpb": {
+      "file": "kpk-jet-pribadi-dana-bencana-bnpb.jpg",
+      "title": "KPK Telusuri Dugaan Sewa Jet Pribadi Tersangka Kasus Dana Bencana BNPB",
+      "first_used": "2026-12-12"
+    },
+    "google-mitra-ai-timnas-tiga-tahun": {
+      "file": "google-mitra-ai-timnas-tiga-tahun.jpg",
+      "title": "Google Jadi Mitra AI dan Pencarian Timnas Indonesia Selama Tiga Tahun",
       "first_used": "2026-12-12"
     }
   }
