@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T10:06:32",
+  "generated": "2026-12-12T12:44:33",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9124,6 +9124,19 @@
         {
           "file": "nilai-skd-2024-untuk-cpns-2026-kapan-memakai-skor-lama-lebih-untung.jpg",
           "source_slug": "nilai-skd-2024-untuk-cpns-2026-kapan-memakai-skor-lama-lebih-untung",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "skor orisinal GTA 6 Justice": {
+      "aliases": [
+        "skor orisinal gta 6 justice"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/skor-orisinal-gta-6-justice-rilis-tiga-jam-musik-leonida.jpg",
+          "source_slug": "skor-orisinal-gta-6-justice-rilis-tiga-jam-musik-leonida",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
         }
