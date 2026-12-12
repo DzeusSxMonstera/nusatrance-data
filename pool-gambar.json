@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:55:33",
+  "generated": "2026-12-12T00:07:51",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -5981,7 +5981,7 @@
           "file": "tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya.jpg",
           "source_slug": "tiu-cpns-tiga-kemampuan-yang-diuji-dan-cara-melatihnya",
           "first_used": "2026-12-05",
-          "last_used": "2026-12-05"
+          "last_used": "2026-12-12"
         },
         {
           "file": "target-16-soal-tiu-benar-cara-menghitungnya.jpg",
@@ -9049,6 +9049,19 @@
         {
           "file": "img/pool/kenapa-foto-malam-sering-buram-dan-cara-mengatasinya.jpg",
           "source_slug": "kenapa-foto-malam-sering-buram-dan-cara-mengatasinya",
+          "first_used": "2026-12-12",
+          "last_used": "2026-12-12"
+        }
+      ]
+    },
+    "CPNS Disabilitas": {
+      "aliases": [
+        "cpns disabilitas"
+      ],
+      "images": [
+        {
+          "file": "cpns-untuk-penyandang-disabilitas-formasi-khusus-dan-fasilitas-ujian.jpg",
+          "source_slug": "cpns-untuk-penyandang-disabilitas-formasi-khusus-dan-fasilitas-ujian",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
         }
