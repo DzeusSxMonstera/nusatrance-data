@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T10:09:38",
+  "generated": "2026-12-13T12:44:09",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9252,6 +9252,19 @@
         {
           "file": "img/pool/cara-scan-dan-mengunggah-dokumen-cpns-supaya-lolos-verifikasi.jpg",
           "source_slug": "cara-scan-dan-mengunggah-dokumen-cpns-supaya-lolos-verifikasi",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
+        }
+      ]
+    },
+    "ps4 pindah ps5 gta 6 upgrade konsol": {
+      "aliases": [
+        "ps4 pindah ps5 gta 6 upgrade konsol"
+      ],
+      "images": [
+        {
+          "file": "img/pool/lebih-dari-350-ribu-pemilik-ps4-pindah-ke-ps5-demi-gta-6-dalam-12-hari.jpg",
+          "source_slug": "lebih-dari-350-ribu-pemilik-ps4-pindah-ke-ps5-demi-gta-6-dalam-12-hari",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
         }
