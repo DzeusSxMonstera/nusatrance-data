@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T12:44:09",
+  "generated": "2026-12-13T16:00:56",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9267,6 +9267,19 @@
           "source_slug": "lebih-dari-350-ribu-pemilik-ps4-pindah-ke-ps5-demi-gta-6-dalam-12-hari",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
+        }
+      ]
+    },
+    "ijazah-transkrip-cpns": {
+      "aliases": [
+        "ijazah-transkrip-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ijazah-dan-transkrip-kesalahan-yang-bikin-administrasi-gugur.jpg",
+          "source_slug": "ijazah-dan-transkrip-kesalahan-yang-bikin-administrasi-gugur",
+          "first_used": "2026-12-14",
+          "last_used": "2026-12-14"
         }
       ]
     }
