@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:37:26",
+  "generated": "2026-12-13T23:56:30",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9284,6 +9284,32 @@
         {
           "file": "img/pool/ijazah-dan-transkrip-kesalahan-yang-bikin-administrasi-gugur.jpg",
           "source_slug": "ijazah-dan-transkrip-kesalahan-yang-bikin-administrasi-gugur",
+          "first_used": "2026-12-14",
+          "last_used": "2026-12-14"
+        }
+      ]
+    },
+    "berbicara bahasa inggris": {
+      "aliases": [
+        "berbicara bahasa inggris"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-berani-berbicara-bahasa-inggris-walau-tata-bahasa-belum-sempurna.jpg",
+          "source_slug": "cara-berani-berbicara-bahasa-inggris-walau-tata-bahasa-belum-sempurna",
+          "first_used": "2026-12-14",
+          "last_used": "2026-12-14"
+        }
+      ]
+    },
+    "mode potret latar lembut": {
+      "aliases": [
+        "mode potret latar lembut"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memotret-dengan-mode-potret-supaya-latar-terlihat-lembut.jpg",
+          "source_slug": "cara-memotret-dengan-mode-potret-supaya-latar-terlihat-lembut",
           "first_used": "2026-12-14",
           "last_used": "2026-12-14"
         }
