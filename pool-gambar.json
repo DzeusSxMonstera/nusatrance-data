@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T00:03:28",
+  "generated": "2026-12-13T04:44:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9208,6 +9208,19 @@
         {
           "file": "img/pool/dokumen-yang-wajib-disiapkan-sebelum-daftar-cpns.jpg",
           "source_slug": "dokumen-yang-wajib-disiapkan-sebelum-daftar-cpns",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
+        }
+      ]
+    },
+    "skor metacritic gta 6": {
+      "aliases": [
+        "skor metacritic gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/skor-metacritic-gta-6-turun-dari-99-ke-98-satu-ulasan-7-dari-10.jpg",
+          "source_slug": "skor-metacritic-gta-6-turun-dari-99-ke-98-satu-ulasan-7-dari-10",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
         }
