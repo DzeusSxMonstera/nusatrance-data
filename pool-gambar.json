@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T08:03:08",
+  "generated": "2026-12-13T10:09:38",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -973,6 +973,12 @@
           "source_slug": "bmkg-8-provinsi-siaga",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "bmkg-16-provinsi-hujan-sangat-lebat-rob.jpg",
+          "source_slug": "bmkg-16-provinsi-hujan-sangat-lebat-rob",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
         }
       ]
     },
@@ -1111,7 +1117,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-07"
+          "last_used": "2026-12-13"
         }
       ]
     },
@@ -1183,6 +1189,12 @@
           "source_slug": "kpk-jet-pribadi-dana-bencana-bnpb",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "korban-bencana-sumatera-995-jiwa.jpg",
+          "source_slug": "korban-bencana-sumatera-995-jiwa",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
         }
       ]
     },
@@ -1634,6 +1646,12 @@
           "source_slug": "hujan-meteor-leonid-aktif-hingga-30-november",
           "first_used": "2026-11-21",
           "last_used": "2026-12-10"
+        },
+        {
+          "file": "hujan-meteor-geminid-puncak-malam-ini.jpg",
+          "source_slug": "hujan-meteor-geminid-puncak-malam-ini",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
         }
       ]
     },
@@ -12374,6 +12392,46 @@
     "subvarian-perijove-malaysia-indonesia-terkendali": {
       "file": "subvarian-perijove-malaysia-indonesia-terkendali.jpg",
       "title": "Subvarian COVID Perijove Terdeteksi di Malaysia, Kemenkes: Indonesia Masih Terkendali",
+      "first_used": "2026-12-13"
+    },
+    "helikopter-tni-jatuh-rancabali-dua-gugur": {
+      "file": "helikopter-tni-jatuh-rancabali-dua-gugur.jpg",
+      "title": "Helikopter TNI AD Jatuh di Rancabali, Dua Personel Gugur, Penyebab Diselidiki",
+      "first_used": "2026-12-13"
+    },
+    "prabowo-tiba-miami-ktt-g20": {
+      "file": "prabowo-tiba-miami-ktt-g20.jpg",
+      "title": "Prabowo Tiba di Miami untuk KTT G20, Bawa Agenda Pertumbuhan dan Ketahanan Energi",
+      "first_used": "2026-12-13"
+    },
+    "hujan-meteor-geminid-puncak-malam-ini": {
+      "file": "hujan-meteor-geminid-puncak-malam-ini.jpg",
+      "title": "Hujan Meteor Geminid Puncak Malam Ini, Bisa Ditonton Tanpa Teleskop",
+      "first_used": "2026-12-13"
+    },
+    "tugas-perdana-wapres-amran-papua": {
+      "file": "tugas-perdana-wapres-amran-papua.jpg",
+      "title": "Tugas Perdana Wapres Amran: Diperintah Prabowo ke Papua, Absen HUT KKSS",
+      "first_used": "2026-12-13"
+    },
+    "elf-ciater-diduga-rem-blong-tiga-tewas": {
+      "file": "elf-ciater-diduga-rem-blong-tiga-tewas.jpg",
+      "title": "Elf Diduga Rem Blong di Turunan Ciater, Tiga Orang Tewas, Empat Luka",
+      "first_used": "2026-12-13"
+    },
+    "korban-bencana-sumatera-995-jiwa": {
+      "file": "korban-bencana-sumatera-995-jiwa.jpg",
+      "title": "Korban Bencana Sumatera Nyaris 1.000 Jiwa, BNPB Catat 995 Meninggal dan 226 Hilang",
+      "first_used": "2026-12-13"
+    },
+    "festival-indonesia-jepang-tokyo-kotak": {
+      "file": "festival-indonesia-jepang-tokyo-kotak.jpg",
+      "title": "Festival Indonesia-Jepang Padati Tokyo, Kotak Tampil Dua Hari di Odaiba",
+      "first_used": "2026-12-13"
+    },
+    "bmkg-16-provinsi-hujan-sangat-lebat-rob": {
+      "file": "bmkg-16-provinsi-hujan-sangat-lebat-rob.jpg",
+      "title": "BMKG: 16 Provinsi Hujan Sangat Lebat Minggu Ini, Rob Ancam Tujuh Wilayah Pesisir",
       "first_used": "2026-12-13"
     }
   }
