@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T16:00:56",
+  "generated": "2026-12-13T21:37:26",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -979,6 +979,12 @@
           "source_slug": "bmkg-16-provinsi-hujan-sangat-lebat-rob",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
+        },
+        {
+          "file": "bmkg-13-wilayah-siaga-hujan-lebat-senin.jpg",
+          "source_slug": "bmkg-13-wilayah-siaga-hujan-lebat-senin",
+          "first_used": "2026-12-14",
+          "last_used": "2026-12-14"
         }
       ]
     },
@@ -1117,7 +1123,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-13"
+          "last_used": "2026-12-14"
         }
       ]
     },
@@ -12459,6 +12465,46 @@
       "file": "bmkg-16-provinsi-hujan-sangat-lebat-rob.jpg",
       "title": "BMKG: 16 Provinsi Hujan Sangat Lebat Minggu Ini, Rob Ancam Tujuh Wilayah Pesisir",
       "first_used": "2026-12-13"
+    },
+    "helikopter-tni-rancabali-enam-gugur": {
+      "file": "helikopter-tni-rancabali-enam-gugur.jpg",
+      "title": "Helikopter TNI AD Jatuh di Rancabali, Enam Prajurit Gugur, Satu Luka",
+      "first_used": "2026-12-14"
+    },
+    "alwi-farhan-runner-up-world-tour-finals": {
+      "file": "alwi-farhan-runner-up-world-tour-finals.jpg",
+      "title": "Alwi Farhan Runner-up BWF World Tour Finals, Kalah 9-21, 9-21 dari Antonsen",
+      "first_used": "2026-12-14"
+    },
+    "ktt-g20-miami-dimulai-prabowo": {
+      "file": "ktt-g20-miami-dimulai-prabowo.jpg",
+      "title": "KTT G20 Miami Dimulai Hari Ini, Prabowo Bawa Agenda Energi dan Investasi",
+      "first_used": "2026-12-14"
+    },
+    "wapres-amran-bertolak-wamena": {
+      "file": "wapres-amran-bertolak-wamena.jpg",
+      "title": "Tugas Perdana Wapres Amran Bertolak ke Wamena, Papua Pegunungan",
+      "first_used": "2026-12-14"
+    },
+    "sindikat-narkoba-kaltim-22-diamankan": {
+      "file": "sindikat-narkoba-kaltim-22-diamankan.jpg",
+      "title": "Sindikat Narkoba Kaltim Rp2,9 Triliun, 22 Orang Diamankan, Konferensi Pers Senin Siang",
+      "first_used": "2026-12-14"
+    },
+    "bmkg-13-wilayah-siaga-hujan-lebat-senin": {
+      "file": "bmkg-13-wilayah-siaga-hujan-lebat-senin.jpg",
+      "title": "BMKG: 13 Wilayah Siaga Hujan Lebat Senin Ini, Gelombang hingga 4 Meter",
+      "first_used": "2026-12-14"
+    },
+    "arsenal-hajar-bournemouth-4-1": {
+      "file": "arsenal-hajar-bournemouth-4-1.jpg",
+      "title": "Arsenal Hajar Bournemouth 4-1, Odegaard Dwigol, Puncak Melebar 6 Poin",
+      "first_used": "2026-12-14"
+    },
+    "xiaomi-ai-glasses-pro-kamera-50mp": {
+      "file": "xiaomi-ai-glasses-pro-kamera-50mp.jpg",
+      "title": "Xiaomi AI Glasses Pro Berkamera 50 MP Video 4K, Belum Dipastikan Masuk Indonesia",
+      "first_used": "2026-12-14"
     }
   }
 }
