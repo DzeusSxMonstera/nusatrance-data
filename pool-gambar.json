@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:55:24",
+  "generated": "2026-12-13T00:03:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9195,6 +9195,19 @@
         {
           "file": "img/pool/cara-mengatur-cahaya-alami-untuk-foto-potret-di-rumah.jpg",
           "source_slug": "cara-mengatur-cahaya-alami-untuk-foto-potret-di-rumah",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
+        }
+      ]
+    },
+    "dokumen cpns sscasn": {
+      "aliases": [
+        "dokumen cpns sscasn"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dokumen-yang-wajib-disiapkan-sebelum-daftar-cpns.jpg",
+          "source_slug": "dokumen-yang-wajib-disiapkan-sebelum-daftar-cpns",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
         }
