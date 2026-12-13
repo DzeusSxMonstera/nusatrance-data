@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:44:15",
+  "generated": "2026-12-13T08:03:08",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9221,6 +9221,19 @@
         {
           "file": "img/pool/skor-metacritic-gta-6-turun-dari-99-ke-98-satu-ulasan-7-dari-10.jpg",
           "source_slug": "skor-metacritic-gta-6-turun-dari-99-ke-98-satu-ulasan-7-dari-10",
+          "first_used": "2026-12-13",
+          "last_used": "2026-12-13"
+        }
+      ]
+    },
+    "scan dokumen cpns sscasn unggah berkas": {
+      "aliases": [
+        "scan dokumen cpns sscasn unggah berkas"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-scan-dan-mengunggah-dokumen-cpns-supaya-lolos-verifikasi.jpg",
+          "source_slug": "cara-scan-dan-mengunggah-dokumen-cpns-supaya-lolos-verifikasi",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
         }
