@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T21:36:36",
+  "generated": "2026-12-14T23:55:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9387,6 +9387,32 @@
         {
           "file": "img/pool/pemain-gta-6-xbox-disuspensi-achievement-bab-2-microsoft-akui-salah.jpg",
           "source_slug": "pemain-gta-6-xbox-disuspensi-achievement-bab-2-microsoft-akui-salah",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "belajar bahasa inggris": {
+      "aliases": [
+        "belajar bahasa inggris"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kesalahan-umum-pembelajar-bahasa-inggris-dari-indonesia.jpg",
+          "source_slug": "kesalahan-umum-pembelajar-bahasa-inggris-dari-indonesia",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "memotret dengan hp": {
+      "aliases": [
+        "memotret dengan hp"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kesalahan-umum-saat-memotret-dengan-hp-dan-cara-memperbaikinya.jpg",
+          "source_slug": "kesalahan-umum-saat-memotret-dengan-hp-dan-cara-memperbaikinya",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
         }
