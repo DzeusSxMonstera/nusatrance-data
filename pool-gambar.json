@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T16:00:47",
+  "generated": "2026-12-14T20:45:40",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9362,6 +9362,19 @@
         {
           "file": "img/pool/masa-sanggah-administrasi-cara-mengajukan-sanggahan-yang-benar.jpg",
           "source_slug": "masa-sanggah-administrasi-cara-mengajukan-sanggahan-yang-benar",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "gta 6 xbox achievement suspensi": {
+      "aliases": [
+        "gta 6 xbox achievement suspensi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pemain-gta-6-xbox-disuspensi-achievement-bab-2-microsoft-akui-salah.jpg",
+          "source_slug": "pemain-gta-6-xbox-disuspensi-achievement-bab-2-microsoft-akui-salah",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
         }
