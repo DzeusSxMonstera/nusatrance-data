@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T23:56:30",
+  "generated": "2026-12-14T00:03:51",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9310,6 +9310,19 @@
         {
           "file": "img/pool/cara-memotret-dengan-mode-potret-supaya-latar-terlihat-lembut.jpg",
           "source_slug": "cara-memotret-dengan-mode-potret-supaya-latar-terlihat-lembut",
+          "first_used": "2026-12-14",
+          "last_used": "2026-12-14"
+        }
+      ]
+    },
+    "pas foto ktp cpns": {
+      "aliases": [
+        "pas foto ktp cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pas-foto-dan-ktp-untuk-pendaftaran-cpns-ketentuan-yang-sering-diabaikan.jpg",
+          "source_slug": "pas-foto-dan-ktp-untuk-pendaftaran-cpns-ketentuan-yang-sering-diabaikan",
           "first_used": "2026-12-14",
           "last_used": "2026-12-14"
         }
