@@ -1,182 +1,185 @@
 {
   "edition": {
-    "date": "Senin, 14 Desember 2026",
+    "date": "Selasa, 15 Desember 2026",
     "label": "Edisi Pagi"
   },
   "ticker": [
-    "Helikopter TNI AD Jatuh di Rancabali, Enam Prajurit Gugur, Satu Luka",
-    "Alwi Farhan Runner-up BWF World Tour Finals, Kalah 9-21, 9-21 dari Antonsen",
-    "KTT G20 Miami Dimulai Hari Ini, Prabowo Bawa Agenda Energi dan Investasi",
-    "Tugas Perdana Wapres Amran Bertolak ke Wamena, Papua Pegunungan",
-    "Sindikat Narkoba Kaltim Rp2,9 Triliun, 22 Orang Diamankan, Konferensi Pers Senin Siang",
-    "BMKG: 13 Wilayah Siaga Hujan Lebat Senin Ini, Gelombang hingga 4 Meter",
-    "Arsenal Hajar Bournemouth 4-1, Odegaard Dwigol, Puncak Melebar 6 Poin",
-    "Xiaomi AI Glasses Pro Berkamera 50 MP Video 4K, Belum Dipastikan Masuk Indonesia"
+    "Adly Fairuz Ditahan, Diduga Siapkan Rp10,5 Miliar Hapus DPO Bandar Narkoba",
+    "Drama Enam Gol di GBLA, Persib Bungkam 10 Pemain PSS 4-2",
+    "Air Bah Kintamani, Tiga Warga Tewas, Satu Anak Masih Dicari",
+    "Dua Jaringan Narkoba Dibongkar, Perputaran Uang Rp4,52 Triliun",
+    "BMKG: 12 Provinsi Siaga Hujan Lebat Hari Ini, Bali hingga Jawa Timur",
+    "Menteri HAM Pigai Usul Indonesia Punya Tiga Wakil Presiden",
+    "127,78 Juta Orang Diprediksi Bepergian saat Nataru, Diskon Angkutan Rp883 Miliar",
+    "Biznet Gio Cloud Gangguan Seharian, Senin Malam 12 Insiden Masih Aktif"
   ],
   "headlines": [
     {
-      "slug": "helikopter-tni-rancabali-enam-gugur",
-      "cat": "Peristiwa",
-      "title": "Helikopter TNI AD Jatuh di Rancabali, Enam Prajurit Gugur, Satu Luka",
-      "excerpt": "Data terbaru memastikan enam gugur dari tujuh personel, penyebab masih diselidiki.",
+      "slug": "adly-fairuz-ditahan-dpo-bandar",
+      "cat": "Entertainment",
+      "title": "Adly Fairuz Ditahan, Diduga Siapkan Rp10,5 Miliar Hapus DPO Bandar Narkoba",
+      "excerpt": "Angka Rp10 miliar vs Rp10,5 miliar diperselisihkan antarmedia.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/helikopter-tni-rancabali-enam-gugur.jpg",
-      "alt": "Helikopter militer hijau di atas kebun teh Ciwidey",
-      "score": 10,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/adly-fairuz-ditahan-dpo-bandar.jpg",
+      "alt": "Konferensi pers barang bukti narkoba di Jakarta",
+      "score": 9,
       "body": [
-        "Enam prajurit TNI Angkatan Darat gugur dan satu personel lainnya luka-luka setelah helikopter Bell-412EP dengan nomor registrasi HA-5176 jatuh dan terbakar di kawasan Desa Patengan, yang dalam sejumlah laporan juga disebut Patenggang, Kecamatan Rancabali, Ciwidey, Kabupaten Bandung, Jawa Barat. Kecelakaan itu terjadi pada Minggu, 13 Desember 2026, sekitar pukul 13.00 hingga 13.05 WIB, ketika helikopter milik Skadron 11/AAJ Pusat Penerbangan Angkatan Darat sedang mendukung latihan pratugas satuan tugas.",
-        "Helikopter tersebut mendukung Latihan Pratugas Satgas Yonif 400/IV/Dip, 700/XI/Hsn, dan 735/XV/Ptm yang digelar di kawasan Batujajar hingga Ciwidey. Di dalam helikopter terdapat tujuh personel. Kepala Dinas Penerangan Angkatan Darat Brigjen Donny Pramono menyampaikan enam personel dinyatakan gugur, yakni Kapten Cpn Andri, Kapten Cpn Dhedhe Chandra, Letda Cpn Taufik, Serda Aldhi, Serka Mukti, dan Letda Inf Sunarya. Satu personel lain, Lettu Cpn Wahyu, mengalami luka dan dirawat di rumah sakit.",
-        "Jumlah korban dalam insiden ini sempat berubah dalam laporan awal yang beredar pada Minggu siang. Laporan pertama menyebut dua personel tewas, kemudian berkembang menjadi lima tewas dan dua kritis, sebelum akhirnya TNI AD menyampaikan data terbaru sebanyak enam gugur dan satu luka. Perubahan angka tersebut menunjukkan proses pendataan korban dilakukan bertahap seiring evakuasi dan pemeriksaan di lokasi kejadian, sehingga masyarakat diminta merujuk pada keterangan resmi terbaru dari TNI AD.",
-        "Penyebab jatuhnya helikopter hingga kini belum disimpulkan. Laporan awal di lapangan menyebut dugaan cuaca buruk, termasuk hujan dan kabut di kawasan Rancabali saat kejadian, namun dugaan itu belum menjadi kesimpulan resmi. TNI menyatakan investigasi masih berjalan untuk menelusuri faktor penyebab, mulai dari kondisi cuaca, kondisi teknis helikopter, hingga rangkaian penerbangan saat mendukung latihan. Karena itu, dugaan cuaca buruk untuk sementara harus dibaca sebagai laporan awal, bukan hasil akhir penyelidikan.",
-        "Insiden ini menjadi duka mendalam bagi keluarga para prajurit yang gugur serta bagi satuan mereka. Latihan pratugas yang didukung helikopter tersebut merupakan bagian dari persiapan satuan tugas sebelum penugasan, sehingga kecelakaan ini juga berdampak pada rangkaian latihan yang sedang berjalan. Perkembangan berikutnya yang ditunggu adalah hasil investigasi resmi TNI AD mengenai penyebab kecelakaan, kondisi Lettu Cpn Wahyu yang masih dirawat, serta proses pemulangan dan penghormatan terakhir bagi enam prajurit yang gugur dalam tugas.",
-        "Sumber: Bandung Pos, Jatimnet, Cakrawala."
-      ],
-      "source": "Bandung Pos",
-      "sourceUrl": "https://bandungpos.id/korban-jatuhnya-helikopter-di-kawasan-patengang-mencapai-6-orang-satu-personel-luka-luka/"
+        "Jakarta: Aktor Adly Fairuz dihadirkan dengan baju tahanan oranye, tangan diborgol, dan wajah bermasker dalam konferensi pers pengungkapan dua jaringan narkotika di Lapangan Bhayangkara, Mabes Polri, Jakarta, Senin, 14 Desember 2026. Konferensi pers itu dipimpin Kapolri Jenderal Suyudi Ario Seto. Kehadiran Adly di tengah pengungkapan jaringan narkotika internasional itu langsung menarik perhatian publik, karena namanya selama ini dikenal sebagai pemain sinetron dan film, bukan sebagai bagian dari jaringan peredaran narkoba.",
+        "Menurut kepolisian, Adly diduga menjadi perantara yang berkedok bantuan hukum. Ia diduga menawarkan uang agar status daftar pencarian orang atau DPO atas nama bandar narkoba Kalimantan Timur, Muhammad Faturahman alias Bad Boy atau Maboy, dihapus dan penyidikan terhadap jaringan itu dihentikan. Dengan kata lain, dugaan yang diarahkan kepadanya bukan mengedarkan atau memakai narkoba, melainkan merintangi penyidikan dengan iming-iming uang kepada aparat.",
+        "Nilai uang yang disebut dalam laporan sejumlah media tidak seragam. CNA dan KapanLagi menyebut angka Rp10 miliar, dan sebagian laporan menyebut petugas menemukan kuitansi penyerahan Rp10 miliar. Sementara itu, NTV dan Channel9 menyebut angka Rp10,5 miliar. Perbedaan angka tersebut masih perlu diluruskan dalam proses penyidikan, termasuk soal kepada siapa uang itu diduga disiapkan, apakah sudah berpindah tangan, dan bagaimana kuitansi yang disebut dalam laporan itu berkaitan dengan dugaan penawaran tersebut.",
+        "Kasus ini juga menyeret pemeriksaan internal di lingkungan Badan Narkotika Nasional. Petugas BNN disebut sedang diperiksa oleh Inspektorat Khusus BNN terkait dugaan keterlibatan dalam upaya menghapus status DPO tersebut. Pemeriksaan itu menunjukkan perkara ini tidak berhenti pada satu nama, melainkan membuka pertanyaan tentang siapa saja yang diduga terlibat, baik dari pihak luar maupun dari dalam aparat penegak hukum sendiri.",
+        "Sampai laporan ini disusun, belum ada keterangan dari Adly Fairuz maupun kuasa hukumnya dalam laporan media yang diperiksa, dan belum ada putusan pengadilan yang menyatakan ia bersalah. Karena itu, dugaan terhadap Adly tetap harus dibaca sebagai dugaan penyidikan yang masih berjalan. Kelanjutan perkara ini akan ditentukan oleh pembuktian penyidik, hasil pemeriksaan internal BNN, dan proses hukum berikutnya, termasuk apakah ada tersangka lain yang diumumkan. Bagi publik, kasus ini menjadi pengingat bahwa jaringan narkotika berskala besar kerap berusaha bertahan bukan hanya lewat jalur distribusi, tetapi juga lewat upaya melemahkan penegakan hukum dari dalam.",
+        "Sumber: NTV, KapanLagi, dan CNA."
+      ]
     },
     {
-      "slug": "alwi-farhan-runner-up-world-tour-finals",
+      "slug": "persib-bungkam-pss-4-2-gbla",
       "cat": "Olahraga",
-      "title": "Alwi Farhan Runner-up BWF World Tour Finals, Kalah 9-21, 9-21 dari Antonsen",
-      "excerpt": "Debut Alwi di World Tour Finals berakhir di final Hangzhou dalam 43 menit.",
+      "title": "Drama Enam Gol di GBLA, Persib Bungkam 10 Pemain PSS 4-2",
+      "excerpt": "Persib peringkat empat 25 poin, PSS 17 dengan 8 poin.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/alwi-farhan-runner-up-world-tour-finals.jpg",
-      "alt": "Pemain bulu tangkis Indonesia di arena Hangzhou",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-bungkam-pss-4-2-gbla.jpg",
+      "alt": "Stadion GBLA biru penuh suporter",
       "score": 9,
       "body": [
-        "Pebulu tangkis tunggal putra Indonesia Alwi Farhan harus puas menjadi runner-up BWF World Tour Finals 2026 setelah kalah dua gim langsung dari Anders Antonsen asal Denmark pada partai final, Minggu, 13 Desember 2026, petang. Bertanding di Hangzhou Olympic Sports Centre Gymnasium, Alwi menyerah dengan skor 9-21 dan 9-21 dalam pertandingan yang berlangsung selama 43 menit. Hasil ini membuat Indonesia menutup turnamen yang digelar pada 9 hingga 13 Desember 2026 tanpa gelar juara.",
-        "Pada gim pertama, Alwi tertinggal sejak awal dan hanya mampu mengumpulkan enam poin saat interval, dengan kedudukan 6-11. Antonsen tampil dominan dan menutup gim pertama 21-9. Memasuki gim kedua, tekanan pemain Denmark itu berlanjut. Alwi sempat tertinggal 1-5, kemudian kembali berada di belakang 5-11 pada interval, sebelum akhirnya gim kedua juga berakhir 9-21. Skor identik di dua gim menunjukkan final berjalan berat sebelah, berbeda dengan perjuangan Alwi pada babak semifinal sehari sebelumnya.",
-        "Meski kalah di final, capaian Alwi tetap istimewa karena ini merupakan debutnya di BWF World Tour Finals dan ia langsung melaju hingga partai puncak. Ia juga menjadi satu-satunya wakil Indonesia yang tersisa pada fase akhir turnamen. Di semifinal pada Sabtu, Alwi mengalahkan Chou Tien-chen lewat pertandingan tiga gim dengan skor 17-21, 21-12, dan 21-15. Laga semifinal itu berlangsung 82 menit menurut satu laporan, sementara sumber lain menyebut 83 menit, sehingga durasi pastinya tercatat berbeda di antara pemberitaan.",
-        "Bagi Antonsen, kemenangan ini merupakan gelar keduanya di BWF World Tour Finals setelah pertama kali meraihnya pada 2020. Sebelum final, ia mengalahkan Lakshya Sen di semifinal dengan skor meyakinkan 21-11 dan 21-12. Kekalahan di Hangzhou juga membuat rekor pertemuan Alwi melawan Antonsen berubah menjadi 1-3. Soal hadiah runner-up, pemberitaan menyebut angka yang berbeda, yakni sekitar Rp2,5 miliar menurut Cakrawala, sedangkan laporan lain menyebut US$140.000, sehingga dua versi angka tersebut perlu dibaca sebagai taksiran dari masing-masing sumber.",
-        "Runner-up pada debutnya memberi modal penting bagi Alwi untuk musim berikutnya, terutama karena ia mampu menembus final turnamen penutup tahun yang mempertemukan para pemain terbaik. Tantangan berikutnya adalah menjaga konsistensi dan memperbaiki pertemuan melawan pemain papan atas seperti Antonsen, yang pada final kali ini menunjukkan jarak kualitas yang masih harus dikejar. Bagi Indonesia, hasil ini sekaligus menjadi catatan bahwa gelar World Tour Finals tahun ini belum berhasil dibawa pulang.",
-        "Sumber: Channel9, Cakrawala, Flashscore."
-      ],
-      "source": "Channel9",
-      "sourceUrl": "https://channel9.id/kalah-dari-antonsen-alwi-farhan-runner-up-bwf-world-tour-finals-2026/"
+        "Bandung: Persib Bandung memenangi laga dramatis enam gol saat menjamu PSS Sleman pada pekan ke-14 Super League 2026/2027 di Stadion Gelora Bandung Lautan Api, Senin malam, 14 Desember 2026. Maung Bandung menang 4-2 atas tim tamu yang harus bermain dengan 10 orang sejak babak kedua. Kemenangan ini menjaga Persib tetap menempel rombongan atas klasemen, sekaligus membuat PSS semakin terpuruk di zona bawah.",
+        "Persib membuka keunggulan lewat gol penalti pada menit ke-31. Mayoritas laporan menyebut Luka Menalo sebagai eksekutor penalti itu, sedangkan Bola.net menulis penalti tersebut dieksekusi Ramon Tanque setelah Bagayoko melanggar Menalo, sehingga atribusi eksekutornya berbeda antarmedia. Keunggulan Persib bertambah pada menit ke-39 lewat Balsa Sekulic yang memanfaatkan assist Ikwan Tanamal. Gol itu tercatat sebagai gol keenam Sekulic musim ini dan membuat tuan rumah tampak berada di jalur aman.",
+        "PSS menolak menyerah menjelang turun minum. Gustavo Tocantins memperkecil kedudukan lewat penalti pada menit 45+1, lalu Cleberson Martins menyamakan skor menjadi 2-2 pada masa injury time babak pertama, yang dicatat antarmedia antara menit 45+4 sampai 45+7. Dua gol cepat itu mengubah suasana pertandingan. Persib yang semula unggul dua gol harus masuk ruang ganti dengan skor imbang, sedangkan PSS pulang ke babak kedua dengan kepercayaan diri yang naik.",
+        "Titik balik pertandingan datang pada menit ke-62 sampai 63, ketika kapten PSS Christophe Nduwarugira menerima kartu merah. PSS pun bermain dengan 10 pemain dan kesulitan menahan tekanan tuan rumah. Persib memanfaatkan keunggulan jumlah pemain lewat gol Patricio Matricardi pada menit ke-69, sebelum Beckham Putra mengunci kemenangan 4-2 pada masa injury time, yang dicatat antarmedia antara menit 90+3 sampai 90+5.",
+        "Hasil ini menempatkan Persib di peringkat keempat dengan 25 poin dari 13 laga dan masih menyimpan satu pertandingan tunda. Persib terpaut lima poin dari Dewa United di puncak klasemen dengan 30 poin, di bawah Persija yang mengoleksi 29 poin dan Persita dengan 28 poin. Sebaliknya, PSS tertahan di peringkat ke-17 dengan delapan poin. Bagi Persib, kemenangan ini penting untuk menjaga jarak dengan pemuncak, sedangkan bagi PSS kekalahan di Bandung menambah tekanan untuk segera keluar dari papan bawah pada laga-laga berikutnya.",
+        "Sumber: Bola.net, NTV, dan Ruang."
+      ]
     },
     {
-      "slug": "ktt-g20-miami-dimulai-prabowo",
-      "cat": "Politik",
-      "title": "KTT G20 Miami Dimulai Hari Ini, Prabowo Bawa Agenda Energi dan Investasi",
-      "excerpt": "Tiga sesi utama plus Leaders Dinner Trump di Mar-a-Lago.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ktt-g20-miami-dimulai-prabowo.jpg",
-      "alt": "Pesawat kepresidenan karpet merah Miami",
-      "score": 9,
-      "body": [
-        "Konferensi Tingkat Tinggi G20 di Miami, Amerika Serikat, dimulai hari ini, Senin, 14 Desember 2026, dan berlangsung hingga 15 Desember 2026 di Trump National Doral Miami. Presiden Prabowo Subianto telah tiba di Miami International Airport pada Sabtu, 12 Desember 2026, waktu setempat. Kedatangannya disambut Duta Besar Dwisuryo Indroyono Soesilo bersama Atase Pertahanan Marsma Yose Ridha. Kehadiran Prabowo menandai partisipasi Indonesia dalam forum para pemimpin negara ekonomi besar dunia tersebut.",
-        "KTT kali ini mengusung tiga sesi utama, yakni Growth and Deregulation, Energy Abundance, dan Innovation. Dalam forum itu, Indonesia membawa agenda investasi, penciptaan lapangan kerja, ketahanan energi, hilirisasi, dan mineral kritis. Program B50 juga disebut sebagai salah satu agenda yang dibawa, menurut Menteri Luar Negeri Arrmanatha Christiawan Nasir sebagaimana diberitakan Channel9. Rangkaian agenda tersebut menunjukkan fokus Indonesia pada penguatan ekonomi nasional sekaligus pemanfaatan sumber daya strategis di tengah perubahan ekonomi global.",
-        "Selain sesi pleno, sejumlah agenda lain dijadwalkan selama kunjungan Prabowo di Amerika Serikat. Leaders Dinner bersama Presiden Donald Trump direncanakan berlangsung di Mar-a-Lago, Palm Beach, dan pertemuan bilateral juga dijadwalkan. Kedua agenda itu hingga kini masih berstatus rencana atau jadwal, bukan hasil pertemuan, sehingga substansi dan kesepakatan apa pun baru dapat dinilai setelah pertemuan benar-benar berlangsung dan diumumkan secara resmi. Masyarakat perlu membedakan agenda yang direncanakan dengan keputusan yang telah dihasilkan.",
-        "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menekankan pentingnya ruang kebijakan bagi negara berkembang dalam forum G20. Menurut Airlangga, keikutsertaan Indonesia diarahkan agar menghasilkan manfaat konkret, bukan sekadar kehadiran seremonial. Pernyataan itu sejalan dengan agenda investasi dan lapangan kerja yang dibawa pemerintah, karena hasil KTT diharapkan membuka peluang kerja sama yang berdampak langsung bagi perekonomian domestik, termasuk pada sektor energi dan hilirisasi sumber daya alam.",
-        "Menjelang pertemuan para pemimpin, para sherpa telah menggelar pertemuan keempat pada 10 hingga 12 Desember 2026 untuk menegosiasikan Doral Leaders Declaration, dokumen yang menjadi acuan hasil akhir KTT. Negosiasi tingkat sherpa itu menjadi fondasi sebelum para kepala negara dan kepala pemerintahan mengambil keputusan politik pada 14 dan 15 Desember. Perkembangan yang ditunggu dari Miami adalah isi deklarasi akhir, hasil pertemuan bilateral yang dijadwalkan, serta tindak lanjut konkret agenda energi dan investasi yang dibawa Indonesia.",
-        "Sumber: Bakom RI, Metro TV Jatim, Channel9."
-      ],
-      "source": "Bakom RI",
-      "sourceUrl": "https://bakom.go.id/presiden-prabowo-tiba-di-miami-untuk-ktt-g20-bidik-peluang-kerja-sama-hingga-suarakan-kepentingan-indonesia/"
-    },
-    {
-      "slug": "wapres-amran-bertolak-wamena",
-      "cat": "Politik",
-      "title": "Tugas Perdana Wapres Amran Bertolak ke Wamena, Papua Pegunungan",
-      "excerpt": "Dua Hercules sembako dan alokasi Rp5 triliun pertanian Papua.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wapres-amran-bertolak-wamena.jpg",
-      "alt": "Pesawat Hercules bongkar bantuan di Wamena",
-      "score": 9,
-      "body": [
-        "Wakil Presiden Amran Sulaiman memulai tugas perdananya dengan bertolak ke Wamena, Kabupaten Jayawijaya, Papua Pegunungan, pada Minggu, 13 Desember 2026. Amran baru dilantik sebagai Wakil Presiden untuk sisa masa jabatan 2024 hingga 2029 pada Jumat, 11 Desember 2026. Kunjungan ke Papua ini dilakukan atas arahan Presiden Prabowo Subianto, sekaligus menindaklanjuti aspirasi anggota MPR asal Papua. Hingga berita ini disusun dari sumber yang ada, yang dilaporkan adalah keberangkatan Amran, sehingga belum dapat diklaim bahwa ia sudah tiba di Wamena.",
-        "Penugasan Amran ke Papua berkaitan langsung dengan jabatan barunya sebagai penanggung jawab pembangunan Papua dan Ketua Badan Pengarah Percepatan Pembangunan Otonomi Khusus Papua. Dengan mandat tersebut, kunjungan perdana ini menjadi langkah awal untuk melihat langsung kondisi di lapangan. Amran dijadwalkan meninjau situasi pascakerusuhan yang terjadi pada awal Desember, kondisi para pengungsi, serta upaya pemulihan ekonomi masyarakat yang terdampak peristiwa tersebut.",
-        "Dalam kunjungan itu, Amran menyebut alokasi sekitar Rp5 triliun untuk sektor pertanian Papua selama dua tahun. Angka tersebut disampaikan Amran sebagai bagian dari rencana penguatan pembangunan, terutama agar sektor pertanian menjadi penopang ekonomi masyarakat Papua. Selain itu, dua pesawat Hercules disiapkan membawa bantuan sembako berupa minyak, telur, dan beras. Bantuan pangan itu ditujukan untuk membantu kebutuhan warga, termasuk para pengungsi yang masih berada dalam masa pemulihan.",
-        "Kunjungan Amran direncanakan berlangsung selama satu hingga dua hari. Waktu yang singkat itu membuat agenda di Wamena difokuskan pada peninjauan kondisi pascakerusuhan, pengungsi, dan pemulihan ekonomi, sesuai mandat yang diberikan Presiden. Sebagai tugas perdana setelah dilantik, perjalanan ini juga menjadi ujian awal bagi peran Amran dalam mengoordinasikan percepatan pembangunan otonomi khusus Papua, yang selama ini membutuhkan penanganan lintas kementerian dan pemerintah daerah.",
-        "Kelanjutan yang ditunggu dari kunjungan ini adalah laporan hasil peninjauan Amran di Wamena, tindak lanjut bantuan bagi pengungsi, serta realisasi alokasi pertanian sekitar Rp5 triliun dalam dua tahun yang ia sebutkan. Publik juga menanti bagaimana Badan Pengarah Percepatan Pembangunan Otonomi Khusus Papua di bawah kepemimpinannya bekerja setelah kunjungan perdana ini, terutama untuk memastikan pemulihan ekonomi dan pembangunan di Papua Pegunungan berjalan nyata, bukan berhenti pada kunjungan seremonial.",
-        "Sumber: Brief.id, Infokini, Media Kompeten."
-      ],
-      "source": "Brief.id",
-      "sourceUrl": "https://brief.id/tugas-perdana-wapres-amran-kunjungi-papua/"
-    },
-    {
-      "slug": "sindikat-narkoba-kaltim-22-diamankan",
-      "cat": "Hukum",
-      "title": "Sindikat Narkoba Kaltim Rp2,9 Triliun, 22 Orang Diamankan, Konferensi Pers Senin Siang",
-      "excerpt": "12 tersangka dan 10 narapidana, jaringan diduga sejak 2019.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sindikat-narkoba-kaltim-22-diamankan.jpg",
-      "alt": "Gudang pelabuhan dan timbangan di Kalimantan",
-      "score": 9,
-      "body": [
-        "Badan Reserse Kriminal Polri mengungkap jaringan narkoba yang beroperasi di Samarinda dan Balikpapan, Kalimantan Timur, dengan 22 orang diamankan. Dari jumlah tersebut, 12 orang berstatus tersangka dan 10 orang lainnya merupakan narapidana. Jaringan ini diduga terkait dengan bandar berinisial MF, yang dalam laporan disebut bernama Muhammad Faturahman alias Maboy, meskipun penyebutan nama dalam pemberitaan masih berbeda versi sehingga perlu diatribusikan sebagai dugaan penyidik. Seluruh pihak yang diamankan tetap berhak atas asas praduga tak bersalah.",
-        "Direktur Tindak Pidana Narkoba Bareskrim Polri Brigjen Kristian Parluhutan Siagian menyampaikan jaringan tersebut diduga telah beroperasi sejak 2019. Dalam struktur jaringan, penyidik memetakan sejumlah peran, mulai dari bandar, pengelola keuangan, hingga distributor. Jaringan ini juga diduga memiliki strategi untuk mengelabui petugas, termasuk memanfaatkan anak muda sebagai pengawas di lapangan. Pola peran berlapis itu menunjukkan jaringan diduga bekerja terorganisasi dan tidak berdiri sebagai pelaku tunggal.",
-        "Nilai yang disebut penyidik dalam pengungkapan ini mencapai taksiran akumulasi transaksi sekitar Rp2,9 triliun. Angka tersebut merupakan taksiran akumulasi transaksi jaringan selama beroperasi, bukan nilai barang bukti yang disita petugas. Perbedaan ini penting agar publik tidak salah memahami skala kasus, karena angka Rp2,9 triliun menggambarkan dugaan perputaran transaksi sejak 2019, sementara barang bukti fisik yang diamankan akan dijelaskan lebih rinci oleh penyidik dalam pemaparan resmi.",
-        "Keterlibatan 10 narapidana di antara 22 orang yang diamankan menjadi perhatian tersendiri dalam kasus ini. Fakta itu mengindikasikan dugaan jaringan masih dapat bergerak melalui orang-orang yang sedang menjalani hukuman, meskipun peran masing-masing narapidana belum dirinci dalam laporan awal. Penyidik masih mendalami hubungan antara para tersangka, narapidana, dan dugaan bandar utama, termasuk aliran keuangan yang dikelola dalam jaringan Samarinda dan Balikpapan tersebut.",
-        "Polri dijadwalkan menggelar konferensi pers pada Senin, 14 Desember 2026, siang di Mabes Polri untuk memaparkan pengungkapan jaringan ini secara resmi. Konferensi pers itu diharapkan menjelaskan barang bukti, peran tiap orang yang diamankan, serta konstruksi perkara yang menjerat para tersangka. Hingga pemaparan resmi dan proses hukum berjalan, seluruh dugaan terhadap 22 orang tersebut harus dibaca sebagai tuduhan penyidik yang masih harus dibuktikan, dengan tetap menghormati asas praduga tak bersalah.",
-        "Sumber: Indobangkit, Byklik."
-      ],
-      "source": "Indobangkit",
-      "sourceUrl": "https://indobangkit.com/2026/12/13/polri-bongkar-jaringan-narkoba-bandar-besar-di-kaltim-22-orang-diamankan/"
-    },
-    {
-      "slug": "bmkg-13-wilayah-siaga-hujan-lebat-senin",
+      "slug": "air-bah-kintamani-tiga-tewas",
       "cat": "Bencana",
-      "title": "BMKG: 13 Wilayah Siaga Hujan Lebat Senin Ini, Gelombang hingga 4 Meter",
-      "excerpt": "Rob mengancam tujuh pesisir termasuk Kalimantan Selatan.",
+      "title": "Air Bah Kintamani, Tiga Warga Tewas, Satu Anak Masih Dicari",
+      "excerpt": "Pencarian dilanjutkan Selasa pagi bersama Basarnas Bali.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-13-wilayah-siaga-hujan-lebat-senin.jpg",
-      "alt": "Hujan lebat dan rob di kota pesisir Indonesia",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/air-bah-kintamani-tiga-tewas.jpg",
+      "alt": "Sungai air bah Kintamani Bali tim SAR",
       "score": 9,
       "body": [
-        "Badan Meteorologi, Klimatologi, dan Geofisika memperingatkan potensi hujan lebat hingga sangat lebat di 13 wilayah Indonesia pada Senin, 14 Desember 2026. Prakirawan BMKG Miftah Ali menyebut wilayah berstatus siaga meliputi sebagian Aceh, Sumatera Utara, Sumatera Barat, Bengkulu, Kepulauan Bangka Belitung, Banten, Jawa Barat, Jawa Tengah, Daerah Istimewa Yogyakarta, Jawa Timur, Bali, Nusa Tenggara Barat, dan Papua Pegunungan. Status siaga ini merupakan potensi cuaca, bukan kepastian bahwa hujan ekstrem akan terjadi di seluruh wilayah tersebut.",
-        "Selain 13 wilayah siaga, BMKG juga menetapkan status waspada hujan sedang hingga lebat untuk sebagian besar Sumatera, Jawa, Bali, Nusa Tenggara, Kalimantan, Sulawesi, Maluku, dan Papua. Hujan yang disertai petir diprakirakan berpotensi terjadi di sejumlah kota, antara lain Padang, Jambi, Palembang, Pangkalpinang, Bandar Lampung, Semarang, Denpasar, Mataram, dan Kupang. Awan cumulonimbus yang tumbuh dalam kondisi cuaca seperti ini juga disebut dapat mengganggu penerbangan, sehingga aktivitas transportasi udara perlu mencermati pembaruan prakiraan.",
-        "Di perairan, BMKG memperingatkan gelombang tinggi 2,5 hingga 4 meter di Samudra Hindia barat Lampung hingga selatan Banten. Gelombang setinggi itu berbahaya bagi pelayaran, terutama kapal kecil dan aktivitas nelayan. Selain itu, banjir rob berpotensi terjadi di pesisir Kepulauan Bangka Belitung, Banten, DKI Jakarta, Jawa Tengah, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat. Kombinasi hujan lebat, gelombang tinggi, dan rob membuat masyarakat pesisir serta pengguna transportasi laut diminta meningkatkan kewaspadaan.",
-        "Peringatan untuk Senin ini perlu dibedakan dari prakiraan periode 14 hingga 17 Desember 2026 yang daftar provinsinya berbeda dalam pemberitaan Bloomberg Technoz. Perbedaan itu terjadi karena periode prakiraannya tidak sama, sehingga daftar wilayahnya tidak boleh dicampur menjadi satu. Sebagai gambaran intensitas hujan belakangan ini, curah hujan tertinggi pada 8 hingga 11 Desember 2026 tercatat di Sumatera Barat sebesar 284,6 milimeter per hari, menunjukkan hujan yang turun dalam beberapa hari terakhir tergolong sangat lebat di sejumlah daerah.",
-        "Masyarakat di wilayah siaga diimbau memantau pembaruan resmi BMKG, mewaspadai genangan dan banjir di daerah rawan, serta berhati-hati saat berkendara di tengah hujan lebat dan petir. Nelayan dan operator kapal di perairan Samudra Hindia barat Lampung hingga selatan Banten juga diminta mempertimbangkan kondisi gelombang sebelum melaut. Karena prakiraan cuaca bersifat potensi yang dapat berubah, informasi terbaru dari BMKG menjadi rujukan utama untuk keputusan aktivitas pada Senin ini dan hari-hari berikutnya.",
-        "Sumber: Arina.id, Bloomberg Technoz, Narawarta."
-      ],
-      "source": "Arina.id",
-      "sourceUrl": "https://www.arina.id/berita/ar-z3uq7/bmkg-peringatkan-potensi-hujan-di-13-wilayah-dan-15-kota-pada-senin-14-desember-2026"
+        "Bangli: Empat warga Banjar Batu Meyeh, Desa Songan B, Kecamatan Kintamani, Kabupaten Bangli, Bali, tersapu air bah saat berboncengan satu sepeda motor sepulang sekolah, Senin, 14 Desember 2026. Peristiwa itu terjadi di aliran Sungai Sangyang Bratan atau Jalan Rabat Beton. Arus air yang datang tiba-tiba menyeret motor beserta penumpangnya, dan tiga orang di antaranya kemudian ditemukan meninggal dunia, sedangkan satu anak masih dicari hingga Senin malam.",
+        "Korban meninggal adalah Wayan Kanten alias Jro Lanang, yang jenazahnya ditemukan di Pantai Tianyar Barat, Kubu, Karangasem, jauh dari lokasi awal kejadian. Dua korban lain, Kadek Suliani dan Ketut Arnawa, yang merupakan siswa SD 4 Songan, ditemukan tidak jauh dari lokasi tersapunya motor. Satu anak bernama Agus, berusia sekitar 11 tahun, belum ditemukan sampai Senin malam, sehingga pencarian menjadi fokus utama petugas dan warga.",
+        "Pencarian melibatkan sekitar 100 personel gabungan dari Polres Bangli, Polsek Kintamani, TNI, BPBD, PMI, dan warga setempat. Operasi pada Senin malam terpaksa dihentikan karena hari sudah gelap dan arus sungai masih deras, yang membahayakan keselamatan tim pencari. Pencarian dijadwalkan dilanjutkan Selasa pagi, 15 Desember 2026, bersama Basarnas Bali, dengan menyisir aliran sungai dan titik-titik yang diduga menjadi tempat korban tersangkut atau terbawa arus.",
+        "Keterangan mengenai jam kejadian dan usia para korban berbeda antarmedia. CNN Indonesia yang dikutip Cakrawala menyebut peristiwa terjadi sekitar pukul 10.00 WITA dengan usia korban 18, 10, dan 11 tahun. Sementara itu, rilis Polres Bangli menyebut kejadian sekitar pukul 13.00 WITA, dengan inisial korban KS berusia 9 tahun, KA 11 tahun, IWK 20 tahun, dan korban hilang IGA berusia 12 tahun. Perbedaan data itu masih menunggu penjelasan resmi agar identitas dan kronologi kejadian tercatat dengan tepat.",
+        "Tragedi di Kintamani ini kembali menunjukkan bahaya aliran sungai dan jalan rabat beton di kawasan pegunungan Bali saat air bah datang, terutama bagi anak sekolah yang melintas sepulang belajar. Warga di sekitar aliran sungai diimbau waspada ketika hujan turun di hulu, karena debit air bisa naik mendadak tanpa tanda yang jelas di lokasi. Keluarga korban dan warga Songan B kini menunggu hasil pencarian Selasa pagi, berharap Agus segera ditemukan, sementara aparat diminta mengevaluasi keamanan jalur yang dilalui warga dan pelajar di sekitar sungai tersebut.",
+        "Sumber: Cakrawala, Kabar Indo Raya, dan Media Polri."
+      ]
     },
     {
-      "slug": "arsenal-hajar-bournemouth-4-1",
-      "cat": "Olahraga",
-      "title": "Arsenal Hajar Bournemouth 4-1, Odegaard Dwigol, Puncak Melebar 6 Poin",
-      "excerpt": "Arsenal 34 poin dari 15 laga, unggul enam poin di puncak.",
+      "slug": "dua-jaringan-narkoba-rp452-triliun",
+      "cat": "Hukum",
+      "title": "Dua Jaringan Narkoba Dibongkar, Perputaran Uang Rp4,52 Triliun",
+      "excerpt": "Jaringan Madura-Surabaya dan Kaltim terhubung Malaysia.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/arsenal-hajar-bournemouth-4-1.jpg",
-      "alt": "Stadion sepak bola Inggris siang cerah",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dua-jaringan-narkoba-rp452-triliun.jpg",
+      "alt": "Sitaan mobil emas dan barang bukti narkoba",
+      "score": 9,
+      "body": [
+        "Jakarta: Kapolri Jenderal Suyudi Ario Seto mengumumkan pembongkaran dua jaringan narkotika terhubung Malaysia, dengan perputaran uang Rp4,52 triliun, di Mabes Polri, Jakarta, Senin, 14 Desember 2026. Operasi gabungan ini melibatkan Bareskrim Polri, Polda, BNN, PPATK, Bea Cukai, Kejaksaan Agung, dan Kementerian Imigrasi dan Pemasyarakatan. Skalanya menunjukkan kedua jaringan diduga beroperasi bertahun-tahun dengan pencucian uang yang rapi.",
+        "Jaringan pertama berbasis Madura dan Surabaya, diduga dikendalikan Muzammil alias Semil, mantan Kepala Desa Lembung Gunong, Kokop, Bangkalan. Ia diduga menjalankan jaringan sejak 2018, masuk daftar pencarian orang pada 2025, dan memperoleh pasokan dari Malaysia. Uang haram itu diduga disamarkan lewat CV AJ yang bergerak di jual beli besi, dengan perputaran 2018 sampai 2025 mencapai Rp1,57 triliun dan aset disita dalam perkara pencucian uang sekitar Rp400 miliar. Empat tersangka ditangkap pada 6, 9, dan 11 November di Bangkalan, Malang, dan Surabaya. Barang buktinya antara lain 5.244 butir ekstasi, uang Rp3,8 miliar, 16 rekening, kendaraan, alat berat, tanah, bangunan, dua senjata api, dan 104 amunisi. Mereka dijerat Pasal 114 ayat 2 juncto Pasal 132 Undang-Undang Narkotika dengan ancaman mati, seumur hidup, atau maksimal 20 tahun penjara.",
+        "Jaringan kedua di Kalimantan Timur diduga dipimpin Muhammad Faturahman alias Bad Boy. Ia disebut memulai sebagai pengatur parkir transaksi di Samarinda pada 2016 dengan upah Rp75 ribu sampai Rp100 ribu per hari, lalu mengoperasikan enam loket tiga shift selama 24 jam. Sasarannya antara lain buruh tambang, pekerja sawit, pekerja bangunan, dan sopir truk. Jaringan ini diduga mengedarkan 1,68 ton sabu pada 2022 sampai Agustus 2026, dengan perputaran Rp2,95 triliun selama 2020 sampai 2026. Untuk meredam perhatian warga, jaringan itu diduga membagikan Rp500 ribu per bulan kepada tiap kepala keluarga di sekitar lokasi, total sekitar Rp150 juta per bulan, dan diduga dilindungi oknum aparat.",
+        "Penindakan jaringan Kalimantan Timur dilakukan pada 16 November sampai 10 Desember di Yogyakarta, Jakarta Selatan, Bandung, dan Samarinda. Faturahman ditangkap pada 29 November di penginapan di Kebayoran Baru. Sebanyak 26 orang diamankan termasuk narapidana, meskipun media lain menyebut 22 orang, yaitu 12 tersangka dan 10 narapidana, perbedaan yang diduga berasal dari cakupan penghitungan. Sitaannya meliputi 22 mobil, tujuh sepeda motor, alat berat, tanah, bangunan, vila di Uluwatu, uang Rp2,88 miliar dan 1.000 dolar Amerika Serikat, empat kilogram emas, perhiasan, jam dan tas mewah, serta 74 cartridge etomidate.",
+        "Sejumlah oknum Polri yang diduga terlibat menjalani penempatan khusus dan akan menghadapi sidang kode etik dengan ancaman pemberhentian tidak dengan hormat. Seluruh orang yang disebut masih berstatus terduga dan berlaku asas praduga tak bersalah sampai ada putusan pengadilan. Perkara ini memperlihatkan jaringan narkotika lintas negara memadukan pasokan luar negeri, loket penjualan yang menyasar pekerja, pembagian uang kepada warga, dan pencucian uang lewat usaha yang tampak legal.",
+        "Sumber: BNN, NTV, dan Cakrawala."
+      ]
+    },
+    {
+      "slug": "bmkg-12-provinsi-siaga-selasa",
+      "cat": "Bencana",
+      "title": "BMKG: 12 Provinsi Siaga Hujan Lebat Hari Ini, Bali hingga Jawa Timur",
+      "excerpt": "24 provinsi waspada, gelombang 1,25 sampai 2,5 meter.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-12-provinsi-siaga-selasa.jpg",
+      "alt": "Hujan lebat kota pesisir Indonesia",
       "score": 8,
       "body": [
-        "Arsenal menghajar Bournemouth dengan skor 4-1 pada pekan ke-15 Premier League di Stadion Emirates, Minggu, 13 Desember 2026, dengan kick-off pukul 21.00 WIB. Kemenangan ini merupakan kemenangan liga pertama Arsenal dalam lima laga menurut Reuters, sementara NBC menyebutnya kemenangan pertama dalam tujuh laga di semua kompetisi. Dua catatan itu berbeda cakupan, satu menghitung liga saja dan satu menghitung semua kompetisi, sehingga keduanya perlu dibaca sesuai konteks masing-masing.",
-        "Arsenal membuka keunggulan melalui penalti Kai Havertz pada menit ke-9. Bournemouth sempat menyamakan kedudukan lewat sundulan James Hill pada menit ke-32, yang menjadi gol pertama tim tamu dalam pertandingan ini. Skor imbang bertahan hingga turun minum, sebelum Arsenal kembali memimpin pada babak kedua melalui penalti Martin Odegaard pada menit ke-52. Bruno Guimaraes kemudian memperlebar keunggulan menjadi 3-1 pada menit ke-56, dan Odegaard menutup kemenangan Arsenal lewat gol keduanya pada menit ke-75.",
-        "Dua gol penalti Arsenal lahir dari pelanggaran Tyler Adams, pertama terhadap Tzolis yang berbuah penalti Havertz, dan berikutnya terhadap Calafiori yang dieksekusi Odegaard. Gol kedua Odegaard pada menit ke-75 juga tercatat sebagai gol ke-50 sang kapten untuk Arsenal, menandai dwigolnya pada malam itu sekaligus pencapaian pribadi penting. Bournemouth yang sempat memberi perlawanan lewat gol Hill akhirnya tidak mampu mengejar setelah Arsenal mencetak tiga gol dalam rentang babak kedua.",
-        "Hasil ini membuat Arsenal mengoleksi 34 poin dari 15 pertandingan dan unggul enam poin di puncak klasemen. Keunggulan itu melebar setelah Manchester City sehari sebelumnya hanya bermain imbang 3-3 melawan Chelsea. Di sisi lain, Bournemouth tertahan di peringkat kesembilan dengan 22 poin. Jarak enam poin di puncak memberi Arsenal ruang bernapas dalam perburuan gelar, meskipun musim Premier League masih panjang dan tekanan dari para pesaing belum berakhir.",
-        "Bagi Arsenal, kemenangan 4-1 ini penting bukan hanya karena tiga poin, tetapi juga karena mengakhiri penantian kemenangan yang dicatat Reuters di liga dan NBC di semua kompetisi. Dwigol Odegaard, termasuk gol ke-50 untuk klub, menjadi sorotan utama selain dua penalti yang menentukan arah pertandingan. Kelanjutan yang ditunggu adalah konsistensi Arsenal menjaga jarak enam poin di puncak pada pekan-pekan berikutnya, sementara Bournemouth harus segera bangkit agar tidak terlempar dari sepuluh besar.",
-        "Sumber: Reuters, NBC, TNT Sports."
-      ],
-      "source": "Reuters",
-      "sourceUrl": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/"
+        "Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG mengeluarkan peringatan dini cuaca untuk Selasa, 15 Desember 2026, dengan status Siaga berwarna oranye di 12 provinsi. Prakirawan BMKG Zen Putri menyampaikan wilayah tersebut berpotensi mengalami hujan lebat hingga sangat lebat pada hari ini. Peringatan itu menjadi perhatian utama karena cakupannya membentang dari Sumatra, Jawa, Bali, Nusa Tenggara Timur, Kalimantan, sampai Sulawesi Selatan.",
+        "Dua belas provinsi yang berstatus Siaga adalah Aceh, Kepulauan Bangka Belitung, Banten, Jawa Barat, Jawa Tengah, Daerah Istimewa Yogyakarta, Jawa Timur, Bali, Nusa Tenggara Timur, Kalimantan Barat, Kalimantan Tengah, dan Sulawesi Selatan. Di tingkat kabupaten dan kota, Bogor juga disebut masuk kategori Siaga. Status ini menunjukkan potensi hujan berada pada level yang perlu diantisipasi lebih serius oleh pemerintah daerah dan masyarakat setempat.",
+        "Selain wilayah Siaga, BMKG mencatat 24 provinsi lain berstatus Waspada dengan potensi hujan sedang hingga lebat. DKI Jakarta termasuk dalam kelompok Waspada tersebut. Artinya, hujan dengan intensitas berarti tidak hanya berpeluang terjadi di daerah yang berstatus oranye, tetapi juga menyebar luas di banyak wilayah Indonesia. Warga di daerah Waspada tetap diminta memperhatikan perkembangan prakiraan cuaca dan kondisi lingkungan sekitar.",
+        "Prospek cuaca beberapa hari ke depan juga belum menunjukkan tanda mereda secara menyeluruh. Untuk periode 15 sampai 17 Desember 2026, sebanyak 19 provinsi diprakirakan berada pada status Siaga. BMKG turut mengingatkan keberadaan awan cumulonimbus yang dapat menyertai hujan. Di perairan, gelombang setinggi 1,25 sampai 2,5 meter berpotensi terjadi, sementara banjir rob mengancam sejumlah pesisir di Jawa Tengah, Kalimantan Barat, Kalimantan Selatan, Kalimantan Timur, dan Nusa Tenggara Barat.",
+        "Hujan disertai petir juga berpotensi terjadi di Padang, Bandung, Mataram, Kupang, Banjarmasin, dan Merauke. Dengan kombinasi hujan lebat, petir, gelombang, dan banjir rob, masyarakat di wilayah terdampak perlu menyiapkan langkah antisipasi sejak pagi. Peringatan BMKG ini berlaku sebagai panduan kewaspadaan hari ini, sedangkan perkembangan berikutnya akan bergantung pada pembaruan prakiraan dan kondisi cuaca yang teramati di lapangan. Masyarakat di daerah Siaga dan Waspada diimbau tidak mengabaikan peringatan dini ini karena hujan lebat dapat datang bersama petir dan angin dari awan cumulonimbus, sedangkan warga pesisir perlu mewaspadai rob serta gelombang yang menyertai cuaca buruk tersebut.",
+        "Sumber: Arina, Aktualita, dan DariLaut."
+      ]
     },
     {
-      "slug": "xiaomi-ai-glasses-pro-kamera-50mp",
+      "slug": "pigai-usul-tiga-wakil-presiden",
+      "cat": "Politik",
+      "title": "Menteri HAM Pigai Usul Indonesia Punya Tiga Wakil Presiden",
+      "excerpt": "Barat tengah timur, perlu amendemen UUD 1945.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pigai-usul-tiga-wakil-presiden.jpg",
+      "alt": "Istana Jakarta tiga kursi wakil presiden",
+      "score": 8,
+      "body": [
+        "Menteri Hak Asasi Manusia Natalius Pigai mengusulkan Indonesia memiliki tiga wakil presiden yang masing-masing mewakili kawasan barat, tengah, dan timur. Usulan itu ia sampaikan melalui akun resmi di platform X dan Instagram pada Senin, 14 Desember 2026. Pigai menilai penambahan jabatan wakil presiden memerlukan amendemen konstitusi karena ketentuan yang berlaku saat ini hanya mengatur satu wakil presiden.",
+        "Alasan utama Pigai berkaitan dengan keterwakilan wilayah, terutama Maluku dan Papua. Menurut dia, kedua kawasan itu selama 81 tahun berada dalam apa yang ia sebut sebagai titik buta. Ia menilai jabatan wakil presiden bukan sekadar pelengkap struktur pemerintahan, melainkan simbol penting bagi harga diri wilayah. Dengan wakil presiden dari barat, tengah, dan timur, ia berharap rasa keterwakilan daerah dalam kepemimpinan nasional menjadi lebih kuat.",
+        "Secara konstitusional, Pasal 4 ayat 2 Undang-Undang Dasar 1945 menyatakan Presiden dibantu oleh satu orang Wakil Presiden. Karena bunyi pasal tersebut tegas menyebut satu orang, gagasan tiga wakil presiden tidak dapat diwujudkan hanya melalui undang-undang biasa atau keputusan politik sesaat. Perubahan harus ditempuh melalui amendemen konstitusi oleh Majelis Permusyawaratan Rakyat atau MPR, sesuai mekanisme yang diatur dalam konstitusi.",
+        "Sampai laporan ini disusun dari bahan yang tersedia, usulan Pigai belum berubah menjadi pengajuan resmi. Belum ada pula tanggapan resmi dari Istana maupun MPR mengenai gagasan tersebut. Dengan demikian, wacana ini masih berada pada tahap usulan seorang menteri yang disampaikan ke publik, bukan agenda resmi perubahan konstitusi. Kelanjutannya akan ditentukan oleh respons lembaga negara dan dukungan politik terhadap amendemen.",
+        "Usulan tersebut muncul tidak lama setelah MPR melantik Andi Amran Sulaiman sebagai Wakil Presiden pada Jumat, 11 Desember 2026, menggantikan Gibran. Momentum pergantian itu membuat pembahasan mengenai posisi dan peran wakil presiden kembali mengemuka. Pigai memanfaatkan momen tersebut untuk mendorong perdebatan yang lebih luas, yakni apakah satu wakil presiden cukup mewakili negara kepulauan sebesar Indonesia atau perlu model keterwakilan kawasan. Tanpa dukungan resmi dan proses amendemen di MPR, gagasan tiga wakil presiden akan tetap menjadi wacana publik, sementara struktur ketatanegaraan yang berlaku hari ini tetap menempatkan satu wakil presiden sebagai pendamping presiden dalam menjalankan pemerintahan.",
+        "Sumber: NTV, iFakta, dan Nusantara Post."
+      ]
+    },
+    {
+      "slug": "nataru-12778-juta-perjalanan",
+      "cat": "Ekonomi",
+      "title": "127,78 Juta Orang Diprediksi Bepergian saat Nataru, Diskon Angkutan Rp883 Miliar",
+      "excerpt": "Puncak keberangkatan 24 Desember 20,95 juta orang.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/nataru-12778-juta-perjalanan.jpg",
+      "alt": "Stasiun dan gerbang tol pemudik Nataru",
+      "score": 8,
+      "body": [
+        "Pemerintah memprediksi pergerakan masyarakat pada masa Natal 2026 dan Tahun Baru 2027 mencapai 127,78 juta orang. Angka itu disampaikan Menteri Perhubungan Dudy Purwagandhi dalam rapat koordinasi lintas sektor di STIK/PTIK, Jakarta, pada Senin, 14 Desember 2026. Satu laporan lain dari AFU menulis angka 127,48 juta orang, sehingga terdapat perbedaan kecil antarmedia mengenai total prediksi pergerakan tersebut.",
+        "Mayoritas laporan menyebut angka 127,78 juta orang, naik 6,9 persen dari 119,49 juta orang pada periode sebelumnya. Jumlah itu setara dengan 44,49 persen penduduk Indonesia. Pergerakan terbesar diprakirakan berasal dari Jawa Barat, Jawa Tengah, dan Jawa Timur. Mobil pribadi masih menjadi moda dominan dengan porsi 66,15 persen, sehingga kepadatan jalan raya diperkirakan menjadi tantangan utama selama masa libur akhir tahun.",
+        "Untuk meringankan biaya perjalanan, pemerintah menyiapkan stimulus diskon transportasi senilai Rp883,37 miliar yang menyasar sekitar 6,14 juta penumpang. Diskon kereta ekonomi komersial sebesar 30 persen berlaku pada 22 Desember sampai 4 Januari. Tiket kapal Pelni kelas ekonomi juga didiskon 30 persen pada 17 Desember sampai 10 Januari. Layanan penyeberangan mendapat potongan sekitar 21 persen, sedangkan tiket pesawat memperoleh fasilitas pajak pertambahan nilai ditanggung sebesar 11 persen serta potongan jasa bandara 40 sampai 50 persen.",
+        "Pemerintah juga membatasi truk sumbu tiga ke atas mulai 18 Desember 2026 sampai 5 Januari 2027 untuk membantu kelancaran arus. Sarana yang disiapkan meliputi 32.398 bus, 3.878 kereta, 907 kapal laut, 471 kapal penyeberangan, dan 365 pesawat. Dari sisi pengamanan, Kapolri menyiapkan 383.376 personel gabungan, lebih dari 2.800 pos, dan pengawasan di lebih dari 43.000 lokasi selama periode Natal dan Tahun Baru.",
+        "Puncak arus berangkat diprediksi terjadi pada 24 Desember dengan 20,95 juta orang bergerak. Arus balik diperkirakan memuncak pada 3 dan 5 Januari. Dengan volume sebesar itu, koordinasi antarsektor menjadi kunci agar diskon angkutan benar-benar membantu masyarakat dan perjalanan tetap aman. Pemerintah berharap stimulus, pembatasan angkutan barang, dan penyiapan personel dapat menekan kepadatan serta mengurangi risiko gangguan selama libur panjang. Masyarakat yang akan bepergian pada puncak arus berangkat dan arus balik perlu memperhitungkan kepadatan sejak awal, memilih jadwal dengan cermat, serta memanfaatkan diskon angkutan yang tersedia agar perjalanan akhir tahun lebih terencana dan terjangkau.",
+        "Sumber: Cakrawala, Investor Daily, dan AFU."
+      ]
+    },
+    {
+      "slug": "biznet-gio-cloud-gangguan-seharian",
       "cat": "Teknologi",
-      "title": "Xiaomi AI Glasses Pro Berkamera 50 MP Video 4K, Belum Dipastikan Masuk Indonesia",
-      "excerpt": "Harga China mulai 2.799 yuan, pemasaran global belum diumumkan.",
+      "title": "Biznet Gio Cloud Gangguan Seharian, Senin Malam 12 Insiden Masih Aktif",
+      "excerpt": "Penyebab dan estimasi pulih belum diumumkan.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/xiaomi-ai-glasses-pro-kamera-50mp.jpg",
-      "alt": "Kacamata pintar hitam di meja terang",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/biznet-gio-cloud-gangguan-seharian.jpg",
+      "alt": "Pusat data cloud deretan server",
       "score": 8,
       "body": [
-        "Xiaomi memperkenalkan AI Glasses Pro di China, dan kabar peluncurannya mulai diberitakan media Indonesia pada Minggu, 13 Desember 2026, pukul 22.02 WIB. Perangkat ini menarik perhatian karena membawa kamera 50 megapiksel dan kemampuan merekam video 4K, dua spesifikasi yang menempatkannya bukan sekadar sebagai kacamata pintar pendamping ponsel, melainkan juga sebagai alat perekam visual yang dipakai langsung di wajah penggunanya. Meski begitu, hingga pemberitaan tersebut terbit, belum ada kepastian apakah produk ini akan dipasarkan secara global, termasuk masuk resmi ke Indonesia.",
-        "Menurut laporan Radar Sambas dan Nusa Kabar, kamera Xiaomi AI Glasses Pro memakai sensor berukuran 1/2,76 inci. Xiaomi mengklaim sensor itu mampu menangkap cahaya 69 persen lebih banyak dibandingkan versi non-Pro. Klaim tersebut penting karena kamera pada kacamata pintar umumnya berukuran kecil dan harus bekerja dalam ruang perangkat yang sempit, sehingga kemampuan menangkap cahaya menjadi penentu kualitas hasil foto dan video, terutama di dalam ruangan atau saat cahaya lingkungan tidak terlalu terang. Namun perlu dicatat, angka 69 persen itu masih merupakan klaim pabrikan dan belum dibuktikan melalui pengujian independen.",
-        "Untuk perekaman video, perangkat ini disebut sanggup merekam pada resolusi 4K dengan kecepatan 30 frame per detik. Resolusi setinggi itu memberi ruang bagi pengguna untuk mengambil gambar dari sudut pandang mata secara lebih detail, misalnya saat berjalan, bepergian, atau mendokumentasikan kegiatan tanpa memegang ponsel. Dari sisi bentuk, Xiaomi menyediakan dua pilihan desain, yakni model D-frame dan semi-circular, sehingga calon pembeli dapat menyesuaikan tampilan kacamata dengan selera dan bentuk wajah masing-masing.",
-        "Soal harga, laporan yang beredar menyebut harga di China mulai 2.799 yuan. Radar Sambas dan Nusa Kabar mengonversinya menjadi sekitar Rp6,7 juta, sedangkan judul pemberitaan Kayonews menyebut angka Rp7,7 juta. Perbedaan konversi itu menunjukkan angka rupiahnya belum konsisten dan sebaiknya dibaca sebagai perkiraan, bukan harga resmi untuk pasar Indonesia. Harga akhir bila produk ini masuk Indonesia pun dapat berbeda karena dipengaruhi biaya distribusi, pajak, dan kebijakan penjualan setempat, yang semuanya belum diumumkan.",
-        "Bagi konsumen Indonesia, pertanyaan terbesarnya kini adalah kepastian ketersediaan. Belum ada pengumuman resmi mengenai penjualan global maupun jadwal masuk Indonesia, sehingga masyarakat yang berminat sebaiknya menunggu informasi dari jalur resmi Xiaomi. Selain menunggu kepastian harga dan garansi, calon pembeli juga layak mencermati hasil uji independen kelak, terutama untuk membuktikan klaim penangkapan cahaya dan kualitas video 4K dalam pemakaian nyata sehari-hari.",
-        "Sumber: Radar Sambas dan Nusa Kabar."
-      ],
-      "source": "Radar Sambas",
-      "sourceUrl": "https://radarsambas.com/detail/27431/xiaomi-ai-glasses-pro-meluncur-di-china-rekam-video-4k"
+        "Layanan Biznet Gio Cloud mengalami gangguan besar atau major outage sepanjang Senin, 14 Desember 2026. Pengumuman gangguan disampaikan sekitar pukul 10.36 WIB dan menyebut layanan pelanggan terdampak secara luas. Dampak itu termasuk situs biznetgio.com dan portal.biznetgio.com, dengan cakupan wilayah global serta Jawa Barat. Gangguan tersebut membuat sejumlah pelanggan tidak dapat mengakses layanan cloud yang mereka gunakan.",
+        "Kronologi pada dasbor status menunjukkan persoalan mulai tercatat sejak pagi. Pada pukul 06.35 WIB, layanan NEO Object Storage untuk wilayah JKT dan WJV dilaporkan tidak bisa diakses. Pukul 07.47 WIB, GIO Enterprise Cloud wilayah WJV menyusul terdampak. Situs dan portal perusahaan kemudian dilaporkan bermasalah pada pukul 09.11 WIB, sedangkan pada pukul 09.48 WIB pelanggan NEO Lite tidak dapat mengakses server atau mesin virtual mereka. Layanan live chat ikut tercatat terdampak pada pukul 12.55 WIB.",
+        "Dalam keterangan pukul 15.52 WIB, Biznet Gio Cloud menyatakan teknisi sedang memverifikasi kestabilan tiap layanan. Pemulihan dilakukan secara bertahap dan waktunya dapat berbeda untuk setiap layanan. Penjelasan itu menunjukkan gangguan tidak selesai dalam satu langkah tunggal, melainkan ditangani per layanan sambil memastikan kestabilan sebelum dinyatakan pulih. Namun, hingga keterangan tersebut, penyebab gangguan dan estimasi waktu pemulihan penuh belum diumumkan.",
+        "Menjelang malam, jumlah insiden aktif justru tercatat berubah-ubah. Dasbor pada pukul 19.42 WIB menunjukkan lima insiden aktif, lalu meningkat menjadi sepuluh insiden pada pukul 20.43 WIB. Pengecekan Gizmax pada pukul 23.44 WIB menemukan 12 insiden masih aktif, terdiri dari delapan insiden major dan empat insiden partial. Layanan NEO Elastic Storage, WordPress App, dan Virtual Compute berstatus major, sedangkan Dedicated Hosting Lite berstatus partial.",
+        "Sebagai bagian dari proses pemulihan, koneksi internasional NEO Lite Pro dan Web Hosting dinonaktifkan sementara sejak pukul 12.03 WIB, meskipun kedua layanan itu disebut tidak terdampak langsung. Belum ada bukti resmi yang menunjukkan gangguan ini disebabkan serangan siber. Pelanggan diarahkan melapor melalui support@biznetgio.com dan memantau perkembangan melalui status.biznetgio.com sampai seluruh layanan dinyatakan stabil kembali. Bagi pelanggan yang layanannya belum pulih, pemantauan dasbor status dan laporan ke dukungan teknis menjadi jalur resmi untuk memperoleh kepastian, sambil menunggu pengumuman penyebab gangguan serta estimasi pemulihan dari Biznet Gio Cloud.",
+        "Sumber: Gizmax, Technologue, dan Teras Jakarta."
+      ]
     }
   ],
   "categories": {
     "Politik": [
+      {
+        "slug": "pigai-usul-tiga-wakil-presiden",
+        "title": "Menteri HAM Pigai Usul Indonesia Punya Tiga Wakil Presiden",
+        "summary": "Pigai usul tiga wapres, belum ada pengajuan amendemen resmi.",
+        "source": "NTV News",
+        "sourceUrl": "https://www.ntvnews.id/news/01130651/menteri-ham-natalius-pigai-usulkan-indonesia-miliki-tiga-wakil-presiden",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Menteri Hak Asasi Manusia Natalius Pigai mengusulkan Indonesia memiliki tiga wakil presiden yang masing-masing mewakili kawasan barat, tengah, dan timur. Usulan itu ia sampaikan melalui akun resmi di platform X dan Instagram pada Senin, 14 Desember 2026. Pigai menilai penambahan jabatan wakil presiden memerlukan amendemen konstitusi karena ketentuan yang berlaku saat ini hanya mengatur satu wakil presiden.",
+          "Alasan utama Pigai berkaitan dengan keterwakilan wilayah, terutama Maluku dan Papua. Menurut dia, kedua kawasan itu selama 81 tahun berada dalam apa yang ia sebut sebagai titik buta. Ia menilai jabatan wakil presiden bukan sekadar pelengkap struktur pemerintahan, melainkan simbol penting bagi harga diri wilayah. Dengan wakil presiden dari barat, tengah, dan timur, ia berharap rasa keterwakilan daerah dalam kepemimpinan nasional menjadi lebih kuat.",
+          "Secara konstitusional, Pasal 4 ayat 2 Undang-Undang Dasar 1945 menyatakan Presiden dibantu oleh satu orang Wakil Presiden. Karena bunyi pasal tersebut tegas menyebut satu orang, gagasan tiga wakil presiden tidak dapat diwujudkan hanya melalui undang-undang biasa atau keputusan politik sesaat. Perubahan harus ditempuh melalui amendemen konstitusi oleh Majelis Permusyawaratan Rakyat atau MPR, sesuai mekanisme yang diatur dalam konstitusi.",
+          "Sampai laporan ini disusun dari bahan yang tersedia, usulan Pigai belum berubah menjadi pengajuan resmi. Belum ada pula tanggapan resmi dari Istana maupun MPR mengenai gagasan tersebut. Dengan demikian, wacana ini masih berada pada tahap usulan seorang menteri yang disampaikan ke publik, bukan agenda resmi perubahan konstitusi. Kelanjutannya akan ditentukan oleh respons lembaga negara dan dukungan politik terhadap amendemen.",
+          "Usulan tersebut muncul tidak lama setelah MPR melantik Andi Amran Sulaiman sebagai Wakil Presiden pada Jumat, 11 Desember 2026, menggantikan Gibran. Momentum pergantian itu membuat pembahasan mengenai posisi dan peran wakil presiden kembali mengemuka. Pigai memanfaatkan momen tersebut untuk mendorong perdebatan yang lebih luas, yakni apakah satu wakil presiden cukup mewakili negara kepulauan sebesar Indonesia atau perlu model keterwakilan kawasan. Tanpa dukungan resmi dan proses amendemen di MPR, gagasan tiga wakil presiden akan tetap menjadi wacana publik, sementara struktur ketatanegaraan yang berlaku hari ini tetap menempatkan satu wakil presiden sebagai pendamping presiden dalam menjalankan pemerintahan.",
+          "Sumber: NTV, iFakta, dan Nusantara Post."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pigai-usul-tiga-wakil-presiden.jpg"
+      },
       {
         "slug": "wapres-amran-bertolak-wamena",
         "title": "Tugas Perdana Wapres Amran Bertolak ke Wamena, Papua Pegunungan",
@@ -315,27 +318,28 @@
           "Sumber: ifakta.co, matamata.com, KBK News."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/amran-makassar-bone-papua.jpg"
-      },
-      {
-        "slug": "prabowo-titip-pemerintahan-ke-wapres-amran",
-        "title": "Prabowo Titip Pemerintahan ke Wapres Amran, Bertolak ke KTT G20 Miami",
-        "summary": "Prabowo titip pemerintahan ke Wapres Amran selama menghadiri KTT G20 di Miami 14-15 Desember; Amran dilantik sehari sebelumnya dan kemungkinan merangkap Mentan.",
-        "source": "Investor.id",
-        "sourceUrl": "https://investor.id/national/465483/prabowo-ke-ktt-g20-di-as-wapres-amran-pimpin-pemerintahan",
-        "time": "12 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Presiden Prabowo Subianto menitipkan jalannya pemerintahan kepada Wakil Presiden Amran Sulaiman saat ia berangkat menghadiri Konferensi Tingkat Tinggi (KTT) G20 di Amerika Serikat. Penitipan itu disampaikan Prabowo dalam Sidang Kabinet Paripurna di Istana Negara, Jakarta, pada Jumat, 11 Desember 2026, hanya sehari setelah Amran resmi dilantik sebagai wakil presiden. Dalam sidang itu Prabowo berkata, Saya akan berangkat, saya titip ya pemerintah ini dipimpin selama saya enggak ada, wakil presiden ya. Pernyataan tersebut menandai hari pertama Amran memegang kendali pemerintahan sebagai wakil presiden.",
-          "KTT G20 ke-21 akan digelar di Trump National Doral, Miami, Florida, pada 14 sampai 15 Desember 2026. Prabowo menghadiri forum para pemimpin ekonomi terbesar dunia itu di tengah agenda domestik yang padat, termasuk kekosongan kursi Menteri Pertanian yang ditinggalkan Amran. Amran sendiri hadir dalam sidang kabinet paripurna Jumat itu setelah resmi dilantik pada sore harinya sebagai wakil presiden sisa masa jabatan 2024 sampai 2029.",
-          "Dalam kesempatan yang sama, Prabowo sempat melontarkan kemungkinan Amran merangkap jabatan sebagai wakil presiden sekaligus Menteri Pertanian. Kemungkinan itu belum diputuskan secara resmi, tetapi pernyataan tersebut membuka perbincangan tentang siapa yang akan mengisi kursi Kementerian Pertanian. Hingga Jumat malam, belum ada keputusan resmi mengenai penunjukan pelaksana tugas maupun pejabat sementara di kementerian tersebut.",
-          "Kekosongan kursi Menteri Pertanian menjadi pekerjaan rumah pertama bagi pemerintahan setelah pelantikan Amran. Wakil Menteri Pertanian Muhammad Saleh Mustafa mengaku belum menerima arahan apa pun dari Presiden soal pengganti Amran. Menurut Saleh, belum ada arahan penunjukan pelaksana tugas maupun pejabat sementara, dan belum ada instruksi pengambilalihan tugas Amran. Ia menegaskan pekerjaan kementerian tetap berjalan dan berkata, Show must go on. Lanjut aja.",
-          "Amran ditetapkan sebagai Wakil Presiden sisa masa jabatan 2024 sampai 2029 lewat TAP MPR Nomor 5/MPR/2026, dengan masa jabatan sampai 20 Oktober 2029. Pelantikannya pada Kamis sore disusul langsung oleh sidang kabinet paripurna keesokan harinya, tempat Prabowo menitipkan pemerintahan. Bagi Amran, hari-hari pertama ini menjadi ujian awal: memimpin jalannya pemerintahan sementara Presiden berada di luar negeri, menjaga roda kementerian tetap berjalan, dan menunggu keputusan Presiden soal kursi Menteri Pertanian yang masih kosong."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-titip-pemerintahan-ke-wapres-amran.jpg"
       }
     ],
     "Ekonomi": [
+      {
+        "slug": "nataru-12778-juta-perjalanan",
+        "title": "127,78 Juta Orang Diprediksi Bepergian saat Nataru, Diskon Angkutan Rp883 Miliar",
+        "summary": "Pergerakan Nataru diprediksi 127,78 juta, diskon angkutan Rp883,37 miliar.",
+        "source": "Cakrawala",
+        "sourceUrl": "https://cakrawala.media/12778-juta-perjalanan-nataru-diskon-angkutan-rp88337-miliar/",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Pemerintah memprediksi pergerakan masyarakat pada masa Natal 2026 dan Tahun Baru 2027 mencapai 127,78 juta orang. Angka itu disampaikan Menteri Perhubungan Dudy Purwagandhi dalam rapat koordinasi lintas sektor di STIK/PTIK, Jakarta, pada Senin, 14 Desember 2026. Satu laporan lain dari AFU menulis angka 127,48 juta orang, sehingga terdapat perbedaan kecil antarmedia mengenai total prediksi pergerakan tersebut.",
+          "Mayoritas laporan menyebut angka 127,78 juta orang, naik 6,9 persen dari 119,49 juta orang pada periode sebelumnya. Jumlah itu setara dengan 44,49 persen penduduk Indonesia. Pergerakan terbesar diprakirakan berasal dari Jawa Barat, Jawa Tengah, dan Jawa Timur. Mobil pribadi masih menjadi moda dominan dengan porsi 66,15 persen, sehingga kepadatan jalan raya diperkirakan menjadi tantangan utama selama masa libur akhir tahun.",
+          "Untuk meringankan biaya perjalanan, pemerintah menyiapkan stimulus diskon transportasi senilai Rp883,37 miliar yang menyasar sekitar 6,14 juta penumpang. Diskon kereta ekonomi komersial sebesar 30 persen berlaku pada 22 Desember sampai 4 Januari. Tiket kapal Pelni kelas ekonomi juga didiskon 30 persen pada 17 Desember sampai 10 Januari. Layanan penyeberangan mendapat potongan sekitar 21 persen, sedangkan tiket pesawat memperoleh fasilitas pajak pertambahan nilai ditanggung sebesar 11 persen serta potongan jasa bandara 40 sampai 50 persen.",
+          "Pemerintah juga membatasi truk sumbu tiga ke atas mulai 18 Desember 2026 sampai 5 Januari 2027 untuk membantu kelancaran arus. Sarana yang disiapkan meliputi 32.398 bus, 3.878 kereta, 907 kapal laut, 471 kapal penyeberangan, dan 365 pesawat. Dari sisi pengamanan, Kapolri menyiapkan 383.376 personel gabungan, lebih dari 2.800 pos, dan pengawasan di lebih dari 43.000 lokasi selama periode Natal dan Tahun Baru.",
+          "Puncak arus berangkat diprediksi terjadi pada 24 Desember dengan 20,95 juta orang bergerak. Arus balik diperkirakan memuncak pada 3 dan 5 Januari. Dengan volume sebesar itu, koordinasi antarsektor menjadi kunci agar diskon angkutan benar-benar membantu masyarakat dan perjalanan tetap aman. Pemerintah berharap stimulus, pembatasan angkutan barang, dan penyiapan personel dapat menekan kepadatan serta mengurangi risiko gangguan selama libur panjang. Masyarakat yang akan bepergian pada puncak arus berangkat dan arus balik perlu memperhitungkan kepadatan sejak awal, memilih jadwal dengan cermat, serta memanfaatkan diskon angkutan yang tersedia agar perjalanan akhir tahun lebih terencana dan terjangkau.",
+          "Sumber: Cakrawala, Investor Daily, dan AFU."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/nataru-12778-juta-perjalanan.jpg"
+      },
       {
         "slug": "rdg-bi-desember-ekonom-terbelah",
         "title": "RDG BI 15-16 Desember, Ekonom Terbelah Tahan 6 Persen atau Naik 6,25 Persen",
@@ -463,27 +467,28 @@
           "Dampak keputusan ini terasa jauh melampaui Amerika Serikat, termasuk ke Indonesia. Suku bunga dolar yang lebih tinggi dan prospek kenaikan lanjutan membuat dolar cenderung menguat, dan itu menekan mata uang negara berkembang seperti rupiah serta berpotensi memengaruhi arus modal dan pasar saham. Bagi pelaku pasar Indonesia, selisih bunga antara Indonesia dan Amerika Serikat menjadi perhitungan penting, meski para analis memakai angka acuan Bank Indonesia yang berbeda-beda, sehingga satu angka selisih tidak bisa ditetapkan secara mutlak. Ke depan, pasar akan mencermati data inflasi dan pernyataan pejabat The Fed berikutnya untuk memastikan apakah dua kenaikan yang disinyalkan untuk 2027 benar-benar terealisasi atau berubah mengikuti perkembangan ekonomi."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/the-fed-naikkan-bunga.jpg"
-      },
-      {
-        "slug": "ihsg-anjlok-5262",
-        "title": "IHSG Anjlok 1,68% ke 5.262,60; Rupiah Rp18.379",
-        "summary": "IHSG ditutup 5.262,60, turun 1,68%; rupiah menutup di Rp18.379 per dolar.",
-        "source": "Periskop.id",
-        "sourceUrl": "https://periskop.id/pasar-modal/20261209/ihsg-ditutup-turun-5262",
-        "time": "09 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Indeks Harga Saham Gabungan atau IHSG ditutup anjlok pada perdagangan Rabu, 9 Desember 2026, dan menjadi indeks dengan penurunan terdalam di Asia pada hari itu. IHSG ditutup di level 5.262,60, turun 90,02 poin atau 1,68 persen dari penutupan sebelumnya di level 5.352,62. Penurunan ini memperpanjang koreksi pasar saham Indonesia menjadi enam hari beruntun, dan menandai tekanan yang masih kuat di Bursa Efek Indonesia.",
-          "Perdagangan hari itu dibuka di level 5.341,03, sempat menyentuh level tertinggi harian 5.352,22, lalu terus melemah hingga mencapai level terendah 5.251,77 sebelum akhirnya ditutup di 5.262,60. Pada sesi pertama perdagangan, IHSG sudah turun 1,35 persen ke level 5.280,25, dengan aksi jual bersih investor asing atau net foreign sell tercatat sebesar Rp150,24 miliar. Tekanan jual yang merata membuat hampir seluruh sektor bergerak di zona merah.",
-          "Sejumlah faktor disebut menjadi pemicu pelemahan tersebut. Salah satunya adalah risiko Morgan Stanley Capital International atau MSCI menurunkan status pasar modal Indonesia dari emerging market menjadi standalone market, sebuah langkah yang dikhawatirkan dapat mengurangi minat investor global terhadap saham Indonesia. Selain itu, pelaku pasar juga menanti keputusan suku bunga bank sentral Amerika Serikat, The Fed, yang hasilnya dapat memengaruhi arus modal ke pasar negara berkembang seperti Indonesia.",
-          "Berbeda dengan IHSG, nilai tukar rupiah justru menguat tipis pada perdagangan hari yang sama. Rupiah menutup perdagangan di level Rp18.379 per dolar Amerika Serikat, menguat tipis dari posisi sebelumnya. Penguatan rupiah di tengah pelemahan IHSG menunjukkan bahwa tekanan di pasar saham dan pasar valuta tidak selalu berjalan searah, dan investor di pasar uang tampaknya lebih tenang menanti keputusan The Fed.",
-          "Koreksi enam hari beruntun ini menjadi perhatian bagi investor dan pelaku pasar modal. Analis dan otoritas pasar diharapkan memberikan penjelasan mengenai langkah yang dapat menjaga stabilitas pasar, sementara investor menanti keputusan The Fed dan kejelasan status pasar modal Indonesia di MSCI. Perkembangan berikutnya akan menentukan apakah IHSG mampu bangkit atau masih melanjutkan tren pelemahan pada perdagangan selanjutnya."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-anjlok-5262.jpg"
       }
     ],
     "Hukum": [
+      {
+        "slug": "dua-jaringan-narkoba-rp452-triliun",
+        "title": "Dua Jaringan Narkoba Dibongkar, Perputaran Uang Rp4,52 Triliun",
+        "summary": "Polri dan BNN bongkar dua jaringan narkotika, 1,68 ton sabu diduga diedarkan.",
+        "source": "BNN RI",
+        "sourceUrl": "https://bnn.go.id/sinergi-bnn-dan-polri-ungkap-dua-jaringan-narkotika-internasional-indonesia-malaysia-perputaran-uang-capai-45-triliun-rupiah/",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Jakarta: Kapolri Jenderal Suyudi Ario Seto mengumumkan pembongkaran dua jaringan narkotika terhubung Malaysia, dengan perputaran uang Rp4,52 triliun, di Mabes Polri, Jakarta, Senin, 14 Desember 2026. Operasi gabungan ini melibatkan Bareskrim Polri, Polda, BNN, PPATK, Bea Cukai, Kejaksaan Agung, dan Kementerian Imigrasi dan Pemasyarakatan. Skalanya menunjukkan kedua jaringan diduga beroperasi bertahun-tahun dengan pencucian uang yang rapi.",
+          "Jaringan pertama berbasis Madura dan Surabaya, diduga dikendalikan Muzammil alias Semil, mantan Kepala Desa Lembung Gunong, Kokop, Bangkalan. Ia diduga menjalankan jaringan sejak 2018, masuk daftar pencarian orang pada 2025, dan memperoleh pasokan dari Malaysia. Uang haram itu diduga disamarkan lewat CV AJ yang bergerak di jual beli besi, dengan perputaran 2018 sampai 2025 mencapai Rp1,57 triliun dan aset disita dalam perkara pencucian uang sekitar Rp400 miliar. Empat tersangka ditangkap pada 6, 9, dan 11 November di Bangkalan, Malang, dan Surabaya. Barang buktinya antara lain 5.244 butir ekstasi, uang Rp3,8 miliar, 16 rekening, kendaraan, alat berat, tanah, bangunan, dua senjata api, dan 104 amunisi. Mereka dijerat Pasal 114 ayat 2 juncto Pasal 132 Undang-Undang Narkotika dengan ancaman mati, seumur hidup, atau maksimal 20 tahun penjara.",
+          "Jaringan kedua di Kalimantan Timur diduga dipimpin Muhammad Faturahman alias Bad Boy. Ia disebut memulai sebagai pengatur parkir transaksi di Samarinda pada 2016 dengan upah Rp75 ribu sampai Rp100 ribu per hari, lalu mengoperasikan enam loket tiga shift selama 24 jam. Sasarannya antara lain buruh tambang, pekerja sawit, pekerja bangunan, dan sopir truk. Jaringan ini diduga mengedarkan 1,68 ton sabu pada 2022 sampai Agustus 2026, dengan perputaran Rp2,95 triliun selama 2020 sampai 2026. Untuk meredam perhatian warga, jaringan itu diduga membagikan Rp500 ribu per bulan kepada tiap kepala keluarga di sekitar lokasi, total sekitar Rp150 juta per bulan, dan diduga dilindungi oknum aparat.",
+          "Penindakan jaringan Kalimantan Timur dilakukan pada 16 November sampai 10 Desember di Yogyakarta, Jakarta Selatan, Bandung, dan Samarinda. Faturahman ditangkap pada 29 November di penginapan di Kebayoran Baru. Sebanyak 26 orang diamankan termasuk narapidana, meskipun media lain menyebut 22 orang, yaitu 12 tersangka dan 10 narapidana, perbedaan yang diduga berasal dari cakupan penghitungan. Sitaannya meliputi 22 mobil, tujuh sepeda motor, alat berat, tanah, bangunan, vila di Uluwatu, uang Rp2,88 miliar dan 1.000 dolar Amerika Serikat, empat kilogram emas, perhiasan, jam dan tas mewah, serta 74 cartridge etomidate.",
+          "Sejumlah oknum Polri yang diduga terlibat menjalani penempatan khusus dan akan menghadapi sidang kode etik dengan ancaman pemberhentian tidak dengan hormat. Seluruh orang yang disebut masih berstatus terduga dan berlaku asas praduga tak bersalah sampai ada putusan pengadilan. Perkara ini memperlihatkan jaringan narkotika lintas negara memadukan pasokan luar negeri, loket penjualan yang menyasar pekerja, pembagian uang kepada warga, dan pencucian uang lewat usaha yang tampak legal.",
+          "Sumber: BNN, NTV, dan Cakrawala."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dua-jaringan-narkoba-rp452-triliun.jpg"
+      },
       {
         "slug": "sindikat-narkoba-kaltim-22-diamankan",
         "title": "Sindikat Narkoba Kaltim Rp2,9 Triliun, 22 Orang Diamankan, Konferensi Pers Senin Siang",
@@ -612,27 +617,28 @@
           "Perkara ini tercatat dengan nomor 406/PUU-XXIV/2026, sesuai yang ditulis sebagian besar sumber pemberitaan. Putusan ini diperkirakan memicu perdebatan lanjutan tentang keadilan pajak dan beban ekonomi yang ditanggung perempuan. Para pendukung pembebasan PPN menilai pajak atas pembalut membebani kelompok yang sudah rentan secara ekonomi, sementara pemerintah dan pembentuk undang-undang kini memegang kendali penuh atas nasib kebijakan tersebut. Bola kini berada di tangan DPR dan pemerintah, yang dapat memilih untuk mengubah aturan atau mempertahankannya."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mk-ppn-pembalut.jpg"
-      },
-      {
-        "slug": "korupsi-motor-listrik-bgn",
-        "title": "Kejagung Limpahkan 5 Tersangka Korupsi Motor Listrik BGN, Sidang 16 Desember",
-        "summary": "Kejagung limpahkan 5 tersangka dugaan korupsi pengadaan 19.269 motor listrik BGN; sidang perdana 16 Desember di PN Jakarta Pusat, kerugian diduga Rp863,8 miliar.",
-        "source": "LensaHukum",
-        "sourceUrl": "https://lensahukum.co.id/tersangka-korupsi-motor-listrik-bgn",
-        "time": "10 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Perkara dugaan korupsi pengadaan motor listrik operasional Badan Gizi Nasional resmi masuk ke persidangan. Kejaksaan Agung melimpahkan berkas perkara lima tersangka ke Pengadilan Negeri Jakarta Pusat, dan sidang perdana dengan agenda pembacaan dakwaan dijadwalkan pada Rabu, 16 Desember 2026. Pelimpahan ini menandai babak baru penegakan hukum atas dugaan penyimpangan dalam program Makan Bergizi Gratis, program prioritas pemerintah yang menyedot anggaran besar dan menyentuh jutaan penerima manfaat di seluruh Indonesia.",
-          "Perkara ini tercatat dengan nomor 112/Pid.Sus-TPK/2026/PN.Jkt.Pst. Jadwal sidang perdana tersebut dikonfirmasi juru bicara Pengadilan Negeri Jakarta Pusat, Andi Saputra, pada Kamis, 10 Desember 2026. Lima tersangka yang akan disidang adalah Andi Mulyono alias Joan, Kolonel (Cpl) Budi Utomo, Tenna Yunina, Adullah Alwi, dan Gunanjar Barokah alias Juno. Kolonel Budi Utomo, yang saat pengadaan menjabat sebagai pejabat pembuat komitmen sekaligus mantan Sekretaris Deputi Bidang Penyediaan dan Penyaluran Badan Gizi Nasional, menjadi sorotan karena ia adalah perwira TNI aktif yang disidang di pengadilan sipil.",
-          "Dugaan kerugian negara dalam perkara ini mencapai Rp863.846.166.953, atau sekitar Rp863,8 miliar, berdasarkan hasil audit yang dilakukan pada 5 Oktober 2026. Kerugian itu diduga timbul dari pengadaan 19.269 unit motor listrik oleh PT Yasa Artha Trimanunggal untuk mendukung operasional program Makan Bergizi Gratis tahun anggaran 2025 sampai 2026. Motor-motor tersebut sedianya dipakai untuk menunjang distribusi dan operasional dapur serta satuan pelayanan pemenuhan gizi di berbagai daerah. Besarnya nilai kerugian membuat perkara ini menjadi salah satu kasus korupsi pengadaan terbesar yang ditangani Kejaksaan Agung pada 2026.",
-          "Para tersangka disidang di pengadilan sipil melalui mekanisme koneksitas, karena kerugian negara dalam perkara ini dinilai dominan berada di lingkungan sipil, meski salah satu tersangkanya adalah anggota TNI aktif. Mekanisme koneksitas memungkinkan peradilan umum mengadili perkara yang melibatkan unsur militer dan sipil secara bersamaan, sehingga proses persidangan tidak terpecah ke dua lembaga peradilan yang berbeda. Keputusan ini juga mempercepat jalannya perkara, karena seluruh tersangka dapat diadili dalam satu rangkaian sidang yang sama.",
-          "Perkara motor listrik ini merupakan kluster kedua dari rangkaian kasus dugaan korupsi di Badan Gizi Nasional. Kluster pertama sebelumnya sudah menetapkan enam tersangka, termasuk mantan Kepala Badan Gizi Nasional Dadan Hindayana. Dengan masuknya kluster kedua ke persidangan, publik kini menanti pembacaan dakwaan pada 16 Desember untuk mengetahui secara rinci peran masing-masing tersangka dan alur dugaan penyimpangan dana. Sidang ini juga akan menjadi ujian bagi tata kelola program Makan Bergizi Gratis, yang sejak awal dijanjikan berjalan bersih dan tepat sasaran."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/korupsi-motor-listrik-bgn.jpg"
       }
     ],
     "Entertainment": [
+      {
+        "slug": "adly-fairuz-ditahan-dpo-bandar",
+        "title": "Adly Fairuz Ditahan, Diduga Siapkan Rp10,5 Miliar Hapus DPO Bandar Narkoba",
+        "summary": "Adly Fairuz diduga melobi penghapusan DPO bandar Bad Boy, belum ada keterangan kuasa hukum.",
+        "source": "NTV News",
+        "sourceUrl": "https://www.ntvnews.id/news/01130827/adly-fairuz-diduga-hendak-suap-aparat-rp105-miliar-demi-hapus-status-dpo-bandar-narkoba",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Jakarta: Aktor Adly Fairuz dihadirkan dengan baju tahanan oranye, tangan diborgol, dan wajah bermasker dalam konferensi pers pengungkapan dua jaringan narkotika di Lapangan Bhayangkara, Mabes Polri, Jakarta, Senin, 14 Desember 2026. Konferensi pers itu dipimpin Kapolri Jenderal Suyudi Ario Seto. Kehadiran Adly di tengah pengungkapan jaringan narkotika internasional itu langsung menarik perhatian publik, karena namanya selama ini dikenal sebagai pemain sinetron dan film, bukan sebagai bagian dari jaringan peredaran narkoba.",
+          "Menurut kepolisian, Adly diduga menjadi perantara yang berkedok bantuan hukum. Ia diduga menawarkan uang agar status daftar pencarian orang atau DPO atas nama bandar narkoba Kalimantan Timur, Muhammad Faturahman alias Bad Boy atau Maboy, dihapus dan penyidikan terhadap jaringan itu dihentikan. Dengan kata lain, dugaan yang diarahkan kepadanya bukan mengedarkan atau memakai narkoba, melainkan merintangi penyidikan dengan iming-iming uang kepada aparat.",
+          "Nilai uang yang disebut dalam laporan sejumlah media tidak seragam. CNA dan KapanLagi menyebut angka Rp10 miliar, dan sebagian laporan menyebut petugas menemukan kuitansi penyerahan Rp10 miliar. Sementara itu, NTV dan Channel9 menyebut angka Rp10,5 miliar. Perbedaan angka tersebut masih perlu diluruskan dalam proses penyidikan, termasuk soal kepada siapa uang itu diduga disiapkan, apakah sudah berpindah tangan, dan bagaimana kuitansi yang disebut dalam laporan itu berkaitan dengan dugaan penawaran tersebut.",
+          "Kasus ini juga menyeret pemeriksaan internal di lingkungan Badan Narkotika Nasional. Petugas BNN disebut sedang diperiksa oleh Inspektorat Khusus BNN terkait dugaan keterlibatan dalam upaya menghapus status DPO tersebut. Pemeriksaan itu menunjukkan perkara ini tidak berhenti pada satu nama, melainkan membuka pertanyaan tentang siapa saja yang diduga terlibat, baik dari pihak luar maupun dari dalam aparat penegak hukum sendiri.",
+          "Sampai laporan ini disusun, belum ada keterangan dari Adly Fairuz maupun kuasa hukumnya dalam laporan media yang diperiksa, dan belum ada putusan pengadilan yang menyatakan ia bersalah. Karena itu, dugaan terhadap Adly tetap harus dibaca sebagai dugaan penyidikan yang masih berjalan. Kelanjutan perkara ini akan ditentukan oleh pembuktian penyidik, hasil pemeriksaan internal BNN, dan proses hukum berikutnya, termasuk apakah ada tersangka lain yang diumumkan. Bagi publik, kasus ini menjadi pengingat bahwa jaringan narkotika berskala besar kerap berusaha bertahan bukan hanya lewat jalur distribusi, tetapi juga lewat upaya melemahkan penegakan hukum dari dalam.",
+          "Sumber: NTV, KapanLagi, dan CNA."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/adly-fairuz-ditahan-dpo-bandar.jpg"
+      },
       {
         "slug": "dwp-2026-ditutup-jiexpo",
         "title": "DWP 2026 Ditutup Minggu Malam di JIExpo, Afrojack dan Lilly Palmer Penutup",
@@ -764,27 +770,28 @@
           "Dengan capaian ini, perhatian kini tertuju pada seberapa jauh 3726 MDPL dapat melangkah. Bila momentumnya bertahan, film ini berpeluang naik lebih tinggi lagi dalam daftar film Indonesia terlaris 2026 dan menembus angka-angka berikutnya. Bagi industri film Indonesia, kesuksesan ini menjadi bukti bahwa adaptasi novel dengan cerita yang dekat dengan penonton muda masih memiliki pasar yang besar. Bagi para pemain dan kru, angka 2 juta penonton dalam tujuh hari adalah pencapaian yang akan dikenang sebagai salah satu momen terbaik dalam karier mereka."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/3726-mdpl-2-juta.jpg"
-      },
-      {
-        "slug": "kpi-panggil-trans-tv",
-        "title": "KPI Panggil Trans TV Buntut Candaan 'Masih Pink' Billy Syahputra",
-        "summary": "KPI memastikan memanggil penanggung jawab Pagi-Pagi Ambyar Trans TV buntut candaan Billy Syahputra ke Indira Putri Seruni.",
-        "source": "Indopop",
-        "sourceUrl": "https://indopop.id/candaan-masih-pink-billy-syahputra-ke-indira-jkt48-kpi-panggil-trans-tv",
-        "time": "10 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Komisi Penyiaran Indonesia memastikan akan memanggil penanggung jawab program Pagi-Pagi Ambyar Trans TV beserta para pengisi acaranya. Pemanggilan ini merupakan buntut dari candaan bernuansa seksual yang dilontarkan Billy Syahputra kepada mantan anggota JKT48 Indira Putri Seruni dalam tayangan Rabu, 2 Desember 2026. Potongan tayangan tersebut viral di media sosial dan memicu kecaman luas dari warganet yang menilai candaan itu tidak pantas disiarkan di televisi pada jam tayang pagi.",
-          "Candaan yang dipermasalahkan berbunyi, Cantik, masih muda, badan belum pernah pacaran. Masih pink nih? Ucapan itu dilontarkan Billy saat Indira menjadi bintang tamu dalam program tersebut. Kalimat itu segera menyebar dalam bentuk potongan video di berbagai platform media sosial, dan banyak pengguna menilai candaan tersebut merendahkan tamu perempuan di hadapan publik. Indira sendiri merupakan mantan anggota JKT48, grup idola yang memiliki basis penggemar besar, sehingga reaksi publik pun meluas dengan cepat.",
-          "KPI menilai candaan tersebut berpotensi melanggar Pedoman Perilaku Penyiaran dan Standar Program Siaran, yang mengatur batas-batas isi siaran televisi di Indonesia. Sikap KPI disampaikan melalui akun Instagram resmi @kpipusat dan dikutip pada Kamis, 10 Desember 2026. Koordinator Bidang Pengawasan Isi Siaran KPI, Amin Shabana, mengonfirmasi rencana pemanggilan tersebut dan berharap Trans TV mengikutsertakan para talent yang terkait dalam proses klarifikasi. Pemanggilan ini menjadi langkah formal KPI untuk meminta penjelasan dari pihak stasiun televisi dan pihak-pihak yang terlibat dalam tayangan.",
-          "Sementara itu, Billy Syahputra sudah menyampaikan klarifikasi dan permintaan maaf melalui akun Instagram pribadinya. Langkah itu diambil setelah potongan tayangan tersebut viral dan menuai kritik. Mengenai tanggal unggahan klarifikasi Billy, sumber-sumber pemberitaan berbeda pendapat, sebagian menulis 6 Desember dan sebagian menulis 9 Desember 2026, sehingga tanggal pastinya belum dapat ditetapkan. Permintaan maaf itu sendiri tidak menghentikan proses di KPI, karena lembaga penyiaran tetap perlu memastikan ada pertanggungjawaban atas isi siaran yang sudah tayang.",
-          "Kasus ini menambah daftar panjang teguran KPI terhadap program hiburan televisi yang dinilai melewati batas. Bagi Trans TV, pemanggilan ini menjadi ujian atas sistem pengawasan internal mereka terhadap materi siaran langsung maupun rekaman. Bagi industri penyiaran secara umum, kasus ini mengingatkan bahwa candaan di atas panggung hiburan tetap tunduk pada aturan penyiaran, terutama bila menyangkut tubuh dan seksualitas tamu perempuan. Hasil pemanggilan KPI akan menentukan apakah kasus ini berakhir pada teguran, atau berlanjut ke sanksi administratif yang lebih berat."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kpi-panggil-trans-tv.jpg"
       }
     ],
     "Teknologi": [
+      {
+        "slug": "biznet-gio-cloud-gangguan-seharian",
+        "title": "Biznet Gio Cloud Gangguan Seharian, Senin Malam 12 Insiden Masih Aktif",
+        "summary": "Biznet Gio Cloud gangguan besar Senin, pemulihan bertahap per layanan.",
+        "source": "Gizmax",
+        "sourceUrl": "https://gizmax.id/news/biznet-gio-cloud-gangguan-5-insiden-masih-diselidiki-sore-ini/",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Layanan Biznet Gio Cloud mengalami gangguan besar atau major outage sepanjang Senin, 14 Desember 2026. Pengumuman gangguan disampaikan sekitar pukul 10.36 WIB dan menyebut layanan pelanggan terdampak secara luas. Dampak itu termasuk situs biznetgio.com dan portal.biznetgio.com, dengan cakupan wilayah global serta Jawa Barat. Gangguan tersebut membuat sejumlah pelanggan tidak dapat mengakses layanan cloud yang mereka gunakan.",
+          "Kronologi pada dasbor status menunjukkan persoalan mulai tercatat sejak pagi. Pada pukul 06.35 WIB, layanan NEO Object Storage untuk wilayah JKT dan WJV dilaporkan tidak bisa diakses. Pukul 07.47 WIB, GIO Enterprise Cloud wilayah WJV menyusul terdampak. Situs dan portal perusahaan kemudian dilaporkan bermasalah pada pukul 09.11 WIB, sedangkan pada pukul 09.48 WIB pelanggan NEO Lite tidak dapat mengakses server atau mesin virtual mereka. Layanan live chat ikut tercatat terdampak pada pukul 12.55 WIB.",
+          "Dalam keterangan pukul 15.52 WIB, Biznet Gio Cloud menyatakan teknisi sedang memverifikasi kestabilan tiap layanan. Pemulihan dilakukan secara bertahap dan waktunya dapat berbeda untuk setiap layanan. Penjelasan itu menunjukkan gangguan tidak selesai dalam satu langkah tunggal, melainkan ditangani per layanan sambil memastikan kestabilan sebelum dinyatakan pulih. Namun, hingga keterangan tersebut, penyebab gangguan dan estimasi waktu pemulihan penuh belum diumumkan.",
+          "Menjelang malam, jumlah insiden aktif justru tercatat berubah-ubah. Dasbor pada pukul 19.42 WIB menunjukkan lima insiden aktif, lalu meningkat menjadi sepuluh insiden pada pukul 20.43 WIB. Pengecekan Gizmax pada pukul 23.44 WIB menemukan 12 insiden masih aktif, terdiri dari delapan insiden major dan empat insiden partial. Layanan NEO Elastic Storage, WordPress App, dan Virtual Compute berstatus major, sedangkan Dedicated Hosting Lite berstatus partial.",
+          "Sebagai bagian dari proses pemulihan, koneksi internasional NEO Lite Pro dan Web Hosting dinonaktifkan sementara sejak pukul 12.03 WIB, meskipun kedua layanan itu disebut tidak terdampak langsung. Belum ada bukti resmi yang menunjukkan gangguan ini disebabkan serangan siber. Pelanggan diarahkan melapor melalui support@biznetgio.com dan memantau perkembangan melalui status.biznetgio.com sampai seluruh layanan dinyatakan stabil kembali. Bagi pelanggan yang layanannya belum pulih, pemantauan dasbor status dan laporan ke dukungan teknis menjadi jalur resmi untuk memperoleh kepastian, sambil menunggu pengumuman penyebab gangguan serta estimasi pemulihan dari Biznet Gio Cloud.",
+          "Sumber: Gizmax, Technologue, dan Teras Jakarta."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/biznet-gio-cloud-gangguan-seharian.jpg"
+      },
       {
         "slug": "xiaomi-ai-glasses-pro-kamera-50mp",
         "title": "Xiaomi AI Glasses Pro Berkamera 50 MP Video 4K, Belum Dipastikan Masuk Indonesia",
@@ -914,27 +921,28 @@
           "Kehadiran Xiaomi 18 Pro dan 18 Pro Max memperketat persaingan di pasar ponsel premium Indonesia, yang selama ini didominasi merek-merek besar. Kombinasi kamera Leica, layar belakang, dan harga yang bersaing menjadi senjata utama Xiaomi untuk merebut perhatian konsumen kelas atas. Respons pasar selama masa pemesanan awal akan menjadi penanda awal apakah strategi ini berhasil. Bagi konsumen, seri ini menawarkan alternatif flagship dengan fitur yang tidak dimiliki pesaingnya pada kisaran harga yang sama."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/xiaomi-18-pro-resmi-indonesia.jpg"
-      },
-      {
-        "slug": "ai-indonesia-tiongkok",
-        "title": "Indonesia-Tiongkok Resmikan Pusat Kerja Sama AI di Jakarta",
-        "summary": "Pusat Kerja Sama Aplikasi AI Indonesia-Tiongkok di World Capital Tower pamerkan 100+ produk dan jadi penghubung kolaborasi RI-Tiongkok-ASEAN.",
-        "source": "KapsulTekno.com",
-        "sourceUrl": "https://kapsultekno.com/indonesia-tiongkok-resmikan-pusat-kerja-sama-ai-pamerkan-100-lebih-produk-kecerdasan-buatan/",
-        "time": "10 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 7,
-        "body": [
-          "Indonesia dan Tiongkok resmi mengoperasikan Pusat Kerja Sama Aplikasi Kecerdasan Buatan Indonesia-Tiongkok pada Rabu, 9 Desember 2026, di Pusat Peragaan Indonesia, World Capital Tower, Jakarta. Peresmian ini menandai babak baru kolaborasi teknologi antara kedua negara, dengan pusat tersebut diposisikan sebagai penghubung kerja sama Indonesia, Tiongkok, dan kawasan ASEAN. Hadir dalam peresmian itu Menteri Perencanaan Pembangunan Nasional sekaligus Kepala Bappenas Rachmat Pambudy serta Presiden China-ASEAN Information Harbor Co., Ltd. atau CAIH, Zhong Neng.",
-          "Pusat kerja sama ini memiliki empat fungsi utama, yakni pameran produk, pencocokan kebutuhan, kerja sama proyek, dan pengembangan talenta. Empat fungsi itu dirancang agar pusat tersebut tidak hanya menjadi ruang pamer, tetapi juga menjadi tempat bertemunya kebutuhan industri Indonesia dengan teknologi yang dikembangkan Tiongkok. Di dalam pusat peragaan, pengunjung dapat melihat lebih dari seratus produk kecerdasan buatan, mulai dari perangkat kantor, teknologi penerjemahan, rumah pintar, keamanan, hiburan dan musik, perangkat wearable kesehatan, hingga teknologi realitas virtual.",
-          "Pada kesempatan yang sama, CAIH menandatangani kerja sama dengan tiga mitra, yakni AgiBot, PT Denka Pratama, dan Gamsing Technology. Penandatanganan ini menunjukkan bahwa pusat kerja sama tersebut langsung bergerak ke tahap kemitraan konkret, bukan sekadar seremoni peresmian. Kerja sama dengan perusahaan teknologi itu diharapkan membuka jalan bagi proyek-proyek bersama, mulai dari penerapan produk kecerdasan buatan di berbagai sektor hingga pengembangan sumber daya manusia di bidang teknologi.",
-          "Prosesi peresmiannya sendiri berlangsung dengan cara yang tidak biasa. Para pimpinan kedua negara tidak memotong pita seperti lazimnya seremoni peresmian, melainkan menempelkan telapak tangan mereka ke layar besar sebagai simbol dimulainya kerja sama. Cara simbolis ini seolah menegaskan bahwa kerja sama yang dibangun memang berpusat pada teknologi, dan menjadi penanda bahwa pusat ini ingin tampil sebagai wajah baru kolaborasi digital Indonesia dan Tiongkok.",
-          "Kehadiran pusat ini diharapkan memberi dampak nyata bagi pengembangan kecerdasan buatan di Indonesia, terutama dalam hal transfer teknologi dan pengembangan talenta. Dengan lebih dari seratus produk yang dipamerkan dan kemitraan yang sudah ditandatangani, pusat kerja sama ini berpotensi menjadi pintu masuk bagi perusahaan Indonesia untuk mengadopsi teknologi kecerdasan buatan secara lebih cepat. Ke depan, keberhasilan pusat ini akan diukur dari seberapa banyak proyek bersama yang terwujud dan seberapa besar manfaatnya bagi industri serta masyarakat Indonesia."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ai-indonesia-tiongkok.jpg"
       }
     ],
     "Olahraga": [
+      {
+        "slug": "persib-bungkam-pss-4-2-gbla",
+        "title": "Drama Enam Gol di GBLA, Persib Bungkam 10 Pemain PSS 4-2",
+        "summary": "Persib menang 4-2 atas PSS, Beckham Putra kunci kemenangan injury time.",
+        "source": "Bola.net",
+        "sourceUrl": "https://www.bola.net/indonesia/hasil-persib-vs-pss-sleman-drama-6-gol-maung-bandung-mulai-panaskan-papan-atas-klasemen-b4dacf.html",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Bandung: Persib Bandung memenangi laga dramatis enam gol saat menjamu PSS Sleman pada pekan ke-14 Super League 2026/2027 di Stadion Gelora Bandung Lautan Api, Senin malam, 14 Desember 2026. Maung Bandung menang 4-2 atas tim tamu yang harus bermain dengan 10 orang sejak babak kedua. Kemenangan ini menjaga Persib tetap menempel rombongan atas klasemen, sekaligus membuat PSS semakin terpuruk di zona bawah.",
+          "Persib membuka keunggulan lewat gol penalti pada menit ke-31. Mayoritas laporan menyebut Luka Menalo sebagai eksekutor penalti itu, sedangkan Bola.net menulis penalti tersebut dieksekusi Ramon Tanque setelah Bagayoko melanggar Menalo, sehingga atribusi eksekutornya berbeda antarmedia. Keunggulan Persib bertambah pada menit ke-39 lewat Balsa Sekulic yang memanfaatkan assist Ikwan Tanamal. Gol itu tercatat sebagai gol keenam Sekulic musim ini dan membuat tuan rumah tampak berada di jalur aman.",
+          "PSS menolak menyerah menjelang turun minum. Gustavo Tocantins memperkecil kedudukan lewat penalti pada menit 45+1, lalu Cleberson Martins menyamakan skor menjadi 2-2 pada masa injury time babak pertama, yang dicatat antarmedia antara menit 45+4 sampai 45+7. Dua gol cepat itu mengubah suasana pertandingan. Persib yang semula unggul dua gol harus masuk ruang ganti dengan skor imbang, sedangkan PSS pulang ke babak kedua dengan kepercayaan diri yang naik.",
+          "Titik balik pertandingan datang pada menit ke-62 sampai 63, ketika kapten PSS Christophe Nduwarugira menerima kartu merah. PSS pun bermain dengan 10 pemain dan kesulitan menahan tekanan tuan rumah. Persib memanfaatkan keunggulan jumlah pemain lewat gol Patricio Matricardi pada menit ke-69, sebelum Beckham Putra mengunci kemenangan 4-2 pada masa injury time, yang dicatat antarmedia antara menit 90+3 sampai 90+5.",
+          "Hasil ini menempatkan Persib di peringkat keempat dengan 25 poin dari 13 laga dan masih menyimpan satu pertandingan tunda. Persib terpaut lima poin dari Dewa United di puncak klasemen dengan 30 poin, di bawah Persija yang mengoleksi 29 poin dan Persita dengan 28 poin. Sebaliknya, PSS tertahan di peringkat ke-17 dengan delapan poin. Bagi Persib, kemenangan ini penting untuk menjaga jarak dengan pemuncak, sedangkan bagi PSS kekalahan di Bandung menambah tekanan untuk segera keluar dari papan bawah pada laga-laga berikutnya.",
+          "Sumber: Bola.net, NTV, dan Ruang."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-bungkam-pss-4-2-gbla.jpg"
+      },
       {
         "slug": "arsenal-hajar-bournemouth-4-1",
         "title": "Arsenal Hajar Bournemouth 4-1, Odegaard Dwigol, Puncak Melebar 6 Poin",
@@ -1066,27 +1074,28 @@
           "Bagi bulu tangkis Indonesia, kelolosan Tiwi dan Fadia melengkapi kabar baik dari Hangzhou setelah Alwi Farhan lebih dulu memastikan tempat di semifinal tunggal putra. Dua wakil Indonesia kini sama sama berstatus juara Grup A dan sama sama akan bertanding pada Sabtu ini. Final turnamen dijadwalkan pada Minggu, 13 Desember, dan kedua wakil Indonesia kini hanya berjarak dua kemenangan dari gelar juara BWF World Tour Finals 2026."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiwi-fadia-singkirkan-juara-bertahan-korea.jpg"
-      },
-      {
-        "slug": "alwi-farhan-singkirkan-christo-popov",
-        "title": "Alwi Farhan Singkirkan Juara Bertahan Christo Popov, Lolos Semifinal BWF World Tour Finals 2026",
-        "summary": "Alwi Farhan menang rubber game 21-13, 17-21, 21-17 atas Christo Popov dalam 89 menit dan lolos semifinal sebagai juara Grup A.",
-        "source": "iNews.id",
-        "sourceUrl": "https://beta.inews.co.id/sport/all-sport/alwi-farhan-lolos-semifinal-bwf-world-tour-finals-2026-usai-kalahkan-christo-popov",
-        "time": "12 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Tunggal putra Indonesia Alwi Farhan melaju ke semifinal BWF World Tour Finals 2026 setelah menyingkirkan juara bertahan Christo Popov dalam laga dramatis di Hangzhou, China, pada Jumat, 11 Desember 2026. Alwi menang lewat rubber game dengan skor 21-13, 17-21, 21-17 atas pemain Prancis yang juga unggulan pertama dan peringkat dua dunia itu. Pertandingan di Hangzhou Olympic Sports Centre Gymnasium itu berlangsung selama 89 menit dan menjadi laga penentu Grup A, karena pemenangnya lolos ke semifinal sementara yang kalah harus gugur.",
-          "Alwi memulai laga dengan percaya diri dan merebut gim pertama 21-13. Popov membalas pada gim kedua dengan skor 21-17, sehingga pertandingan harus ditentukan lewat gim ketiga. Pada gim penentuan, Alwi kembali menemukan ritmenya dan menutup laga dengan kemenangan 21-17. Kemenangan itu terasa istimewa karena diraih atas juara bertahan turnamen sekaligus pemain peringkat dua dunia, di hadapan tekanan laga hidup mati fase grup.",
-          "Perjalanan Alwi di fase grup tidak berjalan mulus. Ia membuka turnamen dengan kekalahan 16-21, 15-21 dari Victor Lai asal Kanada. Alwi kemudian bangkit dan menang 21-12, 21-16 atas Chou Tien Chen pada 10 Desember. Kemenangan atas Popov menjadi kemenangan keduanya dan memastikan Alwi finis sebagai juara Grup A dengan catatan dua menang dan satu kalah. Catatan itu sekaligus menempatkannya di semifinal sebagai pemuncak grup.",
-          "Di semifinal pada Sabtu, 12 Desember 2026, Alwi akan kembali bertemu Chou Tien Chen. Pertemuan itu menjadi ulangan duel fase grup yang dimenangi Alwi dua gim langsung. Chou tentu datang dengan tekad membalas kekalahan, sementara Alwi membawa modal kepercayaan diri setelah menyingkirkan juara bertahan. Laga semifinal ini menjadi kesempatan bagi Alwi untuk melangkah lebih jauh dan mendekati partai puncak.",
-          "Partai final BWF World Tour Finals 2026 dijadwalkan berlangsung pada Minggu, 13 Desember pukul 13.00 WIB. Turnamen ini memperebutkan total hadiah 3,5 juta dolar Amerika Serikat dan mempertemukan para pemain terbaik dunia sepanjang musim. Bagi bulu tangkis Indonesia, kelolosan Alwi ke semifinal menjadi kabar baik setelah sebelumnya Fajar dan Fikri gagal melaju, dan kini harapan tertuju pada langkah Alwi serta ganda putri Tiwi dan Fadia di semifinal hari ini."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/alwi-farhan-singkirkan-christo-popov.jpg"
       }
     ],
     "Kesehatan": [
+      {
+        "slug": "ckg-1264-juta-peserta",
+        "title": "Cek Kesehatan Gratis Tembus 126,4 Juta Peserta, Negara Cover 15 Hari Pertama",
+        "summary": "Peserta CKG 126,4 juta mendekati target 130 juta.",
+        "source": "TVBangsa",
+        "sourceUrl": "https://www.tvbangsa.id/berita/ckg-hingga-rs-naik-kelas-jadi-upaya-prabowo-hadirkan-layanan-kesehatan-setara-42152d3a",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Jakarta: Program Cek Kesehatan Gratis atau CKG telah menjangkau 126,4 juta peserta per 6 Desember 2026, mendekati target tahun 2026 yang sekitar 130 juta peserta. Angka itu disampaikan Kepala Badan Kebijakan Pembangunan Kesehatan Kementerian Kesehatan, Asnawi Abdullah, dalam forum Demi Indonesia di Jakarta Selatan, Senin, 14 Desember 2026. Dengan rata-rata hampir 500 ribu peserta per hari, program ini menjadi salah satu layanan pemeriksaan kesehatan massal terbesar yang pernah dijalankan pemerintah.",
+          "Menurut Asnawi, fokus program pada 2026 tidak lagi sekadar menambah jumlah peserta, melainkan memastikan tindak lanjut pengobatan bagi warga yang hasil pemeriksaannya menunjukkan masalah kesehatan, misalnya hipertensi. Pemeriksaan awal tanpa tindak lanjut berisiko berhenti sebagai angka capaian, padahal tujuan CKG adalah menemukan penyakit lebih dini agar penanganannya lebih ringan dan biayanya lebih terkendali, baik bagi warga maupun negara.",
+          "Warga yang membutuhkan layanan medis setelah pemeriksaan disebut akan ditanggung pemerintah selama 15 hari pertama. Penanggungan itu berlaku ada atau tidak ada kepesertaan BPJS Kesehatan, termasuk bagi warga yang iuran BPJS-nya menunggak, sambil mereka mengurus kepesertaan atau tunggakannya. Skema ini dimaksudkan agar warga tidak menunda berobat hanya karena persoalan administrasi, terutama pada masa awal setelah penyakit terdeteksi lewat pemeriksaan gratis.",
+          "Untuk 2027, pemerintah merencanakan perbaikan infrastruktur sebagian besar puskesmas dan peningkatan rumah sakit tipe D menjadi tipe C melalui program PHTC, termasuk di Nias Barat. Peningkatan kelas rumah sakit diharapkan memperpendek jarak rujukan dan menambah kemampuan layanan di daerah yang selama ini bergantung pada rumah sakit di kota yang lebih jauh. Tanpa fasilitas dan tenaga yang memadai, lonjakan peserta CKG bisa membebani layanan primer yang sudah padat.",
+          "Ketua Badan Perlindungan Konsumen Nasional, Muhammad Mufti Mubarok, mengingatkan bahwa kualitas, akses, dan keramahan layanan atau hospitality tetap harus dibenahi seiring membesarnya jumlah peserta. Catatan itu penting karena keberhasilan CKG pada akhirnya diukur bukan hanya dari jutaan orang yang diperiksa, melainkan dari berapa banyak yang benar-benar mendapat pengobatan lanjutan, merasa dilayani dengan baik, dan terhindar dari penyakit yang lebih berat. Dengan capaian 126,4 juta peserta yang sudah mendekati target, tantangan berikutnya adalah menjaga mutu layanan di puskesmas dan rumah sakit daerah.",
+          "Sumber: TVBangsa, Portal Berita Merdeka, dan Wartakita."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ckg-1264-juta-peserta.jpg"
+      },
       {
         "slug": "dengue-117562-kasus-puncak-januari",
         "title": "Dengue 117.562 Kasus hingga Oktober, Kemenkes Ingatkan Puncak Musiman Januari",
@@ -1218,26 +1227,28 @@
           "Kunjungan Dinas Kesehatan diharapkan dapat menjawab pertanyaan-pertanyaan yang masih menggantung, mulai dari alasan pasien dirawat di lantai, kecepatan proses rujukan, hingga ketepatan diagnosis awal. Kasus ini sekaligus menjadi pengingat bahwa fasilitas kesehatan tingkat pertama memegang peran krusial sebagai garda terdepan, terutama di daerah yang jauh dari rumah sakit rujukan. Bagi keluarga Inaq Ida, yang mereka tunggu bukan sekadar penjelasan, melainkan kepastian bahwa kejadian serupa tidak terulang pada pasien lain di kemudian hari."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pasien-terbaring-puskesmas.jpg"
-      },
-      {
-        "slug": "wamenkes-rujukan-bpjs",
-        "title": "Polemik Rujukan BPJS: Wamenkes Tegaskan Tak Ada Larangan Rujukan",
-        "summary": "Wamenkes Dante Saksono menegaskan tidak ada pembatasan rujukan puskesmas ke rumah sakit; yang ditekankan adalah ketepatan rujukan.",
-        "source": "NTVNews.id",
-        "sourceUrl": "https://www.ntvnews.id/news/01129893/wamenkes-tegaskan-tak-ada-pembatasan-rujukan-pasien-ke-rumah-sakit",
-        "time": "10 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Kementerian Kesehatan menegaskan bahwa tidak ada larangan atau pembatasan rujukan pasien dari puskesmas ke rumah sakit. Penegasan itu disampaikan Wakil Menteri Kesehatan Dante Saksono Harbuwono pada Rabu 9 Desember 2026, menanggapi isu yang viral di media sosial bahwa Kemenkes melarang rujukan demi menghemat anggaran. Dante menegaskan bahwa rujukan tetap berdasarkan kebutuhan medis pasien, dan puskesmas dilarang mempersulit rujukan, termasuk dengan alasan administratif. Klarifikasi ini ia sampaikan lewat video Instagram setelah potongan pernyataannya yang lama beredar luas dan menimbulkan keresahan.",
-          "Isu ini bermula dari potongan video Dante saat membuka Lokakarya Internalisasi Integrasi Layanan Primer di Kantor Kemenkes pada Selasa 1 Desember 2026. Dalam acara itu, Dante meminta puskesmas menekan angka rujukan demi efisiensi pembiayaan. Potongan video tersebut kemudian menyebar di media sosial dan ditafsirkan sebagai perintah melarang rujukan. Politikus PDIP Muhammad Guntur Romli ikut mengkritik pada Rabu 9 Desember 2026 melalui Threads, dengan menegaskan bahwa keputusan merujuk harus berdasarkan pertimbangan medis, bukan target hemat anggaran.",
-          "Dante membantah tafsir tersebut dan menjelaskan maksud sebenarnya dari pernyataannya. Menurutnya, yang ia maksud adalah ketepatan rujukan, bukan pembatasan jumlah rujukan. Puskesmas tetap harus merujuk pasien yang memang membutuhkan layanan rumah sakit, dan yang ditekan adalah rujukan yang tidak tepat sasaran. Perbedaan tafsir inilah yang menjadi inti polemik: kubu Kemenkes menyebut pernyataan awal soal ketepatan rujukan, sedangkan para kritikus menyebutnya sebagai dorongan membatasi rujukan demi menghemat biaya. Kedua tafsir ini wajib dicatat sebagai perbedaan pendapat, bukan sebagai fakta yang sudah diputuskan.",
-          "Polemik ini muncul di tengah transformasi layanan primer yang sedang berjalan. Hingga November 2026, sebanyak 9.229 dari 10.354 puskesmas, atau 89,13 persen, sudah menerapkan sistem Integrasi Layanan Primer. Sistem ini dirancang agar puskesmas mampu menangani lebih banyak kasus di tingkat pertama, sehingga rujukan ke rumah sakit hanya dilakukan bila benar-benar diperlukan. Ke depan, publik akan mengawasi apakah penegasan Dante ini benar-benar diterapkan di lapangan, terutama bagi pasien yang selama ini merasa dipersulit saat meminta surat rujukan. Kemenkes sendiri dituntut memastikan bahwa efisiensi pembiayaan tidak mengorbankan keselamatan pasien, dan bahwa setiap puskesmas memahami perbedaan antara ketepatan rujukan dan pembatasan rujukan."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wamenkes-rujukan-bpjs.jpg"
       }
     ],
     "Budaya": [
+      {
+        "slug": "rekor-1032-warisan-budaya-2026",
+        "title": "Rekor 1.032 Warisan Budaya Ditetapkan 2026, Dangdut dan Rendang Disiapkan ke UNESCO",
+        "summary": "Total WBTbI kumulatif 3.759, dangdut disiapkan nominasi UNESCO.",
+        "source": "Media Center Riau",
+        "sourceUrl": "https://mediacenter.riau.go.id/read/kementerian-kebudayaan-tetapkan-1032-warisan-budaya-takbenda-pada-tahun-2026",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Jakarta: Kementerian Kebudayaan menetapkan 1.032 Warisan Budaya Takbenda Indonesia atau WBTbI sepanjang 2026, jumlah terbanyak dalam 13 tahun terakhir. Penetapan itu disampaikan Menteri Kebudayaan Fadli Zon dalam acara Apresiasi Warisan Budaya Indonesia di Jakarta pada 9 sampai 10 Desember 2026, dan diberitakan lagi pada 13 sampai 14 Desember. Rekor tahun ini lahir dari 1.534 usulan yang diajukan 38 provinsi, sehingga total kumulatif warisan budaya takbenda yang ditetapkan sejak 2013 kini mencapai 3.759 elemen.",
+          "Status WBTbI tingkat nasional merupakan syarat bagi sebuah elemen budaya untuk diusulkan ke UNESCO. Artinya, penetapan ribuan elemen di tingkat nasional bukan sekadar seremoni, melainkan pintu masuk bagi pengakuan dunia atas kekayaan budaya Indonesia, sekaligus dasar bagi pemerintah daerah dan komunitas pemilik budaya untuk menyusun perlindungan, pendokumentasian, dan pewarisannya kepada generasi berikutnya.",
+          "Dua pengakuan terbaru membuat posisi Indonesia semakin kuat di UNESCO. Budaya Tempe diakui pada 2 Desember 2026, disusul Teater Mak Yong dari Kepulauan Riau yang diajukan bersama Malaysia pada 3 Desember 2026. Dengan dua elemen itu, Indonesia kini memiliki 18 elemen budaya yang diakui UNESCO. Tempe dan Mak Yong menunjukkan ragam warisan Indonesia yang sangat luas, dari kuliner sehari-hari sampai seni pertunjukan tradisional yang hidup di komunitasnya.",
+          "Setelah tempe dan Mak Yong, pemerintah menyiapkan sejumlah elemen lain untuk dinominasikan ke UNESCO. Dangdut disiapkan sebagai nominasi tunggal, sedangkan Tari Zapin, songket, rendang, dan jaranan juga masuk daftar persiapan. Perlu dicatat, elemen-elemen itu masih berada pada tahap persiapan nominasi dan belum memperoleh pengakuan UNESCO, sehingga proses penyusunan berkas, pembuktian nilai, dan dukungan komunitasnya masih harus dilalui sebelum diajukan secara resmi.",
+          "Rekor 1.032 penetapan dalam setahun menunjukkan antusiasme provinsi dan komunitas budaya yang meningkat, tetapi juga menimbulkan pekerjaan rumah besar. Setiap elemen yang ditetapkan membutuhkan pendataan yang akurat, perlindungan dari kepunahan, dan upaya pewarisan agar tidak berhenti sebagai piagam. Bagi masyarakat, warisan budaya takbenda seperti dangdut, rendang, zapin, songket, dan jaranan adalah identitas yang hidup dalam keseharian. Tantangan pemerintah dan komunitas kini adalah memastikan pengakuan nasional dan persiapan menuju UNESCO benar-benar berujung pada pelestarian di lapangan, bukan hanya bertambahnya daftar.",
+          "Sumber: Media Center Riau, NTV, dan Matamata."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rekor-1032-warisan-budaya-2026.jpg"
+      },
       {
         "slug": "blora-hari-jajanan-tradisional",
         "title": "Blora Luncurkan Hari Jajanan Tradisional 13 Desember, Festival Nyambel 2.770 Rasa",
@@ -1370,27 +1381,28 @@
           "Nyala Fest 2026 menjadi penutup kampanye 16 Hari Anti Kekerasan terhadap Perempuan yang tahun ini menyoroti tanggung jawab negara atas kekerasan dan pelanggaran hak asasi manusia terhadap perempuan. Melalui seni dan budaya, para penyelenggara berharap pesan perlawanan dapat menjangkau khalayak yang lebih luas daripada sekadar forum diskusi. Bagi Kota Solo, festival ini menambah daftar kegiatan budaya yang memadukan seni dengan advokasi, dan bagi gerakan perempuan, ia menjadi ruang untuk menyalakan kembali semangat perlawanan yang tidak padam."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/nyala-fest-2026-solo.jpg"
-      },
-      {
-        "slug": "kopi-gayo-satu-dekade",
-        "title": "Satu Dekade Desember Kopi Gayo: Dialog Sengkewe di Taman Ismail Marzuki",
-        "summary": "Perayaan 10 tahun gerakan budaya kopi Gayo dipindah ke Jakarta karena bencana di Aceh, memadukan sastra, ekologi, dan puitika pemulihan.",
-        "source": "PojokTim.com",
-        "sourceUrl": "https://pojoktim.com/10-tahun-desember-kopi-gayo-dialog-sengkewe-soroti-bencana-ekologi-hingga-puitika-pemulihan/",
-        "time": "10 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 6,
-        "body": [
-          "Gerakan budaya Desember Kopi Gayo merayakan satu dekade perjalanannya pada Rabu, 9 Desember 2026, di Teater Wahyu Sihombing, Taman Ismail Marzuki, Jakarta Pusat. Perayaan sepuluh tahun ini mengusung Dialog Sengkewe sebagai acara utama, yang berlangsung pukul 15.30 hingga 17.30 WIB, dilanjutkan pertunjukan seni pada pukul 19.00 hingga 22.00 WIB. Pertunjukan seni itu meliputi pemutaran film dokumenter Sengkewe Sepanjang Musim, Musik Batu, Musik Kopi, tradisi lisan Sebuku, tari Guel, serta Teater Kehidupan Sengkewe Sepanjang Musim. Rangkaian ini memadukan sastra, sejarah, ekologi, dan perjuangan petani dalam satu panggung.",
-          "Dialog Sengkewe menghadirkan sejumlah pembicara, yakni sastrawan Helvy Tiana Rosa, anggota DPR RI asal Aceh M. Nasir Djamil, arkeolog Ketut Wiradnyana yang hadir secara daring, serta Asa Weinargo. Acara ini dimoderatori sekaligus diketuai oleh Fikar W. Eda. Kehadiran para pembicara dari latar yang berbeda, mulai dari sastra, politik, hingga arkeologi, menunjukkan bahwa Desember Kopi Gayo bukan sekadar perayaan kopi, melainkan gerakan budaya yang merangkum banyak dimensi kehidupan masyarakat Gayo.",
-          "Tahun ini, perayaan satu dekade tersebut tidak digelar di dataran tinggi Gayo seperti biasanya, melainkan dipindah ke Jakarta. Pemindahan ini terjadi karena sejumlah wilayah Aceh masih dilanda bencana, sehingga panitia memilih ibu kota sebagai lokasi yang aman untuk menggelar perayaan. Keputusan itu justru memberi makna tambahan, karena perayaan yang lahir dari dataran tinggi Gayo kini hadir di jantung ibu kota, membawa cerita tentang tanah, kopi, dan ketahanan masyarakatnya kepada khalayak yang lebih luas.",
-          "Dalam dialog tersebut, Ketut Wiradnyana memaparkan jejak Hoabinhian di Gayo yang disebut sudah ada sejak 8.500 tahun lalu, sebuah temuan yang memperdalam pemahaman tentang sejarah panjang hunian manusia di dataran tinggi itu. Sementara itu, Helvy Tiana Rosa merumuskan gagasan Puitika Pemulihan, sebuah cara memandang sastra dan budaya sebagai jalan untuk bangkit dari luka. Gagasan itu lahir dari pengalaman pribadinya yang kehilangan lebih dari 250 anggota keluarga dalam tsunami Aceh 2004, sehingga pemulihan bukan sekadar kata, melainkan pengalaman hidup yang nyata.",
-          "Satu dekade Desember Kopi Gayo menunjukkan bahwa kopi bisa menjadi lebih dari sekadar komoditas. Melalui gerakan ini, kopi Gayo menjadi pintu masuk untuk membicarakan ekologi, sejarah, sastra, dan nasib petani. Perayaan di Taman Ismail Marzuki ini menutup sepuluh tahun pertama gerakan tersebut dengan pesan yang jelas, yakni bahwa budaya dan ekologi tidak bisa dipisahkan dari kehidupan masyarakat. Ke depan, gerakan ini diharapkan terus hidup, baik di dataran tinggi Gayo maupun di panggung-panggung lain di Indonesia."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kopi-gayo-satu-dekade.jpg"
       }
     ],
     "Sains": [
+      {
+        "slug": "kit-brin-deteksi-dna-babi",
+        "title": "Kit BRIN Deteksi DNA Babi dari Perubahan Warna, Tanpa PCR",
+        "summary": "Kit LAMP berubah kuning bila positif DNA babi.",
+        "source": "BRIN",
+        "sourceUrl": "https://brin.go.id/news/132075/brin-kembangkan-kit-deteksi-dna-babi-hasil-pengujian-terlihat-dari-perubahan-warna",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Peneliti Badan Riset dan Inovasi Nasional atau BRIN mengembangkan kit untuk mendeteksi DNA babi melalui perubahan warna larutan, tanpa memerlukan mesin PCR. Inovasi itu dipaparkan Peneliti Ahli Utama Pusat Riset Rekayasa Genetika BRIN, Desriani, dalam ajang IISE 2026 di ICE BSD pada Kamis, 10 Desember 2026. Paparan tersebut kemudian diterbitkan BRIN dan Validnews pada 14 Desember 2026.",
+          "Kit ini berbasis metode LAMP, yakni teknik penggandaan DNA pada suhu konstan. Karena suhunya tetap, metode tersebut menjadi alternatif PCR yang lebih sederhana untuk pengujian di lapangan maupun laboratorium dengan peralatan terbatas. Cara penggunaannya dimulai dengan mencampurkan sampel dan reagen air, lalu menginkubasinya pada suhu 63 derajat Celsius selama 30 sampai 50 menit menggunakan pemanas sederhana.",
+          "Hasil pengujian dapat dibaca langsung dari warna larutan. Apabila sampel positif mengandung DNA babi, larutan yang semula merah jambu akan berubah menjadi kuning. Perubahan visual ini membuat hasil lebih mudah dikenali tanpa pembacaan rumit. Dalam pengujian, kit dicoba pada sampel babi, sapi, kambing, ayam, bebek, dan ikan. Hasilnya menunjukkan kit bersifat spesifik dan tidak menghasilkan positif palsu pada hewan lain yang diuji.",
+          "Kit tersebut mampu mendeteksi tiga jenis babi, yaitu Sus barbatus, Sus scrofa, dan Sus celebensis. Batas deteksinya berada pada kisaran 0,6 pikogram per mikroliter. Kemampuan itu membuka peluang pemanfaatan di pasar, rumah potong, dan lokasi yang memiliki keterbatasan laboratorium molekuler. Di tempat seperti itu, alat yang sederhana dan cepat dapat membantu pemeriksaan awal terhadap bahan yang diduga mengandung DNA babi.",
+          "Meski demikian, batas fungsi kit ini perlu dipahami dengan tepat. Deteksi DNA babi tidak sama dengan penetapan status halal suatu produk. Kit hanya memberi indikasi keberadaan DNA babi dalam sampel yang diuji. Penentuan halal tetap harus melalui proses sertifikasi resmi sesuai ketentuan yang berlaku. Dengan batasan itu, inovasi BRIN diposisikan sebagai alat bantu deteksi, bukan pengganti lembaga sertifikasi halal. Kesederhanaan pembacaan hasil melalui perubahan warna menjadi keunggulan utama kit ini untuk pemeriksaan awal, terutama di lokasi yang jauh dari laboratorium molekuler lengkap tetapi tetap membutuhkan kepastian cepat mengenai keberadaan DNA babi.",
+          "Sumber: BRIN dan Validnews."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kit-brin-deteksi-dna-babi.jpg"
+      },
       {
         "slug": "peneliti-indonesia-arus-antartika",
         "title": "Tiga Peneliti Indonesia Teliti Arus Laut Antartika dan Kaitannya dengan Nusantara",
@@ -1520,27 +1532,47 @@
           "Ke depan, karbon aktif dari limbah ranting teh ini berpeluang dikembangkan lebih lanjut menuju skala industri, terutama untuk instalasi penangkap karbon di pabrik dan pembangkit listrik. Pemanfaatan limbah perkebunan teh sebagai bahan baku juga membuka peluang ekonomi baru bagi daerah penghasil teh. Temuan ini menunjukkan bahwa riset yang berangkat dari limbah lokal dapat menghasilkan teknologi yang relevan dengan agenda global pengurangan emisi, sekaligus mengangkat peran peneliti perempuan Indonesia di panggung ilmu pengetahuan."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-karbon-aktif-limbah-teh.jpg"
-      },
-      {
-        "slug": "ekspedisi-antartika-selat-drake",
-        "title": "Ekspedisi Riset Indonesia Tembus Selat Drake, Tiba di Antartika",
-        "summary": "Tim BRIN, UGM, dan NASC Ukraina berlayar dengan kapal riset Noosfera dari Punta Arenas dan tiba di Pulau King George, Antartika, 4 Desember.",
-        "source": "BRIN",
-        "sourceUrl": "https://brin.go.id/news/131898/menembus-selat-drake-perjalanan-ekspedisi-riset-indonesia-menuju-antartika",
-        "time": "10 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 6,
-        "body": [
-          "Ekspedisi riset Indonesia berhasil menembus Selat Drake dan tiba di Antartika, sebuah pencapaian yang menandai langkah penting Indonesia dalam penelitian kawasan kutub. Tim ekspedisi berangkat dari Punta Arenas, Chile, dengan kapal riset Noosfera pada 1 Desember 2026, melintasi Selat Drake yang terkenal ganas, dan tiba di Pulau King George, Antartika, pada 4 Desember 2026. Kabar keberhasilan perjalanan ini disampaikan Badan Riset dan Inovasi Nasional atau BRIN melalui artikel yang terbit pada 9 Desember 2026.",
-          "Ekspedisi ini merupakan kerja sama tiga pihak, yakni BRIN, National Antarctic Scientific Center atau NASC Ukraina, dan Universitas Gadjah Mada. Kolaborasi lintas negara dan lintas lembaga ini menunjukkan bahwa penelitian Antartika membutuhkan kerja sama internasional, karena tidak ada satu lembaga pun yang bisa melakukannya sendirian. Kapal riset Noosfera milik Ukraina menjadi kendaraan utama tim, sementara para peneliti Indonesia dan Ukraina bekerja bersama di atas kapal dan di stasiun riset.",
-          "Tim Indonesia terdiri atas tiga peneliti dengan bidang keahlian yang berbeda. Dari BRIN, hadir Marfasran Hendrizan, Peneliti Ahli Madya pada Kelompok Riset Iklim dan Lingkungan Masa Lampau, PRIMA BRIN. Dari UGM, hadir dua peneliti, yakni Nugroho Imam Setiawan yang meneliti batuan metamorf, serta Esti Handini yang meneliti batuan vulkanik dan magmatik. Pembagian tugas ini menunjukkan bahwa ekspedisi tersebut tidak hanya meneliti satu aspek, melainkan memadukan kajian batuan, sedimen, dan iklim masa lampau.",
-          "Fokus utama riset ini adalah analisis inti sedimen laut untuk merekonstruksi perubahan oseanografi dan iklim masa lampau Antartika, serta kaitannya dengan Arus Lintas Indonesia atau Arlindo. Dengan mempelajari sedimen yang tersimpan di dasar laut sekitar Antartika, para peneliti berharap dapat memahami bagaimana iklim dan arus laut berubah dari masa ke masa, dan bagaimana perubahan itu berhubungan dengan arus laut yang melintasi perairan Indonesia. Temuan semacam ini penting, karena Arlindo memengaruhi iklim dan ekosistem laut Indonesia.",
-          "Sebelum berangkat, delegasi ekspedisi dilepas secara resmi oleh Kepala BRIN pada 24 November 2026 dan oleh Rektor UGM pada 19 November 2026. Pelepasan oleh dua pimpinan lembaga itu menegaskan dukungan institusional terhadap ekspedisi ini. Ke depan, hasil analisis sedimen dan batuan yang dibawa pulang tim akan diolah lebih lanjut di laboratorium, dan diharapkan menghasilkan publikasi ilmiah yang memperkuat posisi Indonesia dalam penelitian Antartika serta pemahaman tentang perubahan iklim global."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ekspedisi-antartika-selat-drake.jpg"
       }
     ],
     "Bencana": [
+      {
+        "slug": "bmkg-12-provinsi-siaga-selasa",
+        "title": "BMKG: 12 Provinsi Siaga Hujan Lebat Hari Ini, Bali hingga Jawa Timur",
+        "summary": "BMKG siagakan 12 provinsi hujan lebat Selasa, rob ancam pesisir.",
+        "source": "Arina.id",
+        "sourceUrl": "https://www.arina.id/berita/ar-x8nfb/bmkg-peringatkan-potensi-hujan-lebat-di-12-wilayah-pada-selasa-15-desember-2026",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG mengeluarkan peringatan dini cuaca untuk Selasa, 15 Desember 2026, dengan status Siaga berwarna oranye di 12 provinsi. Prakirawan BMKG Zen Putri menyampaikan wilayah tersebut berpotensi mengalami hujan lebat hingga sangat lebat pada hari ini. Peringatan itu menjadi perhatian utama karena cakupannya membentang dari Sumatra, Jawa, Bali, Nusa Tenggara Timur, Kalimantan, sampai Sulawesi Selatan.",
+          "Dua belas provinsi yang berstatus Siaga adalah Aceh, Kepulauan Bangka Belitung, Banten, Jawa Barat, Jawa Tengah, Daerah Istimewa Yogyakarta, Jawa Timur, Bali, Nusa Tenggara Timur, Kalimantan Barat, Kalimantan Tengah, dan Sulawesi Selatan. Di tingkat kabupaten dan kota, Bogor juga disebut masuk kategori Siaga. Status ini menunjukkan potensi hujan berada pada level yang perlu diantisipasi lebih serius oleh pemerintah daerah dan masyarakat setempat.",
+          "Selain wilayah Siaga, BMKG mencatat 24 provinsi lain berstatus Waspada dengan potensi hujan sedang hingga lebat. DKI Jakarta termasuk dalam kelompok Waspada tersebut. Artinya, hujan dengan intensitas berarti tidak hanya berpeluang terjadi di daerah yang berstatus oranye, tetapi juga menyebar luas di banyak wilayah Indonesia. Warga di daerah Waspada tetap diminta memperhatikan perkembangan prakiraan cuaca dan kondisi lingkungan sekitar.",
+          "Prospek cuaca beberapa hari ke depan juga belum menunjukkan tanda mereda secara menyeluruh. Untuk periode 15 sampai 17 Desember 2026, sebanyak 19 provinsi diprakirakan berada pada status Siaga. BMKG turut mengingatkan keberadaan awan cumulonimbus yang dapat menyertai hujan. Di perairan, gelombang setinggi 1,25 sampai 2,5 meter berpotensi terjadi, sementara banjir rob mengancam sejumlah pesisir di Jawa Tengah, Kalimantan Barat, Kalimantan Selatan, Kalimantan Timur, dan Nusa Tenggara Barat.",
+          "Hujan disertai petir juga berpotensi terjadi di Padang, Bandung, Mataram, Kupang, Banjarmasin, dan Merauke. Dengan kombinasi hujan lebat, petir, gelombang, dan banjir rob, masyarakat di wilayah terdampak perlu menyiapkan langkah antisipasi sejak pagi. Peringatan BMKG ini berlaku sebagai panduan kewaspadaan hari ini, sedangkan perkembangan berikutnya akan bergantung pada pembaruan prakiraan dan kondisi cuaca yang teramati di lapangan. Masyarakat di daerah Siaga dan Waspada diimbau tidak mengabaikan peringatan dini ini karena hujan lebat dapat datang bersama petir dan angin dari awan cumulonimbus, sedangkan warga pesisir perlu mewaspadai rob serta gelombang yang menyertai cuaca buruk tersebut.",
+          "Sumber: Arina, Aktualita, dan DariLaut."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-12-provinsi-siaga-selasa.jpg"
+      },
+      {
+        "slug": "air-bah-kintamani-tiga-tewas",
+        "title": "Air Bah Kintamani, Tiga Warga Tewas, Satu Anak Masih Dicari",
+        "summary": "Empat warga Songan B tersapu air bah, tiga meninggal satu anak dicari.",
+        "source": "Cakrawala Media",
+        "sourceUrl": "https://cakrawala.media/air-bah-kintamani-bangli-bali-tiga-meninggal-satu-anak-dicari/",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Bangli: Empat warga Banjar Batu Meyeh, Desa Songan B, Kecamatan Kintamani, Kabupaten Bangli, Bali, tersapu air bah saat berboncengan satu sepeda motor sepulang sekolah, Senin, 14 Desember 2026. Peristiwa itu terjadi di aliran Sungai Sangyang Bratan atau Jalan Rabat Beton. Arus air yang datang tiba-tiba menyeret motor beserta penumpangnya, dan tiga orang di antaranya kemudian ditemukan meninggal dunia, sedangkan satu anak masih dicari hingga Senin malam.",
+          "Korban meninggal adalah Wayan Kanten alias Jro Lanang, yang jenazahnya ditemukan di Pantai Tianyar Barat, Kubu, Karangasem, jauh dari lokasi awal kejadian. Dua korban lain, Kadek Suliani dan Ketut Arnawa, yang merupakan siswa SD 4 Songan, ditemukan tidak jauh dari lokasi tersapunya motor. Satu anak bernama Agus, berusia sekitar 11 tahun, belum ditemukan sampai Senin malam, sehingga pencarian menjadi fokus utama petugas dan warga.",
+          "Pencarian melibatkan sekitar 100 personel gabungan dari Polres Bangli, Polsek Kintamani, TNI, BPBD, PMI, dan warga setempat. Operasi pada Senin malam terpaksa dihentikan karena hari sudah gelap dan arus sungai masih deras, yang membahayakan keselamatan tim pencari. Pencarian dijadwalkan dilanjutkan Selasa pagi, 15 Desember 2026, bersama Basarnas Bali, dengan menyisir aliran sungai dan titik-titik yang diduga menjadi tempat korban tersangkut atau terbawa arus.",
+          "Keterangan mengenai jam kejadian dan usia para korban berbeda antarmedia. CNN Indonesia yang dikutip Cakrawala menyebut peristiwa terjadi sekitar pukul 10.00 WITA dengan usia korban 18, 10, dan 11 tahun. Sementara itu, rilis Polres Bangli menyebut kejadian sekitar pukul 13.00 WITA, dengan inisial korban KS berusia 9 tahun, KA 11 tahun, IWK 20 tahun, dan korban hilang IGA berusia 12 tahun. Perbedaan data itu masih menunggu penjelasan resmi agar identitas dan kronologi kejadian tercatat dengan tepat.",
+          "Tragedi di Kintamani ini kembali menunjukkan bahaya aliran sungai dan jalan rabat beton di kawasan pegunungan Bali saat air bah datang, terutama bagi anak sekolah yang melintas sepulang belajar. Warga di sekitar aliran sungai diimbau waspada ketika hujan turun di hulu, karena debit air bisa naik mendadak tanpa tanda yang jelas di lokasi. Keluarga korban dan warga Songan B kini menunggu hasil pencarian Selasa pagi, berharap Agus segera ditemukan, sementara aparat diminta mengevaluasi keamanan jalur yang dilalui warga dan pelajar di sekitar sungai tersebut.",
+          "Sumber: Cakrawala, Kabar Indo Raya, dan Media Polri."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/air-bah-kintamani-tiga-tewas.jpg"
+      },
       {
         "slug": "bmkg-13-wilayah-siaga-hujan-lebat-senin",
         "title": "BMKG: 13 Wilayah Siaga Hujan Lebat Senin Ini, Gelombang hingga 4 Meter",
@@ -1658,45 +1690,28 @@
           "Sumber: Swara Teritori, Perspektif.co.id, Kelompok.id."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/korban-sumatera-990-gugatan-bencana-nasional.jpg"
-      },
-      {
-        "slug": "gempa-m5-3-guncang-kepulauan-sangihe",
-        "title": "Gempa M5,3 Guncang Kepulauan Sangihe, Sulawesi Utara, Tidak Berpotensi Tsunami",
-        "summary": "Gempa M5,3 (diperbarui M5,2) guncang Kepulauan Sangihe Jumat 23.24 WIB; dirasakan hingga IV MMI, tidak berpotensi tsunami.",
-        "source": "BMKG",
-        "sourceUrl": "https://www.bmkg.go.id/gempabumi/20261211232746",
-        "time": "12 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Gempa bumi tektonik mengguncang Kepulauan Sangihe, Sulawesi Utara, pada Jumat malam, 11 Desember 2026. Gempa itu terjadi pukul 23.24.56 WIB atau 00.24 WITA pada Sabtu, 12 Desember, sehingga masih masuk dalam jendela pemberitaan pagi ini. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyatakan gempa tersebut tidak berpotensi tsunami, sehingga masyarakat diimbau tetap tenang dan tidak panik.",
-          "Berdasarkan analisis terbaru BMKG, gempa berkekuatan magnitudo 5,2 dengan kedalaman 76 kilometer dan episenter di laut, 89 kilometer timur laut Tahuna, pada koordinat 4,32 derajat Lintang Utara dan 125,88 derajat Bujur Timur. Pada rilis awal, gempa ini dilaporkan bermagnitudo 5,3 dengan kedalaman 43 kilometer dan jarak 92 kilometer timur laut Tahuna. Perbedaan angka itu terjadi karena BMKG memperbarui analisis setelah data yang lebih lengkap masuk, dan angka terbaru menjadi acuan yang dipakai.",
-          "Gempa ini dirasakan cukup kuat di sejumlah wilayah Kepulauan Sangihe. Skala intensitas IV MMI tercatat di Kepulauan Marore, Kendahe, dan Nusa Tabukan. Pada skala IV MMI, getaran dirasakan oleh banyak orang di dalam rumah, dan benda benda yang digantung dapat bergoyang. Hingga pukul 23.55 WIB, BMKG belum mencatat adanya gempa susulan setelah gempa utama tersebut.",
-          "BMKG menjelaskan gempa ini merupakan jenis gempa menengah yang terjadi akibat deformasi batuan di dalam Lempeng Laut Maluku, dengan mekanisme geser turun atau oblique normal. Episenter yang berada di laut dan kedalaman yang cukup dalam menjadi salah satu alasan gempa ini tidak berpotensi menimbulkan tsunami. Hingga rilis BMKG diterbitkan, belum ada laporan kerusakan maupun korban akibat gempa ini.",
-          "Gempa Sangihe terjadi di tengah kewaspadaan cuaca dan bencana di berbagai wilayah Indonesia. BMKG juga telah mengeluarkan peringatan hujan lebat untuk 23 wilayah pada Sabtu ini, dengan 14 provinsi berstatus siaga. Masyarakat di Kepulauan Sangihe dan wilayah sekitarnya diimbau tetap waspada terhadap kemungkinan gempa susulan, mengikuti informasi resmi dari BMKG, dan tidak mempercayai informasi yang tidak bersumber dari lembaga resmi."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-m5-3-guncang-kepulauan-sangihe.jpg"
-      },
-      {
-        "slug": "korban-bencana-sumatera-990-tewas",
-        "title": "Korban Banjir-Longsor Sumatera Tembus 990 Tewas, 222 Masih Hilang",
-        "summary": "Korban bencana Sumatera naik jadi 990 tewas (969 ke 990), 222 hilang; Aceh 407, Sumut 343, Sumbar 240; 498,7 ton bantuan masuk.",
-        "source": "Perspektif",
-        "sourceUrl": "https://perspektif.co.id/artikel/korban-tewas-bencana-sumatra-tembus-990-orang-222-jiwa-masih-dicari",
-        "time": "11 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 10,
-        "body": [
-          "Korban meninggal dunia akibat banjir dan longsor di Sumatera menembus 990 jiwa pada Kamis 11 Desember 2026. Angka itu naik dari 969 jiwa pada Rabu 10 Desember, setelah 21 jenazah baru ditemukan. Sementara itu, jumlah korban hilang justru turun dari 252 menjadi 222 jiwa setelah pemutakhiran data bersama pemerintah daerah. Jumlah pengungsi juga turun dari 894.501 menjadi 884.889 jiwa. Data terbaru ini disampaikan Kepala Pusat Data dan Informasi BNPB Abdul Muhari dalam konferensi pers yang disiarkan melalui kanal YouTube BNPB pada Kamis 11 Desember.",
-          "Rincian korban meninggal menunjukkan Aceh menjadi provinsi dengan jumlah korban terbanyak, yakni 407 jiwa. Di Aceh Utara, jumlah korban melonjak dari 128 menjadi 158 jiwa. Sumatera Utara mencatat 343 korban meninggal, dengan rincian Tapanuli Tengah 111 jiwa, Tapanuli Selatan 86 jiwa, dan Sibolga 54 jiwa. Sumatera Barat mencatat 240 korban meninggal. Dari 21 jenazah baru yang ditemukan, 16 berasal dari Aceh, 3 dari Sumatera Utara, dan 2 dari Sumatera Barat. Jenazah-jenazah itu masih dalam proses identifikasi.",
-          "Progresi angka korban menunjukkan bencana ini terus bertambah dalam beberapa hari terakhir. Pada 8 Desember, korban meninggal tercatat 961 jiwa, lalu naik menjadi 969 jiwa pada 10 Desember, dan kini 990 jiwa pada 11 Desember. Pemicu bencana ini adalah hujan ekstrem yang dipicu Siklon Senyar sejak 22 November. Hujan deras yang berlangsung lama membuat sungai meluap dan tanah di lereng-lereng bukit longsor, menghantam permukiman di tiga provinsi sekaligus. Sejak 28 November, sebanyak 498,7 ton bantuan sudah masuk ke daerah terdampak.",
-          "Turunnya jumlah korban hilang dari 252 menjadi 222 jiwa memberi sedikit kabar baik di tengah angka korban meninggal yang terus naik. Penurunan itu terjadi setelah pendataan bersama pemerintah daerah, yang memastikan sebagian orang yang sebelumnya tercatat hilang ternyata sudah ditemukan dalam keadaan selamat atau sudah teridentifikasi. Namun jumlah pengungsi yang masih mencapai 884.889 jiwa menunjukkan bahwa dampak bencana ini masih sangat luas, dengan ratusan ribu warga yang belum bisa kembali ke rumah mereka.",
-          "Ke depan, pencarian terhadap 222 korban hilang masih terus dilakukan, sementara distribusi bantuan dan pemulihan daerah terdampak menjadi pekerjaan besar berikutnya. Pemerintah daerah bersama BNPB harus memastikan kebutuhan pengungsi terpenuhi, mulai dari makanan, air bersih, hingga tempat tinggal sementara. Pemulihan infrastruktur yang rusak akibat banjir dan longsor juga akan membutuhkan waktu lama. Bagi warga di tiga provinsi terdampak, angka 990 jiwa bukan sekadar statistik, melainkan duka yang masih terus dirasakan di banyak keluarga."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/korban-bencana-sumatera-990-tewas.jpg"
       }
     ],
     "Peristiwa": [
+      {
+        "slug": "tabrakan-beruntun-pantura-brebes",
+        "title": "Tabrakan Beruntun Lima Kendaraan di Pantura Brebes, Satu Tewas 13 Luka",
+        "summary": "Lima kendaraan terlibat di Pantura Tengguli Brebes.",
+        "source": "PanturaNews",
+        "sourceUrl": "https://panturanews.com/index.php/panturanews/baca/268372",
+        "time": "15 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "body": [
+          "Tabrakan beruntun melibatkan lima kendaraan terjadi di jalur Pantura, Desa Tengguli, Kecamatan Tanjung, Kabupaten Brebes, Jawa Tengah, pada Senin pagi, 14 Desember 2026. Kecelakaan tersebut menyebabkan satu orang meninggal dunia dan 13 orang lainnya mengalami luka-luka. Korban luka termasuk pekerja dan penumpang truk yang terlibat dalam rangkaian tabrakan di jalur padat Pantura itu.",
+          "Lima kendaraan yang terlibat terdiri dari truk Colt Diesel, satu truk lain, sepeda motor Yamaha Gear, Yamaha Byson, dan Honda Beat. Komposisi kendaraan yang beragam menunjukkan tabrakan tidak hanya melibatkan sesama kendaraan besar, tetapi juga pengendara sepeda motor yang berada di sekitar lokasi. Benturan beruntun membuat sejumlah korban harus mendapatkan penanganan, sementara petugas melakukan pendataan di tempat kejadian perkara.",
+          "Berdasarkan kronologi awal kepolisian, peristiwa bermula ketika sepeda motor Honda Beat hendak menyeberang. Pada saat itu, Honda Beat ditabrak truk Colt Diesel yang melaju dari arah timur ke barat. Tabrakan pertama tersebut kemudian memicu rangkaian benturan beruntun yang melibatkan kendaraan lain di lokasi. Kronologi ini masih bersifat awal dan menjadi bahan pendalaman petugas dalam olah tempat kejadian perkara.",
+          "Kepala Pos Penegakan Hukum Tanjung Satuan Lalu Lintas Polres Brebes, Aipda Teguh Budi Santoso, menyampaikan pendataan korban dan olah tempat kejadian perkara masih berjalan. Saat berita diterbitkan, identitas para korban masih dalam proses pendataan. Karena itu, rincian mengenai korban meninggal dan korban luka belum dapat disampaikan secara lengkap sampai proses identifikasi serta pencatatan petugas selesai dilakukan.",
+          "Kecelakaan di jalur Pantura kembali menunjukkan risiko tinggi pada ruas jalan yang dilalui kendaraan besar dan sepeda motor secara bersamaan, terutama di titik penyeberangan. Polisi masih mengumpulkan keterangan dan memeriksa kondisi di lokasi untuk memastikan urutan kejadian serta penyebab pastinya. Hasil pendataan korban dan olah tempat kejadian perkara akan menjadi dasar kelanjutan penanganan kasus tabrakan beruntun tersebut. Pengguna jalan yang melintasi Pantura Brebes diimbau meningkatkan kewaspadaan di titik penyeberangan, menjaga jarak aman, dan memperhatikan kendaraan besar yang melaju, sembari menunggu hasil pendataan resmi kepolisian mengenai seluruh korban kecelakaan ini.",
+          "Sumber: PanturaNews, Dinamika News, dan Media Rotasi."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tabrakan-beruntun-pantura-brebes.jpg"
+      },
       {
         "slug": "helikopter-tni-rancabali-enam-gugur",
         "title": "Helikopter TNI AD Jatuh di Rancabali, Enam Prajurit Gugur, Satu Luka",
@@ -1828,24 +1843,6 @@
           "Kasus ini menambah daftar panjang kekerasan di Yahukimo dan menjadi ujian bagi upaya penegakan hukum di Papua Pegunungan. Desakan agar Komnas HAM menyelidiki secara independen menunjukkan bahwa publik menuntut kejelasan tentang siapa pelaku sebenarnya dan bagaimana proses hukumnya berjalan. Ke depan, hasil penyelidikan independen dan proses pengejaran aparat akan menentukan apakah kasus ini berujung pada penangkapan pelaku dan keadilan bagi keluarga ketiga korban."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/keb-akui-bunuh-3-jemaat-yahukimo.jpg"
-      },
-      {
-        "slug": "198-warga-sumut-pulang-dari-wamena",
-        "title": "198 Warga Sumut Pulang dari Wamena, 282 Warga Jatim Dijemput Khofifah",
-        "summary": "198 warga Sumut tiba di Silangit dari Wamena; 282 warga Jatim dijadwalkan pulang, dijemput Gubernur Khofifah dari Jayapura.",
-        "source": "Diskominfo Sumut",
-        "sourceUrl": "https://diskominfo.sumutprov.go.id/page/berita/tiba-di-sumut-198-warga-korban-kerusuhan-wamena-disambut-langsung-gubernur-bobby-nasution",
-        "time": "11 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "198 warga Sumatera Utara tiba di Bandara Silangit, Siborong-borong, Kabupaten Tapanuli Utara, pada Kamis 10 Desember 2026, setelah dipulangkan dari Wamena, Papua Pegunungan. Mereka disambut langsung oleh Gubernur Sumatera Utara Bobby Nasution setibanya di bandara. Para warga ini berasal dari enam daerah, yakni Tapanuli Utara, Toba, Samosir, Tapanuli Tengah, Humbang Hasundutan, dan Dairi. Kepulangan mereka menjadi bagian dari proses evakuasi warga perantau yang terdampak kerusuhan di Wamena.",
-          "Rute pemulangan ditempuh dalam dua tahap. Dari Wamena, para warga lebih dulu dibawa ke Jayapura dan ditampung di Sentani sejak 8 Desember, menggunakan pesawat Hercules dan pesawat komersial. Dari Jayapura, mereka diterbangkan ke Bandara Silangit dengan pesawat Lion Air nomor penerbangan JT739 yang berangkat pukul 06.00 WIT. Skema bertahap ini ditempuh karena akses langsung dari Wamena terbatas, sehingga Jayapura menjadi titik kumpul sebelum para warga diterbangkan ke daerah asal masing-masing.",
-          "Sementara itu, 282 warga Jawa Timur dijadwalkan menyusul pulang dari Wamena. Rinciannya, 150 orang diangkut dengan pesawat Hercules dari Wamena ke Jayapura, sedangkan 132 orang lainnya diterbangkan dengan Sriwijaya Air menuju Bandara Juanda. Gubernur Jawa Timur Khofifah Indar Parawansa dijadwalkan melepas rombongan tersebut dari Jayapura pada Jumat 11 Desember pukul 05.00 WIT. Sebelumnya, 50 warga Jawa Timur sudah lebih dulu pulang pada 9 Desember dengan pesawat Hercules menuju Lanud Abdulrachman Saleh, Malang.",
-          "Proses pemulangan ini melibatkan koordinasi pemerintah daerah asal, pemerintah daerah di Papua, dan aparat keamanan. Penampungan sementara di Sentani menjadi simpul penting agar para warga yang datang dari Wamena bisa didata dan diatur keberangkatannya secara tertib. Kehadiran gubernur di bandara tujuan juga menjadi penanda bahwa pemerintah daerah asal mengambil tanggung jawab langsung atas warganya yang terdampak, termasuk memastikan mereka tiba dengan selamat dan bisa segera kembali ke keluarga masing-masing.",
-          "Perlu dicatat bahwa angka-angka pendataan pengungsi yang beredar berbeda-beda karena tanggal dan cakupan pendataannya berbeda, sehingga tidak bisa dijumlahkan begitu saja. Pemerintah Kabupaten Jayawijaya mencatat 14.855 pengungsi terdaftar per 9 Desember, sementara data Polri per 4 Desember mencatat 11.111 pengungsi. Perbedaan itu menunjukkan bahwa pendataan di lapangan terus bergerak seiring proses evakuasi yang berjalan. Ke depan, pemulangan warga dari Wamena diperkirakan masih berlanjut, dan pemerintah daerah diharapkan terus memantau kondisi warganya hingga seluruh proses evakuasi selesai."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/198-warga-sumut-pulang-dari-wamena.jpg"
       }
     ]
   },

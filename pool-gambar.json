@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:45:40",
+  "generated": "2026-12-14T21:36:36",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -985,6 +985,12 @@
           "source_slug": "bmkg-13-wilayah-siaga-hujan-lebat-senin",
           "first_used": "2026-12-14",
           "last_used": "2026-12-14"
+        },
+        {
+          "file": "bmkg-12-provinsi-siaga-selasa.jpg",
+          "source_slug": "bmkg-12-provinsi-siaga-selasa",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
         }
       ]
     },
@@ -1079,6 +1085,12 @@
           "source_slug": "persib-comeback-3-1-tavares-dipecat",
           "first_used": "2026-12-07",
           "last_used": "2026-12-07"
+        },
+        {
+          "file": "persib-bungkam-pss-4-2-gbla.jpg",
+          "source_slug": "persib-bungkam-pss-4-2-gbla",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
         }
       ]
     },
@@ -1123,7 +1135,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-14"
+          "last_used": "2026-12-15"
         }
       ]
     },
@@ -12596,6 +12608,46 @@
       "file": "xiaomi-ai-glasses-pro-kamera-50mp.jpg",
       "title": "Xiaomi AI Glasses Pro Berkamera 50 MP Video 4K, Belum Dipastikan Masuk Indonesia",
       "first_used": "2026-12-14"
+    },
+    "adly-fairuz-ditahan-dpo-bandar": {
+      "file": "adly-fairuz-ditahan-dpo-bandar.jpg",
+      "title": "Adly Fairuz Ditahan, Diduga Siapkan Rp10,5 Miliar Hapus DPO Bandar Narkoba",
+      "first_used": "2026-12-15"
+    },
+    "persib-bungkam-pss-4-2-gbla": {
+      "file": "persib-bungkam-pss-4-2-gbla.jpg",
+      "title": "Drama Enam Gol di GBLA, Persib Bungkam 10 Pemain PSS 4-2",
+      "first_used": "2026-12-15"
+    },
+    "air-bah-kintamani-tiga-tewas": {
+      "file": "air-bah-kintamani-tiga-tewas.jpg",
+      "title": "Air Bah Kintamani, Tiga Warga Tewas, Satu Anak Masih Dicari",
+      "first_used": "2026-12-15"
+    },
+    "dua-jaringan-narkoba-rp452-triliun": {
+      "file": "dua-jaringan-narkoba-rp452-triliun.jpg",
+      "title": "Dua Jaringan Narkoba Dibongkar, Perputaran Uang Rp4,52 Triliun",
+      "first_used": "2026-12-15"
+    },
+    "bmkg-12-provinsi-siaga-selasa": {
+      "file": "bmkg-12-provinsi-siaga-selasa.jpg",
+      "title": "BMKG: 12 Provinsi Siaga Hujan Lebat Hari Ini, Bali hingga Jawa Timur",
+      "first_used": "2026-12-15"
+    },
+    "pigai-usul-tiga-wakil-presiden": {
+      "file": "pigai-usul-tiga-wakil-presiden.jpg",
+      "title": "Menteri HAM Pigai Usul Indonesia Punya Tiga Wakil Presiden",
+      "first_used": "2026-12-15"
+    },
+    "nataru-12778-juta-perjalanan": {
+      "file": "nataru-12778-juta-perjalanan.jpg",
+      "title": "127,78 Juta Orang Diprediksi Bepergian saat Nataru, Diskon Angkutan Rp883 Miliar",
+      "first_used": "2026-12-15"
+    },
+    "biznet-gio-cloud-gangguan-seharian": {
+      "file": "biznet-gio-cloud-gangguan-seharian.jpg",
+      "title": "Biznet Gio Cloud Gangguan Seharian, Senin Malam 12 Insiden Masih Aktif",
+      "first_used": "2026-12-15"
     }
   }
 }
