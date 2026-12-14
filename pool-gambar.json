@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T12:42:52",
+  "generated": "2026-12-14T16:00:47",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9351,6 +9351,19 @@
           "source_slug": "unduhan-gta-6-pc-palsu-menyebar-malware-pencuri-kata-sandi",
           "first_used": "2026-12-14",
           "last_used": "2026-12-14"
+        }
+      ]
+    },
+    "masa sanggah administrasi cpns": {
+      "aliases": [
+        "masa sanggah administrasi cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/masa-sanggah-administrasi-cara-mengajukan-sanggahan-yang-benar.jpg",
+          "source_slug": "masa-sanggah-administrasi-cara-mengajukan-sanggahan-yang-benar",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
         }
       ]
     }
