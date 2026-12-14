@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T00:03:51",
+  "generated": "2026-12-14T08:00:43",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9323,6 +9323,19 @@
         {
           "file": "img/pool/pas-foto-dan-ktp-untuk-pendaftaran-cpns-ketentuan-yang-sering-diabaikan.jpg",
           "source_slug": "pas-foto-dan-ktp-untuk-pendaftaran-cpns-ketentuan-yang-sering-diabaikan",
+          "first_used": "2026-12-14",
+          "last_used": "2026-12-14"
+        }
+      ]
+    },
+    "surat-lamaran-cpns": {
+      "aliases": [
+        "surat-lamaran-cpns"
+      ],
+      "images": [
+        {
+          "file": "surat-lamaran-dan-surat-pernyataan-cpns-cara-menulisnya.jpg",
+          "source_slug": "surat-lamaran-dan-surat-pernyataan-cpns-cara-menulisnya",
           "first_used": "2026-12-14",
           "last_used": "2026-12-14"
         }
