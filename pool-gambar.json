@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T16:01:58",
+  "generated": "2026-12-15T23:56:07",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9477,6 +9477,32 @@
         {
           "file": "img/pool/rencana-belajar-cpns-30-hari-untuk-pekerja.jpg",
           "source_slug": "rencana-belajar-cpns-30-hari-untuk-pekerja",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "pesan singkat bahasa inggris sopan": {
+      "aliases": [
+        "pesan singkat bahasa inggris sopan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-menulis-pesan-singkat-bahasa-inggris-yang-sopan.jpg",
+          "source_slug": "cara-menulis-pesan-singkat-bahasa-inggris-yang-sopan",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "memilih foto terbaik jepretan": {
+      "aliases": [
+        "memilih foto terbaik jepretan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memilih-foto-terbaik-dari-puluhan-jepretan-yang-sama.jpg",
+          "source_slug": "cara-memilih-foto-terbaik-dari-puluhan-jepretan-yang-sama",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
         }
