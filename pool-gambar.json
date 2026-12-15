@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:43:26",
+  "generated": "2026-12-15T16:01:58",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9466,6 +9466,19 @@
           "source_slug": "gta-6-dilarang-di-irak-penjual-terancam-denda-30-juta-dinar",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "rencana belajar cpns pekerja": {
+      "aliases": [
+        "rencana belajar cpns pekerja"
+      ],
+      "images": [
+        {
+          "file": "img/pool/rencana-belajar-cpns-30-hari-untuk-pekerja.jpg",
+          "source_slug": "rencana-belajar-cpns-30-hari-untuk-pekerja",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     }
