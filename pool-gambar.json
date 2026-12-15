@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:12:27",
+  "generated": "2026-12-15T12:43:26",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9451,6 +9451,19 @@
         {
           "file": "cara-memeriksa-status-pendaftaran-di-sscasn.jpg",
           "source_slug": "cara-memeriksa-status-pendaftaran-di-sscasn",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "gta 6 dilarang irak": {
+      "aliases": [
+        "gta 6 dilarang irak"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-dilarang-di-irak-penjual-terancam-denda-30-juta-dinar.jpg",
+          "source_slug": "gta-6-dilarang-di-irak-penjual-terancam-denda-30-juta-dinar",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
         }
