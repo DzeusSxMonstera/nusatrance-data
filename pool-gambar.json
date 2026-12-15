@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T08:01:00",
+  "generated": "2026-12-15T10:12:27",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -270,6 +270,12 @@
           "source_slug": "ihsg-anjlok-rupiah-18408",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "rupiah-18419-ihsg-rdg-bi.jpg",
+          "source_slug": "rupiah-18419-ihsg-rdg-bi",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
         }
       ]
     },
@@ -876,6 +882,12 @@
           "source_slug": "korban-bencana-sumatera-990-tewas",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
+        },
+        {
+          "file": "banjir-jakarta-35-rt-ciliwung.jpg",
+          "source_slug": "banjir-jakarta-35-rt-ciliwung",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
         }
       ]
     },
@@ -12699,6 +12711,46 @@
     "biznet-gio-cloud-gangguan-seharian": {
       "file": "biznet-gio-cloud-gangguan-seharian.jpg",
       "title": "Biznet Gio Cloud Gangguan Seharian, Senin Malam 12 Insiden Masih Aktif",
+      "first_used": "2026-12-15"
+    },
+    "amran-tolak-rompi-antipeluru-wamena": {
+      "file": "amran-tolak-rompi-antipeluru-wamena.jpg",
+      "title": "Wapres Amran Tolak Rompi Antipeluru di Wamena, Pemulihan Butuh Rp790 Miliar",
+      "first_used": "2026-12-15"
+    },
+    "12-polisi-diduga-bekingi-maboy": {
+      "file": "12-polisi-diduga-bekingi-maboy.jpg",
+      "title": "12 Polisi Diduga Bekingi Bandar Maboy, Diperiksa Bareskrim sebagai Saksi",
+      "first_used": "2026-12-15"
+    },
+    "279-wna-judol-hayam-wuruk-kejaksaan": {
+      "file": "279-wna-judol-hayam-wuruk-kejaksaan.jpg",
+      "title": "279 WNA Sindikat Judi Online Dilimpahkan ke Kejaksaan, Perputaran Rp489 Miliar",
+      "first_used": "2026-12-15"
+    },
+    "demo-papua-pbb-19-polisi-terluka": {
+      "file": "demo-papua-pbb-19-polisi-terluka.jpg",
+      "title": "Demo Papua di Kantor PBB Berakhir Ricuh, 19 Polisi Terluka, Massa Bubar",
+      "first_used": "2026-12-15"
+    },
+    "banjir-jakarta-35-rt-ciliwung": {
+      "file": "banjir-jakarta-35-rt-ciliwung.jpg",
+      "title": "Banjir Ciliwung Rendam 35 RT Jakarta, Air Tertinggi 1,4 Meter di Cawang",
+      "first_used": "2026-12-15"
+    },
+    "rupiah-18419-ihsg-rdg-bi": {
+      "file": "rupiah-18419-ihsg-rdg-bi.jpg",
+      "title": "Rupiah Rp18.419, IHSG Turun Dua Hari, Pasar Menanti Keputusan BI",
+      "first_used": "2026-12-15"
+    },
+    "dewa-united-puncak-pekan-14": {
+      "file": "dewa-united-puncak-pekan-14.jpg",
+      "title": "Dewa United Kudeta Puncak, Persija Tempel Satu Poin di Pekan 14",
+      "first_used": "2026-12-15"
+    },
+    "nct-wish-hut-transmedia-malam-ini": {
+      "file": "nct-wish-hut-transmedia-malam-ini.jpg",
+      "title": "Malam Ini NCT Wish Tampil di HUT ke-25 Transmedia, Siaran Langsung 19.00 WIB",
       "first_used": "2026-12-15"
     }
   }
