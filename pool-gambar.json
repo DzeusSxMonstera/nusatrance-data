@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:55:53",
+  "generated": "2026-12-15T00:03:27",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9413,6 +9413,19 @@
         {
           "file": "img/pool/kesalahan-umum-saat-memotret-dengan-hp-dan-cara-memperbaikinya.jpg",
           "source_slug": "kesalahan-umum-saat-memotret-dengan-hp-dan-cara-memperbaikinya",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "gagal-administrasi-cpns": {
+      "aliases": [
+        "gagal-administrasi-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gagal-administrasi-apa-yang-bisa-dilakukan-dan-apa-yang-tidak.jpg",
+          "source_slug": "gagal-administrasi-apa-yang-bisa-dilakukan-dan-apa-yang-tidak",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
         }
