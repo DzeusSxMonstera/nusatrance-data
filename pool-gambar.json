@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T00:03:27",
+  "generated": "2026-12-15T08:01:00",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9426,6 +9426,19 @@
         {
           "file": "img/pool/gagal-administrasi-apa-yang-bisa-dilakukan-dan-apa-yang-tidak.jpg",
           "source_slug": "gagal-administrasi-apa-yang-bisa-dilakukan-dan-apa-yang-tidak",
+          "first_used": "2026-12-15",
+          "last_used": "2026-12-15"
+        }
+      ]
+    },
+    "SSCASN": {
+      "aliases": [
+        "sscasn"
+      ],
+      "images": [
+        {
+          "file": "cara-memeriksa-status-pendaftaran-di-sscasn.jpg",
+          "source_slug": "cara-memeriksa-status-pendaftaran-di-sscasn",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
         }
