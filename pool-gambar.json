@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:43:16",
+  "generated": "2026-12-16T08:02:32",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9707,6 +9707,19 @@
         {
           "file": "img/pool/belum-ada-dlc-mode-online-dan-versi-pc-gta-6-yang-diumumkan.jpg",
           "source_slug": "belum-ada-dlc-mode-online-dan-versi-pc-gta-6-yang-diumumkan",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "membagi waktu skd cpns": {
+      "aliases": [
+        "membagi waktu skd cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-membagi-waktu-100-menit-untuk-110-soal-skd-cpns.jpg",
+          "source_slug": "cara-membagi-waktu-100-menit-untuk-110-soal-skd-cpns",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
         }
