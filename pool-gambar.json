@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:44:19",
+  "generated": "2026-12-16T21:35:21",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -140,6 +140,12 @@
           "source_slug": "makar-tiga-tersangka-baru-total-sembilan",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        },
+        {
+          "file": "makar-lingkar-istana-diperiksa.jpg",
+          "source_slug": "makar-lingkar-istana-diperiksa",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -906,6 +912,18 @@
           "source_slug": "korban-keempat-kintamani-ditemukan",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        },
+        {
+          "file": "banjir-jaksel-kali-krukut-130cm.jpg",
+          "source_slug": "banjir-jaksel-kali-krukut-130cm",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        },
+        {
+          "file": "longsor-parungkuda-ka-pangrango.jpg",
+          "source_slug": "longsor-parungkuda-ka-pangrango",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -1177,7 +1195,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-16"
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -5104,6 +5122,12 @@
           "source_slug": "sidang-silva-malang-terbuka",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        },
+        {
+          "file": "dpr-paripurna-ruu-pidana-mati-aceh.jpg",
+          "source_slug": "dpr-paripurna-ruu-pidana-mati-aceh",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -5175,7 +5199,7 @@
           "file": "xlsmart-5g.jpg",
           "source_slug": "xlsmart-5g",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -13139,6 +13163,46 @@
       "file": "kpk-geledah-afiliasi-djarum.jpg",
       "title": "KPK Buka Peluang Geledah Afiliasi Djarum Lain, Petinggi Mangkir Tetap Dipanggil ke Jakarta",
       "first_used": "2026-12-16"
+    },
+    "makar-lingkar-istana-diperiksa": {
+      "file": "makar-lingkar-istana-diperiksa.jpg",
+      "title": "Lima Orang Lingkar Istana Diperiksa Kasus Dugaan Makar, Puan Yakin Penyidikan Transparan",
+      "first_used": "2026-12-17"
+    },
+    "banjir-jaksel-kali-krukut-130cm": {
+      "file": "banjir-jaksel-kali-krukut-130cm.jpg",
+      "title": "Kali Krukut Meluap, Enam RT di Jakarta Selatan Terendam hingga 130 Sentimeter",
+      "first_used": "2026-12-17"
+    },
+    "bhayangkara-kalah-sada-cruzeiro": {
+      "file": "bhayangkara-kalah-sada-cruzeiro.jpg",
+      "title": "Bhayangkara Presisi Kalah 0-3 dari Sada Cruzeiro, Farhan Halim Cetak 14 Poin",
+      "first_used": "2026-12-17"
+    },
+    "umk-bekasi-tertinggi-jabodetabek-2027": {
+      "file": "umk-bekasi-tertinggi-jabodetabek-2027.jpg",
+      "title": "UMK Kota Bekasi Tertinggi di Jabodetabek 2027, Rp6,48 Juta per Bulan",
+      "first_used": "2026-12-17"
+    },
+    "kowani-yenny-wahid-saling-lapor": {
+      "file": "kowani-yenny-wahid-saling-lapor.jpg",
+      "title": "Polisi Usut Dugaan Kekerasan di Kantor Kowani, Kubu Yenny Wahid dan Nannie Saling Lapor",
+      "first_used": "2026-12-17"
+    },
+    "dpr-paripurna-ruu-pidana-mati-aceh": {
+      "file": "dpr-paripurna-ruu-pidana-mati-aceh.jpg",
+      "title": "DPR Jadwalkan Pengesahan RUU Pidana Mati dan Pemerintahan Aceh Hari Ini",
+      "first_used": "2026-12-17"
+    },
+    "longsor-parungkuda-ka-pangrango": {
+      "file": "longsor-parungkuda-ka-pangrango.jpg",
+      "title": "Penanganan Longsor Rel Parungkuda Selesai, Perjalanan KA Pangrango Kembali Normal",
+      "first_used": "2026-12-17"
+    },
+    "avengers-doomsday-presale-review": {
+      "file": "avengers-doomsday-presale-review.jpg",
+      "title": "Avengers Doomsday, Presale Tembus Satu Juta Tiket di Indonesia, Review Awal Beragam",
+      "first_used": "2026-12-17"
     }
   }
 }
