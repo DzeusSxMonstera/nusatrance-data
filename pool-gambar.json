@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T16:01:09",
+  "generated": "2026-12-16T20:44:19",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -3432,6 +3432,12 @@
           "source_slug": "hampir-tiga-pekan-setelah-rilis-gta-6-terus-memecahkan-rekor",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "gta-6-pimpin-nominasi-new-york-game-awards-2027-delapan-tempat-enam-kategori.jpg",
+          "source_slug": "gta-6-pimpin-nominasi-new-york-game-awards-2027-delapan-tempat-enam-kategori",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
