@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:03:16",
+  "generated": "2026-12-16T04:43:16",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9694,6 +9694,19 @@
         {
           "file": "img/pool/rencana-belajar-cpns-90-hari-dari-nol.jpg",
           "source_slug": "rencana-belajar-cpns-90-hari-dari-nol",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "gta 6 dlc online pc": {
+      "aliases": [
+        "gta 6 dlc online pc"
+      ],
+      "images": [
+        {
+          "file": "img/pool/belum-ada-dlc-mode-online-dan-versi-pc-gta-6-yang-diumumkan.jpg",
+          "source_slug": "belum-ada-dlc-mode-online-dan-versi-pc-gta-6-yang-diumumkan",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
         }
