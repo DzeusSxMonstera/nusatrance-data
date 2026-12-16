@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:56:07",
+  "generated": "2026-12-16T00:04:07",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9503,6 +9503,19 @@
         {
           "file": "img/pool/cara-memilih-foto-terbaik-dari-puluhan-jepretan-yang-sama.jpg",
           "source_slug": "cara-memilih-foto-terbaik-dari-puluhan-jepretan-yang-sama",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "rencana belajar cpns 90 hari": {
+      "aliases": [
+        "rencana belajar cpns 90 hari"
+      ],
+      "images": [
+        {
+          "file": "img/pool/rencana-belajar-cpns-90-hari-dari-nol.jpg",
+          "source_slug": "rencana-belajar-cpns-90-hari-dari-nol",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
         }
