@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:04:07",
+  "generated": "2026-12-16T00:03:16",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -134,6 +134,12 @@
           "source_slug": "survei-pesanan-dugaan-makar",
           "first_used": "2026-12-09",
           "last_used": "2026-12-09"
+        },
+        {
+          "file": "makar-tiga-tersangka-baru-total-sembilan.jpg",
+          "source_slug": "makar-tiga-tersangka-baru-total-sembilan",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -276,6 +282,12 @@
           "source_slug": "rupiah-18419-ihsg-rdg-bi",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
+        },
+        {
+          "file": "img/pool/ihsg-5120-rupiah-rekor-lemah-bi.jpg",
+          "source_slug": "ihsg-5120-rupiah-rekor-lemah-bi",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -888,6 +900,12 @@
           "source_slug": "banjir-jakarta-35-rt-ciliwung",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
+        },
+        {
+          "file": "korban-keempat-kintamani-ditemukan.jpg",
+          "source_slug": "korban-keempat-kintamani-ditemukan",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -1003,6 +1021,12 @@
           "source_slug": "bmkg-12-provinsi-siaga-selasa",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
+        },
+        {
+          "file": "img/pool/bmkg-13-provinsi-siaga-rabu.jpg",
+          "source_slug": "bmkg-13-provinsi-siaga-rabu",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -1147,7 +1171,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-15"
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -2131,6 +2155,12 @@
           "source_slug": "whatsapp-travel-esim",
           "first_used": "2026-12-01",
           "last_used": "2026-12-01"
+        },
+        {
+          "file": "img/pool/whatsapp-blokir-ai-pesaing.jpg",
+          "source_slug": "whatsapp-blokir-ai-pesaing",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -5056,6 +5086,12 @@
           "source_slug": "dpr-sahkan-uu-statistik-baru",
           "first_used": "2026-12-08",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "sidang-silva-malang-terbuka.jpg",
+          "source_slug": "sidang-silva-malang-terbuka",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -5245,6 +5281,12 @@
           "source_slug": "kpk-dalami-djarum",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "img/pool/kpk-geledah-enam-perusahaan-djarum.jpg",
+          "source_slug": "kpk-geledah-enam-perusahaan-djarum",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -7589,6 +7631,12 @@
           "source_slug": "bsu-2026",
           "first_used": "2026-12-08",
           "last_used": "2026-12-08"
+        },
+        {
+          "file": "img/pool/bsu-rp600-ribu-cair-bertahap.jpg",
+          "source_slug": "bsu-rp600-ribu-cair-bertahap",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
         }
       ]
     },
@@ -9477,6 +9525,136 @@
         {
           "file": "img/pool/rencana-belajar-cpns-30-hari-untuk-pekerja.jpg",
           "source_slug": "rencana-belajar-cpns-30-hari-untuk-pekerja",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "Sade": {
+      "aliases": [
+        "sade"
+      ],
+      "images": [
+        {
+          "file": "img/pool/desa-sade-dibuka-kembali-museum-vr.jpg",
+          "source_slug": "desa-sade-dibuka-kembali-museum-vr",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "LelangHijau": {
+      "aliases": [
+        "lelanghijau"
+      ],
+      "images": [
+        {
+          "file": "img/pool/brin-lelang-hijau-spesies-baru.jpg",
+          "source_slug": "brin-lelang-hijau-spesies-baru",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "Tangerang": {
+      "aliases": [
+        "tangerang"
+      ],
+      "images": [
+        {
+          "file": "img/pool/banjir-17-desa-tangerang.jpg",
+          "source_slug": "banjir-17-desa-tangerang",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "PidanaMati": {
+      "aliases": [
+        "pidanamati"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ruu-pidana-mati-paripurna-17-desember.jpg",
+          "source_slug": "ruu-pidana-mati-paripurna-17-desember",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "NCTWish": {
+      "aliases": [
+        "nctwish"
+      ],
+      "images": [
+        {
+          "file": "img/pool/nct-wish-oncom-gondrong-hut-transmedia.jpg",
+          "source_slug": "nct-wish-oncom-gondrong-hut-transmedia",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "Reno17": {
+      "aliases": [
+        "reno17"
+      ],
+      "images": [
+        {
+          "file": "img/pool/oppo-reno-17-preorder-indonesia.jpg",
+          "source_slug": "oppo-reno-17-preorder-indonesia",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "BUMANTARA": {
+      "aliases": [
+        "bumantara"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bumantara-chicago-prasejarah.jpg",
+          "source_slug": "bumantara-chicago-prasejarah",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "LAMP": {
+      "aliases": [
+        "lamp"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kit-lamp-deteksi-dna-babi.jpg",
+          "source_slug": "kit-lamp-deteksi-dna-babi",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "MotorListrik": {
+      "aliases": [
+        "motorlistrik"
+      ],
+      "images": [
+        {
+          "file": "img/pool/sidang-motor-listrik-bgn-hari-ini.jpg",
+          "source_slug": "sidang-motor-listrik-bgn-hari-ini",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "Boltara": {
+      "aliases": [
+        "boltara"
+      ],
+      "images": [
+        {
+          "file": "img/pool/hiv-boltara-43-kasus.jpg",
+          "source_slug": "hiv-boltara-43-kasus",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
         }
@@ -12817,6 +12995,46 @@
       "file": "nct-wish-hut-transmedia-malam-ini.jpg",
       "title": "Malam Ini NCT Wish Tampil di HUT ke-25 Transmedia, Siaran Langsung 19.00 WIB",
       "first_used": "2026-12-15"
+    },
+    "makar-tiga-tersangka-baru-total-sembilan": {
+      "file": "makar-tiga-tersangka-baru-total-sembilan.jpg",
+      "title": "Bareskrim Tetapkan 3 Perwira Polri Tersangka Baru Dugaan Makar, Total 9 Orang",
+      "first_used": "2026-12-16"
+    },
+    "pertalite-biosolar-dikaji-naik-2027": {
+      "file": "pertalite-biosolar-dikaji-naik-2027.jpg",
+      "title": "Pemerintah Kaji Naikkan Pertalite dan Biosolar hingga 30 Persen pada Januari 2027",
+      "first_used": "2026-12-16"
+    },
+    "pemilihan-amran-digugat-mk": {
+      "file": "pemilihan-amran-digugat-mk.jpg",
+      "title": "Pemilihan Amran sebagai Wapres Digugat ke MK, Diminta Dinyatakan Inkonstitusional",
+      "first_used": "2026-12-16"
+    },
+    "sidang-silva-malang-terbuka": {
+      "file": "sidang-silva-malang-terbuka.jpg",
+      "title": "DPR dan Hotman Paris Desak Sidang Pembunuhan Siswi SMAN 7 Malang Digelar Terbuka",
+      "first_used": "2026-12-16"
+    },
+    "adly-fairuz-tersangka-makelar-kasus": {
+      "file": "adly-fairuz-tersangka-makelar-kasus.jpg",
+      "title": "Adly Fairuz Jadi Tersangka Makelar Kasus, Diduga Siapkan Rp10,5 Miliar Hapus DPO Bandar Narkoba",
+      "first_used": "2026-12-16"
+    },
+    "bhayangkara-presisi-menang-al-ahly": {
+      "file": "bhayangkara-presisi-menang-al-ahly.jpg",
+      "title": "Jakarta Bhayangkara Presisi Menang 3-2 atas Al Ahly pada Debut Kejuaraan Dunia Voli Antarklub",
+      "first_used": "2026-12-16"
+    },
+    "korban-keempat-kintamani-ditemukan": {
+      "file": "korban-keempat-kintamani-ditemukan.jpg",
+      "title": "Korban Keempat Banjir Bandang Kintamani Ditemukan di Laut, Empat Warga Tewas",
+      "first_used": "2026-12-16"
+    },
+    "17-faskes-putus-bpjs": {
+      "file": "17-faskes-putus-bpjs.jpg",
+      "title": "17 Faskes Putus Kerja Sama BPJS, 8 Lainnya Berpotensi Menyusul pada 2027",
+      "first_used": "2026-12-16"
     }
   }
 }
