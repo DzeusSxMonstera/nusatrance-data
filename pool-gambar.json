@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:02:32",
+  "generated": "2026-12-16T10:26:29",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1025,6 +1025,12 @@
         {
           "file": "img/pool/bmkg-13-provinsi-siaga-rabu.jpg",
           "source_slug": "bmkg-13-provinsi-siaga-rabu",
+          "first_used": "2026-12-16",
+          "last_used": "2026-12-16"
+        },
+        {
+          "file": "bmkg-20-provinsi-siaga-kamis.jpg",
+          "source_slug": "bmkg-20-provinsi-siaga-kamis",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
         }
@@ -13060,6 +13066,46 @@
     "17-faskes-putus-bpjs": {
       "file": "17-faskes-putus-bpjs.jpg",
       "title": "17 Faskes Putus Kerja Sama BPJS, 8 Lainnya Berpotensi Menyusul pada 2027",
+      "first_used": "2026-12-16"
+    },
+    "bi-rate-naik-625-persen": {
+      "file": "bi-rate-naik-625-persen.jpg",
+      "title": "BI Naikkan BI-Rate Jadi 6,25 Persen, Rupiah Masih di Sekitar Rp18.400",
+      "first_used": "2026-12-16"
+    },
+    "sidang-motor-listrik-bgn-rp863-miliar": {
+      "file": "sidang-motor-listrik-bgn-rp863-miliar.jpg",
+      "title": "Sidang Perdana Motor Listrik BGN, Lima Terdakwa, Kerugian Didakwa Rp863,8 Miliar",
+      "first_used": "2026-12-16"
+    },
+    "dunesday-avengers-dune-tayang": {
+      "file": "dunesday-avengers-dune-tayang.jpg",
+      "title": "Dunesday, Avengers Doomsday dan Dune Part Three Tayang Serentak di Indonesia Hari Ini",
+      "first_used": "2026-12-16"
+    },
+    "carry-terbakar-spbu-kutoarjo": {
+      "file": "carry-terbakar-spbu-kutoarjo.jpg",
+      "title": "Carry Terbakar Usai Isi BBM di SPBU Kutoarjo, Balita 4 Tahun Tewas Terjebak",
+      "first_used": "2026-12-16"
+    },
+    "bmkg-20-provinsi-siaga-kamis": {
+      "file": "bmkg-20-provinsi-siaga-kamis.jpg",
+      "title": "BMKG, Kamis 17 Desember 20 Provinsi Siaga Hujan Lebat",
+      "first_used": "2026-12-16"
+    },
+    "persija-madura-united-var": {
+      "file": "persija-madura-united-var.jpg",
+      "title": "Victor Dethan Cetak Gol Menit 87, Persija Menang 1-0 atas Madura United dan Rebut Puncak",
+      "first_used": "2026-12-16"
+    },
+    "bantahan-pertalite-rp12000": {
+      "file": "bantahan-pertalite-rp12000.jpg",
+      "title": "Isu Pertalite Rp12.000 Dibantah Pemerintah, Belum Ada Keputusan 2027",
+      "first_used": "2026-12-16"
+    },
+    "kpk-geledah-afiliasi-djarum": {
+      "file": "kpk-geledah-afiliasi-djarum.jpg",
+      "title": "KPK Buka Peluang Geledah Afiliasi Djarum Lain, Petinggi Mangkir Tetap Dipanggil ke Jakarta",
       "first_used": "2026-12-16"
     }
   }
