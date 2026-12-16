@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T12:45:05",
+  "generated": "2026-12-16T16:01:09",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9741,6 +9741,19 @@
           "source_slug": "natal-di-gta-6-bukan-event-rumah-christmas-house-key-lento",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        }
+      ]
+    },
+    "tryout-cpns": {
+      "aliases": [
+        "tryout-cpns"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/tryout-cpns-cara-memakainya-supaya-benar-benar-berguna.jpg",
+          "source_slug": "tryout-cpns-cara-memakainya-supaya-benar-benar-berguna",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     }
