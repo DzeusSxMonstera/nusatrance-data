@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:35:21",
+  "generated": "2026-12-16T23:56:37",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9782,6 +9782,32 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/tryout-cpns-cara-memakainya-supaya-benar-benar-berguna.jpg",
           "source_slug": "tryout-cpns-cara-memakainya-supaya-benar-benar-berguna",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "bahasa inggris menu rambu": {
+      "aliases": [
+        "bahasa inggris menu rambu"
+      ],
+      "images": [
+        {
+          "file": "img/pool/belajar-bahasa-inggris-dari-menu-rambu-dan-tulisan-di-sekitar-kita.jpg",
+          "source_slug": "belajar-bahasa-inggris-dari-menu-rambu-dan-tulisan-di-sekitar-kita",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "umpan ikan sungai memancing": {
+      "aliases": [
+        "umpan ikan sungai memancing"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memilih-umpan-yang-tepat-untuk-ikan-sungai.jpg",
+          "source_slug": "cara-memilih-umpan-yang-tepat-untuk-ikan-sungai",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
         }
