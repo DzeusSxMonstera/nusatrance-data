@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T21:40:28",
+  "generated": "2026-12-17T23:57:16",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9934,6 +9934,32 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/kartu-panini-gta-6-rilis-18-desember-2026-kotak-hobi-16-kartu-emas-satu-satunya.jpg",
           "source_slug": "kartu-panini-gta-6-rilis-18-desember-2026-kotak-hobi-16-kartu-emas-satu-satunya",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "pengucapan bahasa inggris": {
+      "aliases": [
+        "pengucapan bahasa inggris"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-mengucapkan-kata-bahasa-inggris-yang-sering-salah-bunyi.jpg",
+          "source_slug": "cara-mengucapkan-kata-bahasa-inggris-yang-sering-salah-bunyi",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "waktu memancing pagi sore hujan": {
+      "aliases": [
+        "waktu memancing pagi sore hujan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/waktu-terbaik-memancing-pagi-sore-atau-setelah-hujan.jpg",
+          "source_slug": "waktu-terbaik-memancing-pagi-sore-atau-setelah-hujan",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
         }
