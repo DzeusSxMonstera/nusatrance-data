@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:02:27",
+  "generated": "2026-12-17T04:44:33",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9821,6 +9821,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/cara-belajar-twk-tiu-dan-tkp-dalam-satu-hari.jpg",
           "source_slug": "cara-belajar-twk-tiu-dan-tkp-dalam-satu-hari",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "penjualan gta 6 rekor kopi": {
+      "aliases": [
+        "penjualan gta 6 rekor kopi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-diperkirakan-tembus-614-juta-kopi-dan-54-miliar-dolar-dalam-25-hari.jpg",
+          "source_slug": "gta-6-diperkirakan-tembus-614-juta-kopi-dan-54-miliar-dolar-dalam-25-hari",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
         }
