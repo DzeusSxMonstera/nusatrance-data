@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T04:44:33",
+  "generated": "2026-12-17T08:13:29",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9834,6 +9834,19 @@
         {
           "file": "img/pool/gta-6-diperkirakan-tembus-614-juta-kopi-dan-54-miliar-dolar-dalam-25-hari.jpg",
           "source_slug": "gta-6-diperkirakan-tembus-614-juta-kopi-dan-54-miliar-dolar-dalam-25-hari",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "grogi ujian cat cpns": {
+      "aliases": [
+        "grogi ujian cat cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/mengatasi-grogi-saat-ujian-cat-cpns.jpg",
+          "source_slug": "mengatasi-grogi-saat-ujian-cat-cpns",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
         }
