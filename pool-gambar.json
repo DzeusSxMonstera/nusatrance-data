@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T08:13:29",
+  "generated": "2026-12-17T10:06:51",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -924,6 +924,12 @@
           "source_slug": "longsor-parungkuda-ka-pangrango",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        },
+        {
+          "file": "banjir-jabodetabek-79-rt.jpg",
+          "source_slug": "banjir-jabodetabek-79-rt",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -1151,6 +1157,12 @@
           "source_slug": "persib-bungkam-pss-4-2-gbla",
           "first_used": "2026-12-15",
           "last_used": "2026-12-15"
+        },
+        {
+          "file": "persib-jdt-shopee-cup-gbla.jpg",
+          "source_slug": "persib-jdt-shopee-cup-gbla",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -1867,6 +1879,12 @@
           "source_slug": "emas-antam-anjlok-rp45-000",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "rupiah-rekor-terlemah-18448.jpg",
+          "source_slug": "rupiah-rekor-terlemah-18448",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
         }
       ]
     },
@@ -1969,7 +1987,7 @@
           "file": "kebakaran-21-rumah-baduy-luar-lebak.jpg",
           "source_slug": "kebakaran-21-rumah-baduy-luar-lebak",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-17"
         },
         {
           "file": "kebakaran-apms-dedai-sintang.jpg",
@@ -5126,6 +5144,18 @@
         {
           "file": "dpr-paripurna-ruu-pidana-mati-aceh.jpg",
           "source_slug": "dpr-paripurna-ruu-pidana-mati-aceh",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        },
+        {
+          "file": "dpr-sahkan-uu-pidana-mati.jpg",
+          "source_slug": "dpr-sahkan-uu-pidana-mati",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        },
+        {
+          "file": "dpr-sahkan-uu-pemerintahan-aceh.jpg",
+          "source_slug": "dpr-sahkan-uu-pemerintahan-aceh",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
         }
@@ -13267,6 +13297,46 @@
     "avengers-doomsday-presale-review": {
       "file": "avengers-doomsday-presale-review.jpg",
       "title": "Avengers Doomsday, Presale Tembus Satu Juta Tiket di Indonesia, Review Awal Beragam",
+      "first_used": "2026-12-17"
+    },
+    "banjir-jabodetabek-79-rt": {
+      "file": "banjir-jabodetabek-79-rt.jpg",
+      "title": "Banjir Jabodetabek Meluas, 79 RT Jakarta Terendam hingga 2,1 Meter, Bekasi Evakuasi Warga",
+      "first_used": "2026-12-17"
+    },
+    "dpr-sahkan-uu-pidana-mati": {
+      "file": "dpr-sahkan-uu-pidana-mati.jpg",
+      "title": "Tok! DPR Sahkan UU Tata Cara Pelaksanaan Pidana Mati, Eksekusi Wajib Lewat 10 Tahun Percobaan",
+      "first_used": "2026-12-17"
+    },
+    "dakwaan-motor-listrik-bgn-863-miliar": {
+      "file": "dakwaan-motor-listrik-bgn-863-miliar.jpg",
+      "title": "Lima Terdakwa Korupsi Motor Listrik BGN Didakwa Rugikan Negara Rp863,8 Miliar",
+      "first_used": "2026-12-17"
+    },
+    "rupiah-rekor-terlemah-18448": {
+      "file": "rupiah-rekor-terlemah-18448.jpg",
+      "title": "Rupiah Ditutup Rekor Terlemah Rp18.448 per Dolar AS Sehari Usai BI Rate Naik, Emas Antam Turun Rp25 Ribu",
+      "first_used": "2026-12-17"
+    },
+    "persib-jdt-shopee-cup-gbla": {
+      "file": "persib-jdt-shopee-cup-gbla.jpg",
+      "title": "Malam Ini Persib vs JDT di GBLA, Maung Bandung Buru Puncak Grup B Shopee Cup",
+      "first_used": "2026-12-17"
+    },
+    "dpr-sahkan-uu-pemerintahan-aceh": {
+      "file": "dpr-sahkan-uu-pemerintahan-aceh.jpg",
+      "title": "DPR Sahkan Revisi UU Pemerintahan Aceh, Dana Otsus Diperpanjang 20 Tahun hingga 2,25 Persen DAU",
+      "first_used": "2026-12-17"
+    },
+    "bsu-17-juta-buruh-belum-terima": {
+      "file": "bsu-17-juta-buruh-belum-terima.jpg",
+      "title": "1,7 Juta Buruh Belum Terima BSU Rp600 Ribu, Penyaluran via Pos Masih Berlangsung",
+      "first_used": "2026-12-17"
+    },
+    "adly-fairuz-rp800-juta-dpo-maboy": {
+      "file": "adly-fairuz-rp800-juta-dpo-maboy.jpg",
+      "title": "Menurut BNN, Adly Fairuz Diduga Kebagian Rp800 Juta dari Tarif Rp10 Miliar Hapus DPO Maboy",
       "first_used": "2026-12-17"
     }
   }
