@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T23:56:37",
+  "generated": "2026-12-17T00:02:27",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9808,6 +9808,19 @@
         {
           "file": "img/pool/cara-memilih-umpan-yang-tepat-untuk-ikan-sungai.jpg",
           "source_slug": "cara-memilih-umpan-yang-tepat-untuk-ikan-sungai",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "belajar twk tiu tkp satu hari": {
+      "aliases": [
+        "belajar twk tiu tkp satu hari"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/cara-belajar-twk-tiu-dan-tkp-dalam-satu-hari.jpg",
+          "source_slug": "cara-belajar-twk-tiu-dan-tkp-dalam-satu-hari",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
         }
