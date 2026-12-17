@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:06:51",
+  "generated": "2026-12-17T12:44:11",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9877,6 +9877,19 @@
         {
           "file": "img/pool/mengatasi-grogi-saat-ujian-cat-cpns.jpg",
           "source_slug": "mengatasi-grogi-saat-ujian-cat-cpns",
+          "first_used": "2026-12-17",
+          "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "salju natal gta online leonida": {
+      "aliases": [
+        "salju natal gta online leonida"
+      ],
+      "images": [
+        {
+          "file": "img/pool/salju-natal-17-desember-itu-gta-online-bukan-gta-6-leonida-belum-kebagian-event-liburan.jpg",
+          "source_slug": "salju-natal-17-desember-itu-gta-online-bukan-gta-6-leonida-belum-kebagian-event-liburan",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
         }
