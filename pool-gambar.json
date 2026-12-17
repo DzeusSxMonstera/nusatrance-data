@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:48:48",
+  "generated": "2026-12-17T21:40:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -294,6 +294,12 @@
           "source_slug": "ihsg-5120-rupiah-rekor-lemah-bi",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        },
+        {
+          "file": "ihsg-turun-lima-hari-sideways.jpg",
+          "source_slug": "ihsg-turun-lima-hari-sideways",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -930,6 +936,12 @@
           "source_slug": "banjir-jabodetabek-79-rt",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        },
+        {
+          "file": "banjir-jakarta-menyusut-43-rt.jpg",
+          "source_slug": "banjir-jakarta-menyusut-43-rt",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -1163,6 +1175,12 @@
           "source_slug": "persib-jdt-shopee-cup-gbla",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        },
+        {
+          "file": "persib-ditahan-jdt-0-0-gbla.jpg",
+          "source_slug": "persib-ditahan-jdt-0-0-gbla",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -1207,7 +1225,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-17"
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -1987,7 +2005,7 @@
           "file": "kebakaran-21-rumah-baduy-luar-lebak.jpg",
           "source_slug": "kebakaran-21-rumah-baduy-luar-lebak",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-17"
+          "last_used": "2026-12-18"
         },
         {
           "file": "kebakaran-apms-dedai-sintang.jpg",
@@ -5229,7 +5247,7 @@
           "file": "xlsmart-5g.jpg",
           "source_slug": "xlsmart-5g",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-17"
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -13377,6 +13395,46 @@
       "file": "adly-fairuz-rp800-juta-dpo-maboy.jpg",
       "title": "Menurut BNN, Adly Fairuz Diduga Kebagian Rp800 Juta dari Tarif Rp10 Miliar Hapus DPO Maboy",
       "first_used": "2026-12-17"
+    },
+    "tito-rp5-miliar-desa-bukan-tunai": {
+      "file": "tito-rp5-miliar-desa-bukan-tunai.jpg",
+      "title": "Tito: Rp5 Miliar per Desa Bukan Uang Tunai ke APBDes",
+      "first_used": "2026-12-18"
+    },
+    "persib-ditahan-jdt-0-0-gbla": {
+      "file": "persib-ditahan-jdt-0-0-gbla.jpg",
+      "title": "Dominan 70 Persen, Persib Tetap Ditahan JDT 0-0 di GBLA",
+      "first_used": "2026-12-18"
+    },
+    "ihsg-turun-lima-hari-sideways": {
+      "file": "ihsg-turun-lima-hari-sideways.jpg",
+      "title": "IHSG Turun Lima Hari Beruntun, Jumat Diproyeksi Sideways 5.000-5.100",
+      "first_used": "2026-12-18"
+    },
+    "pasutri-semarang-hp-raib": {
+      "file": "pasutri-semarang-hp-raib.jpg",
+      "title": "Pasutri Pemilik Toko Sembako di Semarang Ditemukan Meninggal, HP Korban Raib",
+      "first_used": "2026-12-18"
+    },
+    "harno-trimadi-ditahan-lagi-kpk": {
+      "file": "harno-trimadi-ditahan-lagi-kpk.jpg",
+      "title": "Baru Bebas, Eks Pejabat Kemenhub Harno Trimadi Ditahan Lagi oleh KPK",
+      "first_used": "2026-12-18"
+    },
+    "banjir-jakarta-menyusut-43-rt": {
+      "file": "banjir-jakarta-menyusut-43-rt.jpg",
+      "title": "Banjir Jakarta Menyusut dari 79 RT Menjadi 43 RT",
+      "first_used": "2026-12-18"
+    },
+    "mlbb-putri-indonesia-final-dunia": {
+      "file": "mlbb-putri-indonesia-final-dunia.jpg",
+      "title": "MLBB Putri Indonesia Selangkah Lagi Juara Dunia, Final Malam Ini",
+      "first_used": "2026-12-18"
+    },
+    "ransomware-biznet-gio-backup-belum-pulih": {
+      "file": "ransomware-biznet-gio-backup-belum-pulih.jpg",
+      "title": "Ransomware Biznet Gio: Baru 5 dari 14 Layanan Pulih Penuh, Backup Belum Pulih",
+      "first_used": "2026-12-18"
     }
   }
 }

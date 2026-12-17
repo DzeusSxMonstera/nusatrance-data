@@ -1,178 +1,192 @@
 {
  "edition": {
-  "date": "Kamis, 17 Desember 2026",
-  "label": "Edisi Malam"
+  "date": "Jumat, 18 Desember 2026",
+  "label": "Edisi Pagi"
  },
  "ticker": [
-  "Banjir Jabodetabek Meluas, 79 RT Jakarta Terendam hingga 2,1 Meter, Bekasi Evakuasi Warga",
-  "Tok! DPR Sahkan UU Tata Cara Pelaksanaan Pidana Mati, Eksekusi Wajib Lewat 10 Tahun Percobaan",
-  "Lima Terdakwa Korupsi Motor Listrik BGN Didakwa Rugikan Negara Rp863,8 Miliar",
-  "Rupiah Ditutup Rekor Terlemah Rp18.448 per Dolar AS Sehari Usai BI Rate Naik, Emas Antam Turun Rp25 Ribu",
-  "Malam Ini Persib vs JDT di GBLA, Maung Bandung Buru Puncak Grup B Shopee Cup",
-  "DPR Sahkan Revisi UU Pemerintahan Aceh, Dana Otsus Diperpanjang 20 Tahun hingga 2,25 Persen DAU",
-  "1,7 Juta Buruh Belum Terima BSU Rp600 Ribu, Penyaluran via Pos Masih Berlangsung",
-  "Menurut BNN, Adly Fairuz Diduga Kebagian Rp800 Juta dari Tarif Rp10 Miliar Hapus DPO Maboy"
+  "Tito: Rp5 Miliar per Desa Bukan Uang Tunai ke APBDes",
+  "Dominan 70 Persen, Persib Tetap Ditahan JDT 0-0 di GBLA",
+  "IHSG Turun Lima Hari Beruntun, Jumat Diproyeksi Sideways 5.000-5.100",
+  "Pasutri Pemilik Toko Sembako di Semarang Ditemukan Meninggal, HP Korban Raib",
+  "Baru Bebas, Eks Pejabat Kemenhub Harno Trimadi Ditahan Lagi oleh KPK",
+  "Banjir Jakarta Menyusut dari 79 RT Menjadi 43 RT",
+  "MLBB Putri Indonesia Selangkah Lagi Juara Dunia, Final Malam Ini",
+  "Ransomware Biznet Gio: Baru 5 dari 14 Layanan Pulih Penuh, Backup Belum Pulih"
  ],
  "headlines": [
   {
-   "slug": "banjir-jabodetabek-79-rt",
-   "cat": "Bencana",
-   "title": "Banjir Jabodetabek Meluas, 79 RT Jakarta Terendam hingga 2,1 Meter, Bekasi Evakuasi Warga",
-   "excerpt": "21 jiwa mengungsi di Pejaten Timur.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jabodetabek-79-rt.jpg",
-   "alt": "Kawasan permukiman Jakarta terendam banjir dari udara",
-   "score": 9,
-   "body": [
-    "Banjir melanda kawasan Jakarta, Bogor, Depok, Tangerang, dan Bekasi setelah hujan mengguyur ibu kota dan wilayah hulu sejak Rabu (16/12/2026) hingga Kamis (17/12/2026). Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat 79 rukun tetangga (RT) dan dua ruas jalan terendam pada Kamis pagi, dengan ketinggian air di permukiman berkisar 10 hingga 210 sentimeter atau sekitar 2,1 meter di titik terdalam.",
-    "Di Jakarta Selatan, banjir merendam 48 RT yang tersebar di sepuluh kelurahan, antara lain Petogogan sebanyak 19 RT dan Pejaten Timur sebanyak 13 RT. Di Jakarta Timur, genangan tercatat di 31 RT, dengan sebaran terluas di Kampung Melayu sebanyak 19 RT, disusul Cawang 7 RT, Bidara Cina 3 RT, dan Cililitan 2 RT. Kepala Pelaksana BPBD DKI Jakarta Marulitua Sijabat menyebut banjir dipicu curah hujan tinggi serta luapan Kali Ciliwung, Kali Krukut, dan Kali Pulo, setelah hujan di ibu kota dan hulu menaikkan muka air di sejumlah pos pemantauan dan pintu air.",
-    "Sebanyak 21 jiwa dari tujuh kepala keluarga di Pejaten Timur mengungsi ke Mushala Raudahatul Jannah. Dua ruas jalan ikut tergenang, yakni Jalan Komplek Mutiara V di Cilandak Barat dan Jalan M. Kahfi II di Ciganjur, Jagakarsa, dengan ketinggian sekitar 30 hingga 40 sentimeter. Memasuki pukul 10.00 WIB, jumlah RT yang masih terendam di Jakarta berkurang menjadi 52 RT dengan ketinggian 30 hingga 170 sentimeter, sementara sejumlah kawasan seperti Petogogan, Lenteng Agung, dan Rawajati dinyatakan telah surut.",
-    "Di Kota Bekasi, air mulai masuk ke permukiman Kampung Lebak, Kelurahan Teluk Pucung, Kecamatan Bekasi Utara, pada Rabu pukul 21.50 WIB dan terus naik hingga 20 sampai 100 sentimeter menjelang tengah malam. Pada Kamis subuh, petugas mulai mengevakuasi warga yang terjebak, dan hingga pagi hari ketinggian air di wilayah itu masih berkisar 50 hingga 200 sentimeter. Warga terdampak dilaporkan bertahan dan mengungsi di musala, sementara banjir juga dilaporkan di Perumahan Villa Jatirasa, Gang Mawar 6 di Margahayu, dan Kampung Lengkak di Bekasi Jaya, yang sebagian mulai surut menjelang siang.",
-    "Di Kabupaten Bogor tercatat 29 kejadian bencana dalam satu hari pada Rabu, terdiri atas 6 angin kencang, 15 tanah longsor, dan 8 banjir di 14 kecamatan. Di Depok, luapan Kali Jantung merendam Sukamaju dan berdampak pada 80 kepala keluarga, sedangkan Desa Pasir Bolang di Tigaraksa, Kabupaten Tangerang, terendam hingga 1 meter selama berhari-hari dan warga mengungsi ke Masjid Ar-Rahmah.",
-    "BPBD DKI Jakarta mengerahkan personel untuk memantau genangan dan berkoordinasi dengan Dinas Sumber Daya Air, Dinas Bina Marga, serta Dinas Penanggulangan Kebakaran dan Penyelamatan, dengan target genangan surut dalam waktu cepat dan kebutuhan dasar warga terdampak disiapkan. Masyarakat diimbau tetap waspada terhadap potensi genangan susulan apabila hujan kembali turun, dan warga yang menghadapi keadaan darurat diminta menghubungi layanan Jakarta Siaga 112 yang beroperasi gratis selama 24 jam."
-   ],
-   "source": "Lapor.co.id",
-   "sourceUrl": "https://lapor.co.id/berita/jabodetabek-diterjang-banjir-dan-longsor"
-  },
-  {
-   "slug": "dpr-sahkan-uu-pidana-mati",
+   "slug": "tito-rp5-miliar-desa-bukan-tunai",
    "cat": "Politik",
-   "title": "Tok! DPR Sahkan UU Tata Cara Pelaksanaan Pidana Mati, Eksekusi Wajib Lewat 10 Tahun Percobaan",
-   "excerpt": "Disetujui delapan fraksi di paripurna.",
+   "title": "Tito: Rp5 Miliar per Desa Bukan Uang Tunai ke APBDes",
+   "excerpt": "Akumulasi program pusat Rp472 triliun.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-pidana-mati.jpg",
-   "alt": "Gedung parlemen dan timbangan keadilan",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tito-rp5-miliar-desa-bukan-tunai.jpg",
+   "alt": "Desa dan sawah Indonesia dari udara",
    "score": 9,
    "body": [
-    "Dewan Perwakilan Rakyat (DPR) resmi mengesahkan Rancangan Undang-Undang tentang Tata Cara Pelaksanaan Pidana Mati menjadi undang-undang dalam Rapat Paripurna ke-15 Masa Persidangan II Tahun Sidang 2026-2027 di Gedung DPR, Jakarta, Kamis (17/12/2026). Pengesahan dipimpin Wakil Ketua DPR Saan Mustopa dan disetujui seluruh delapan fraksi di parlemen, tanpa satu pun penolakan yang disampaikan dalam forum paripurna.",
-    "Persetujuan diambil setelah Komisi III DPR menyampaikan laporan hasil pembahasan rancangan tersebut. Sebelumnya, Komisi III bersama pemerintah telah menyepakati penyelesaian pembahasan pada Rabu (9/12/2026) melalui rapat kerja yang dipimpin Wakil Ketua Komisi III Ahmad Sahroni, dan seluruh delapan fraksi di Komisi III menyatakan persetujuan atas laporan Panitia Kerja. Dengan pengesahan di paripurna, regulasi tata cara eksekusi pidana mati kini naik tingkat menjadi undang-undang.",
-    "Wakil Ketua Panitia Kerja RUU Tata Cara Pelaksanaan Pidana Mati, Soedeson Tandra, memaparkan enam pokok pengaturan yang menjadi fokus pembahasan. Pokok pertama adalah penegasan dasar konstitusional, asas penghormatan hak asasi manusia, serta perluasan definisi dan batasan waktu terkait terpidana mati, masa percobaan, dan masa tunggu. Pokok kedua mengatur mekanisme pembinaan terpidana mati, pemenuhan hak dan pelaksanaan kewajibannya, serta kesempatan menyampaikan pesan terakhir sebelum pelaksanaan pidana mati.",
-    "Pokok ketiga mengatur penilaian perilaku terpidana selama masa percobaan serta mekanisme perubahan pidana mati menjadi pidana penjara seumur hidup, sejalan dengan ketentuan masa percobaan 10 tahun sebelum eksekusi dapat dilaksanakan. Pokok keempat mengatur pemeriksaan kesehatan terpidana mati, termasuk kondisi medis dan keadaan tertentu yang dapat menyebabkan penundaan atau tidak dapat dilaksanakannya pidana mati. Pokok kelima menegaskan persyaratan pelaksanaan putusan, kewenangan Jaksa Agung, mekanisme pengajuan keberatan, pertimbangan Presiden, serta tata cara pemberitahuan dan administrasi pelaksanaan. Pokok keenam mengatur persiapan dan metode pelaksanaan, termasuk kemungkinan penggunaan metode lain, pengawasan, pendanaan, serta ketentuan peralihan.",
-    "Menurut Soedeson, penyusunan beleid ini bertujuan memperketat sekaligus memperjelas tata cara pelaksanaan pidana mati di Indonesia. Karena Kitab Undang-Undang Hukum Pidana (KUHP) masih memberlakukan ancaman pidana mati, kehadiran aturan pelaksana di tingkat undang-undang dinilai menjadi keharusan agar tidak ada lagi penafsiran di bawah yang menghambat pelaksanaan. Pengesahan ini merupakan bagian dari penyesuaian sistem hukum pidana nasional menyusul keberlakuan KUHP baru yang tetap menempatkan pidana mati sebagai pidana khusus yang bersifat alternatif.",
-    "Sebelumnya, ketentuan teknis mengenai eksekusi pidana mati diatur dalam regulasi lama yang dinilai perlu diperbarui agar selaras dengan prinsip kepastian hukum dan hak asasi manusia. Dengan berlakunya undang-undang baru ini, pemerintah dan aparat penegak hukum memiliki pedoman yang lebih terukur dan mengikat dalam menjalankan putusan pengadilan yang telah berkekuatan hukum tetap, termasuk soal pembinaan, penilaian perilaku, dan peluang perubahan hukuman bagi terpidana mati selama masa percobaan."
-   ],
-   "source": "Validnews",
-   "sourceUrl": "https://validnews.id/nasional/2026/12/17/dpr-sahkan-uu-pidana-mati-110000921"
-  },
-  {
-   "slug": "dakwaan-motor-listrik-bgn-863-miliar",
-   "cat": "Hukum",
-   "title": "Lima Terdakwa Korupsi Motor Listrik BGN Didakwa Rugikan Negara Rp863,8 Miliar",
-   "excerpt": "Kontrak 25.644 unit, realisasi disebut sebagian.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dakwaan-motor-listrik-bgn-863-miliar.jpg",
-   "alt": "Gudang deretan motor listrik baru",
-   "score": 9,
-   "body": [
-    "Lima terdakwa kasus dugaan korupsi pengadaan motor listrik di Badan Gizi Nasional (BGN) didakwa merugikan keuangan negara sebesar Rp863,8 miliar. Angka itu terungkap saat Jaksa Penuntut Umum (JPU) Kejaksaan Agung membacakan surat dakwaan dalam sidang di Pengadilan Tindak Pidana Korupsi pada Pengadilan Negeri Jakarta Pusat, Rabu (16/12/2026). Perkara ini masih tahap dakwaan dan belum diputus, sehingga tuduhan jaksa masih harus dibuktikan dan asas praduga tak bersalah berlaku.",
-    "Kelima terdakwa adalah mantan Sekretaris Deputi Bidang Penyediaan dan Penyaluran BGN Kolonel Cpl Budi Utomo, yang saat pengadaan menjabat Pejabat Pembuat Komitmen, Komisaris PT Yasa Artha Trimanunggal (YAT) sekaligus Komisaris PT Adlas Sarana Elektrik Andi Mulyono alias Joan, Direktur PT YAT Yenna Yuniana, serta Direktur PT Adlas Sarana Elektrik Abdullah Alwi dan Gunanjar Barokah. Menurut jaksa, kerugian negara berdasarkan hasil audit Badan Pengawasan Keuangan dan Pembangunan mencapai Rp863.846.166.953.",
-    "Dalam dakwaan, JPU Ilhamdi Arfan menyebut salah satu perbuatan yang diduga dilakukan Budi adalah mengabaikan kepemilikan Sertifikat Uji Tipe dan sertifikat Tingkat Komponen Dalam Negeri saat menentukan produk motor listrik dari PT YAT. Jaksa menyatakan motor tersebut tidak dapat dimanfaatkan oleh Sarjana Penggerak Pembangunan Indonesia selaku kepala Satuan Pelayanan Pemenuhan Gizi, padahal kendaraan itu direncanakan untuk mendukung operasional program Makan Bergizi Gratis. Jaksa juga menguraikan dugaan ketidaksesuaian berita acara serah terima pekerjaan dengan kondisi sebenarnya, yang kemudian menjadi dasar proses pembayaran.",
-    "Menurut dakwaan, perkara bermula dari Daftar Isian Pelaksanaan Anggaran revisi kedua pada 17 Februari 2025 untuk pembelian 24.400 unit motor listrik, yang anggarannya masih diblokir Kementerian Keuangan karena satuan pelaksana belum terbentuk dan spesifikasi belum jelas. Kontrak pengadaan antara BGN dan PT YAT kemudian ditandatangani pada Oktober 2025 untuk 25.644 unit senilai Rp1,22 triliun dengan target penyelesaian Desember 2025. Namun, menurut jaksa, realisasi hingga Maret 2026 baru mencapai 2.117 unit, terdiri atas 661 unit motor trail listrik dan 1.456 unit motor bebek listrik, jauh di bawah jumlah 21.801 unit yang disebut dalam dokumen penerimaan.",
-    "Jaksa juga memaparkan aliran dana pengadaan. Dari pembayaran Rp863,8 miliar yang diterima PT YAT, sekitar Rp737,2 miliar disebut ditransfer ke PT Adlas Sarana Elektrik, antara lain untuk pemasok dari China, perakitan, komponen lokal, dan pengapalan, dengan pengeluaran sekitar Rp526,8 miliar. Selain itu, ada pemindahan dana sekitar Rp210,4 miliar dari PT Adlas Sarana Elektrik ke PT YAT yang akan diuji dalam pembuktian.",
-    "Atas perkara tersebut, kelima terdakwa dijerat Pasal 603 juncto Pasal 604 juncto Pasal 20 huruf c KUHP Nasional serta Pasal 18 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah melalui Undang-Undang Nomor 20 Tahun 2001. Sejumlah terdakwa akan mengajukan eksepsi, dan Budi Utomo menyebut ada hal dalam dakwaan yang menurutnya tidak sesuai fakta, sementara Gunanjar Barokah memilih kooperatif tanpa eksepsi. Sidang berikutnya akan menguji dakwaan, saksi, alat bukti, dan pembelaan sebelum hakim memutus."
+    "Menteri Dalam Negeri Tito Karnavian meluruskan pemahaman soal angka Rp5 miliar per desa yang belakangan ramai ditagih warga kepada kepala desa. Menurut Tito, angka tersebut bukan uang tunai yang ditransfer langsung ke Anggaran Pendapatan dan Belanja Desa atau APBDes untuk dibelanjakan bebas oleh pemerintah desa. Klarifikasi itu disampaikan setelah muncul keluhan dari sejumlah warga yang menganggap setiap desa seharusnya menerima dana tunai sebesar itu setiap tahun.",
+    "Penjelasan Tito menekankan bahwa angka Rp5 miliar lebih tepat dipahami sebagai nilai akumulasi berbagai program pemerintah pusat yang manfaatnya sampai ke desa dan kelurahan. Program program itu berjalan melalui kementerian dan lembaga dengan skema masing masing, sehingga bentuknya tidak selalu berupa uang yang masuk ke kas desa. Ada program yang wujudnya pembangunan, ada pula yang berupa bantuan atau layanan, dan pelaksanaannya mengikuti aturan program yang bersangkutan.",
+    "Dalam penjelasan yang dikutip sejumlah media, total akumulasi program pusat yang dihitung mencapai sekitar Rp472 triliun. Jika nilai itu dibagi ke 83.762 desa dan kelurahan, rata ratanya sekitar Rp5,6 miliar per desa atau kelurahan. Karena itu, angka Rp5 miliar disebut sebagai gambaran rata rata nilai manfaat program, bukan janji transfer tunai dengan nominal yang sama ke setiap APBDes. Desa yang satu dan yang lain bisa menerima manfaat berbeda, tergantung program yang masuk dan kebutuhan wilayahnya.",
+    "Klarifikasi ini penting karena kesalahpahaman di tingkat desa bisa menimbulkan ketegangan antara warga dan kepala desa. Warga yang mendengar angka besar tanpa penjelasan rinci dapat mengira dana desa bertambah sangat besar, lalu mempertanyakan mengapa pembangunan di lingkungannya tidak berubah sebanding. Di sisi lain, kepala desa berada di posisi sulit karena harus menjelaskan anggaran yang sebenarnya tidak mereka terima dalam bentuk tunai tersebut.",
+    "Ke depan, pemerintah perlu memastikan penjelasan soal angka itu sampai ke masyarakat dengan bahasa yang sederhana dan konsisten. Kepala desa juga membutuhkan bahan penjelasan resmi agar tidak menjawab pertanyaan warga hanya berdasarkan potongan pernyataan yang beredar. Dengan pemahaman yang sama, warga dapat menilai program pusat dari manfaat nyata yang diterima, sementara pemerintah desa tetap dinilai dari pengelolaan APBDes yang memang menjadi kewenangannya."
    ],
    "source": "NTVnews",
-   "sourceUrl": "https://www.ntvnews.id/news/01131244/mantan-sekretaris-deputi-bgn-didakwa-rugikan-negara-rp86385-m"
+   "sourceUrl": "https://www.ntvnews.id/news/01131396/tito-klarifikasi-pernyataan-prabowo-soal-rp-5-miliar-untuk-setiap-desa"
   },
   {
-   "slug": "rupiah-rekor-terlemah-18448",
-   "cat": "Ekonomi",
-   "title": "Rupiah Ditutup Rekor Terlemah Rp18.448 per Dolar AS Sehari Usai BI Rate Naik, Emas Antam Turun Rp25 Ribu",
-   "excerpt": "Melemah 0,24 persen, emas Rp2.458.000 per gram.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rupiah-rekor-terlemah-18448.jpg",
-   "alt": "Distrik keuangan Jakarta dan uang rupiah dolar",
-   "score": 9,
-   "body": [
-    "Nilai tukar rupiah ditutup di level Rp18.448 per dolar Amerika Serikat pada Kamis (17/12/2026), melemah 0,24 persen atau turun 44 poin dari penutupan Rabu di Rp18.404. Posisi penutupan itu disebut sebagai rekor terlemah rupiah, melampaui rekor penutupan sebelumnya di Rp18.433 pada 3 Desember 2026. Pelemahan terjadi hanya sehari setelah Bank Indonesia menaikkan suku bunga acuan BI Rate sebesar 25 basis poin menjadi 6,25 persen.",
-    "Rupiah dibuka di Rp18.417 pada pagi hari lalu terus melemah hingga sore. Angka penutupan yang dilaporkan sejumlah media sedikit berbeda karena sumber datanya tidak sama: data Refinitiv yang dikutip CNBC Indonesia mencatat penutupan di Rp18.420, sedangkan Bloomberg Technoz menulis Rp18.430 dan sama-sama menyebutnya terlemah sepanjang sejarah. Selisih belasan poin itu dinilai wajar, dan arahnya sama, yakni rupiah berada di sekitar level terlemahnya sepanjang sejarah.",
-    "Kenaikan BI Rate diputuskan dalam Rapat Dewan Gubernur Bank Indonesia pada 15-16 Desember 2026, dengan suku bunga Deposit Facility naik menjadi 5,50 persen dan Lending Facility menjadi 7,00 persen. Bank Indonesia menyebut langkah itu bersifat mendahului untuk menjaga inflasi 2027 tetap dalam sasaran 1,5 hingga 3,5 persen dan menjaga stabilitas rupiah. Namun tekanan dari luar negeri dinilai lebih kuat: pada malam yang sama dolar AS naik ke level tertinggi 21 bulan setelah data penjualan ritel AS memperkuat dugaan bank sentral AS, The Fed, akan menaikkan bunga lagi pada Januari.",
-    "Analis Ibrahim Assuaibi yang dikutip Investor Daily menyebut dua penekan utama rupiah, yakni arah kebijakan The Fed dan konflik di Timur Tengah. Serangan terhadap kapal tanker di dekat Basra, Irak, membuat harga minyak naik, sehingga Indonesia membutuhkan lebih banyak dolar untuk impor energi. Dengan bunga dolar yang juga diperkirakan naik, selisih imbal hasil dinilai belum cukup lebar untuk menarik dana asing kembali dalam satu hari, meski BI Rate sudah dinaikkan.",
-    "Di hari yang sama, harga emas batangan Antam justru turun Rp25.000 menjadi Rp2.458.000 per gram. Penurunan itu terjadi karena harga emas dunia turun lebih dalam daripada pelemahan rupiah: emas dunia melemah sekitar 1,22 hingga 1,26 persen ke kisaran 3.658 dolar AS per ons, sedangkan rupiah hanya melemah 0,24 persen. Dolar yang menguat dan perkiraan kenaikan bunga The Fed menekan keduanya sekaligus, karena bunga dolar yang lebih tinggi membuat emas, yang tidak memberikan bunga, menjadi kurang menarik.",
-    "Tekanan ke rupiah dan emas ke depan disebut akan sangat bergantung pada arah kebijakan The Fed pada Januari 2027. Apabila perkiraan kenaikan bunga AS melunak, tekanan terhadap keduanya berpeluang berkurang. Sebaliknya, selama dolar terus menguat, rupiah berisiko bertahan di sekitar level terlemahnya, dengan dampak lanjutan pada biaya impor, harga energi, dan beban pembayaran utang dalam valuta asing yang perlu dicermati pelaku usaha maupun rumah tangga."
-   ],
-   "source": "TradingHub",
-   "sourceUrl": "https://tradinghub.id/artikel/rupiah-rekor-terlemah-usai-bi-rate-naik"
-  },
-  {
-   "slug": "persib-jdt-shopee-cup-gbla",
+   "slug": "persib-ditahan-jdt-0-0-gbla",
    "cat": "Olahraga",
-   "title": "Malam Ini Persib vs JDT di GBLA, Maung Bandung Buru Puncak Grup B Shopee Cup",
-   "excerpt": "JDT 9 poin, Persib 6 poin, kick-off 19.00 WIB.",
+   "title": "Dominan 70 Persen, Persib Tetap Ditahan JDT 0-0 di GBLA",
+   "excerpt": "JDT 10 poin, Persib 7 poin.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-jdt-shopee-cup-gbla.jpg",
-   "alt": "Stadion penuh suporter biru dari udara",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-ditahan-jdt-0-0-gbla.jpg",
+   "alt": "Stadion biru penuh suporter dari udara",
    "score": 9,
    "body": [
-    "Bandung menjadi panggung duel besar Asia Tenggara malam ini. Persib Bandung menjamu Johor Darul Ta'zim, atau JDT, dalam lanjutan Grup B ASEAN Club Championship 2026/2027 yang dikenal sebagai Shopee Cup, Kamis, 17 Desember 2026. Pertandingan matchday keempat itu digelar di Stadion Gelora Bandung Lautan Api, Bandung, dengan kick-off pukul 19.00 WIB atau 20.00 WITA. Bagi Maung Bandung, laga kandang ini bukan sekadar pertandingan grup biasa, melainkan kesempatan merebut posisi puncak dari tamunya sendiri.",
-    "Peta klasemen membuat duel ini terasa seperti final kecil. JDT datang sebagai pemuncak Grup B dengan sembilan poin hasil tiga kemenangan dari tiga pertandingan, mencetak 14 gol dan belum sekalipun kehilangan poin. Persib berada tepat di bawahnya dengan enam poin. Artinya, kemenangan malam ini akan menyamakan perolehan poin kedua tim dan membuka lebar peluang Persib mengakhiri fase grup di posisi teratas, sedangkan kekalahan akan membuat jarak dengan JDT semakin sulit dikejar pada sisa pertandingan.",
-    "Modal Persib datang dari kompetisi domestik. Tim asuhan Igor Tolic baru saja mengalahkan PSS Sleman dengan skor 4-2 pada lanjutan BRI Super League, Senin, 14 Desember 2026 malam. Namun catatan di Shopee Cup belum sepenuhnya mulus, karena pada pertandingan sebelumnya Persib takluk 0-3 dari wakil Singapura, Lion City Sailors. Dua hasil yang berlawanan itu membuat laga melawan JDT menjadi ujian konsistensi, apakah Persib mampu membawa performa liga ke panggung regional melawan tim yang belum terkalahkan.",
-    "Persiapan Persib tergolong sangat mepet. Tolic mengakui timnya hanya menjalani satu hari istirahat dan satu sesi latihan sebelum menghadapi wakil Malaysia tersebut, lalu masih harus bersiap menghadapi Arema FC pada hari Minggu. Kabar baiknya, seluruh pemain dinyatakan tersedia, termasuk Teja Paku Alam dan Sandy Walsh yang sebelumnya absen. Meski begitu, Tolic belum menjamin siapa yang masuk susunan starter, karena kebugaran dan akumulasi menit bermain tetap menjadi pertimbangan setelah rangkaian pertandingan padat.",
-    "Bobotoh yang tidak bisa hadir langsung di GBLA tetap dapat mengikuti pertandingan melalui siaran langsung televisi dan layanan streaming yang diumumkan untuk laga ini. Hasil malam ini akan menentukan arah persaingan Grup B pada matchday berikutnya, sekaligus menjadi tolok ukur kekuatan wakil Indonesia menghadapi klub yang selama ini dikenal sebagai salah satu kekuatan utama sepak bola Asia Tenggara. Satu hal yang pasti, Persib membutuhkan kemenangan, dan dukungan publik Bandung menjadi modal yang tidak dimiliki JDT."
+    "Persib Bandung harus puas berbagi poin setelah ditahan imbang 0-0 oleh Johor Darul Ta'zim atau JDT pada lanjutan Grup B ASEAN Club Championship Shopee Cup 2026/27. Bermain di Stadion Gelora Bandung Lautan Api, Maung Bandung tampil dominan dan menguasai bola hingga sekitar 70 persen. Namun dominasi itu tidak berbuah gol, sehingga pertandingan berakhir tanpa pemenang dan kedua tim membawa pulang satu poin.",
+    "Laga berjalan tidak sepenuhnya mulus sejak awal. Kick-off pertandingan mundur sekitar 30 menit karena hujan yang mengguyur kawasan stadion. Kondisi tersebut membuat ritme awal laga perlu penyesuaian, meski Persib kemudian mampu mengambil kendali permainan. Penguasaan bola yang jauh lebih besar menunjukkan Persib lebih banyak menekan dan memegang inisiatif, tetapi JDT bertahan cukup rapat untuk menjaga gawangnya tetap bersih.",
+    "Drama lain muncul pada menit ke-23 atau ke-24 ketika lampu stadion padam. Insiden mati lampu itu sempat mengganggu jalannya pertandingan dan menjadi salah satu sorotan malam tersebut. Setelah pertandingan dilanjutkan, Persib tetap berusaha mencari gol pembuka. Akan tetapi, peluang yang dibangun belum ada yang benar benar menjadi gol, sementara JDT memilih lebih berhati hati dan tidak membuka ruang terlalu lebar.",
+    "Hasil imbang ini membuat posisi kedua tim di klasemen Grup B tetap berjarak. JDT mengoleksi 10 poin, sedangkan Persib mengantongi 7 poin. Bagi Persib, satu poin di kandang terasa kurang maksimal karena mereka menguasai jalannya laga. Bagi JDT, hasil seri di Bandung adalah modal berharga untuk menjaga jarak aman di puncak persaingan grup, apalagi mereka pulang tanpa kebobolan.",
+    "Persib kini dituntut lebih tajam pada pertandingan berikutnya. Penguasaan bola 70 persen membuktikan tim mampu mengendalikan permainan, tetapi sepak bola tetap ditentukan oleh penyelesaian akhir. Jika ketajaman tidak segera membaik, dominasi hanya akan menjadi catatan statistik. Sebaliknya, JDT pulang dengan kepercayaan diri karena mampu menahan tekanan tuan rumah, meski mereka juga harus mengevaluasi minimnya kendali bola sepanjang pertandingan. Dukungan suporter di GBLA pun belum cukup mengubah hasil akhir, sehingga evaluasi penyelesaian peluang menjadi pekerjaan rumah paling mendesak bagi tim pelatih Persib sebelum laga berikutnya dimulai."
    ],
    "source": "Bola.net",
-   "sourceUrl": "https://www.bola.net/amp/indonesia/nonton-siaran-langsung-persib-bandung-vs-jdt-malam-ini-999695.html"
+   "sourceUrl": "https://www.bola.net/indonesia/hasil-persib-vs-jdt-penguasaan-bola-70-persen-maung-bandung-hanya-kurang-cetak-gol-8a4b36.html"
   },
   {
-   "slug": "dpr-sahkan-uu-pemerintahan-aceh",
-   "cat": "Politik",
-   "title": "DPR Sahkan Revisi UU Pemerintahan Aceh, Dana Otsus Diperpanjang 20 Tahun hingga 2,25 Persen DAU",
-   "excerpt": "Naik bertahap mulai 2027 dan 2028.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-pemerintahan-aceh.jpg",
-   "alt": "Masjid Baiturrahman Banda Aceh",
-   "score": 8,
-   "body": [
-    "Dewan Perwakilan Rakyat resmi mengesahkan Rancangan Undang-Undang tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh menjadi undang-undang. Keputusan itu diambil dalam Rapat Paripurna ke-15 Masa Sidang II Tahun Sidang 2026-2027 di Kompleks Parlemen, Senayan, Jakarta, Kamis, 17 Desember 2026. Rapat dipimpin Wakil Ketua DPR Saan Mustopa bersama Cucun Ahmad Syamsurizal dan Sari Yuliati, serta dihadiri 290 dari 575 anggota DPR aktif.",
-    "Pengesahan di paripurna merupakan ujung dari pembahasan yang sebelumnya telah disetujui seluruh delapan fraksi pada pengambilan keputusan tingkat I, Senin, 14 Desember 2026. Wakil Ketua Badan Legislasi DPR Ahmad Iman Sukri melaporkan DPR bersama pemerintah menyelesaikan pembahasan 596 Daftar Inventarisasi Masalah, dengan rincian antara lain 191 DIM tetap, 30 DIM perubahan redaksional, 34 DIM perubahan substansi, 18 DIM usulan baru, dan 26 DIM yang dihapus. Rapat juga dihadiri Wali Nanggroe Malik Mahmud Al-Haythar dan Gubernur Aceh Muzakir Manaf.",
-    "Substansi yang paling menyita perhatian adalah keberlanjutan Dana Otonomi Khusus atau Dana Otsus Aceh selama 20 tahun. Menteri Dalam Negeri Tito Karnavian menjelaskan skema pendanaannya ditetapkan sebesar 2 persen dari plafon Dana Alokasi Umum nasional pada 2027, kemudian meningkat menjadi 2,25 persen mulai 2028 hingga tahun ke-20. Tito berharap skema itu mulai terealisasi tahun depan melalui Anggaran Pendapatan dan Belanja Aceh serta anggaran kabupaten dan kota di Aceh.",
-    "Selain dana, revisi undang-undang ini mengatur pembagian kewenangan antara pemerintah pusat, Pemerintah Aceh, dan pemerintah kabupaten atau kota. Di dalamnya juga terdapat penguatan mekanisme konsultasi dan persetujuan DPR Aceh serta gubernur, penguatan pengelolaan sumber daya alam, dan penyesuaian tata kelola pemerintahan gampong. Ketentuan tersebut menjadi kerangka baru hubungan pusat dan daerah di provinsi yang selama ini menjalankan kekhususan melalui Undang-Undang Pemerintahan Aceh.",
-    "Bagi Aceh, kepastian Dana Otsus dua dekade memberi ruang perencanaan pembangunan yang lebih panjang, dari infrastruktur hingga layanan publik di tingkat gampong. Tantangan berikutnya berada pada pelaksanaan, yakni memastikan dana yang masuk ke APBA dan APBK benar-benar terserap untuk kebutuhan masyarakat serta diawasi secara transparan. Pemerintah dan DPR kini ditunggu langkah turunannya, termasuk aturan pelaksana yang menerjemahkan undang-undang baru ini ke dalam praktik pemerintahan sehari-hari."
-   ],
-   "source": "NTVnews",
-   "sourceUrl": "https://www.ntvnews.id/news/01131317/dpr-sahkan-uu-pemerintahan-aceh-di-paripurna"
-  },
-  {
-   "slug": "bsu-17-juta-buruh-belum-terima",
+   "slug": "ihsg-turun-lima-hari-sideways",
    "cat": "Ekonomi",
-   "title": "1,7 Juta Buruh Belum Terima BSU Rp600 Ribu, Penyaluran via Pos Masih Berlangsung",
-   "excerpt": "10,5 juta dari 12,2 juta sudah menerima.",
+   "title": "IHSG Turun Lima Hari Beruntun, Jumat Diproyeksi Sideways 5.000-5.100",
+   "excerpt": "Ditutup 5.061,28, rupiah sekitar Rp18.430.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bsu-17-juta-buruh-belum-terima.jpg",
-   "alt": "Buruh antre di kantor pos",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-turun-lima-hari-sideways.jpg",
+   "alt": "Distrik keuangan Jakarta",
+   "score": 9,
+   "body": [
+    "Indeks Harga Saham Gabungan atau IHSG ditutup melemah pada perdagangan Kamis, memperpanjang tren penurunan menjadi lima hari beruntun. IHSG turun 0,29 persen ke level 5.061,28. Pelemahan beruntun ini menunjukkan tekanan jual masih membayangi pasar saham Indonesia, sementara investor cenderung berhati hati mengambil posisi baru menjelang akhir pekan.",
+    "Untuk perdagangan Jumat 18 Desember 2026, sejumlah analis memproyeksikan IHSG bergerak sideways atau mendatar. Kisaran yang disebut berada di rentang 5.000 sampai 5.100. Artinya, indeks diperkirakan belum memiliki tenaga cukup untuk berbalik naik secara meyakinkan, tetapi juga dinilai masih memiliki area penahan di sekitar level psikologis 5.000. Pergerakan di kisaran itu membuat strategi pelaku pasar cenderung menunggu kepastian arah.",
+    "Tekanan terhadap IHSG juga berjalan seiring pelemahan nilai tukar rupiah. Rupiah disebut berada di sekitar Rp18.429 sampai Rp18.430 per dolar Amerika Serikat menurut data yang dikutip Phintraco dan Bloomberg. Kurs di level tersebut menjadi perhatian karena dapat memengaruhi sentimen investor, biaya impor, dan perhitungan utang dalam mata uang asing. Selama rupiah belum stabil, minat terhadap aset berisiko seperti saham biasanya ikut tertahan.",
+    "Di sisi kebijakan moneter, Bank Indonesia mempertahankan BI Rate di level 6,25 persen. Suku bunga acuan yang tetap tinggi memberi sinyal bahwa bank sentral masih memprioritaskan stabilitas, termasuk menjaga daya tarik aset rupiah. Bagi pasar saham, suku bunga tinggi berarti biaya dana tetap mahal dan pilihan investasi yang lebih aman menjadi relatif menarik. Kombinasi rupiah lemah dan bunga tinggi membuat ruang penguatan IHSG dalam jangka pendek menjadi terbatas.",
+    "Investor kini mencermati apakah IHSG mampu bertahan di atas 5.000 pada perdagangan Jumat. Jika level itu jebol, tekanan psikologis bisa membesar dan memicu penjualan lanjutan. Sebaliknya, jika indeks mampu menahan penurunan dan bergerak mendekati batas atas kisaran 5.100, pasar berpeluang bernapas setelah lima hari melemah. Untuk sementara, proyeksi sideways menggambarkan pasar yang masih menunggu katalis baru sebelum menentukan arah berikutnya. Bagi investor ritel, kondisi seperti ini menuntut kehati hatian dalam menambah posisi, karena pergerakan mendatar setelah penurunan beruntun belum tentu berarti tekanan jual sudah benar benar berakhir."
+   ],
+   "source": "Investor.id",
+   "sourceUrl": "https://investor.id/market/466213/gerak-ihsg-jumat-18-desember-2026-masih-sideways"
+  },
+  {
+   "slug": "pasutri-semarang-hp-raib",
+   "cat": "Peristiwa",
+   "title": "Pasutri Pemilik Toko Sembako di Semarang Ditemukan Meninggal, HP Korban Raib",
+   "excerpt": "Empat saksi diperiksa, motif diselidiki.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pasutri-semarang-hp-raib.jpg",
+   "alt": "Jalan toko sembako di Semarang",
    "score": 8,
    "body": [
-    "Sebanyak 1,7 juta buruh tercatat belum menerima Bantuan Subsidi Upah atau BSU 2026 sebesar Rp600 ribu hingga pertengahan Desember ini. Kementerian Ketenagakerjaan mencatat penerima bantuan hingga 16 Desember 2026 telah mencapai 10,5 juta pekerja dari target 12,2 juta penerima. Selisih itulah yang kini dikejar penyelesaiannya, terutama melalui penyaluran lewat PT Pos Indonesia yang dinyatakan masih berlangsung pada Kamis, 17 Desember 2026.",
-    "Direktur Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja Kemnaker, Indah Anggoro Putri, menjelaskan penyaluran dilakukan melalui enam lembaga, yakni BNI, BRI, Bank Mandiri, BTN, Bank Syariah Indonesia, dan PT Pos Indonesia. Penyaluran melalui perbankan telah dilaksanakan pada 10 sampai 11 Desember 2026. Sementara itu, distribusi melalui PT Pos Indonesia dimulai sejak 14 Desember 2026 dan hingga keterangan tertulis Kamis ini masih berjalan untuk menyelesaikan sisa penerima.",
-    "BSU 2026 diberikan sebesar Rp600 ribu kepada pekerja atau buruh yang memenuhi kriteria. Sasaran utamanya adalah pekerja dengan gaji atau upah paling banyak Rp3,5 juta per bulan, atau paling banyak sebesar Upah Minimum Provinsi dan Upah Minimum Kabupaten atau Kota tahun 2026. Skema ini menempatkan bantuan pada kelompok pekerja berupah rendah yang paling rentan terhadap tekanan biaya hidup, sehingga ketepatan data penerima menjadi kunci keberhasilan program.",
-    "Kemnaker menyebut data calon penerima bersumber dari BPJS Ketenagakerjaan yang telah melalui proses penyaringan, kemudian dipadankan dengan data kementerian dan lembaga terkait sesuai Peraturan Menteri Ketenagakerjaan Nomor 18 Tahun 2026. Penetapan penerima melewati filterisasi, pemadanan data, serta verifikasi dan validasi oleh bank dan Pos penyalur. Rangkaian tahapan itu dimaksudkan agar bantuan tepat sasaran, meski di sisi lain membuat sebagian penerima harus menunggu lebih lama.",
-    "Bagi 1,7 juta buruh yang belum menerima, penyaluran via Pos menjadi jalur penentu dalam beberapa hari ke depan. Pekerja yang merasa memenuhi kriteria disarankan memantau informasi resmi Kemnaker dan penyalur, serta memastikan data kepesertaan BPJS Ketenagakerjaan mereka aktif dan sesuai. Pemerintah diharapkan menuntaskan distribusi sesuai target 12,2 juta penerima, agar bantuan yang dijanjikan benar-benar sampai sebelum pergantian tahun. Kejelasan jadwal penyaluran juga penting agar buruh penerima tidak perlu bolak-balik mengecek ke kantor pos atau bank penyalur tanpa kepastian."
+    "Pasangan suami istri pemilik toko sembako di Jalan Suyudono, Semarang, ditemukan meninggal dunia pada Rabu malam sekitar pukul 23.00 WIB. Korban diketahui berinisial RAS yang berusia 72 tahun dan FEB yang berusia 69 tahun. Peristiwa ini menggegerkan warga sekitar karena kedua korban dikenal sebagai pemilik toko kebutuhan sehari hari di lingkungan tersebut. Polisi kemudian melakukan penyelidikan untuk mengungkap penyebab kematian keduanya.",
+    "Polda Jawa Tengah bersama jajaran terkait melakukan olah tempat kejadian perkara lanjutan. Langkah itu dilakukan untuk mengumpulkan petunjuk tambahan yang mungkin terlewat pada pemeriksaan awal. Dalam proses penyelidikan, polisi juga memeriksa empat orang saksi. Keterangan para saksi diharapkan membantu menyusun kronologi, termasuk aktivitas terakhir korban dan pihak pihak yang sempat berada di sekitar lokasi sebelum keduanya ditemukan meninggal.",
+    "Salah satu petunjuk yang menjadi perhatian adalah telepon genggam milik korban yang dilaporkan raib. Hilangnya HP tersebut membuka kemungkinan adanya pihak lain yang mengambil barang dari lokasi, meski polisi belum menyimpulkan motif peristiwa ini. Penyidik juga menelusuri rekaman kamera pengawas atau CCTV di sekitar tempat kejadian. Rekaman itu diharapkan dapat menunjukkan pergerakan mencurigakan sebelum atau sesudah waktu kejadian.",
+    "Sejumlah media menyebut polisi menyelidiki dugaan pembunuhan dalam kasus ini. Namun dugaan tersebut masih harus dibuktikan melalui hasil penyelidikan, pemeriksaan saksi, dan temuan di tempat kejadian perkara. Karena itu, publik diminta tidak menyimpulkan sendiri pelaku maupun motif sebelum ada keterangan resmi. Atribusi dugaan penting dijaga agar informasi yang beredar tidak berubah menjadi tuduhan kepada pihak yang belum tentu terlibat.",
+    "Kasus ini menjadi perhatian karena korban adalah pasangan lanjut usia yang menjalankan usaha toko sembako. Rasa aman warga sekitar ikut terguncang, terlebih bila pelaku belum diketahui. Polisi diharapkan segera mengungkap rangkaian peristiwa secara terang, termasuk keberadaan HP korban yang hilang dan hasil penelusuran CCTV. Kejelasan penyelidikan bukan hanya penting bagi keluarga korban, tetapi juga untuk mengembalikan ketenangan warga di sekitar Jalan Suyudono. Keluarga korban dan warga sekitar berharap penyidikan berjalan cepat, tetapi tetap cermat, supaya setiap kesimpulan yang diumumkan polisi benar benar berdiri di atas bukti yang kuat."
+   ],
+   "source": "Espos",
+   "sourceUrl": "https://regional.espos.id/polda-jateng-olah-tkp-lanjutan-kasus-pasutri-di-semarang-hp-korban-raib-2276507/amp"
+  },
+  {
+   "slug": "harno-trimadi-ditahan-lagi-kpk",
+   "cat": "Hukum",
+   "title": "Baru Bebas, Eks Pejabat Kemenhub Harno Trimadi Ditahan Lagi oleh KPK",
+   "excerpt": "Dugaan gratifikasi Rp12,8 miliar DJKA.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/harno-trimadi-ditahan-lagi-kpk.jpg",
+   "alt": "Rel dan stasiun kereta Jawa Timur",
+   "score": 8,
+   "body": [
+    "Mantan pejabat Kementerian Perhubungan, Harno Trimadi, kembali ditahan Komisi Pemberantasan Korupsi atau KPK tidak lama setelah bebas. Penahanan dilakukan untuk masa 20 hari, terhitung sejak 17 Desember sampai 5 Januari. Langkah KPK ini berkaitan dengan dugaan penerimaan gratifikasi sekurang kurangnya Rp12,8 miliar yang diduga terkait proyek di lingkungan Direktorat Jenderal Perkeretaapian atau DJKA. Perkara ini masih berada pada tahap dugaan dan proses hukumnya berjalan.",
+    "Nama Harno kembali menjadi sorotan karena penahanan kali ini terjadi setelah ia baru saja bebas dari perkara sebelumnya. Situasi tersebut memunculkan pertanyaan publik mengenai rangkaian kasus yang menjerat proyek perkeretaapian. KPK menilai penahanan diperlukan untuk kepentingan penyidikan, termasuk memastikan yang bersangkutan dapat mengikuti proses pemeriksaan dan tidak mengganggu pengumpulan alat bukti. Selama masa penahanan awal ini, penyidik akan mendalami aliran dana dan pihak pihak yang terkait.",
+    "Dugaan gratifikasi sebesar sekurang kurangnya Rp12,8 miliar menunjukkan nilai perkara yang tidak kecil. Kata sekurang kurangnya berarti jumlah itu adalah nilai minimal yang sementara dihitung penyidik, dan tidak menutup kemungkinan berkembang seiring pendalaman bukti. Meski begitu, angka tersebut tetap harus dibuktikan di pengadilan. Harno berhak menyampaikan pembelaan, dan statusnya harus dipahami sesuai asas praduga tak bersalah sampai ada putusan yang berkekuatan hukum tetap.",
+    "Kasus proyek DJKA sendiri menjadi perhatian karena menyangkut pembangunan dan pengelolaan sarana perkeretaapian yang dibiayai uang negara. Jika dugaan gratifikasi terbukti, praktik semacam itu dapat merusak kepercayaan publik terhadap proyek infrastruktur transportasi. Gratifikasi dalam proyek pemerintah berpotensi memengaruhi keputusan, menguntungkan pihak tertentu, dan membuat kualitas pekerjaan tidak lagi menjadi pertimbangan utama. Karena itu, pengusutan aliran dana menjadi bagian penting untuk melihat apakah ada pihak lain yang ikut menikmati.",
+    "Publik kini menunggu perkembangan penyidikan KPK selama masa penahanan 20 hari tersebut. Penyidik diharapkan menjelaskan secara berkala konstruksi perkara, peran para pihak, dan dasar penetapan status hukum Harno. Transparansi itu penting agar masyarakat dapat membedakan antara dugaan awal dan fakta yang terbukti. Pada saat yang sama, Kementerian Perhubungan dan DJKA perlu memperkuat pengawasan proyek agar celah gratifikasi tidak terus berulang di sektor perkeretaapian."
+   ],
+   "source": "Lingkar",
+   "sourceUrl": "https://lingkar.news/nasional/baru-bebas-langsung-ditahan-lagi-harno-trimadi-terseret-korupsi-djka-rp128-miliar/"
+  },
+  {
+   "slug": "banjir-jakarta-menyusut-43-rt",
+   "cat": "Bencana",
+   "title": "Banjir Jakarta Menyusut dari 79 RT Menjadi 43 RT",
+   "excerpt": "Air tersisa 30-120 cm, 21 jiwa mengungsi.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jakarta-menyusut-43-rt.jpg",
+   "alt": "Permukiman Jakarta banjir surut",
+   "score": 8,
+   "body": [
+    "Banjir yang menggenangi sejumlah wilayah Jakarta mulai menyusut. Badan Penanggulangan Bencana Daerah atau BPBD mencatat jumlah rukun tetangga atau RT yang terdampak turun dari 79 RT menjadi 43 RT. Data tersebut disampaikan per pukul 11.00 WIB. Penurunan ini memberi sedikit kelegaan bagi warga, meski genangan di beberapa titik masih cukup tinggi dan aktivitas masyarakat belum sepenuhnya normal.",
+    "Dari 43 RT yang masih terendam, sebanyak 15 RT berada di Jakarta Selatan dan 28 RT berada di Jakarta Timur. Dua wilayah itu menjadi kawasan dengan genangan terbanyak pada pembaruan data tersebut. Ketinggian air dilaporkan berkisar antara 30 sampai 120 sentimeter. Rentang itu menunjukkan kondisi yang berbeda beda antar titik, dari genangan setinggi betis orang dewasa hingga lebih dari satu meter yang menyulitkan kendaraan maupun pejalan kaki untuk melintas.",
+    "Sebanyak 21 jiwa dilaporkan mengungsi di Pejaten Timur, Jakarta Selatan. Pengungsian menunjukkan bahwa sebagian rumah warga belum aman atau belum nyaman untuk ditempati kembali. Warga yang mengungsi umumnya membutuhkan kepastian soal makanan, air bersih, tempat istirahat, dan keamanan barang yang ditinggalkan di rumah. Pemerintah daerah dan petugas di lapangan perlu memastikan kebutuhan dasar para pengungsi terpenuhi selama genangan belum surut sepenuhnya.",
+    "Menyusutnya titik banjir dari 79 RT menjadi 43 RT menandakan air mulai turun di banyak lokasi. Namun angka tersebut juga berarti puluhan lingkungan masih berhadapan dengan genangan. Warga diminta tetap waspada karena hujan susulan dapat membuat air naik kembali, terutama di kawasan yang drainasenya lambat mengalirkan air. Perhatian khusus juga diperlukan terhadap risiko penyakit, korsleting listrik, dan benda berbahaya yang terbawa arus di jalanan yang terendam.",
+    "BPBD dan instansi terkait diharapkan terus memperbarui data titik genangan agar warga dapat menentukan rute aman dan mengetahui wilayah yang masih harus dihindari. Bagi warga yang rumahnya mulai surut, pembersihan lumpur dan sisa kotoran menjadi pekerjaan berikutnya. Banjir kali ini kembali mengingatkan bahwa persoalan genangan Jakarta belum selesai hanya dengan surutnya air. Perbaikan drainase, pengelolaan sampah, dan kesiapsiagaan warga tetap menjadi kunci agar dampak banjir berikutnya tidak sebesar ini."
+   ],
+   "source": "JakartaOnAir",
+   "sourceUrl": "https://jakartaonair.com/jakarta/titik-banjir-di-jakarta-berkurang-kini-tersisa-43-rt/"
+  },
+  {
+   "slug": "mlbb-putri-indonesia-final-dunia",
+   "cat": "Olahraga",
+   "title": "MLBB Putri Indonesia Selangkah Lagi Juara Dunia, Final Malam Ini",
+   "excerpt": "Grand final Jumat 19.00 WIB di ICE BSD.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putri-indonesia-final-dunia.jpg",
+   "alt": "Arena esports dengan layar raksasa",
+   "score": 8,
+   "body": [
+    "Tim Mobile Legends: Bang Bang putri Indonesia melangkah ke partai puncak kejuaraan dunia WEC 2026 setelah menutup rangkaian pertandingan dengan dua kemenangan meyakinkan. Indonesia menundukkan Turki dengan skor 2-0, lalu mengulangi hasil yang sama saat menghadapi Mesir. Dua kemenangan tanpa kehilangan satu gim pun itu menempatkan wakil Merah Putih di grand final dan membuka peluang pulang membawa gelar juara dunia, sebuah pencapaian yang kini tinggal berjarak satu pertandingan lagi dari kenyataan.",
+    "Grand final dijadwalkan berlangsung Jumat malam pukul 19.00 WIB. Lawan Indonesia belum ditentukan ketika kabar ini disusun, karena masih menunggu pemenang pertandingan antara Mesir dan Turki. Artinya, tim putri Indonesia akan menghadapi salah satu dari dua lawan yang sudah mereka kalahkan pada fase sebelumnya. Situasi itu memberi gambaran awal mengenai kekuatan calon lawan, tetapi pertandingan final tetap menuntut kewaspadaan penuh karena hasil pertemuan sebelumnya tidak menjamin hasil yang sama terulang.",
+    "Kemenangan 2-0 atas dua negara berbeda menunjukkan konsistensi permainan Indonesia sepanjang turnamen. Skor bersih dalam dua pertandingan beruntun biasanya lahir dari persiapan yang matang, komunikasi tim yang rapi, dan kemampuan membaca strategi lawan sejak gim pertama. Meski begitu, rincian jalannya tiap gim, susunan pemain, dan strategi yang digunakan tidak dirinci dalam laporan yang menjadi dasar berita ini, sehingga penilaian teknis lebih jauh sebaiknya menunggu keterangan resmi tim setelah final.",
+    "Hari yang sama juga menjadi hari manis bagi kontingen esports Indonesia secara keseluruhan, karena tim putra turut melaju ke babak playoff. Capaian dua tim dalam satu ajang dunia memperlihatkan bahwa pembinaan esports Indonesia tidak hanya bertumpu pada satu nomor atau satu kelompok pemain. Kehadiran tim putri di final sekaligus menegaskan bahwa atlet perempuan Indonesia mampu bersaing di level tertinggi dan layak mendapat sorotan yang setara dalam pemberitaan olahraga nasional.",
+    "Publik kini menunggu apakah Indonesia mampu menuntaskan langkah terakhir pada Jumat malam. Gelar juara dunia akan menjadi penutup sempurna atas perjalanan yang sudah ditandai dua kemenangan bersih, sedangkan kekalahan di final pun tidak menghapus fakta bahwa tim putri Indonesia telah mencapai partai puncak. Apa pun hasilnya nanti, pencapaian ini sudah menempatkan MLBB putri Indonesia di jajaran elite dunia dan menjadi modal berharga untuk turnamen berikutnya."
+   ],
+   "source": "Skor.id",
+   "sourceUrl": "https://skor.id/posts/798379/timnas-esports-indonesia-amankan-tiket-final-pertama"
+  },
+  {
+   "slug": "ransomware-biznet-gio-backup-belum-pulih",
+   "cat": "Teknologi",
+   "title": "Ransomware Biznet Gio: Baru 5 dari 14 Layanan Pulih Penuh, Backup Belum Pulih",
+   "excerpt": "Kemungkinan kehilangan data diakui CEO.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ransomware-biznet-gio-backup-belum-pulih.jpg",
+   "alt": "Pusat data server dengan lampu merah",
+   "score": 8,
+   "body": [
+    "Pemulihan layanan Biznet Gio setelah serangan ransomware belum tuntas. Hingga Kamis, 17 Desember 2026 pukul 02.53 WIB, baru lima dari total 14 layanan yang pulih sepenuhnya. Empat layanan lain baru pulih sebagian, sedangkan lima sisanya belum pulih. Serangan itu sendiri sudah berlangsung sejak 14 Desember, sehingga pelanggan telah menghadapi gangguan selama beberapa hari dan masih harus menunggu kepastian mengenai layanan yang belum kembali normal.",
+    "Di antara layanan yang mulai menunjukkan perbaikan adalah Neo Lite, yang dilaporkan mulai pulih. Namun gambaran keseluruhan belum bisa disebut aman, karena mayoritas layanan, yakni sembilan dari 14, belum kembali sepenuhnya. Empat layanan yang pulih sebagian berarti sebagian fungsi mungkin sudah bisa diakses, tetapi belum seluruhnya, sementara lima layanan lain masih dalam proses penanganan. Rincian nama tiap layanan dan jadwal pemulihan masing masing belum diuraikan lengkap dalam laporan yang tersedia.",
+    "Persoalan yang paling mengkhawatirkan adalah cadangan data atau backup yang belum pulih. Dalam insiden ransomware, backup sering menjadi tumpuan utama untuk mengembalikan sistem dan data pelanggan tanpa harus menuruti tuntutan penyerang. Apabila cadangan itu ikut terganggu, proses pemulihan menjadi jauh lebih rumit dan memakan waktu. Kondisi inilah yang membuat pemulihan Biznet Gio tidak bisa diukur hanya dari jumlah layanan yang kembali menyala, melainkan juga dari utuh tidaknya data di belakangnya.",
+    "Manajemen perusahaan, melalui pernyataan CEO, mengakui adanya kemungkinan kehilangan data. Pengakuan itu penting karena memberi gambaran jujur kepada pelanggan bahwa pemulihan layanan tidak otomatis berarti seluruh data kembali seperti semula. Meski begitu, sejauh mana kehilangan data itu terjadi, data apa saja yang terdampak, dan pelanggan mana yang terkena belum dijelaskan secara rinci. Kepastian mengenai hal tersebut masih harus menunggu keterangan resmi lanjutan dari perusahaan.",
+    "Insiden ini menjadi pengingat keras bagi penyedia layanan digital dan para pelanggannya di Indonesia. Serangan ransomware dapat melumpuhkan belasan layanan sekaligus dan dampaknya dirasakan berhari hari. Bagi pelanggan, pelajaran utamanya adalah pentingnya memiliki cadangan data sendiri yang terpisah dari penyedia layanan. Bagi perusahaan, transparansi mengenai status pemulihan dan nasib data pelanggan akan menentukan seberapa besar kepercayaan yang bisa dipertahankan setelah krisis ini berlalu."
    ],
    "source": "Lapor.co.id",
-   "sourceUrl": "https://lapor.co.id/berita/1-7-juta-buruh-belum-terima-bsu-penyaluran-via-pos-masih-berlangsung"
-  },
-  {
-   "slug": "adly-fairuz-rp800-juta-dpo-maboy",
-   "cat": "Hukum",
-   "title": "Menurut BNN, Adly Fairuz Diduga Kebagian Rp800 Juta dari Tarif Rp10 Miliar Hapus DPO Maboy",
-   "excerpt": "Keterangan disebut berubah-ubah, akan dikonfrontasi.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/adly-fairuz-rp800-juta-dpo-maboy.jpg",
-   "alt": "Bandara dan papan buronan buram",
-   "score": 8,
-   "body": [
-    "Menurut Badan Narkotika Nasional, artis Adly Fairuz diduga memperoleh bagian Rp800 juta dari total uang Rp10 miliar yang berkaitan dengan upaya mengurus penghapusan status daftar pencarian orang atau DPO atas nama Faturrahman alias Maboy. Keterangan itu disampaikan Pelaksana Tugas Deputi Pemberantasan BNN RI Brigjen Adri Irniadi pada Kamis, 17 Desember 2026. Meski demikian, BNN menegaskan jumlah tersebut belum dipastikan secara final karena keterangan Adly kepada penyidik masih berubah-ubah dan perlu didalami lebih lanjut.",
-    "Dalam konstruksi perkara menurut BNN, tarif Rp10 miliar diduga ditawarkan untuk menghapus status DPO Maboy yang diterbitkan pada 2024. Pembayaran disebut dilakukan bertahap dalam empat kali transaksi sepanjang Januari sampai April 2024, masing-masing Rp2,5 miliar, Rp2,5 miliar, Rp3 miliar, dan Rp2 miliar. Dari total itu, bagian yang diduga diterima Adly disebut sekitar Rp800 juta atau kurang lebih delapan persen, sedangkan aliran sisa dana masih ditelusuri penyidik.",
-    "Adly ditangkap petugas BNN pada 14 Desember 2026 saat beristirahat di sebuah apartemen di kawasan Jakarta Pusat, dan disebut bersikap kooperatif ketika penyidik mendatangi lokasi. BNN menetapkan Adly sebagai tersangka karena diduga berperan sebagai makelar pengurusan penghapusan status DPO Maboy. Selain Adly, seorang rekannya berinisial IH juga ditetapkan sebagai tersangka, dan keduanya kini menjalani penahanan untuk proses penyidikan lebih lanjut.",
-    "Penyidik menjerat kedua tersangka dengan dugaan tindak pidana pencucian uang serta ketentuan dalam Undang-Undang Narkotika. Pasal yang dikenakan antara lain Pasal 607 ayat 1 huruf C Undang-Undang Nomor 1 Tahun 2023 tentang KUHP juncto Pasal 138 Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika. BNN juga berencana melakukan konfrontasi untuk mencocokkan keterangan para pihak, memperjelas aliran uang, dan mendalami pihak-pihak lain yang diduga terlibat dalam jaringan pengurusan tersebut.",
-    "Perkara ini masih berada pada tahap penyidikan, sehingga Adly dan IH berstatus tersangka dan belum ada putusan pengadilan yang menyatakan mereka bersalah. Asas praduga tak bersalah tetap berlaku, dan kebenaran dugaan aliran dana Rp10 miliar itu akan diuji melalui proses hukum. Publik kini menunggu hasil konfrontasi dan penelusuran aliran dana oleh BNN, termasuk apakah ada pihak lain yang ikut menikmati uang dari kartel narkoba tersebut."
-   ],
-   "source": "NTVnews",
-   "sourceUrl": "https://www.ntvnews.id/news/01131223/adly-fairuz-disebut-terima-rp-800-juta-dari-kartel-narkoba-untuk-hapus-status-dpo-maboy"
+   "sourceUrl": "https://lapor.co.id/berita/neo-lite-biznet-gio-mulai-pulih-usai-ransomware-ini-status-layanan-lain"
   }
  ],
  "categories": {
   "Politik": [
+   {
+    "slug": "tito-rp5-miliar-desa-bukan-tunai",
+    "title": "Tito: Rp5 Miliar per Desa Bukan Uang Tunai ke APBDes",
+    "summary": "Rp5 miliar per desa bukan tunai, akumulasi program pusat.",
+    "source": "NTVnews",
+    "sourceUrl": "https://www.ntvnews.id/news/01131396/tito-klarifikasi-pernyataan-prabowo-soal-rp-5-miliar-untuk-setiap-desa",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Menteri Dalam Negeri Tito Karnavian meluruskan pemahaman soal angka Rp5 miliar per desa yang belakangan ramai ditagih warga kepada kepala desa. Menurut Tito, angka tersebut bukan uang tunai yang ditransfer langsung ke Anggaran Pendapatan dan Belanja Desa atau APBDes untuk dibelanjakan bebas oleh pemerintah desa. Klarifikasi itu disampaikan setelah muncul keluhan dari sejumlah warga yang menganggap setiap desa seharusnya menerima dana tunai sebesar itu setiap tahun.",
+     "Penjelasan Tito menekankan bahwa angka Rp5 miliar lebih tepat dipahami sebagai nilai akumulasi berbagai program pemerintah pusat yang manfaatnya sampai ke desa dan kelurahan. Program program itu berjalan melalui kementerian dan lembaga dengan skema masing masing, sehingga bentuknya tidak selalu berupa uang yang masuk ke kas desa. Ada program yang wujudnya pembangunan, ada pula yang berupa bantuan atau layanan, dan pelaksanaannya mengikuti aturan program yang bersangkutan.",
+     "Dalam penjelasan yang dikutip sejumlah media, total akumulasi program pusat yang dihitung mencapai sekitar Rp472 triliun. Jika nilai itu dibagi ke 83.762 desa dan kelurahan, rata ratanya sekitar Rp5,6 miliar per desa atau kelurahan. Karena itu, angka Rp5 miliar disebut sebagai gambaran rata rata nilai manfaat program, bukan janji transfer tunai dengan nominal yang sama ke setiap APBDes. Desa yang satu dan yang lain bisa menerima manfaat berbeda, tergantung program yang masuk dan kebutuhan wilayahnya.",
+     "Klarifikasi ini penting karena kesalahpahaman di tingkat desa bisa menimbulkan ketegangan antara warga dan kepala desa. Warga yang mendengar angka besar tanpa penjelasan rinci dapat mengira dana desa bertambah sangat besar, lalu mempertanyakan mengapa pembangunan di lingkungannya tidak berubah sebanding. Di sisi lain, kepala desa berada di posisi sulit karena harus menjelaskan anggaran yang sebenarnya tidak mereka terima dalam bentuk tunai tersebut.",
+     "Ke depan, pemerintah perlu memastikan penjelasan soal angka itu sampai ke masyarakat dengan bahasa yang sederhana dan konsisten. Kepala desa juga membutuhkan bahan penjelasan resmi agar tidak menjawab pertanyaan warga hanya berdasarkan potongan pernyataan yang beredar. Dengan pemahaman yang sama, warga dapat menilai program pusat dari manfaat nyata yang diterima, sementara pemerintah desa tetap dinilai dari pengelolaan APBDes yang memang menjadi kewenangannya."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tito-rp5-miliar-desa-bukan-tunai.jpg"
+   },
    {
     "slug": "dpr-sahkan-uu-pemerintahan-aceh",
     "title": "DPR Sahkan Revisi UU Pemerintahan Aceh, Dana Otsus Diperpanjang 20 Tahun hingga 2,25 Persen DAU",
@@ -305,28 +319,27 @@
      "Sumber: ORINEWS, Kabarindo24jam, dan Nusantaraterkini."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/makar-tiga-tersangka-baru-total-sembilan.jpg"
-   },
-   {
-    "slug": "amran-tolak-rompi-antipeluru-wamena",
-    "title": "Wapres Amran Tolak Rompi Antipeluru di Wamena, Pemulihan Butuh Rp790 Miliar",
-    "summary": "Amran tolak rompi antipeluru di Wamena, pusat ambil alih pemulihan Rp790 miliar.",
-    "source": "Wapres RI",
-    "sourceUrl": "https://wapresri.go.id/wapres-amran-tolak-rompi-anti-peluru-nyawanya-tidak-lebih-mulia-dari-nyawa-rakyat/",
-    "time": "15 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Wakil Presiden Andi Amran Sulaiman menolak memakai rompi antipeluru saat melakukan kunjungan pertama ke Wamena, Kabupaten Jayawijaya, Papua Pegunungan, Senin 14 Desember 2026. Penolakan itu disampaikan dalam pertemuan bersama pemerintah daerah, tokoh adat, tokoh agama, dan masyarakat di Kantor Bupati Jayawijaya. Keterangan mengenai kunjungan tersebut disampaikan kepada pers pada Selasa 15 Desember 2026. Bagi Amran, kehadiran pemimpin di tengah masyarakat harus menunjukkan kesetaraan risiko dan kedekatan, bukan jarak yang dibangun melalui perlindungan khusus.",
-     "Amran mempertanyakan apakah pendeta dan kepala suku memakai rompi antipeluru ketika berada bersama masyarakat. Menurutnya, nyawanya tidak lebih mulia daripada nyawa kepala suku dan pendeta. Ia menegaskan bahwa pemimpin harus berada dalam posisi yang sama dengan rakyat yang dipimpinnya. Begitu memimpin, risiko harus diterima, demikian inti pernyataan Amran. Sikap itu menjadi pesan utama kunjungan, sekaligus upaya membangun kepercayaan setelah kerusuhan yang mengguncang wilayah tersebut dan menimbulkan banyak korban jiwa serta kebutuhan pemulihan yang besar.",
-     "Dalam pertemuan itu, Amran menyampaikan salam hormat dari Presiden Prabowo Subianto kepada masyarakat Papua Pegunungan. Ia juga menyampaikan belasungkawa atas 67 korban jiwa kerusuhan berdasarkan angka Sekretariat Wakil Presiden. Pemerintah pusat, kata Amran, mengambil alih koordinasi pemulihan agar penanganan berjalan lebih terarah. Kebutuhan anggaran pemulihan diperkirakan sekitar Rp790 miliar. Angka tersebut menunjukkan skala pekerjaan yang harus dilakukan, mulai dari pemulihan layanan dan fasilitas hingga pendampingan masyarakat terdampak, meskipun rincian alokasi belum dipaparkan dalam keterangan yang tersedia.",
-     "Pengamanan selama kunjungan dan masa pemulihan didukung sekitar 2.000 personel gabungan TNI dan Polri, menurut Komandan Korem 172/PWY Brigadir Jenderal Robby Suryadi seperti dikutip Antara. Kehadiran aparat diharapkan menjaga situasi tetap kondusif tanpa menghalangi dialog pemerintah dengan tokoh adat, tokoh agama, dan warga. Kunjungan ke Wamena berlangsung hanya beberapa hari setelah Amran dilantik MPR pada Jumat 11 Desember 2026 menggantikan Gibran Rakabuming Raka yang mundur pada 12 November 2026. Saat itu Presiden Prabowo berada di Miami untuk KTT G20 pada 14 sampai 15 Desember dan menitipkan pemerintahan kepadanya.",
-     "Amran berjanji kembali pada bulan berikutnya untuk mengevaluasi pemulihan. Janji itu memberi tenggat bagi pemerintah pusat dan daerah untuk menunjukkan kemajuan nyata, terutama penggunaan anggaran, pemulihan rasa aman, dan penyelesaian kebutuhan warga. Masyarakat kini menunggu apakah koordinasi yang diambil alih pusat benar-benar mempercepat pekerjaan di lapangan. Evaluasi berikutnya akan menjadi ukuran apakah pesan kesetaraan yang disampaikan Amran diikuti kebijakan yang dirasakan langsung oleh korban dan warga Wamena.",
-     "Sumber: Wapres RI, Investor Daily, dan CNA."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/amran-tolak-rompi-antipeluru-wamena.jpg"
    }
   ],
   "Ekonomi": [
+   {
+    "slug": "ihsg-turun-lima-hari-sideways",
+    "title": "IHSG Turun Lima Hari Beruntun, Jumat Diproyeksi Sideways 5.000-5.100",
+    "summary": "IHSG turun lima hari, Jumat diproyeksi sideways.",
+    "source": "Investor.id",
+    "sourceUrl": "https://investor.id/market/466213/gerak-ihsg-jumat-18-desember-2026-masih-sideways",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Indeks Harga Saham Gabungan atau IHSG ditutup melemah pada perdagangan Kamis, memperpanjang tren penurunan menjadi lima hari beruntun. IHSG turun 0,29 persen ke level 5.061,28. Pelemahan beruntun ini menunjukkan tekanan jual masih membayangi pasar saham Indonesia, sementara investor cenderung berhati hati mengambil posisi baru menjelang akhir pekan.",
+     "Untuk perdagangan Jumat 18 Desember 2026, sejumlah analis memproyeksikan IHSG bergerak sideways atau mendatar. Kisaran yang disebut berada di rentang 5.000 sampai 5.100. Artinya, indeks diperkirakan belum memiliki tenaga cukup untuk berbalik naik secara meyakinkan, tetapi juga dinilai masih memiliki area penahan di sekitar level psikologis 5.000. Pergerakan di kisaran itu membuat strategi pelaku pasar cenderung menunggu kepastian arah.",
+     "Tekanan terhadap IHSG juga berjalan seiring pelemahan nilai tukar rupiah. Rupiah disebut berada di sekitar Rp18.429 sampai Rp18.430 per dolar Amerika Serikat menurut data yang dikutip Phintraco dan Bloomberg. Kurs di level tersebut menjadi perhatian karena dapat memengaruhi sentimen investor, biaya impor, dan perhitungan utang dalam mata uang asing. Selama rupiah belum stabil, minat terhadap aset berisiko seperti saham biasanya ikut tertahan.",
+     "Di sisi kebijakan moneter, Bank Indonesia mempertahankan BI Rate di level 6,25 persen. Suku bunga acuan yang tetap tinggi memberi sinyal bahwa bank sentral masih memprioritaskan stabilitas, termasuk menjaga daya tarik aset rupiah. Bagi pasar saham, suku bunga tinggi berarti biaya dana tetap mahal dan pilihan investasi yang lebih aman menjadi relatif menarik. Kombinasi rupiah lemah dan bunga tinggi membuat ruang penguatan IHSG dalam jangka pendek menjadi terbatas.",
+     "Investor kini mencermati apakah IHSG mampu bertahan di atas 5.000 pada perdagangan Jumat. Jika level itu jebol, tekanan psikologis bisa membesar dan memicu penjualan lanjutan. Sebaliknya, jika indeks mampu menahan penurunan dan bergerak mendekati batas atas kisaran 5.100, pasar berpeluang bernapas setelah lima hari melemah. Untuk sementara, proyeksi sideways menggambarkan pasar yang masih menunggu katalis baru sebelum menentukan arah berikutnya. Bagi investor ritel, kondisi seperti ini menuntut kehati hatian dalam menambah posisi, karena pergerakan mendatar setelah penurunan beruntun belum tentu berarti tekanan jual sudah benar benar berakhir."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-turun-lima-hari-sideways.jpg"
+   },
    {
     "slug": "bsu-17-juta-buruh-belum-terima",
     "title": "1,7 Juta Buruh Belum Terima BSU Rp600 Ribu, Penyaluran via Pos Masih Berlangsung",
@@ -459,28 +472,27 @@
      "Sumber: CNA, IDN Financials, dan Stockbit."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pertalite-biosolar-dikaji-naik-2027.jpg"
-   },
-   {
-    "slug": "rupiah-18419-ihsg-rdg-bi",
-    "title": "Rupiah Rp18.419, IHSG Turun Dua Hari, Pasar Menanti Keputusan BI",
-    "summary": "IHSG turun dua hari, rupiah Rp18.419, pasar menanti keputusan BI.",
-    "source": "Bareksa",
-    "sourceUrl": "https://www.bareksa.com/berita/bareksa-insight/2026-12-15/bareksa-insight-ihsg-wall-street-melemah-utamakan-likuiditas",
-    "time": "15 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Indeks Harga Saham Gabungan ditutup melemah 0,46 persen atau 23,99 poin ke level 5.170,50 pada Senin 14 Desember 2026. Penurunan itu menjadi pelemahan dua hari beruntun di Bursa Efek Indonesia. Investor asing tercatat melakukan jual bersih Rp179 miliar. Menurut Bareksa, ketidakpastian terkait MSCI menekan sentimen, sementara sektor energi dan teknologi mengalami koreksi masing-masing 1,68 persen. Kondisi tersebut membuat pelaku pasar cenderung berhati-hati menjelang keputusan suku bunga Bank Indonesia pada pekan yang sama.",
-     "Nilai tukar rupiah juga melemah sekitar 0,13 persen ke Rp18.419 per dolar Amerika Serikat. Sumber lain mencatat kurs spot berada pada rentang Rp18.405 sampai Rp18.433, sedangkan Jakarta Interbank Spot Dollar Rate tercatat Rp18.421. Perbedaan angka itu menunjukkan hasil pencatatan antarpenyedia data dan waktu pengamatan, sehingga rentangnya perlu disebut agar tidak menimbulkan kesan satu angka berlaku untuk semua transaksi. Di pasar obligasi, imbal hasil surat berharga negara tenor 10 tahun stabil pada 7,98 persen.",
-     "Perhatian pasar kini tertuju pada Rapat Dewan Gubernur Bank Indonesia pada 15 sampai 16 Desember 2026. Keputusan suku bunga acuan dijadwalkan diumumkan Rabu 16 Desember. BI Rate saat ini berada pada 6,00 persen setelah naik 25 basis poin pada November. Para ekonom terbelah antara memperkirakan Bank Indonesia menahan suku bunga atau menaikkannya lagi 25 basis poin. Perbedaan pandangan itu mencerminkan tarik-menarik antara menjaga stabilitas rupiah dan menghindari beban tambahan bagi pertumbuhan serta kredit.",
-     "Latar eksternal ikut memengaruhi keputusan. The Federal Reserve menaikkan suku bunga 25 basis poin ke kisaran 4,00 sampai 4,25 persen pada 9 Desember dan memberi sinyal kemungkinan kenaikan lanjutan. Tekanan dari Amerika Serikat dapat membuat aset dolar lebih menarik dan menekan mata uang negara berkembang. Di dalam negeri, inflasi November tercatat 3,01 persen secara tahunan dan masih berada dalam sasaran. Harga emas dunia turun ke sekitar 3.664 dolar Amerika Serikat per ons, menambah gambaran perubahan sentimen pasar global.",
-     "Keputusan Bank Indonesia akan berdampak pada cicilan kredit, biaya impor, harga barang, dan minat investor terhadap saham serta obligasi Indonesia. Kenaikan suku bunga dapat membantu menahan tekanan rupiah, tetapi berpotensi menaikkan biaya pinjaman. Sebaliknya, keputusan menahan bunga memberi ruang bagi aktivitas ekonomi, namun pasar akan menilai apakah langkah itu cukup menjaga stabilitas. Karena keputusan belum final, hasil rapat Rabu menjadi kelanjutan utama yang ditunggu pelaku pasar dan masyarakat.",
-     "Sumber: Bareksa, DailyProfit, dan TraderForum."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rupiah-18419-ihsg-rdg-bi.jpg"
    }
   ],
   "Hukum": [
+   {
+    "slug": "harno-trimadi-ditahan-lagi-kpk",
+    "title": "Baru Bebas, Eks Pejabat Kemenhub Harno Trimadi Ditahan Lagi oleh KPK",
+    "summary": "Harno ditahan lagi KPK, dugaan gratifikasi Rp12,8 miliar.",
+    "source": "Lingkar",
+    "sourceUrl": "https://lingkar.news/nasional/baru-bebas-langsung-ditahan-lagi-harno-trimadi-terseret-korupsi-djka-rp128-miliar/",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Mantan pejabat Kementerian Perhubungan, Harno Trimadi, kembali ditahan Komisi Pemberantasan Korupsi atau KPK tidak lama setelah bebas. Penahanan dilakukan untuk masa 20 hari, terhitung sejak 17 Desember sampai 5 Januari. Langkah KPK ini berkaitan dengan dugaan penerimaan gratifikasi sekurang kurangnya Rp12,8 miliar yang diduga terkait proyek di lingkungan Direktorat Jenderal Perkeretaapian atau DJKA. Perkara ini masih berada pada tahap dugaan dan proses hukumnya berjalan.",
+     "Nama Harno kembali menjadi sorotan karena penahanan kali ini terjadi setelah ia baru saja bebas dari perkara sebelumnya. Situasi tersebut memunculkan pertanyaan publik mengenai rangkaian kasus yang menjerat proyek perkeretaapian. KPK menilai penahanan diperlukan untuk kepentingan penyidikan, termasuk memastikan yang bersangkutan dapat mengikuti proses pemeriksaan dan tidak mengganggu pengumpulan alat bukti. Selama masa penahanan awal ini, penyidik akan mendalami aliran dana dan pihak pihak yang terkait.",
+     "Dugaan gratifikasi sebesar sekurang kurangnya Rp12,8 miliar menunjukkan nilai perkara yang tidak kecil. Kata sekurang kurangnya berarti jumlah itu adalah nilai minimal yang sementara dihitung penyidik, dan tidak menutup kemungkinan berkembang seiring pendalaman bukti. Meski begitu, angka tersebut tetap harus dibuktikan di pengadilan. Harno berhak menyampaikan pembelaan, dan statusnya harus dipahami sesuai asas praduga tak bersalah sampai ada putusan yang berkekuatan hukum tetap.",
+     "Kasus proyek DJKA sendiri menjadi perhatian karena menyangkut pembangunan dan pengelolaan sarana perkeretaapian yang dibiayai uang negara. Jika dugaan gratifikasi terbukti, praktik semacam itu dapat merusak kepercayaan publik terhadap proyek infrastruktur transportasi. Gratifikasi dalam proyek pemerintah berpotensi memengaruhi keputusan, menguntungkan pihak tertentu, dan membuat kualitas pekerjaan tidak lagi menjadi pertimbangan utama. Karena itu, pengusutan aliran dana menjadi bagian penting untuk melihat apakah ada pihak lain yang ikut menikmati.",
+     "Publik kini menunggu perkembangan penyidikan KPK selama masa penahanan 20 hari tersebut. Penyidik diharapkan menjelaskan secara berkala konstruksi perkara, peran para pihak, dan dasar penetapan status hukum Harno. Transparansi itu penting agar masyarakat dapat membedakan antara dugaan awal dan fakta yang terbukti. Pada saat yang sama, Kementerian Perhubungan dan DJKA perlu memperkuat pengawasan proyek agar celah gratifikasi tidak terus berulang di sektor perkeretaapian."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/harno-trimadi-ditahan-lagi-kpk.jpg"
+   },
    {
     "slug": "adly-fairuz-rp800-juta-dpo-maboy",
     "title": "Menurut BNN, Adly Fairuz Diduga Kebagian Rp800 Juta dari Tarif Rp10 Miliar Hapus DPO Maboy",
@@ -612,28 +624,27 @@
      "Sumber: Bloomberg Technoz, NTV, dan Media Polri."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/279-wna-judol-hayam-wuruk-kejaksaan.jpg"
-   },
-   {
-    "slug": "12-polisi-diduga-bekingi-maboy",
-    "title": "12 Polisi Diduga Bekingi Bandar Maboy, Diperiksa Bareskrim sebagai Saksi",
-    "summary": "12 polisi diduga bekingi jaringan Maboy, diperiksa Bareskrim sebagai saksi.",
-    "source": "NTV News",
-    "sourceUrl": "https://www.ntvnews.id/news/01130986/12-polisi-polda-kaltim-bekingan-maboy-ditangkap-dan-diperiksa-bareskrim",
-    "time": "15 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Direktorat Tindak Pidana Narkoba Bareskrim Polri menerima 12 anggota Polri dari Divisi Profesi dan Pengamanan pada Selasa 15 Desember 2026 untuk diperiksa terkait dugaan membekingi jaringan narkoba Faturahman alias Maboy. Mereka sebelumnya menjalani penempatan khusus, lalu dibawa ke Bareskrim di Jakarta Selatan. Sebanyak 11 orang berasal dari Polda Kalimantan Timur dan satu orang dari Polda Papua. Pangkat mereka beragam, mulai perwira menengah, perwira pertama, hingga bintara, sedangkan identitas lengkap belum dibuka secara resmi oleh kepolisian.",
-     "Direktur Tindak Pidana Narkoba Brigadir Jenderal Kristian Parluhutan Siagian mengatakan para anggota itu diduga membocorkan informasi rencana penangkapan kepada jaringan narkoba. Mereka juga diduga menerima setoran rutin atau aliran dana dan menggagalkan operasi kepolisian di Samarinda serta Balikpapan. Dugaan tersebut masih harus dibuktikan melalui pemeriksaan dan alat bukti. Kepolisian belum mengungkapkan besaran dana yang diduga diterima masing-masing anggota, termasuk apakah aliran uang itu berkaitan langsung dengan setiap operasi yang gagal dilaksanakan di Kalimantan Timur.",
-     "Status hukum ke-12 polisi itu saat ini masih sebagai saksi dalam penyidikan pidana. Penyidik membuka kemungkinan melakukan penahanan apabila bukti yang dikumpulkan dinilai cukup. Karena itu, mereka belum dapat disebut tersangka dan asas praduga tak bersalah tetap berlaku selama proses berjalan. Pemeriksaan di Bareskrim menjadi tahap penting untuk menguji keterangan, menelusuri aliran dana, dan menentukan peran setiap orang, apakah sebatas mengetahui, membantu, atau terlibat aktif melindungi jaringan yang sedang diburu aparat penegak hukum.",
-     "Jaringan Maboy atau Bad Boy disebut memiliki perputaran uang mencapai Rp2,95 triliun. Operasi gabungan Bareskrim dan Badan Narkotika Nasional berlangsung sejak 16 November sampai 10 Desember 2026 di Yogyakarta, Jakarta Selatan, Bandung, dan Samarinda. Dalam rangkaian operasi itu, 26 tersangka jaringan Kalimantan Timur telah ditangkap sebelumnya. Kapolri Suyudi Ario Seto menegaskan tidak ada perlindungan bagi anggota Polri yang terlibat narkoba. Penyidik juga masih mendalami kaitan perkara ini dengan pelobi berinisial AF yang disebut dalam pengembangan penyidikan.",
-     "Kasus ini berdampak langsung pada kepercayaan publik terhadap pemberantasan narkoba, terutama karena dugaan kebocoran berasal dari aparat yang seharusnya menjaga kerahasiaan operasi. Hasil pemeriksaan akan menentukan langkah hukum berikutnya, termasuk perubahan status para saksi dan kemungkinan pengembangan tersangka baru. Publik menunggu kepolisian membuka perkembangan secara berkala tanpa mengorbankan penyidikan. Ketegasan terhadap anggota sendiri akan menjadi ukuran komitmen Polri membersihkan jaringan narkoba sekaligus memutus perlindungan di dalam institusi.",
-     "Sumber: NTV, AFU, dan REQnews."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/12-polisi-diduga-bekingi-maboy.jpg"
    }
   ],
   "Entertainment": [
+   {
+    "slug": "doctor-doom-blok-m-gratis",
+    "title": "Dunia Doctor Doom Dibuka Gratis di Blok M sampai 30 Desember",
+    "summary": "Instalasi 16-30 Desember, light show tiap jam malam.",
+    "source": "Lapor.co.id",
+    "sourceUrl": "https://lapor.co.id/berita/sambut-avengers-doomsday-disney-indonesia-hadirkan-instalasi-the-reign-of-doom-di-blok-m",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Kawasan Blok M di Jakarta Selatan berubah menjadi dunia Doctor Doom menjelang akhir tahun ini. Disney Indonesia menghadirkan instalasi bertajuk The Reign of Doom di Taman Literasi Blok M, menyambut film Avengers: Doomsday. Instalasi itu dibuka untuk umum sejak 16 Desember dan berlangsung sampai 30 Desember 2026, sehingga warga Jakarta dan pengunjung dari luar kota masih memiliki waktu lebih dari sepekan untuk datang dan melihatnya secara langsung.",
+     "Kabar baiknya, instalasi ini dapat dinikmati secara gratis. Pengunjung bisa datang setiap hari mulai pukul 10.00 sampai 22.00 WIB, rentang waktu yang cukup longgar untuk menyesuaikan jadwal kunjungan, baik pada pagi yang lebih sejuk, siang hari, maupun malam ketika suasana Blok M sedang ramai. Kehadiran instalasi bertema film populer di ruang publik seperti ini memberi pilihan hiburan akhir tahun yang tidak mengharuskan pengunjung mengeluarkan biaya tiket masuk.",
+     "Bagian yang paling ditunggu adalah pertunjukan cahaya atau light show yang digelar setiap jam mulai pukul 18.00 sampai 22.00 WIB. Artinya, dalam satu malam pengunjung berkesempatan menyaksikan pertunjukan itu beberapa kali, dan mereka yang datang lebih awal tetap bisa menunggu giliran berikutnya tanpa harus pulang dengan tangan kosong. Jam pertunjukan yang berulang juga membantu menyebar kerumunan, karena pengunjung tidak harus memadati satu waktu yang sama untuk melihat atraksi utamanya.",
+     "Pemilihan Taman Literasi Blok M sebagai lokasi terasa masuk akal. Blok M dikenal sebagai salah satu titik kumpul anak muda Jakarta yang mudah dijangkau transportasi umum, dan taman literasi di kawasan itu memang dirancang sebagai ruang terbuka untuk berkegiatan. Mengubah ruang publik tersebut menjadi dunia Doctor Doom memberi pengalaman yang berbeda dari sekadar menonton trailer film, karena pengunjung bisa berjalan masuk ke dalam suasana yang dibangun menyerupai semesta tokoh antagonis tersebut.",
+     "Instalasi The Reign of Doom menjadi contoh bagaimana promosi film kini merambah ruang kota dan mengajak publik ikut merasakan ceritanya sebelum film tayang. Bagi penggemar Marvel, ini kesempatan langka untuk berfoto dan merasakan atmosfer Avengers: Doomsday dari dekat tanpa biaya. Bagi warga yang sekadar melintas, instalasi ini menambah warna liburan akhir tahun di Blok M. Kesempatan itu terbuka sampai 30 Desember 2026, setiap hari pukul 10.00 sampai 22.00 WIB."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/doctor-doom-blok-m-gratis.jpg"
+   },
    {
     "slug": "bts-gbk-180-ribu-penonton",
     "title": "Konser BTS di GBK Diproyeksikan 180 Ribu Penonton, Tayang Live di 2.800 Layar Bioskop 80 Negara Lebih",
@@ -764,28 +775,27 @@
      "Sumber: Dapurletter dan UpcomingSounds."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dwp-2026-ditutup-jiexpo.jpg"
-   },
-   {
-    "slug": "dwp-2026-hari-penutup-afrojack",
-    "title": "DWP 2026 Hari Penutup di JIExpo, Afrojack dan Lilly Palmer Nama Utama",
-    "summary": "Festival elektronik tiga hari ditutup Minggu di JIExpo Kemayoran.",
-    "source": "Dapurletter",
-    "sourceUrl": "https://dapurletter.id/2026/12/13/rundown-dwp-2026-hari-terakhir-afrojack-lilly-palmer-hingga-eli-fur-ramaikan-lima-panggung/",
-    "time": "13 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Djakarta Warehouse Project atau DWP 2026 memasuki hari penutup pada Minggu, 13 Desember 2026, di JIExpo Kemayoran, Jakarta. Festival musik elektronik ini berlangsung sejak 11 hingga 13 Desember 2026 dan kembali digelar di Jakarta setelah sebelumnya digelar di Bali. Acara ini khusus untuk pengunjung berusia 18 tahun ke atas, sesuai ketentuan penyelenggara untuk festival musik elektronik berskala besar tersebut.",
-     "Pada hari penutup, sejumlah nama utama dijadwalkan tampil, antara lain Afrojack, Eli and Fur, HALO, Ian Asher, Lilly Palmer, Mandy, dan Plastik Funk. Nama Winky Wiryawan juga dijadwalkan tampil di area VIP Park. Kehadiran deretan penampil internasional dan lokal ini menjadikan hari terakhir sebagai puncak rangkaian acara yang telah berjalan sejak Jumat. Perlu dicatat, penampilan utama pada Minggu malam belum terjadi saat edisi ini disusun, sehingga seluruh jadwal tersebut masih bersifat rencana tampil, bukan laporan pertunjukan yang sudah berlangsung.",
-     "Festival ini dibagi ke beberapa area panggung, yaitu Garuda Land, Darker Side, Orbit 360, Beats and Bus, dan Heineken House. Pembagian area memberi pilihan suasana berbeda bagi pengunjung, dari panggung utama berskala besar sampai ruang yang lebih intim. Menurut rundown yang dirilis Dapurletter, Ian Asher dijadwalkan tampil pukul 20.55 dan Afrojack pukul 00.15 di Garuda Land. Sementara itu, Eli and Fur dijadwalkan tampil pukul 22.10 dan Lilly Palmer pukul 01.15 di Darker Side. Jadwal dapat berubah mengikuti kondisi di lapangan dan keputusan penyelenggara.",
-     "Kembalinya DWP ke Jakarta setelah digelar di Bali menjadi catatan tersendiri bagi penikmat musik elektronik di ibu kota. JIExpo Kemayoran kembali menjadi tuan rumah, lokasi yang selama ini identik dengan penyelenggaraan festival tersebut. Bagi pengunjung, hari penutup biasanya menjadi malam paling padat karena nama nama terbesar ditempatkan pada jadwal akhir pekan. Penyelenggara dan pengunjung diharapkan tetap memperhatikan ketentuan usia, keamanan, dan ketertiban selama acara berlangsung hingga dini hari.",
-     "Dengan Afrojack dan Lilly Palmer sebagai nama utama hari penutup, DWP 2026 dijadwalkan berakhir pada dini hari Senin. Laporan mengenai jalannya pertunjukan, jumlah pengunjung, dan evaluasi penyelenggaraan baru dapat dipastikan setelah acara selesai. Sampai saat edisi ini disusun, informasi yang tersedia masih berupa jadwal resmi dan rundown, bukan hasil akhir penyelenggaraan. Pembaca yang berencana datang diimbau memeriksa ulang jadwal terbaru dari penyelenggara sebelum berangkat ke lokasi.",
-     "Sumber: Dapurletter, Indonesian Post, dan EKRAF Hub."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dwp-2026-hari-penutup-afrojack.jpg"
    }
   ],
   "Teknologi": [
+   {
+    "slug": "ransomware-biznet-gio-backup-belum-pulih",
+    "title": "Ransomware Biznet Gio: Baru 5 dari 14 Layanan Pulih Penuh, Backup Belum Pulih",
+    "summary": "Biznet Gio baru 5 dari 14 layanan pulih penuh.",
+    "source": "Lapor.co.id",
+    "sourceUrl": "https://lapor.co.id/berita/neo-lite-biznet-gio-mulai-pulih-usai-ransomware-ini-status-layanan-lain",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Pemulihan layanan Biznet Gio setelah serangan ransomware belum tuntas. Hingga Kamis, 17 Desember 2026 pukul 02.53 WIB, baru lima dari total 14 layanan yang pulih sepenuhnya. Empat layanan lain baru pulih sebagian, sedangkan lima sisanya belum pulih. Serangan itu sendiri sudah berlangsung sejak 14 Desember, sehingga pelanggan telah menghadapi gangguan selama beberapa hari dan masih harus menunggu kepastian mengenai layanan yang belum kembali normal.",
+     "Di antara layanan yang mulai menunjukkan perbaikan adalah Neo Lite, yang dilaporkan mulai pulih. Namun gambaran keseluruhan belum bisa disebut aman, karena mayoritas layanan, yakni sembilan dari 14, belum kembali sepenuhnya. Empat layanan yang pulih sebagian berarti sebagian fungsi mungkin sudah bisa diakses, tetapi belum seluruhnya, sementara lima layanan lain masih dalam proses penanganan. Rincian nama tiap layanan dan jadwal pemulihan masing masing belum diuraikan lengkap dalam laporan yang tersedia.",
+     "Persoalan yang paling mengkhawatirkan adalah cadangan data atau backup yang belum pulih. Dalam insiden ransomware, backup sering menjadi tumpuan utama untuk mengembalikan sistem dan data pelanggan tanpa harus menuruti tuntutan penyerang. Apabila cadangan itu ikut terganggu, proses pemulihan menjadi jauh lebih rumit dan memakan waktu. Kondisi inilah yang membuat pemulihan Biznet Gio tidak bisa diukur hanya dari jumlah layanan yang kembali menyala, melainkan juga dari utuh tidaknya data di belakangnya.",
+     "Manajemen perusahaan, melalui pernyataan CEO, mengakui adanya kemungkinan kehilangan data. Pengakuan itu penting karena memberi gambaran jujur kepada pelanggan bahwa pemulihan layanan tidak otomatis berarti seluruh data kembali seperti semula. Meski begitu, sejauh mana kehilangan data itu terjadi, data apa saja yang terdampak, dan pelanggan mana yang terkena belum dijelaskan secara rinci. Kepastian mengenai hal tersebut masih harus menunggu keterangan resmi lanjutan dari perusahaan.",
+     "Insiden ini menjadi pengingat keras bagi penyedia layanan digital dan para pelanggannya di Indonesia. Serangan ransomware dapat melumpuhkan belasan layanan sekaligus dan dampaknya dirasakan berhari hari. Bagi pelanggan, pelajaran utamanya adalah pentingnya memiliki cadangan data sendiri yang terpisah dari penyedia layanan. Bagi perusahaan, transparansi mengenai status pemulihan dan nasib data pelanggan akan menentukan seberapa besar kepercayaan yang bisa dipertahankan setelah krisis ini berlalu."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ransomware-biznet-gio-backup-belum-pulih.jpg"
+   },
    {
     "slug": "whatsapp-tema-chat-bersama",
     "title": "Fitur Baru WhatsApp di Indonesia, Tema Chat Kini Bisa Dilihat Semua Anggota Grup",
@@ -917,28 +927,45 @@
      "Sumber: Radar Sambas dan Nusa Kabar."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/xiaomi-ai-glasses-pro-kamera-50mp.jpg"
-   },
-   {
-    "slug": "xiaomi-18-pro-promo-berakhir-hari-ini",
-    "title": "Promo Xiaomi 18 Pro Berakhir Hari Ini, Layar Belakangnya Bisa Bikin Aplikasi Pakai AI",
-    "summary": "Promo Shopee Rp18,499 juta berakhir 13 Desember, pre-order sampai 17 Desember.",
-    "source": "Pos Kalbar",
-    "sourceUrl": "https://poskalbar.com/xiaomi-18-pro-meluncur-indonesia-layar-belakang-bikin-aplikasi-ai/",
-    "time": "13 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Promo peluncuran Xiaomi 18 Pro berakhir hari ini, Minggu, 13 Desember 2026. Ponsel yang diperkenalkan di Jakarta pada Rabu, 9 Desember 2026, ini menarik perhatian karena layar belakangnya dapat dipakai membuat aplikasi mini dengan bantuan kecerdasan buatan. Fitur tersebut menjadi pembeda utama seri ini di tengah persaingan ponsel flagship yang semakin ketat pada akhir tahun.",
-     "Fitur yang disebut GenAI Apps memungkinkan pengguna membuat aplikasi mini untuk layar belakang hanya dengan perintah bahasa sehari hari. Xiaomi menyebut tersedia lebih dari 50 aplikasi bawaan untuk layar belakang tersebut. Selain itu, fitur AI Interpreter diklaim mendukung 29 bahasa, menurut keterangan Andi Renreng. Seluruh klaim fitur ini berasal dari Xiaomi dan belum teruji secara independen, sehingga pengalaman nyata pengguna bisa berbeda dari materi promosi perusahaan.",
-     "Dari sisi kamera, Xiaomi 18 Pro dibekali kamera utama dan telefoto periskop beresolusi 200 megapiksel dengan lensa Leica. Varian Pro menggunakan cip Snapdragon 8 Elite Gen 6, layar 6,4 inci, baterai 6.000 mAh, dan pengisian daya 90 watt. Varian yang lebih tinggi, Pro Max, menggunakan cip Extreme Gen 6, layar 6,9 inci, baterai 7.050 mAh, dan pengisian daya 100 watt. Spesifikasi besar itu menempatkan keduanya di kelas flagship dengan harga yang juga berada di segmen premium.",
-     "Harga resmi Xiaomi 18 Pro varian 12/256 GB adalah Rp20.999.000 dan varian 12/512 GB sebesar Rp22.999.000. Adapun Pro Max varian 12/256 GB dibanderol Rp24.999.000 dan varian 12/512 GB sebesar Rp27.999.000. Selama masa promo, varian Pro ditawarkan Rp18.499.000 melalui Shopee, sedangkan Pro Max ditawarkan Rp21.999.000 melalui Tokopedia dan TikTok. Promo tersebut berakhir pada 13 Desember 2026 dan berlaku dengan syarat kanal penjualan masing masing, sehingga harga dapat berbeda di luar kanal dan masa promo.",
-     "Masa pre-order berlangsung 9 hingga 17 Desember 2026, dengan pengiriman dijadwalkan mulai 18 Desember 2026. Bagi calon pembeli, berakhirnya promo hari ini berarti harga penawaran khusus tidak lagi berlaku setelah batas waktu yang ditetapkan. Konsumen disarankan memeriksa syarat dan ketentuan di kanal resmi sebelum bertransaksi, termasuk ketersediaan stok, garansi, dan jadwal pengiriman. Klaim keunggulan fitur kecerdasan buatan dan kamera juga sebaiknya menunggu ulasan independen agar keputusan membeli didasarkan pada pengujian nyata, bukan semata materi peluncuran.",
-     "Sumber: Pos Kalbar dan Bogor News."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/xiaomi-18-pro-promo-berakhir-hari-ini.jpg"
    }
   ],
   "Olahraga": [
+   {
+    "slug": "mlbb-putri-indonesia-final-dunia",
+    "title": "MLBB Putri Indonesia Selangkah Lagi Juara Dunia, Final Malam Ini",
+    "summary": "MLBB putri Indonesia final dunia malam ini.",
+    "source": "Skor.id",
+    "sourceUrl": "https://skor.id/posts/798379/timnas-esports-indonesia-amankan-tiket-final-pertama",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Tim Mobile Legends: Bang Bang putri Indonesia melangkah ke partai puncak kejuaraan dunia WEC 2026 setelah menutup rangkaian pertandingan dengan dua kemenangan meyakinkan. Indonesia menundukkan Turki dengan skor 2-0, lalu mengulangi hasil yang sama saat menghadapi Mesir. Dua kemenangan tanpa kehilangan satu gim pun itu menempatkan wakil Merah Putih di grand final dan membuka peluang pulang membawa gelar juara dunia, sebuah pencapaian yang kini tinggal berjarak satu pertandingan lagi dari kenyataan.",
+     "Grand final dijadwalkan berlangsung Jumat malam pukul 19.00 WIB. Lawan Indonesia belum ditentukan ketika kabar ini disusun, karena masih menunggu pemenang pertandingan antara Mesir dan Turki. Artinya, tim putri Indonesia akan menghadapi salah satu dari dua lawan yang sudah mereka kalahkan pada fase sebelumnya. Situasi itu memberi gambaran awal mengenai kekuatan calon lawan, tetapi pertandingan final tetap menuntut kewaspadaan penuh karena hasil pertemuan sebelumnya tidak menjamin hasil yang sama terulang.",
+     "Kemenangan 2-0 atas dua negara berbeda menunjukkan konsistensi permainan Indonesia sepanjang turnamen. Skor bersih dalam dua pertandingan beruntun biasanya lahir dari persiapan yang matang, komunikasi tim yang rapi, dan kemampuan membaca strategi lawan sejak gim pertama. Meski begitu, rincian jalannya tiap gim, susunan pemain, dan strategi yang digunakan tidak dirinci dalam laporan yang menjadi dasar berita ini, sehingga penilaian teknis lebih jauh sebaiknya menunggu keterangan resmi tim setelah final.",
+     "Hari yang sama juga menjadi hari manis bagi kontingen esports Indonesia secara keseluruhan, karena tim putra turut melaju ke babak playoff. Capaian dua tim dalam satu ajang dunia memperlihatkan bahwa pembinaan esports Indonesia tidak hanya bertumpu pada satu nomor atau satu kelompok pemain. Kehadiran tim putri di final sekaligus menegaskan bahwa atlet perempuan Indonesia mampu bersaing di level tertinggi dan layak mendapat sorotan yang setara dalam pemberitaan olahraga nasional.",
+     "Publik kini menunggu apakah Indonesia mampu menuntaskan langkah terakhir pada Jumat malam. Gelar juara dunia akan menjadi penutup sempurna atas perjalanan yang sudah ditandai dua kemenangan bersih, sedangkan kekalahan di final pun tidak menghapus fakta bahwa tim putri Indonesia telah mencapai partai puncak. Apa pun hasilnya nanti, pencapaian ini sudah menempatkan MLBB putri Indonesia di jajaran elite dunia dan menjadi modal berharga untuk turnamen berikutnya."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putri-indonesia-final-dunia.jpg"
+   },
+   {
+    "slug": "persib-ditahan-jdt-0-0-gbla",
+    "title": "Dominan 70 Persen, Persib Tetap Ditahan JDT 0-0 di GBLA",
+    "summary": "Persib ditahan JDT 0-0 meski dominan 70 persen.",
+    "source": "Bola.net",
+    "sourceUrl": "https://www.bola.net/indonesia/hasil-persib-vs-jdt-penguasaan-bola-70-persen-maung-bandung-hanya-kurang-cetak-gol-8a4b36.html",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Persib Bandung harus puas berbagi poin setelah ditahan imbang 0-0 oleh Johor Darul Ta'zim atau JDT pada lanjutan Grup B ASEAN Club Championship Shopee Cup 2026/27. Bermain di Stadion Gelora Bandung Lautan Api, Maung Bandung tampil dominan dan menguasai bola hingga sekitar 70 persen. Namun dominasi itu tidak berbuah gol, sehingga pertandingan berakhir tanpa pemenang dan kedua tim membawa pulang satu poin.",
+     "Laga berjalan tidak sepenuhnya mulus sejak awal. Kick-off pertandingan mundur sekitar 30 menit karena hujan yang mengguyur kawasan stadion. Kondisi tersebut membuat ritme awal laga perlu penyesuaian, meski Persib kemudian mampu mengambil kendali permainan. Penguasaan bola yang jauh lebih besar menunjukkan Persib lebih banyak menekan dan memegang inisiatif, tetapi JDT bertahan cukup rapat untuk menjaga gawangnya tetap bersih.",
+     "Drama lain muncul pada menit ke-23 atau ke-24 ketika lampu stadion padam. Insiden mati lampu itu sempat mengganggu jalannya pertandingan dan menjadi salah satu sorotan malam tersebut. Setelah pertandingan dilanjutkan, Persib tetap berusaha mencari gol pembuka. Akan tetapi, peluang yang dibangun belum ada yang benar benar menjadi gol, sementara JDT memilih lebih berhati hati dan tidak membuka ruang terlalu lebar.",
+     "Hasil imbang ini membuat posisi kedua tim di klasemen Grup B tetap berjarak. JDT mengoleksi 10 poin, sedangkan Persib mengantongi 7 poin. Bagi Persib, satu poin di kandang terasa kurang maksimal karena mereka menguasai jalannya laga. Bagi JDT, hasil seri di Bandung adalah modal berharga untuk menjaga jarak aman di puncak persaingan grup, apalagi mereka pulang tanpa kebobolan.",
+     "Persib kini dituntut lebih tajam pada pertandingan berikutnya. Penguasaan bola 70 persen membuktikan tim mampu mengendalikan permainan, tetapi sepak bola tetap ditentukan oleh penyelesaian akhir. Jika ketajaman tidak segera membaik, dominasi hanya akan menjadi catatan statistik. Sebaliknya, JDT pulang dengan kepercayaan diri karena mampu menahan tekanan tuan rumah, meski mereka juga harus mengevaluasi minimnya kendali bola sepanjang pertandingan. Dukungan suporter di GBLA pun belum cukup mengubah hasil akhir, sehingga evaluasi penyelesaian peluang menjadi pekerjaan rumah paling mendesak bagi tim pelatih Persib sebelum laga berikutnya dimulai."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-ditahan-jdt-0-0-gbla.jpg"
+   },
    {
     "slug": "persib-jdt-shopee-cup-gbla",
     "title": "Malam Ini Persib vs JDT di GBLA, Maung Bandung Buru Puncak Grup B Shopee Cup",
@@ -1050,47 +1077,27 @@
      "Sumber: Bola.net, NTV, dan Ruang."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-bungkam-pss-4-2-gbla.jpg"
-   },
-   {
-    "slug": "arsenal-hajar-bournemouth-4-1",
-    "title": "Arsenal Hajar Bournemouth 4-1, Odegaard Dwigol, Puncak Melebar 6 Poin",
-    "summary": "Arsenal menang 4-1 atas Bournemouth, Odegaard cetak dua gol.",
-    "source": "Reuters",
-    "sourceUrl": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/",
-    "time": "14 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Arsenal menghajar Bournemouth dengan skor 4-1 pada pekan ke-15 Premier League di Stadion Emirates, Minggu, 13 Desember 2026, dengan kick-off pukul 21.00 WIB. Kemenangan ini merupakan kemenangan liga pertama Arsenal dalam lima laga menurut Reuters, sementara NBC menyebutnya kemenangan pertama dalam tujuh laga di semua kompetisi. Dua catatan itu berbeda cakupan, satu menghitung liga saja dan satu menghitung semua kompetisi, sehingga keduanya perlu dibaca sesuai konteks masing-masing.",
-     "Arsenal membuka keunggulan melalui penalti Kai Havertz pada menit ke-9. Bournemouth sempat menyamakan kedudukan lewat sundulan James Hill pada menit ke-32, yang menjadi gol pertama tim tamu dalam pertandingan ini. Skor imbang bertahan hingga turun minum, sebelum Arsenal kembali memimpin pada babak kedua melalui penalti Martin Odegaard pada menit ke-52. Bruno Guimaraes kemudian memperlebar keunggulan menjadi 3-1 pada menit ke-56, dan Odegaard menutup kemenangan Arsenal lewat gol keduanya pada menit ke-75.",
-     "Dua gol penalti Arsenal lahir dari pelanggaran Tyler Adams, pertama terhadap Tzolis yang berbuah penalti Havertz, dan berikutnya terhadap Calafiori yang dieksekusi Odegaard. Gol kedua Odegaard pada menit ke-75 juga tercatat sebagai gol ke-50 sang kapten untuk Arsenal, menandai dwigolnya pada malam itu sekaligus pencapaian pribadi penting. Bournemouth yang sempat memberi perlawanan lewat gol Hill akhirnya tidak mampu mengejar setelah Arsenal mencetak tiga gol dalam rentang babak kedua.",
-     "Hasil ini membuat Arsenal mengoleksi 34 poin dari 15 pertandingan dan unggul enam poin di puncak klasemen. Keunggulan itu melebar setelah Manchester City sehari sebelumnya hanya bermain imbang 3-3 melawan Chelsea. Di sisi lain, Bournemouth tertahan di peringkat kesembilan dengan 22 poin. Jarak enam poin di puncak memberi Arsenal ruang bernapas dalam perburuan gelar, meskipun musim Premier League masih panjang dan tekanan dari para pesaing belum berakhir.",
-     "Bagi Arsenal, kemenangan 4-1 ini penting bukan hanya karena tiga poin, tetapi juga karena mengakhiri penantian kemenangan yang dicatat Reuters di liga dan NBC di semua kompetisi. Dwigol Odegaard, termasuk gol ke-50 untuk klub, menjadi sorotan utama selain dua penalti yang menentukan arah pertandingan. Kelanjutan yang ditunggu adalah konsistensi Arsenal menjaga jarak enam poin di puncak pada pekan-pekan berikutnya, sementara Bournemouth harus segera bangkit agar tidak terlempar dari sepuluh besar.",
-     "Sumber: Reuters, NBC, TNT Sports."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/arsenal-hajar-bournemouth-4-1.jpg"
-   },
-   {
-    "slug": "alwi-farhan-runner-up-world-tour-finals",
-    "title": "Alwi Farhan Runner-up BWF World Tour Finals, Kalah 9-21, 9-21 dari Antonsen",
-    "summary": "Alwi kalah dua gim langsung dari Antonsen pada final tunggal putra di Hangzhou.",
-    "source": "Channel9",
-    "sourceUrl": "https://channel9.id/kalah-dari-antonsen-alwi-farhan-runner-up-bwf-world-tour-finals-2026/",
-    "time": "14 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Pebulu tangkis tunggal putra Indonesia Alwi Farhan harus puas menjadi runner-up BWF World Tour Finals 2026 setelah kalah dua gim langsung dari Anders Antonsen asal Denmark pada partai final, Minggu, 13 Desember 2026, petang. Bertanding di Hangzhou Olympic Sports Centre Gymnasium, Alwi menyerah dengan skor 9-21 dan 9-21 dalam pertandingan yang berlangsung selama 43 menit. Hasil ini membuat Indonesia menutup turnamen yang digelar pada 9 hingga 13 Desember 2026 tanpa gelar juara.",
-     "Pada gim pertama, Alwi tertinggal sejak awal dan hanya mampu mengumpulkan enam poin saat interval, dengan kedudukan 6-11. Antonsen tampil dominan dan menutup gim pertama 21-9. Memasuki gim kedua, tekanan pemain Denmark itu berlanjut. Alwi sempat tertinggal 1-5, kemudian kembali berada di belakang 5-11 pada interval, sebelum akhirnya gim kedua juga berakhir 9-21. Skor identik di dua gim menunjukkan final berjalan berat sebelah, berbeda dengan perjuangan Alwi pada babak semifinal sehari sebelumnya.",
-     "Meski kalah di final, capaian Alwi tetap istimewa karena ini merupakan debutnya di BWF World Tour Finals dan ia langsung melaju hingga partai puncak. Ia juga menjadi satu-satunya wakil Indonesia yang tersisa pada fase akhir turnamen. Di semifinal pada Sabtu, Alwi mengalahkan Chou Tien-chen lewat pertandingan tiga gim dengan skor 17-21, 21-12, dan 21-15. Laga semifinal itu berlangsung 82 menit menurut satu laporan, sementara sumber lain menyebut 83 menit, sehingga durasi pastinya tercatat berbeda di antara pemberitaan.",
-     "Bagi Antonsen, kemenangan ini merupakan gelar keduanya di BWF World Tour Finals setelah pertama kali meraihnya pada 2020. Sebelum final, ia mengalahkan Lakshya Sen di semifinal dengan skor meyakinkan 21-11 dan 21-12. Kekalahan di Hangzhou juga membuat rekor pertemuan Alwi melawan Antonsen berubah menjadi 1-3. Soal hadiah runner-up, pemberitaan menyebut angka yang berbeda, yakni sekitar Rp2,5 miliar menurut Cakrawala, sedangkan laporan lain menyebut US$140.000, sehingga dua versi angka tersebut perlu dibaca sebagai taksiran dari masing-masing sumber.",
-     "Runner-up pada debutnya memberi modal penting bagi Alwi untuk musim berikutnya, terutama karena ia mampu menembus final turnamen penutup tahun yang mempertemukan para pemain terbaik. Tantangan berikutnya adalah menjaga konsistensi dan memperbaiki pertemuan melawan pemain papan atas seperti Antonsen, yang pada final kali ini menunjukkan jarak kualitas yang masih harus dikejar. Bagi Indonesia, hasil ini sekaligus menjadi catatan bahwa gelar World Tour Finals tahun ini belum berhasil dibawa pulang.",
-     "Sumber: Channel9, Cakrawala, Flashscore."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/alwi-farhan-runner-up-world-tour-finals.jpg"
    }
   ],
   "Kesehatan": [
+   {
+    "slug": "cek-kesehatan-gratis-130-juta",
+    "title": "Cek Kesehatan Gratis Lampaui Target, Tembus 130,4 Juta Peserta",
+    "summary": "Klaim Kemenko PMK, target 2027 sekitar 160 juta.",
+    "source": "Kemenko PMK",
+    "sourceUrl": "https://www.kemenkopmk.go.id/node/6635",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Program Cek Kesehatan Gratis mencatatkan capaian besar menjelang tutup tahun 2026. Jumlah pesertanya telah menembus 130,4 juta orang dan disebut melampaui target yang ditetapkan. Angka itu disampaikan Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan pada 17 Desember 2026. Dengan jumlah peserta sebesar itu, program pemeriksaan kesehatan gratis ini menjadi salah satu program layanan publik dengan jangkauan peserta terbesar yang pernah dijalankan pemerintah dalam waktu relatif singkat.",
+     "Melampaui target berarti minat dan partisipasi masyarakat ternyata lebih tinggi dari perkiraan awal pemerintah. Pemeriksaan kesehatan gratis memang menjawab kebutuhan nyata, karena banyak warga selama ini menunda memeriksakan diri akibat biaya atau karena merasa tubuhnya baik baik saja. Ketika layanan itu disediakan tanpa pungutan, hambatan biaya hilang dan warga terdorong datang. Tingginya angka peserta menunjukkan bahwa pendekatan jemput bola semacam ini diterima luas oleh masyarakat di berbagai daerah.",
+     "Pemerintah tidak berhenti pada capaian tahun ini. Untuk tahun 2027, target peserta dipatok lebih tinggi, yakni sekitar 160 juta orang. Kenaikan target itu menandakan program ini direncanakan berlanjut dan diperluas, bukan sekadar kegiatan sesaat. Apabila target tersebut tercapai, semakin besar pula porsi penduduk Indonesia yang pernah menjalani pemeriksaan kesehatan dasar, dan semakin banyak pula potensi penyakit yang bisa terdeteksi lebih dini sebelum berkembang menjadi lebih berat dan mahal pengobatannya.",
+     "Meski angkanya mengesankan, ada catatan penting yang menyertai klaim capaian ini. Angka 130,4 juta peserta tersebut merupakan klaim pemerintah yang disampaikan Kemenko PMK, dan hingga kini belum ada audit independen yang memverifikasinya. Audit semacam itu penting untuk memastikan data peserta tercatat akurat, tidak terjadi penghitungan ganda, dan layanan yang diterima warga benar benar sesuai standar. Transparansi data akan memperkuat kepercayaan publik terhadap program yang menyentuh ratusan juta orang ini.",
+     "Di luar soal angka, keberhasilan program semacam ini pada akhirnya diukur dari tindak lanjutnya. Pemeriksaan gratis baru bermakna penuh apabila warga yang terdeteksi memiliki masalah kesehatan benar benar mendapat penanganan lanjutan, dan warga yang sehat mendapat edukasi untuk menjaga kondisinya. Dengan target 160 juta peserta pada 2027, tantangan pemerintah bukan hanya menambah jumlah peserta, melainkan juga memastikan kualitas pemeriksaan dan kesinambungan layanan setelah warga pulang dari tempat pemeriksaan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cek-kesehatan-gratis-130-juta.jpg"
+   },
    {
     "slug": "kemenkes-varian-re1-nataru",
     "title": "Kemenkes, Varian COVID Dominan RE.1 dan RE.1.1.5, Waspada Penyakit Pernapasan Jelang Libur Nataru",
@@ -1222,28 +1229,27 @@
      "Sumber: RCTI+ dan ChatNews."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dengue-117562-kasus-puncak-januari.jpg"
-   },
-   {
-    "slug": "cek-kesehatan-gratis-128-juta",
-    "title": "Cek Kesehatan Gratis Jangkau 128,2 Juta Warga, Target 130 Juta di Depan Mata",
-    "summary": "Angka Kemenkes 128,2 juta berhadapan pernyataan 110 juta, selisih belum dijelaskan.",
-    "source": "Ketapang Informasi",
-    "sourceUrl": "https://ketapanginformasi.id/2026/12/13/cek-kesehatan-gratis-128-juta-warga/",
-    "time": "13 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Program Cek Kesehatan Gratis disebut telah menjangkau 128,2 juta warga hingga 29 November 2026, mendekati target akhir tahun sebesar 130 juta orang. Target resmi program ini adalah 130.344.650 orang, sehingga capaian yang dilaporkan tinggal menyisakan selisih kecil dari sasaran. Angka tersebut disampaikan sebagai capaian nasional program pemeriksaan kesehatan gratis yang dijalankan pemerintah sepanjang tahun ini.",
-     "Pada Oktober 2026, program ini tercatat berjalan di 10.319 puskesmas yang tersebar di 514 kabupaten dan kota pada 38 provinsi, atau sekitar 99,8 persen wilayah. Menteri Kesehatan Budi Gunadi Sadikin merancang program ini sebagai bagian dari upaya menaikkan harapan hidup masyarakat Indonesia dari 72 tahun menjadi 76 tahun. Pemeriksaan dini diharapkan membuat penyakit terdeteksi lebih awal, sehingga penanganan dapat dilakukan sebelum kondisi memburuk dan biaya pengobatan membengkak.",
-     "Dari hasil pemeriksaan yang dilaporkan, sebanyak 94.961 bayi tercatat mengalami berat badan lahir rendah, atau 5,7 persen dari bayi yang diperiksa. Pada kelompok dewasa, penyakit yang paling dominan ditemukan adalah diabetes dan hipertensi. Temuan itu sejalan dengan beban penyakit tidak menular yang selama ini menjadi perhatian utama layanan kesehatan primer. Data rinci mengenai tindak lanjut pengobatan para peserta yang terdeteksi sakit masih menjadi hal penting untuk menilai dampak nyata program ini.",
-     "Warga yang ingin mengikuti program dapat mendaftar melalui aplikasi SATUSEHAT, WhatsApp di nomor 081110500567, laman ayockg.kemkes.go.id, atau langsung datang ke puskesmas dengan membawa KTP atau kartu keluarga. Bila hasil pemeriksaan menunjukkan peserta sakit, pengobatan diberikan gratis selama 15 hari pertama, dan kelanjutannya ditanggung melalui skema Jaminan Kesehatan Nasional. Ketentuan itu dimaksudkan agar peserta tidak berhenti hanya pada tahap pemeriksaan, tetapi berlanjut ke pengobatan.",
-     "Meski capaian yang dilaporkan tinggi, terdapat konflik angka yang wajib dicatat. NewsWLD mencatat Menteri Kesehatan pada 30 November 2026 di Makassar menyebut capaian 110 juta orang, sehari setelah Direktur Elvieda Sariwati menyampaikan angka 128,2 juta per 29 November 2026. Selisih sekitar 18 juta orang itu belum dijelaskan dan belum diaudit secara independen. Karena itu, angka 128,2 juta sebaiknya dibaca sebagai laporan resmi yang masih menyisakan pertanyaan konsistensi, dan publik menunggu penjelasan pemerintah mengenai perbedaan kedua pernyataan tersebut sebelum target 130 juta dinyatakan tercapai.",
-     "Sumber: Ketapang Informasi, Lapor.co.id, dan NewsWLD."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ckg-128-juta.jpg"
    }
   ],
   "Budaya": [
+   {
+    "slug": "teroka-belitong-festival-melayu",
+    "title": "Teroka Belitong Festival Pertemukan Melayu Tiga Negara di Belitung",
+    "summary": "Festival 16-20 Desember di Tanjungpandan.",
+    "source": "Nasional.news",
+    "sourceUrl": "https://nasional.news/5-hari-teroka-belitong-festival-3-negara-rayakan-budaya-melayu/",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Pulau Belitung menjadi tuan rumah pertemuan budaya Melayu dari tiga negara melalui Teroka Belitong Festival. Festival ini berlangsung selama lima hari, mulai 16 sampai 20 Desember 2026, dengan grand opening atau pembukaan resmi yang digelar pada Kamis malam. Kehadiran peserta dan penampil dari tiga negara menjadikan Belitung, untuk beberapa hari, sebagai panggung bersama bagi kekayaan budaya Melayu yang selama ini tersebar di berbagai wilayah dan negara.",
+     "Budaya Melayu memang tidak mengenal batas negara modern. Bahasa, musik, tarian, busana, dan kuliner Melayu hidup dan berkembang di banyak tempat dengan ciri khas masing masing, tetapi tetap dihubungkan oleh akar yang sama. Festival lintas negara seperti Teroka Belitong memberi ruang bagi para pelaku budaya untuk bertemu, saling menonton, dan bertukar pengalaman. Pertemuan semacam itu penting agar kesenian tradisional tidak hanya bertahan di daerahnya sendiri, tetapi juga dikenal dan diapresiasi lebih luas.",
+     "Pemilihan Belitung sebagai lokasi membawa makna tersendiri. Pulau ini dikenal luas karena keindahan alamnya, dan festival budaya memberi alasan tambahan bagi wisatawan untuk datang selain menikmati pantai. Wisata budaya dan wisata alam yang berjalan beriringan dapat memperpanjang masa tinggal pengunjung dan menyebarkan manfaat ekonomi ke lebih banyak pelaku usaha lokal, mulai dari penginapan, kuliner, sampai pengrajin dan seniman daerah yang tampil atau membuka lapak selama festival berlangsung.",
+     "Grand opening pada Kamis malam menjadi penanda dimulainya rangkaian acara secara resmi, setelah festival berjalan sejak 16 Desember. Format festival lima hari memberi kesempatan kepada pengunjung untuk datang pada hari yang berbeda dan menyaksikan ragam pertunjukan yang berganti. Bagi masyarakat Belitung sendiri, festival ini adalah momen untuk menampilkan identitas budaya mereka di hadapan tamu dari negara lain, sekaligus melihat bagaimana budaya Melayu dirawat dan dikembangkan di tempat lain.",
+     "Teroka Belitong Festival menunjukkan bahwa budaya dapat menjadi jembatan antarnegara yang hangat dan setara. Di tengah arus hiburan global yang seragam, perayaan akar budaya bersama seperti ini mengingatkan bahwa identitas lokal justru menjadi kekuatan. Apabila festival ini konsisten digelar dan dikelola dengan baik, Belitung berpeluang dikenal bukan hanya sebagai destinasi wisata alam, melainkan juga sebagai rumah pertemuan budaya Melayu yang ditunggu setiap tahunnya oleh peserta dari berbagai negara."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/teroka-belitong-festival-melayu.jpg"
+   },
    {
     "slug": "hari-pantun-nasional-unesco",
     "title": "Hari Pantun Nasional 17 Desember, Enam Tahun Diakui UNESCO, Peringatan Resmi Kedua",
@@ -1375,29 +1381,27 @@
      "Sumber: KlikJateng, Indonesian Post, dan BeritaJateng TV."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/blora-hari-jajanan-tradisional.jpg"
-   },
-   {
-    "slug": "festival-indonesia-jepang-tokyo-kotak",
-    "title": "Festival Indonesia-Jepang Padati Tokyo, Kotak Tampil Dua Hari di Odaiba",
-    "summary": "IJFF 2026 di Odaiba 12-13 Desember rayakan 68 tahun hubungan diplomatik Indonesia-Jepang.",
-    "source": "Channel9",
-    "sourceUrl": "https://channel9.id/dihadiri-50-ribu-pengunjung-festival-persahabatan-indonesia-jepang-2026-padati-tokyo/",
-    "time": "13 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Festival Indonesia Jepang atau IJFF 2026 memadati Shiokaze Park, Odaiba, Tokyo, pada Sabtu hingga Minggu 12 sampai 13 Desember 2026. Acara yang digelar KBRI Tokyo itu berlangsung pukul 10.00 hingga 18.00 waktu setempat. Festival tahun ini digelar dalam rangka memperingati 68 tahun hubungan diplomatik Indonesia dan Jepang, dengan rangkaian pertunjukan budaya, kuliner, dan layanan publik.",
-     "Grup musik Kotak menjadi salah satu penampil utama dan tampil selama dua hari pada pukul 17.00 waktu setempat. Kehadiran Kotak memberi warna musik populer Indonesia di tengah pertunjukan tradisional. Pengunjung dapat menyaksikan perpaduan budaya klasik dan kontemporer dalam satu kawasan festival yang terbuka untuk masyarakat Jepang maupun diaspora Indonesia.",
-     "Pada hari pertama, pengunjung disuguhi tari Jawa, tortor, angklung, serta pertunjukan Betawi dan Bali. Hari kedua menampilkan tari saman, kecak, calung, dan gamelan Bali. Festival juga menghadirkan parade cosplay yang menarik perhatian pengunjung muda. Ragam pertunjukan tersebut menunjukkan luasnya kekayaan budaya Indonesia, dari Sumatra, Jawa, Bali, hingga budaya populer yang digemari generasi muda.",
-     "Selain panggung budaya, festival menyediakan 26 stan kuliner Nusantara. Pengunjung dapat mencicipi beragam makanan Indonesia sambil mengenal budaya kuliner dari berbagai daerah. Panitia juga menyediakan layanan paspor bagi warga Indonesia di Jepang, sehingga festival tidak hanya menjadi ajang promosi budaya, tetapi juga sarana pelayanan konsuler yang dekat dengan masyarakat.",
-     "Menurut Channel9, hari pertama festival dilaporkan dihadiri lebih dari 50 ribu pengunjung. Gubernur Bank Indonesia Destry Damayanti disebut hadir, dan Bank Indonesia membawa 37 usaha mikro, kecil, dan menengah. Angka lebih dari 50 ribu itu merupakan klaim satu media untuk hari pertama saja, sehingga belum dapat dianggap sebagai total pengunjung selama dua hari penyelenggaraan.",
-     "Sebagai perbandingan, festival tahun lalu di Yoyogi Park dihadiri sedikitnya 100.000 pengunjung selama dua hari menurut KBRI. Capaian tahun ini masih menunggu data resmi panitia setelah acara selesai. IJFF 2026 diharapkan memperkuat hubungan masyarakat kedua negara, membuka peluang promosi UMKM, serta memperkenalkan budaya Indonesia kepada publik Jepang secara lebih luas. Bagi diaspora Indonesia, festival ini juga menjadi ruang bertemu dan merawat identitas budaya jauh dari tanah air. Bagi pengunjung Jepang, acara tersebut memberi pengalaman langsung mengenal musik, tari, makanan, dan keramahan Indonesia dalam suasana terbuka dan meriah.",
-     "Sumber: Channel9, VnExplorer, Otonomi News."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/festival-indonesia-jepang-tokyo-kotak.jpg"
    }
   ],
   "Sains": [
+   {
+    "slug": "blue-carbon-mangrove-ri-jepang",
+    "title": "RI-Jepang Kembangkan Blue Carbon Mangrove Berbasis Sains untuk Target NDC 2035",
+    "summary": "Proyek SATREPS 60 bulan BRIN, USU, JIRCAS.",
+    "source": "JICA",
+    "sourceUrl": "https://www.jica.go.jp/english/information/press/2026/20261216_11.html",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Indonesia dan Jepang bekerja sama mengembangkan pengelolaan blue carbon atau karbon biru dari ekosistem mangrove yang berbasis sains. Kerja sama ini dijalankan melalui proyek SATREPS dengan jangka waktu 60 bulan, atau lima tahun. Dari pihak Indonesia, proyek ini melibatkan Badan Riset dan Inovasi Nasional serta Universitas Sumatera Utara, sedangkan dari pihak Jepang melibatkan Japan International Research Center for Agricultural Sciences, yang dikenal dengan singkatan JIRCAS.",
+     "Karbon biru adalah karbon yang diserap dan disimpan oleh ekosistem pesisir dan laut, dan mangrove termasuk penyimpan karbon yang sangat efektif. Hutan mangrove yang sehat menyerap karbon dioksida dari udara dan menyimpannya dalam biomassa serta sedimen selama waktu yang sangat lama. Sebaliknya, mangrove yang rusak atau ditebang akan melepaskan kembali karbon yang tersimpan itu. Karena itulah pengelolaan mangrove berbasis data ilmiah menjadi penting, bukan sekadar menanam lalu meninggalkannya.",
+     "Tujuan besar kerja sama ini dikaitkan dengan target NDC Indonesia tahun 2035. NDC, atau kontribusi yang ditetapkan secara nasional, adalah komitmen penurunan emisi gas rumah kaca yang disampaikan setiap negara dalam kerangka kesepakatan iklim global. Apabila potensi serapan karbon mangrove dapat diukur secara akurat dan dikelola dengan benar, sektor pesisir dapat memberi sumbangan nyata bagi pencapaian target emisi Indonesia, sekaligus melindungi kawasan pesisir dari abrasi dan gelombang.",
+     "Kata kunci dalam proyek ini adalah berbasis sains. Selama 60 bulan, para peneliti dari BRIN, Universitas Sumatera Utara, dan JIRCAS akan mengembangkan cara pengelolaan blue carbon mangrove yang dapat dipertanggungjawabkan secara ilmiah. Pendekatan seperti ini dibutuhkan karena klaim serapan karbon harus didukung pengukuran yang jelas, bukan perkiraan kasar. Data yang kuat juga menjadi syarat apabila suatu saat karbon mangrove hendak dihubungkan dengan skema pembiayaan atau perdagangan karbon yang kredibel.",
+     "Kerja sama Indonesia dan Jepang ini memperlihatkan bahwa mangrove kini dipandang bukan hanya sebagai pelindung pantai, melainkan juga aset iklim yang bernilai strategis. Bagi Indonesia yang memiliki garis pantai sangat panjang, pengelolaan mangrove yang benar memberi manfaat berlapis, mulai dari penyerapan karbon, perlindungan pesisir, sampai tempat hidup biota laut yang menopang perikanan. Hasil riset lima tahun ke depan akan menentukan seberapa besar manfaat itu dapat diwujudkan secara nyata di lapangan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/blue-carbon-mangrove-ri-jepang.jpg"
+   },
    {
     "slug": "tebing-mirip-candi-bengkulu",
     "title": "Tebing Mirip Candi di Bengkulu Viral, Ketua DPD Minta Diteliti Arkeolog, BPK Sebut Fenomena Alam",
@@ -1528,29 +1532,27 @@
      "Sumber: Ketapang Informasi dan BRIN."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/peneliti-indonesia-arus-antartika.jpg"
-   },
-   {
-    "slug": "hujan-meteor-geminid-puncak-malam-ini",
-    "title": "Hujan Meteor Geminid Puncak Malam Ini, Bisa Ditonton Tanpa Teleskop",
-    "summary": "Geminid puncak malam 13-14 Desember, NASA perkirakan 40-50 meteor per jam di langit gelap.",
-    "source": "KosongSatu",
-    "sourceUrl": "https://kosongsatu.id/hujan-meteor-geminid-hiasi-langit-indonesia-malam-ini/",
-    "time": "13 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Hujan meteor Geminid mencapai puncaknya pada malam Minggu 13 Desember hingga dini hari Senin 14 Desember 2026 dan dapat diamati dari Indonesia tanpa teleskop. Fenomena tahunan ini mulai dapat dicoba diamati sekitar pukul 21.00 hingga 22.00 waktu setempat ke arah timur, di sekitar rasi Gemini dekat bintang Castor. Waktu terbaik diperkirakan setelah tengah malam, dengan NASA menyebut sekitar pukul 03.00 sebagai salah satu waktu pengamatan yang baik.",
-     "Geminid berasal dari puing asteroid 3200 Phaethon yang ditemukan pada 1982. Menurut NASA, hujan meteor ini aktif pada 4 hingga 17 Desember. Ketika Bumi melintasi aliran puing tersebut, partikel yang masuk ke atmosfer terbakar dan tampak sebagai garis cahaya di langit. Karena sumbernya asteroid, Geminid dikenal sebagai salah satu hujan meteor yang relatif terang dan dapat dinikmati dengan mata telanjang.",
-     "Kondisi Bulan tahun ini dinilai cukup mendukung karena berada pada fase sabit akhir dengan pencahayaan rendah. Sejumlah sumber menyebut tingkat pencahayaan Bulan sekitar 16 hingga 26 persen, sehingga perbedaan angka tersebut perlu dibaca sebagai rentang dari sumber yang berbeda. Cahaya Bulan yang tidak terlalu kuat membantu meteor yang lebih redup tetap terlihat, selama langit cerah dan jauh dari polusi cahaya.",
-     "Perkiraan jumlah meteor per jam juga berbeda menurut sumber dan kondisi langit. NASA menyebut sekitar 40 hingga 50 meteor per jam pada langit gelap dan cerah. Sumber lain menyebut kondisi ideal dapat mencapai 120 meteor per jam, sedangkan American Meteor Society menyebut hingga 150 per jam dalam kondisi benar-benar gelap. Angka tersebut adalah perkiraan dengan syarat tertentu, bukan janji bahwa setiap pengamat akan melihat jumlah yang sama.",
-     "Agar peluang melihat Geminid lebih besar, pengamat disarankan mencari lokasi gelap, menjauhi lampu kota, dan memberi waktu mata beradaptasi sekitar 30 menit. Prakiraan cuaca BMKG juga perlu dicek karena awan dapat menutup pandangan. Menurut KosongSatu, International Meteor Organization menempatkan puncak pada Senin pukul 14.00 UTC atau pukul 21.00 WIB, sehingga terdapat perbedaan penekanan waktu puncak antar sumber.",
-     "Fenomena ini menjadi kesempatan langka bagi publik untuk menyaksikan peristiwa langit tanpa alat khusus. Meski demikian, hasil pengamatan sangat bergantung pada cuaca, kegelapan lokasi, dan kesabaran pengamat. Menyiapkan alas duduk, pakaian hangat, serta menghindari cahaya ponsel dapat membantu mata menangkap lebih banyak meteor selama puncak Geminid berlangsung.",
-     "Sumber: KosongSatu, Kencani, Kapsul Tekno, Babe/CNBC."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hujan-meteor-geminid-puncak-malam-ini.jpg"
    }
   ],
   "Bencana": [
+   {
+    "slug": "banjir-jakarta-menyusut-43-rt",
+    "title": "Banjir Jakarta Menyusut dari 79 RT Menjadi 43 RT",
+    "summary": "Banjir Jakarta menyusut jadi 43 RT.",
+    "source": "JakartaOnAir",
+    "sourceUrl": "https://jakartaonair.com/jakarta/titik-banjir-di-jakarta-berkurang-kini-tersisa-43-rt/",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Banjir yang menggenangi sejumlah wilayah Jakarta mulai menyusut. Badan Penanggulangan Bencana Daerah atau BPBD mencatat jumlah rukun tetangga atau RT yang terdampak turun dari 79 RT menjadi 43 RT. Data tersebut disampaikan per pukul 11.00 WIB. Penurunan ini memberi sedikit kelegaan bagi warga, meski genangan di beberapa titik masih cukup tinggi dan aktivitas masyarakat belum sepenuhnya normal.",
+     "Dari 43 RT yang masih terendam, sebanyak 15 RT berada di Jakarta Selatan dan 28 RT berada di Jakarta Timur. Dua wilayah itu menjadi kawasan dengan genangan terbanyak pada pembaruan data tersebut. Ketinggian air dilaporkan berkisar antara 30 sampai 120 sentimeter. Rentang itu menunjukkan kondisi yang berbeda beda antar titik, dari genangan setinggi betis orang dewasa hingga lebih dari satu meter yang menyulitkan kendaraan maupun pejalan kaki untuk melintas.",
+     "Sebanyak 21 jiwa dilaporkan mengungsi di Pejaten Timur, Jakarta Selatan. Pengungsian menunjukkan bahwa sebagian rumah warga belum aman atau belum nyaman untuk ditempati kembali. Warga yang mengungsi umumnya membutuhkan kepastian soal makanan, air bersih, tempat istirahat, dan keamanan barang yang ditinggalkan di rumah. Pemerintah daerah dan petugas di lapangan perlu memastikan kebutuhan dasar para pengungsi terpenuhi selama genangan belum surut sepenuhnya.",
+     "Menyusutnya titik banjir dari 79 RT menjadi 43 RT menandakan air mulai turun di banyak lokasi. Namun angka tersebut juga berarti puluhan lingkungan masih berhadapan dengan genangan. Warga diminta tetap waspada karena hujan susulan dapat membuat air naik kembali, terutama di kawasan yang drainasenya lambat mengalirkan air. Perhatian khusus juga diperlukan terhadap risiko penyakit, korsleting listrik, dan benda berbahaya yang terbawa arus di jalanan yang terendam.",
+     "BPBD dan instansi terkait diharapkan terus memperbarui data titik genangan agar warga dapat menentukan rute aman dan mengetahui wilayah yang masih harus dihindari. Bagi warga yang rumahnya mulai surut, pembersihan lumpur dan sisa kotoran menjadi pekerjaan berikutnya. Banjir kali ini kembali mengingatkan bahwa persoalan genangan Jakarta belum selesai hanya dengan surutnya air. Perbaikan drainase, pengelolaan sampah, dan kesiapsiagaan warga tetap menjadi kunci agar dampak banjir berikutnya tidak sebesar ini."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jakarta-menyusut-43-rt.jpg"
+   },
    {
     "slug": "banjir-jabodetabek-79-rt",
     "title": "Banjir Jabodetabek Meluas, 79 RT Jakarta Terendam hingga 2,1 Meter, Bekasi Evakuasi Warga",
@@ -1683,28 +1685,27 @@
      "Sumber: Cakrawala, Kabar Indo Raya, dan Media Polri."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/air-bah-kintamani-tiga-tewas.jpg"
-   },
-   {
-    "slug": "bmkg-13-wilayah-siaga-hujan-lebat-senin",
-    "title": "BMKG: 13 Wilayah Siaga Hujan Lebat Senin Ini, Gelombang hingga 4 Meter",
-    "summary": "BMKG siagakan 13 wilayah hujan lebat Senin, gelombang 2,5-4 meter.",
-    "source": "Arina.id",
-    "sourceUrl": "https://www.arina.id/berita/ar-z3uq7/bmkg-peringatkan-potensi-hujan-di-13-wilayah-dan-15-kota-pada-senin-14-desember-2026",
-    "time": "14 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Badan Meteorologi, Klimatologi, dan Geofisika memperingatkan potensi hujan lebat hingga sangat lebat di 13 wilayah Indonesia pada Senin, 14 Desember 2026. Prakirawan BMKG Miftah Ali menyebut wilayah berstatus siaga meliputi sebagian Aceh, Sumatera Utara, Sumatera Barat, Bengkulu, Kepulauan Bangka Belitung, Banten, Jawa Barat, Jawa Tengah, Daerah Istimewa Yogyakarta, Jawa Timur, Bali, Nusa Tenggara Barat, dan Papua Pegunungan. Status siaga ini merupakan potensi cuaca, bukan kepastian bahwa hujan ekstrem akan terjadi di seluruh wilayah tersebut.",
-     "Selain 13 wilayah siaga, BMKG juga menetapkan status waspada hujan sedang hingga lebat untuk sebagian besar Sumatera, Jawa, Bali, Nusa Tenggara, Kalimantan, Sulawesi, Maluku, dan Papua. Hujan yang disertai petir diprakirakan berpotensi terjadi di sejumlah kota, antara lain Padang, Jambi, Palembang, Pangkalpinang, Bandar Lampung, Semarang, Denpasar, Mataram, dan Kupang. Awan cumulonimbus yang tumbuh dalam kondisi cuaca seperti ini juga disebut dapat mengganggu penerbangan, sehingga aktivitas transportasi udara perlu mencermati pembaruan prakiraan.",
-     "Di perairan, BMKG memperingatkan gelombang tinggi 2,5 hingga 4 meter di Samudra Hindia barat Lampung hingga selatan Banten. Gelombang setinggi itu berbahaya bagi pelayaran, terutama kapal kecil dan aktivitas nelayan. Selain itu, banjir rob berpotensi terjadi di pesisir Kepulauan Bangka Belitung, Banten, DKI Jakarta, Jawa Tengah, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat. Kombinasi hujan lebat, gelombang tinggi, dan rob membuat masyarakat pesisir serta pengguna transportasi laut diminta meningkatkan kewaspadaan.",
-     "Peringatan untuk Senin ini perlu dibedakan dari prakiraan periode 14 hingga 17 Desember 2026 yang daftar provinsinya berbeda dalam pemberitaan Bloomberg Technoz. Perbedaan itu terjadi karena periode prakiraannya tidak sama, sehingga daftar wilayahnya tidak boleh dicampur menjadi satu. Sebagai gambaran intensitas hujan belakangan ini, curah hujan tertinggi pada 8 hingga 11 Desember 2026 tercatat di Sumatera Barat sebesar 284,6 milimeter per hari, menunjukkan hujan yang turun dalam beberapa hari terakhir tergolong sangat lebat di sejumlah daerah.",
-     "Masyarakat di wilayah siaga diimbau memantau pembaruan resmi BMKG, mewaspadai genangan dan banjir di daerah rawan, serta berhati-hati saat berkendara di tengah hujan lebat dan petir. Nelayan dan operator kapal di perairan Samudra Hindia barat Lampung hingga selatan Banten juga diminta mempertimbangkan kondisi gelombang sebelum melaut. Karena prakiraan cuaca bersifat potensi yang dapat berubah, informasi terbaru dari BMKG menjadi rujukan utama untuk keputusan aktivitas pada Senin ini dan hari-hari berikutnya.",
-     "Sumber: Arina.id, Bloomberg Technoz, Narawarta."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-13-wilayah-siaga-hujan-lebat-senin.jpg"
    }
   ],
   "Peristiwa": [
+   {
+    "slug": "pasutri-semarang-hp-raib",
+    "title": "Pasutri Pemilik Toko Sembako di Semarang Ditemukan Meninggal, HP Korban Raib",
+    "summary": "Pasutri Semarang ditemukan meninggal, HP raib.",
+    "source": "Espos",
+    "sourceUrl": "https://regional.espos.id/polda-jateng-olah-tkp-lanjutan-kasus-pasutri-di-semarang-hp-korban-raib-2276507/amp",
+    "time": "18 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Pasangan suami istri pemilik toko sembako di Jalan Suyudono, Semarang, ditemukan meninggal dunia pada Rabu malam sekitar pukul 23.00 WIB. Korban diketahui berinisial RAS yang berusia 72 tahun dan FEB yang berusia 69 tahun. Peristiwa ini menggegerkan warga sekitar karena kedua korban dikenal sebagai pemilik toko kebutuhan sehari hari di lingkungan tersebut. Polisi kemudian melakukan penyelidikan untuk mengungkap penyebab kematian keduanya.",
+     "Polda Jawa Tengah bersama jajaran terkait melakukan olah tempat kejadian perkara lanjutan. Langkah itu dilakukan untuk mengumpulkan petunjuk tambahan yang mungkin terlewat pada pemeriksaan awal. Dalam proses penyelidikan, polisi juga memeriksa empat orang saksi. Keterangan para saksi diharapkan membantu menyusun kronologi, termasuk aktivitas terakhir korban dan pihak pihak yang sempat berada di sekitar lokasi sebelum keduanya ditemukan meninggal.",
+     "Salah satu petunjuk yang menjadi perhatian adalah telepon genggam milik korban yang dilaporkan raib. Hilangnya HP tersebut membuka kemungkinan adanya pihak lain yang mengambil barang dari lokasi, meski polisi belum menyimpulkan motif peristiwa ini. Penyidik juga menelusuri rekaman kamera pengawas atau CCTV di sekitar tempat kejadian. Rekaman itu diharapkan dapat menunjukkan pergerakan mencurigakan sebelum atau sesudah waktu kejadian.",
+     "Sejumlah media menyebut polisi menyelidiki dugaan pembunuhan dalam kasus ini. Namun dugaan tersebut masih harus dibuktikan melalui hasil penyelidikan, pemeriksaan saksi, dan temuan di tempat kejadian perkara. Karena itu, publik diminta tidak menyimpulkan sendiri pelaku maupun motif sebelum ada keterangan resmi. Atribusi dugaan penting dijaga agar informasi yang beredar tidak berubah menjadi tuduhan kepada pihak yang belum tentu terlibat.",
+     "Kasus ini menjadi perhatian karena korban adalah pasangan lanjut usia yang menjalankan usaha toko sembako. Rasa aman warga sekitar ikut terguncang, terlebih bila pelaku belum diketahui. Polisi diharapkan segera mengungkap rangkaian peristiwa secara terang, termasuk keberadaan HP korban yang hilang dan hasil penelusuran CCTV. Kejelasan penyelidikan bukan hanya penting bagi keluarga korban, tetapi juga untuk mengembalikan ketenangan warga di sekitar Jalan Suyudono. Keluarga korban dan warga sekitar berharap penyidikan berjalan cepat, tetapi tetap cermat, supaya setiap kesimpulan yang diumumkan polisi benar benar berdiri di atas bukti yang kuat."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pasutri-semarang-hp-raib.jpg"
+   },
    {
     "slug": "kebakaran-pabrik-duniatex-ungaran",
     "title": "Pabrik Tekstil Duniatex Ungaran Terbakar, 125 Personel Gabungan Memadamkan hingga Dini Hari",
@@ -1834,26 +1835,6 @@
      "Sumber: Bandung Pos, Jatimnet, Cakrawala."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/helikopter-tni-rancabali-enam-gugur.jpg"
-   },
-   {
-    "slug": "elf-ciater-diduga-rem-blong-tiga-tewas",
-    "title": "Elf Diduga Rem Blong di Turunan Ciater, Tiga Orang Tewas, Empat Luka",
-    "summary": "Elf Bandung-Subang oleng di Blok Gracia Ciater, tiga tewas dan empat luka.",
-    "source": "MediaKompeten",
-    "sourceUrl": "https://www.mediakompeten.co.id/kecelakaan-elf-ciater-subang",
-    "time": "13 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Kecelakaan lalu lintas melibatkan kendaraan Elf terjadi di Blok Gracia, Ciater, Kabupaten Subang, pada Minggu 13 Desember 2026. Kendaraan bernomor polisi D 7962 AA itu melaju dari arah Bandung menuju Subang melalui jalur Bandung Subang. Insiden di kawasan turunan tersebut mengakibatkan tiga orang tewas dan empat orang lainnya mengalami luka-luka.",
-     "Kanit Laka Iptu Sahroni menyampaikan dugaan awal bahwa kendaraan mengalami gangguan pengereman atau rem blong saat melintasi turunan. Menurut keterangan awal tersebut, Elf kemudian oleng dan menabrak sepeda motor. Dugaan rem blong masih bersifat sementara dan belum menjadi kesimpulan akhir penyelidikan, sehingga penyebab pasti kecelakaan masih menunggu pemeriksaan petugas.",
-     "Tiga korban meninggal dunia telah diidentifikasi dalam laporan awal. Mereka adalah Agus, pengemudi asal Ledeng, Bandung; Rohanah, warga Cigadog, Cisalak; serta Ujang Hendra, warga Cigadog. Jenazah para korban dilaporkan dibawa ke Puskesmas Jalancagak. Sementara itu, korban luka menurut satu sumber dirawat di Puskesmas Palasari, Ciater, untuk mendapatkan penanganan medis.",
-     "Sejumlah detail kecelakaan masih berbeda antar laporan, termasuk usia para korban dan jumlah sepeda motor yang terlibat. Karena itu, detail tersebut belum dapat dipastikan sebelum ada keterangan resmi lanjutan dari kepolisian. Petugas masih perlu memeriksa kondisi kendaraan, keterangan saksi, serta situasi jalan di turunan Ciater untuk menyusun kronologi yang utuh dan akurat.",
-     "Jalur Bandung Subang melalui Ciater dikenal memiliki turunan yang menuntut kewaspadaan, terutama bagi kendaraan angkutan penumpang. Kecelakaan ini kembali mengingatkan pentingnya pemeriksaan rem dan kelayakan kendaraan sebelum perjalanan, serta kehati-hatian pengemudi saat melintasi jalan menurun. Namun penilaian mengenai faktor kendaraan dan pengemudi tetap harus menunggu hasil penyelidikan resmi.",
-     "Kepolisian diharapkan segera menyampaikan perkembangan penyelidikan, termasuk kondisi empat korban luka dan hasil pemeriksaan teknis Elf tersebut. Keluarga korban membutuhkan kepastian informasi, sementara pengguna jalan memerlukan peringatan agar lebih berhati-hati di kawasan Ciater. Perkembangan resmi berikutnya akan menentukan apakah dugaan gangguan pengereman terbukti sebagai penyebab utama kecelakaan. Warga dan pengguna jalan yang melintasi Ciater diimbau mengurangi kecepatan serta menjaga jarak aman, terutama ketika arus kendaraan padat. Kewaspadaan tersebut penting sambil menunggu kepastian hasil pemeriksaan kendaraan dan keterangan lengkap dari para saksi di lokasi kejadian.",
-     "Sumber: MediaKompeten, Jabars, Nusapublik, InfoBDG."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/elf-ciater-diduga-rem-blong-tiga-tewas.jpg"
    }
   ]
  },
