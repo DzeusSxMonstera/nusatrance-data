@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:44:11",
+  "generated": "2026-12-17T16:01:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9892,6 +9892,19 @@
           "source_slug": "salju-natal-17-desember-itu-gta-online-bukan-gta-6-leonida-belum-kebagian-event-liburan",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        }
+      ]
+    },
+    "menghafal materi twk cpns": {
+      "aliases": [
+        "menghafal materi twk cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-menghafal-materi-twk-tanpa-menghafal-kata-per-kata.jpg",
+          "source_slug": "cara-menghafal-materi-twk-tanpa-menghafal-kata-per-kata",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     }
