@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T16:01:28",
+  "generated": "2026-12-17T20:48:48",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9903,6 +9903,19 @@
         {
           "file": "img/pool/cara-menghafal-materi-twk-tanpa-menghafal-kata-per-kata.jpg",
           "source_slug": "cara-menghafal-materi-twk-tanpa-menghafal-kata-per-kata",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "kartu panini gta 6": {
+      "aliases": [
+        "kartu panini gta 6"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/kartu-panini-gta-6-rilis-18-desember-2026-kotak-hobi-16-kartu-emas-satu-satunya.jpg",
+          "source_slug": "kartu-panini-gta-6-rilis-18-desember-2026-kotak-hobi-16-kartu-emas-satu-satunya",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
         }
