@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T00:04:28",
+  "generated": "2026-12-18T04:45:02",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9973,6 +9973,19 @@
         {
           "file": "img/pool/contoh-soal-latihan-skd-cpns-campuran-dan-pembahasannya.jpg",
           "source_slug": "contoh-soal-latihan-skd-cpns-campuran-dan-pembahasannya",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "figur sixth-scale GTA 6 Sideshow": {
+      "aliases": [
+        "figur sixth-scale gta 6 sideshow"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/figur-sixth-scale-gta-6-resmi-diumumkan-sideshow-rockstar-rsvp-dibuka.jpg",
+          "source_slug": "figur-sixth-scale-gta-6-resmi-diumumkan-sideshow-rockstar-rsvp-dibuka",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
         }
