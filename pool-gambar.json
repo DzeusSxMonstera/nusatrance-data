@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T23:57:16",
+  "generated": "2026-12-18T00:04:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -9960,6 +9960,19 @@
         {
           "file": "img/pool/waktu-terbaik-memancing-pagi-sore-atau-setelah-hujan.jpg",
           "source_slug": "waktu-terbaik-memancing-pagi-sore-atau-setelah-hujan",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "contoh soal latihan skd cpns campuran": {
+      "aliases": [
+        "contoh soal latihan skd cpns campuran"
+      ],
+      "images": [
+        {
+          "file": "img/pool/contoh-soal-latihan-skd-cpns-campuran-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-skd-cpns-campuran-dan-pembahasannya",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
         }
