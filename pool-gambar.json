@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T20:44:38",
+  "generated": "2026-12-18T21:44:45",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -146,6 +146,12 @@
           "source_slug": "makar-lingkar-istana-diperiksa",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        },
+        {
+          "file": "lima-pekerja-hambalang-dugaan-makar.jpg",
+          "source_slug": "lima-pekerja-hambalang-dugaan-makar",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -585,6 +591,12 @@
           "source_slug": "konser-gbk-malam-ini",
           "first_used": "2026-12-05",
           "last_used": "2026-12-05"
+        },
+        {
+          "file": "konser-15-tahun-jkt48-surabaya.jpg",
+          "source_slug": "konser-15-tahun-jkt48-surabaya",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -947,7 +959,7 @@
           "file": "banjir-jakarta-menyusut-43-rt.jpg",
           "source_slug": "banjir-jakarta-menyusut-43-rt",
           "first_used": "2026-12-18",
-          "last_used": "2026-12-18"
+          "last_used": "2026-12-19"
         },
         {
           "file": "banjir-sumatera-barat-580-dievakuasi.jpg",
@@ -1237,7 +1249,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-18"
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -2023,7 +2035,7 @@
           "file": "kebakaran-21-rumah-baduy-luar-lebak.jpg",
           "source_slug": "kebakaran-21-rumah-baduy-luar-lebak",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-18"
+          "last_used": "2026-12-19"
         },
         {
           "file": "kebakaran-apms-dedai-sintang.jpg",
@@ -5187,7 +5199,7 @@
           "file": "dpr-paripurna-ruu-pidana-mati-aceh.jpg",
           "source_slug": "dpr-paripurna-ruu-pidana-mati-aceh",
           "first_used": "2026-12-17",
-          "last_used": "2026-12-17"
+          "last_used": "2026-12-19"
         },
         {
           "file": "dpr-sahkan-uu-pidana-mati.jpg",
@@ -5271,7 +5283,7 @@
           "file": "xlsmart-5g.jpg",
           "source_slug": "xlsmart-5g",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-18"
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -13590,6 +13602,46 @@
       "file": "angbeen-rishi-adly-fairuz-tersangka.jpg",
       "title": "Angbeen Rishi Hindari Pertanyaan soal Adly Fairuz, Tersangka Dugaan Makelar Kasus Narkoba",
       "first_used": "2026-12-18"
+    },
+    "lima-pekerja-hambalang-dugaan-makar": {
+      "file": "lima-pekerja-hambalang-dugaan-makar.jpg",
+      "title": "Lima Pekerja Hambalang Diperiksa, Bareskrim Ungkap Cara Info Kondisi Prabowo Dikumpulkan untuk Dugaan Makar",
+      "first_used": "2026-12-19"
+    },
+    "mlbb-putri-indonesia-juara-dunia-wec26": {
+      "file": "mlbb-putri-indonesia-juara-dunia-wec26.jpg",
+      "title": "Indonesia Juara Dunia MLBB Putri, Taklukkan Mesir 3-2 di Final WEC 2026",
+      "first_used": "2026-12-19"
+    },
+    "bencana-sumbar-10-daerah-3849-kk": {
+      "file": "bencana-sumbar-10-daerah-3849-kk.jpg",
+      "title": "Bencana Sumatera Barat Meluas ke 10 Daerah, 3.849 KK Terdampak, Siaga Darurat sampai Januari 2027",
+      "first_used": "2026-12-19"
+    },
+    "kpk-eks-rektor-unsoed-rp21-miliar": {
+      "file": "kpk-eks-rektor-unsoed-rp21-miliar.jpg",
+      "title": "KPK: Eks Rektor Unsoed dan Kawan-kawan Diduga Raup Rp21 Miliar dari Jalur Mandiri, Berkas Dilimpahkan ke Jaksa",
+      "first_used": "2026-12-19"
+    },
+    "polda-metro-jaya-kasus-showroom-enji": {
+      "file": "polda-metro-jaya-kasus-showroom-enji.jpg",
+      "title": "Polda Metro Jaya Ambil Alih Kasus Tewasnya Pengusaha Showroom di Rumah Enji Baskoro",
+      "first_used": "2026-12-19"
+    },
+    "prabowo-pulang-g20-mou-rp62-triliun": {
+      "file": "prabowo-pulang-g20-mou-rp62-triliun.jpg",
+      "title": "Pulang dari G20 Miami Bawa 7 MoU Rp62,95 Triliun, Prabowo Langsung Rapat Terbatas di Halim",
+      "first_used": "2026-12-19"
+    },
+    "persita-kalahkan-persebaya-1-0": {
+      "file": "persita-kalahkan-persebaya-1-0.jpg",
+      "title": "Persita Kalahkan Persebaya 1-0, Bajul Ijo Lima Kali Kalah Beruntun dan Masuk Zona Degradasi",
+      "first_used": "2026-12-19"
+    },
+    "konser-15-tahun-jkt48-surabaya": {
+      "file": "konser-15-tahun-jkt48-surabaya.jpg",
+      "title": "Tiket Ludes, JKT48 Rayakan 15 Tahun lewat Konser Ayo Senyumlah di Surabaya Malam Ini",
+      "first_used": "2026-12-19"
     }
   }
 }
