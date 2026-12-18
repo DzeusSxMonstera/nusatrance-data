@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T10:07:03",
+  "generated": "2026-12-18T12:44:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10010,6 +10010,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/figur-sixth-scale-gta-6-resmi-diumumkan-sideshow-rockstar-rsvp-dibuka.jpg",
           "source_slug": "figur-sixth-scale-gta-6-resmi-diumumkan-sideshow-rockstar-rsvp-dibuka",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "gta 6 circana rekor penjualan": {
+      "aliases": [
+        "gta 6 circana rekor penjualan"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/gta-6-peluncuran-game-terbesar-sejarah-as-belanja-november-714-miliar-dolar-circana.jpg",
+          "source_slug": "gta-6-peluncuran-game-terbesar-sejarah-as-belanja-november-714-miliar-dolar-circana",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
         }
