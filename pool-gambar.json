@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:44:28",
+  "generated": "2026-12-18T16:01:11",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10025,6 +10025,19 @@
           "source_slug": "gta-6-peluncuran-game-terbesar-sejarah-as-belanja-november-714-miliar-dolar-circana",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
+        }
+      ]
+    },
+    "deret angka tiu cpns": {
+      "aliases": [
+        "deret angka tiu cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/contoh-soal-latihan-tiu-deret-angka-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-tiu-deret-angka-dan-pembahasannya",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     }
