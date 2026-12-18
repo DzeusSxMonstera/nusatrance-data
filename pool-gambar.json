@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T04:45:02",
+  "generated": "2026-12-18T08:02:18",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -3871,6 +3871,12 @@
           "source_slug": "pancasila-dalam-soal-twk-cara-memahami-bukan-menghafal",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "contoh-soal-latihan-twk-tentang-pancasila-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-twk-tentang-pancasila-dan-pembahasannya",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     },
