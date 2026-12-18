@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:44:45",
+  "generated": "2026-12-18T23:57:34",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10061,6 +10061,32 @@
         {
           "file": "img/pool/nike-jual-hampir-100-ribu-pasangan-air-force-1-gta-6-dalam-seminggu.jpg",
           "source_slug": "nike-jual-hampir-100-ribu-pasangan-air-force-1-gta-6-dalam-seminggu",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "cerita pendek bahasa inggris pemula membaca buku": {
+      "aliases": [
+        "cerita pendek bahasa inggris pemula membaca buku"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/membaca-cerita-pendek-bahasa-inggris-untuk-pemula.jpg",
+          "source_slug": "membaca-cerita-pendek-bahasa-inggris-untuk-pemula",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "arus sungai lubuk garis buih ikan memancing": {
+      "aliases": [
+        "arus sungai lubuk garis buih ikan memancing"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/cara-membaca-arus-sungai-untuk-menemukan-tempat-ikan-berkumpul.jpg",
+          "source_slug": "cara-membaca-arus-sungai-untuk-menemukan-tempat-ikan-berkumpul",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
         }
