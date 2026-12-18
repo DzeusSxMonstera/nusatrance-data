@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T08:02:18",
+  "generated": "2026-12-18T10:07:03",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -298,6 +298,12 @@
         {
           "file": "ihsg-turun-lima-hari-sideways.jpg",
           "source_slug": "ihsg-turun-lima-hari-sideways",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
+        },
+        {
+          "file": "ihsg-rebound-5191-jumat.jpg",
+          "source_slug": "ihsg-rebound-5191-jumat",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
         }
@@ -942,6 +948,12 @@
           "source_slug": "banjir-jakarta-menyusut-43-rt",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
+        },
+        {
+          "file": "banjir-sumatera-barat-580-dievakuasi.jpg",
+          "source_slug": "banjir-sumatera-barat-580-dievakuasi",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -1580,6 +1592,12 @@
           "source_slug": "dua-gempa-talaud-sabtu-petang",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
+        },
+        {
+          "file": "gempa-sabu-raijua-m6-3.jpg",
+          "source_slug": "gempa-sabu-raijua-m6-3",
+          "first_used": "2026-12-18",
+          "last_used": "2026-12-18"
         }
       ]
     },
@@ -13492,6 +13510,46 @@
     "ransomware-biznet-gio-backup-belum-pulih": {
       "file": "ransomware-biznet-gio-backup-belum-pulih.jpg",
       "title": "Ransomware Biznet Gio: Baru 5 dari 14 Layanan Pulih Penuh, Backup Belum Pulih",
+      "first_used": "2026-12-18"
+    },
+    "gempa-sabu-raijua-m6-3": {
+      "file": "gempa-sabu-raijua-m6-3.jpg",
+      "title": "Gempa M6,3 Guncang Sabu Raijua NTT, BMKG Pastikan Tak Berpotensi Tsunami",
+      "first_used": "2026-12-18"
+    },
+    "banjir-sumatera-barat-580-dievakuasi": {
+      "file": "banjir-sumatera-barat-580-dievakuasi.jpg",
+      "title": "Banjir Enam Daerah Sumatera Barat, 580 Warga Dievakuasi, Satu Meninggal",
+      "first_used": "2026-12-18"
+    },
+    "rekonstruksi-kecelakaan-pasuruan-9-tewas": {
+      "file": "rekonstruksi-kecelakaan-pasuruan-9-tewas.jpg",
+      "title": "Polisi Rekonstruksi Kecelakaan Beruntun Pasuruan dengan TAA, Sembilan Meninggal",
+      "first_used": "2026-12-18"
+    },
+    "video-prajurit-tni-papua-viral": {
+      "file": "video-prajurit-tni-papua-viral.jpg",
+      "title": "Video Prajurit TNI AD Protes Penempatan Papua Viral, Wapres Amran Minta Rujuk Penjelasan Resmi",
+      "first_used": "2026-12-18"
+    },
+    "ihsg-rebound-5191-jumat": {
+      "file": "ihsg-rebound-5191-jumat.jpg",
+      "title": "IHSG Rebound 2,57 Persen ke 5.191,50, Rupiah Menguat ke Rp18.405",
+      "first_used": "2026-12-18"
+    },
+    "bahlil-bbm-lpg-tidak-naik-nataru": {
+      "file": "bahlil-bbm-lpg-tidak-naik-nataru.jpg",
+      "title": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tidak Naik hingga 31 Desember",
+      "first_used": "2026-12-18"
+    },
+    "final-mlbb-putri-indonesia-wec26": {
+      "file": "final-mlbb-putri-indonesia-wec26.jpg",
+      "title": "Final MLBB Putri Malam Ini, Indonesia Bidik Gelar Dunia Ketiga Beruntun",
+      "first_used": "2026-12-18"
+    },
+    "angbeen-rishi-adly-fairuz-tersangka": {
+      "file": "angbeen-rishi-adly-fairuz-tersangka.jpg",
+      "title": "Angbeen Rishi Hindari Pertanyaan soal Adly Fairuz, Tersangka Dugaan Makelar Kasus Narkoba",
       "first_used": "2026-12-18"
     }
   }
