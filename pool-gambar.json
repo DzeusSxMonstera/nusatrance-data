@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:01:55",
+  "generated": "2026-12-19T20:43:47",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10182,6 +10182,19 @@
         {
           "file": "img/pool/contoh-soal-latihan-tkp-kerja-sama-dan-pembahasannya.jpg",
           "source_slug": "contoh-soal-latihan-tkp-kerja-sama-dan-pembahasannya",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        }
+      ]
+    },
+    "gta-6-update": {
+      "aliases": [
+        "gta-6-update"
+      ],
+      "images": [
+        {
+          "file": "sebulan-gta-6-update-melambat-11-hari-tanpa-patch-baru-catatan-palsu-beredar.jpg",
+          "source_slug": "sebulan-gta-6-update-melambat-11-hari-tanpa-patch-baru-catatan-palsu-beredar",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
         }
