@@ -1,174 +1,201 @@
 {
   "edition": {
-    "date": "Sabtu, 19 Desember 2026",
-    "label": "Edisi Malam"
+    "date": "Minggu, 20 Desember 2026",
+    "label": "Edisi Pagi"
   },
   "ticker": [
-    "Kombes Ferli Hidayat Jadi Tersangka ke-10 Kasus Dugaan Makar terhadap Prabowo",
-    "Banjir Kiriman Bogor Rendam Bekasi hingga 3,5 Meter, 1.408 Jiwa Terdampak",
-    "Mercy Tabrak 12 Motor Parkir di Bulungan, Sopir Kabur Dikejar dan Dikeroyok Massa",
-    "Panglima TNI: Bintara Menolak Penempatan Papua Adalah Insubordinasi",
-    "Prabowo Buka Kewarganegaraan Ganda, DPR Dukung Tanpa Batas",
-    "Bahlil Jamin BBM, LPG, dan Listrik Tak Naik hingga 31 Desember 2026",
-    "Ibu Pelapor Roti Gluten Free Palsu Jadi Tersangka Pencemaran Nama Baik",
-    "Gempa M5,7 Guncang Laut Banda, BMKG Pastikan Tak Berpotensi Tsunami"
+    "Enji Baskoro Jadi Tersangka Senpi Ilegal, Glock dan 133 Peluru Disita",
+    "Comeback atas Malaysia 2-1, MLBB Putra Indonesia ke Final WEC 2026 Lawan Myanmar",
+    "Hujan Deras Sabtu Sore, Jakarta Banjir di 8 RT dan 4 Jalan hingga Malam",
+    "Prabowo Kumpulkan Panglima TNI dan Kapolri di Hambalang Bahas Nataru hingga Malam",
+    "Konser 15 Tahun JKT48 di Surabaya Tiket Ludes, Ayo Senyumlah Akan Dinyanyikan TSH48 dan KLP48",
+    "Meutya Hafid: Indonesia Harus Ikut Tentukan Arah AI Global, Bukan Sekadar Pengguna",
+    "IEU-CEPA Berlaku 1 Januari 2027, 90,4 Persen Produk Indonesia Bebas Bea Masuk Eropa",
+    "BMKG: 21 Provinsi Siaga Hujan Lebat Minggu Ini, Jakarta-Jabar-Jatim Awas Senin"
   ],
   "headlines": [
     {
-      "slug": "ferli-hidayat-tersangka-ke-10-makar",
+      "slug": "enji-baskoro-tersangka-senpi-ilegal",
       "cat": "Hukum",
-      "title": "Kombes Ferli Hidayat Jadi Tersangka ke-10 Kasus Dugaan Makar terhadap Prabowo",
-      "excerpt": "Eks sekpri Listyo diduga hubungkan laporan intai.",
+      "title": "Enji Baskoro Jadi Tersangka Senpi Ilegal, Glock dan 133 Peluru Disita",
+      "excerpt": "Pasal 306 KUHP, ancaman 15 tahun.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ferli-hidayat-tersangka-ke-10-makar.jpg",
-      "alt": "Markas polisi, penyidik bawa kotak barang bukti",
-      "score": 10,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/enji-baskoro-tersangka-senpi-ilegal.jpg",
+      "alt": "Penyidik polisi bawa kotak barang bukti di Depok",
+      "score": 9,
       "body": [
-        "Bareskrim Polri menetapkan Kombes Ferli Hidayat sebagai tersangka ke-10 dalam perkara dugaan makar yang tengah ditangani penyidik. Penetapan itu diputuskan melalui gelar perkara pada Jumat malam, 18 Desember, lalu diumumkan kepada publik pada Sabtu, 19 Desember. Dengan tambahan tersebut, jumlah tersangka dalam perkara ini kini mencapai sepuluh orang. Penyidik menyebut Ferli diduga terlibat dalam rangkaian kegiatan yang menjadi pokok penyidikan, meskipun seluruh dugaan itu masih harus dibuktikan melalui proses hukum yang berlaku dan belum merupakan putusan pengadilan.",
-        "Ferli dikenal sebagai mantan Sekretaris Pribadi dan pernah menjabat Pelaksana Tugas Koordinator Staf Pribadi Pimpinan Kapolri pada era Jenderal Listyo Sigit Prabowo. Menurut penyidik, Ferli diduga bertindak atas perintah Listyo untuk menggerakkan Kombes Rio Wahyu Anggoro. Rio disebut diminta mencari informasi mengenai kondisi kesehatan dan psikologis, agenda, serta rencana pergantian Kapolri dari lingkaran Presiden. Dugaan tersebut menjadi salah satu bagian penting dalam konstruksi perkara yang disampaikan penyidik kepada publik.",
-        "Selain dugaan pencarian informasi, Ferli juga disebut meneruskan laporan surveillance atau pemantauan yang dikaitkan dengan Irjen Ahrie Sonta. Penyidik turut mengungkap keberadaan grup WhatsApp bernama Garda Melati yang beranggotakan enam orang dan diduga digunakan dalam komunikasi terkait perkara ini. Dalam penggeledahan yang dilakukan, penyidik menyita lima senjata api serta sejumlah perangkat elektronik. Barang bukti tersebut kini diperiksa untuk menelusuri komunikasi, peran masing-masing pihak, dan kemungkinan keterkaitan dengan tersangka lain.",
-        "Atas dugaan perbuatannya, Ferli dijerat dengan Pasal 191, Pasal 193, dan Pasal 196 Kitab Undang-Undang Hukum Pidana. Sebelum diserahkan kepada Direktorat Tindak Pidana Umum Bareskrim Polri, Ferli masih menjalani pemeriksaan oleh Divisi Profesi dan Pengamanan Polri atau Propam. Pemeriksaan internal itu berjalan seiring proses pidana, sehingga status kedinasan dan tanggung jawab etiknya juga menjadi perhatian. Penyidik belum mengumumkan seluruh hasil pemeriksaan lanjutan maupun jadwal penyerahan yang pasti kepada Dittipidum.",
-        "Penetapan tersangka ini memperluas sorotan terhadap perkara dugaan makar karena melibatkan perwira yang pernah berada dekat dengan pimpinan Polri. Namun, asas praduga tak bersalah tetap berlaku, dan Ferli berhak memberikan keterangan serta pembelaan dalam setiap tahap pemeriksaan. Kelanjutan perkara akan bergantung pada hasil pendalaman barang bukti, keterangan para tersangka, dan keputusan penyidik mengenai berkas perkara. Sumber: Periskop, Validnews."
+        "Polda Metro Jaya menetapkan Henry Baskoro Hendarso alias Enji Baskoro, 38 tahun, sebagai tersangka dugaan penguasaan senjata api dan amunisi tanpa hak. Penetapan itu diumumkan Direktur Reserse Kriminal Umum Polda Metro Jaya Kombes Imron Ermawan pada Sabtu malam, 19 Desember 2026, setelah penyidik menggelar perkara pada siang harinya. Enji merupakan putra mantan Kapolri Jenderal (Purn) Bambang Hendarso Danuri. Status tersangka tersebut khusus berkaitan dengan dugaan kepemilikan senjata api ilegal.",
+        "Dalam pengumuman itu, polisi memaparkan barang bukti yang telah disita dari perkara tersebut. Barang bukti meliputi satu pucuk pistol Glock 26, 133 butir peluru, dua magasin hitam, satu magasin berisi 15 peluru tajam, satu holster, satu selongsong, dan satu proyektil. Penyidik juga menyita tujuh telepon genggam serta rekaman kamera pengawas atau CCTV. Satu sumber lain menyebut daftar barang bukti dengan jenis Glock yang berbeda, dan perbedaan penyebutan itu belum dijelaskan Polda Metro Jaya.",
+        "Perkara ini mencuat setelah pengusaha showroom mobil Steven Stefanus, 26 tahun, ditemukan tewas dengan luka tembak di rumah Enji di Perumahan Pesona Khayangan, Sukmajaya, Kota Depok, pada Kamis malam, 17 Desember 2026. Temuan itu kemudian ditangani kepolisian, termasuk dengan memeriksa senjata yang berada di lokasi dan mengumpulkan keterangan sejumlah pihak. Kapolres Metro Depok Kombes Christian Rony Putra pada Jumat, 18 Desember 2026, menyatakan pistol tersebut milik Enji dan tidak berizin.",
+        "Kedudukan Enji dalam penyelidikan berubah dari saksi atau pelapor menjadi tersangka, tetapi perubahan itu hanya untuk dugaan penguasaan senjata api dan amunisi tanpa hak. Polisi menegaskan penyebab kematian Steven masih didalami dan belum disimpulkan. Hasil autopsi dan pemeriksaan balistik juga belum diumumkan hingga Sabtu malam. Karena itu, penetapan tersangka senjata api ilegal tidak dapat dibaca sebagai kesimpulan polisi mengenai bagaimana Steven meninggal dunia.",
+        "Atas dugaan penguasaan senjata api tanpa hak, Enji dijerat Pasal 306 KUHP dengan ancaman pidana maksimal 15 tahun penjara. Pasal tersebut menjadi dasar hukum yang disampaikan polisi saat mengumumkan penetapan tersangka. Meski demikian, Enji tetap berhak atas asas praduga tak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap. Proses penyidikan selanjutnya akan menentukan kelengkapan alat bukti sebelum perkara dilimpahkan ke tahap berikutnya.",
+        "Kasus ini menyita perhatian publik karena melibatkan putra mantan Kapolri dan berawal dari kematian seorang pengusaha muda di rumahnya. Bagi kepolisian, pekerjaan berikutnya mencakup pendalaman penyebab kematian Steven, pencocokan proyektil dan selongsong, serta penelusuran asal dan perizinan senjata beserta amunisi yang disita. Publik masih menunggu penjelasan resmi hasil autopsi dan balistik agar rangkaian peristiwa Kamis malam itu dapat dipahami berdasarkan bukti, bukan dugaan."
       ],
-      "source": "Periskop",
-      "sourceUrl": "https://periskop.id/hukum/20261219/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-ke-10-kasus-makar"
+      "source": "Bentara",
+      "sourceUrl": "https://bentara.co/2026/12/20/enji-baskoro-jadi-tersangka-polisi-sita-glock-26-133-peluru-hingga-7-hp-dalam-kasus-kematian-steven/"
     },
     {
-      "slug": "banjir-bekasi-35-meter-1408-jiwa",
+      "slug": "mlbb-putra-final-wec-2026",
+      "cat": "Olahraga",
+      "title": "Comeback atas Malaysia 2-1, MLBB Putra Indonesia ke Final WEC 2026 Lawan Myanmar",
+      "excerpt": "Final Minggu 15.00 WIB di ICE BSD.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putra-final-wec-2026.jpg",
+      "alt": "Tim esports Indonesia selebrasi di arena",
+      "score": 9,
+      "body": [
+        "Tim nasional Mobile Legends: Bang Bang atau MLBB putra Indonesia melaju ke grand final IESF World Esports Championship 2026 setelah menundukkan Malaysia dengan skor 2-1 pada semifinal, Sabtu, 19 Desember 2026. Pertandingan berlangsung di ICE BSD City dalam format best of three. Indonesia sempat tertinggal lebih dahulu, lalu membalikkan keadaan pada dua gim berikutnya untuk memastikan tempat di partai puncak melawan Myanmar.",
+        "Malaysia mengambil gim pertama yang berlangsung selama 18 menit 41 detik. Indonesia merespons dengan kemenangan meyakinkan pada gim kedua selama 13 menit 22 detik, unggul eliminasi 14-7 untuk menyamakan kedudukan. Momentum itu berlanjut pada gim penentu. Indonesia menutup gim ketiga dalam 13 menit 25 detik dengan keunggulan eliminasi 10-4, sekaligus mengakhiri perlawanan Malaysia dan mengunci kemenangan seri 2-1.",
+        "Jull tampil menonjol pada gim penentu dengan menggunakan hero Melissa. Ia dinobatkan sebagai pemain terbaik setelah mencatat KDA 3/0/4 dan mengumpulkan gold sekitar 10,5 ribu. Komposisi permainan Indonesia pada laga itu diisi Aran, Kevin, Drichel, Jull, dan Lyoni. Skuad resmi timnas MLBB putra Indonesia terdiri atas Aldhia Fahmi Aranda, Yonathan Cin, Andric Alfayyadh, Muhammad Rio Adiwijaya, Julio Keven, dan Indra Wijaya.",
+        "Hasil ini mengakhiri penantian Indonesia untuk kembali tampil di grand final nomor tersebut. Terakhir kali Indonesia mencapai partai puncak adalah pada edisi 2023 di Rumania. Pada dua edisi berikutnya, langkah Indonesia selalu terhenti di semifinal. Kemenangan atas Malaysia, yang diraih lewat comeback setelah kalah gim pertama, membuat pencapaian tahun ini terasa lebih berarti karena Indonesia harus bangkit dalam tekanan pertandingan penentuan.",
+        "Di final, Indonesia akan menghadapi Myanmar yang melaju setelah mengalahkan Kamboja dengan skor 2-0 pada semifinal lainnya. Myanmar datang dengan kemenangan dua gim langsung, sedangkan Indonesia membawa modal kemenangan dramatis atas Malaysia. Perbedaan jalur itu memberi warna tersendiri pada final, tetapi hasil akhirnya tetap ditentukan oleh performa kedua tim pada pertandingan Minggu, bukan oleh skor semifinal masing-masing.",
+        "Grand final MLBB putra dijadwalkan berlangsung Minggu, 20 Desember 2026, pukul 15.00 WIB di ICE BSD City dengan format best of five. Pertandingan tersebut belum dimainkan saat berita ini disusun, sehingga belum ada juara yang dapat diklaim. Kejuaraan WEC 2026 sendiri berlangsung pada 15 hingga 20 Desember, diikuti 95 negara, dan mempertandingkan tujuh nomor. Bagi Indonesia, final melawan Myanmar menjadi kesempatan mengakhiri penantian sejak 2023 dengan gelar juara dunia."
+      ],
+      "source": "Esports.id",
+      "sourceUrl": "https://www.esports.id/read/penantian-3-tahun-berakhir-timnas-mlbb-putra-indonesia-kembali-ke-grand-final-iesf-wec-2026-20231"
+    },
+    {
+      "slug": "banjir-jakarta-8-rt-sabtu-malam",
       "cat": "Bencana",
-      "title": "Banjir Kiriman Bogor Rendam Bekasi hingga 3,5 Meter, 1.408 Jiwa Terdampak",
-      "excerpt": "122 warga mengungsi, Kali Bekasi Siaga 1.",
+      "title": "Hujan Deras Sabtu Sore, Jakarta Banjir di 8 RT dan 4 Jalan hingga Malam",
+      "excerpt": "Genangan 25 sampai 80 sentimeter.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-bekasi-35-meter-1408-jiwa.jpg",
-      "alt": "Permukiman Bekasi terendam banjir, perahu SAR",
-      "score": 9,
-      "body": [
-        "Banjir kiriman dari wilayah Bogor merendam sejumlah kawasan di Kota Bekasi pada Sabtu dini hari, 19 Desember. Air tertinggi dilaporkan mencapai 3,5 meter di Gang Mawar 6, Margahayu, Bekasi Timur, dengan ketinggian genangan berkisar 100 hingga 350 sentimeter. Warga yang rumahnya terendam terpaksa meninggalkan tempat tinggal dan mencari lokasi yang lebih aman. Peristiwa ini menunjukkan betapa cepat air dari daerah hulu dapat meningkatkan ketinggian banjir di kawasan permukiman Bekasi.",
-        "Data Badan Penanggulangan Bencana Daerah Kota Bekasi pada pukul 01.30 WIB mencatat 380 kepala keluarga atau 1.408 jiwa terdampak banjir. Dari jumlah tersebut, sebanyak 122 jiwa mengungsi. Genangan juga terjadi di Villa Jatirasa dengan ketinggian 60 hingga 70 sentimeter, Pondok Mitra Lestari setinggi 20 hingga 30 sentimeter, dan Pondok Gede Permai sekitar 10 sentimeter. Perbedaan ketinggian air membuat tingkat gangguan terhadap aktivitas warga tidak sama di setiap lingkungan.",
-        "Banjir dipicu hujan di daerah hulu aliran Cileungsi dan Cikeas yang meningkatkan debit air menuju Bekasi. Tinggi muka air di P2C tercatat 730 sentimeter pada Jumat pukul 22.30 WIB, sedangkan Bendung Bekasi mencapai 710 sentimeter dan berstatus Siaga 1. Kenaikan tersebut menjadi peringatan penting bagi petugas dan warga di bantaran sungai. Pemantauan tinggi muka air terus dilakukan karena perubahan di hulu dapat memengaruhi kondisi genangan di wilayah hilir dalam waktu singkat.",
-        "Dampak banjir juga dirasakan di Gunung Putri, Kabupaten Bogor. Perumahan Villa Nusa Indah 1 dan 2 serta Bumi Mutiara terendam dengan ketinggian 20 hingga 120 sentimeter. Sebanyak 1.849 kepala keluarga atau 6.371 jiwa dilaporkan terdampak di wilayah tersebut. Tidak ada korban jiwa dalam peristiwa ini, dan air mulai surut pada Sabtu pagi. Meski demikian, warga tetap harus membersihkan rumah dan mewaspadai kemungkinan genangan susulan apabila hujan kembali turun di daerah hulu.",
-        "Petugas gabungan mengerahkan 12 perahu dan lebih dari 45 personel untuk membantu evakuasi serta pemantauan di titik terdampak. Prioritas penanganan diarahkan pada warga yang terjebak, kelompok rentan, dan kebutuhan dasar para pengungsi. Pemerintah daerah dan petugas masih mendata kerusakan serta memastikan kondisi permukiman aman sebelum warga kembali sepenuhnya. Kelanjutan penanganan bergantung pada surutnya air, kondisi aliran sungai, dan cuaca di Bogor maupun Bekasi. Sumber: Veoce, Saatini."
-      ],
-      "source": "Saatini",
-      "sourceUrl": "https://saatini.com/amp/mencekam-banjir-kiriman-dari-bogor-rendam-kota-bekasi-ketinggian-air-tembus-35-meter"
-    },
-    {
-      "slug": "mercy-tabrak-12-motor-bulungan",
-      "cat": "Peristiwa",
-      "title": "Mercy Tabrak 12 Motor Parkir di Bulungan, Sopir Kabur Dikejar dan Dikeroyok Massa",
-      "excerpt": "Dua orang dirawat, penyebab diselidiki polisi.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mercy-tabrak-12-motor-bulungan.jpg",
-      "alt": "Sedan mewah dikelilingi motor roboh di Jakarta",
-      "score": 9,
-      "body": [
-        "Sebuah mobil Mercedes-Benz C300 menabrak sepeda motor dan kemudian merusak sekitar 12 motor yang terparkir di kawasan Bulungan, Jakarta Selatan, pada Sabtu, 19 Desember, sekitar pukul 00.30 WIB. Mobil tersebut dikemudikan GZ yang berusia 25 tahun. Peristiwa bermula di Kramat Pela ketika mobil menabrak sepeda motor, lalu pengemudi diduga panik dan melarikan diri. Dugaan kepanikan itu masih menjadi bagian dari penyelidikan kepolisian untuk memastikan rangkaian kejadian secara utuh.",
-        "Setelah meninggalkan lokasi awal, mobil dikejar massa hingga kawasan Bulungan. Dalam pelarian tersebut, kendaraan menabrak sekitar 12 sepeda motor yang sedang terparkir. Benturan beruntun membuat sejumlah motor rusak dan mobil mengalami kerusakan berat. Kejadian pada tengah malam itu menarik perhatian warga sekitar yang kemudian berkumpul di lokasi. Polisi perlu memilah kerusakan akibat tabrakan awal, tabrakan terhadap motor parkir, dan tindakan massa setelah kendaraan berhenti.",
-        "Satu warga mengalami luka pada kaki dan menjalani perawatan dalam keadaan sadar. GZ juga mengalami luka pada wajah akibat pengeroyokan dan turut dirawat. Kondisi keduanya menjadi perhatian petugas karena keterangan pengemudi, korban, dan saksi diperlukan untuk merekonstruksi peristiwa. Polisi juga harus memastikan tidak ada korban lain yang belum tercatat, mengingat jumlah kendaraan yang tertabrak cukup banyak dan kejadian berlangsung dalam situasi yang cepat berubah.",
-        "Unit Kecelakaan Lalu Lintas Polres Metro Jakarta Selatan menyelidiki penyebab kecelakaan dan rangkaian pelarian tersebut. Status hukum GZ belum diumumkan, sehingga belum dapat disimpulkan apakah ia akan ditetapkan sebagai tersangka atau dikenai proses hukum tertentu. Polisi juga belum menyampaikan kesimpulan mengenai faktor penyebab, termasuk dugaan yang berkaitan dengan kondisi pengemudi. Karena itu, dugaan konsumsi alkohol atau faktor lain tidak boleh dinyatakan sebagai fakta sebelum ada hasil pemeriksaan resmi.",
-        "Perkara ini menyoroti dua persoalan sekaligus, yakni keselamatan berlalu lintas dan risiko main hakim sendiri setelah kecelakaan. Pengemudi yang terlibat tabrakan seharusnya berhenti, menolong korban, dan melaporkan kejadian kepada polisi, sedangkan warga diminta menyerahkan penanganan kepada aparat. Kelanjutan kasus bergantung pada hasil olah tempat kejadian, pemeriksaan kendaraan, keterangan saksi, dan kondisi korban maupun pengemudi. Sumber: Tribratanews Polri, NTVnews."
-      ],
-      "source": "Tribratanews Polri",
-      "sourceUrl": "https://tribratanews.polri.go.id/article/polisi-ungkap-kronologi-mobil-tabrak-12-motor-hingga-pengemudi-dikeroyok-di-bulungan"
-    },
-    {
-      "slug": "panglima-tni-insubordinasi-papua",
-      "cat": "Peristiwa",
-      "title": "Panglima TNI: Bintara Menolak Penempatan Papua Adalah Insubordinasi",
-      "excerpt": "Nada Panglima lebih keras dari TNI AD.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/panglima-tni-insubordinasi-papua.jpg",
-      "alt": "Prajurit TNI berbaris, pegunungan Papua",
-      "score": 9,
-      "body": [
-        "Panglima TNI Jenderal Agus Subiyanto menyebut penolakan penugasan ke Papua sebagai insubordinasi atau pembangkangan terhadap perintah. Pernyataan itu muncul setelah dua kelompok prajurit menyampaikan keberatan atas rencana penempatan mereka. Isu ini menjadi perhatian karena menyangkut disiplin militer, kesiapan personel, dan kebijakan penugasan di wilayah Papua. Di sisi lain, para prajurit menyampaikan alasan pribadi dan keluarga yang menurut mereka perlu dipertimbangkan sebelum keputusan akhir diambil.",
-        "Kelompok pertama terdiri atas 88 sersan dua lulusan Pendidikan Pembentukan Bintara Khusus tahun 2026 dari Rindam Jaya. Mereka merupakan mantan tamtama yang berusia di atas 45 tahun, sehingga faktor usia menjadi alasan utama keberatan terhadap penugasan. Kondisi fisik dan kesiapan menjalani tugas lapangan menjadi pertimbangan yang mereka sampaikan. Kelompok ini berbeda dari prajurit muda yang umumnya baru memulai karier dan belum memiliki beban tanggungan sebesar prajurit berusia lanjut.",
-        "Kelompok kedua berjumlah 116 lulusan Sekolah Calon Bintara Reguler Khusus dari Kodam IV/Diponegoro. Mereka melakukan audiensi pada Rabu, 16 Desember, kepada Pangdam IV/Diponegoro Mayjen Sudaryanto. Alasan yang disampaikan meliputi kondisi ekonomi keluarga, jumlah tanggungan, dan riwayat sakit. Sebagian bahkan menyatakan siap pensiun dini apabila penugasan tetap diberlakukan. Kepala Dinas Penerangan Angkatan Darat Brigjen Donny Pramono menyebut penyampaian aspirasi tersebut berlangsung spontan.",
-        "Pangdam IV/Diponegoro berjanji meneruskan aspirasi para prajurit kepada Kepala Staf Angkatan Darat. Ia juga menjelaskan penugasan tersebut berlangsung selama 1,5 hingga 2 tahun dan bukan penempatan organik. Penjelasan itu diharapkan memberi gambaran mengenai sifat penugasan, meskipun belum menjawab seluruh keberatan yang disampaikan. Keputusan mengenai nasib penempatan para prajurit hingga kini belum ditetapkan, sehingga mereka masih menunggu arahan resmi dari pimpinan TNI dan Angkatan Darat.",
-        "DPR melalui Komisi I mendesak adanya evaluasi terhadap kebijakan dan proses penugasan tersebut. Wakil Presiden Amran juga disebut memantau perkembangan persoalan ini. Evaluasi dinilai penting agar kebutuhan operasi dan disiplin prajurit tetap terjaga tanpa mengabaikan usia, kesehatan, serta kondisi keluarga personel. Kelanjutan perkara akan ditentukan oleh keputusan pimpinan, hasil evaluasi, dan komunikasi resmi kepada para prajurit yang menyampaikan keberatan. Sumber: HaiJakarta, Koran Papua."
-      ],
-      "source": "HaiJakarta",
-      "sourceUrl": "https://haijakarta.id/panglima-tni-sebut-bintara-yang-menolak-penempatan-di-papua-sebagai-bentuk-insubordinasi"
-    },
-    {
-      "slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
-      "cat": "Politik",
-      "title": "Prabowo Buka Kewarganegaraan Ganda, DPR Dukung Tanpa Batas",
-      "excerpt": "Anak perkawinan campuran dan diaspora bertalenta.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kewarganegaraan-ganda-anak-perkawinan-campur.jpg",
-      "alt": "Keluarga di bandara memegang dua paspor",
-      "score": 9,
-      "body": [
-        "Pemerintah membuka jalan bagi pengakuan kewarganegaraan ganda melalui rencana revisi Undang-Undang Nomor 12 Tahun 2006 tentang Kewarganegaraan Republik Indonesia. Kebijakan ini diarahkan untuk anak hasil perkawinan campuran antara warga negara Indonesia dan warga negara asing, serta diaspora Indonesia yang memiliki talenta dan prestasi. Arahan tersebut disampaikan Presiden Prabowo Subianto dalam pertemuan di Hambalang pada Oktober 2026 dan dijelaskan kembali kepada publik pada 18 sampai 19 Desember 2026.",
-        "Kepala Badan Komunikasi Pemerintah, Syahganda Nainggolan, menyampaikan arahan Presiden itu sebagai bagian dari upaya negara merangkul warga dan diaspora yang selama ini menghadapi pilihan kewarganegaraan yang sempit. Menurut penjelasan tersebut, anak perkawinan campuran menjadi kelompok utama yang diperhatikan karena hubungan keluarga mereka melintasi dua negara. Diaspora bertalenta dan berprestasi juga masuk sasaran, terutama mereka yang dinilai dapat memberi kontribusi bagi Indonesia tanpa harus memutus ikatan hukum dengan negara tempat mereka berkarya.",
-        "Dukungan datang dari Wakil Ketua Komisi XIII DPR, Sugiat Santoso, yang menyatakan dukungan terhadap kewarganegaraan ganda tanpa batas. Sikap itu menunjukkan pembahasan di parlemen berpotensi bergerak lebih luas daripada sekadar penyelesaian persoalan anak perkawinan campuran. Meski demikian, dukungan politik tersebut belum mengubah ketentuan yang berlaku. Selama revisi undang-undang belum disahkan, status kewarganegaraan tetap mengikuti aturan lama, sehingga masyarakat perlu membedakan antara rencana kebijakan dan hak hukum yang sudah dapat digunakan.",
-        "Gagasan ini merupakan perluasan dari usulan yang pernah disampaikan Presiden dalam pidato Rancangan Undang-Undang Anggaran Pendapatan dan Belanja Negara 2027 pada 14 Agustus 2026. Perkembangan dari pidato kenegaraan menuju arahan revisi menunjukkan isu kewarganegaraan ganda kini masuk agenda kebijakan yang lebih konkret. Latar belakangnya adalah kebutuhan Indonesia menjaga hubungan dengan diaspora, memperkuat jejaring talenta global, dan memberi kepastian bagi keluarga campuran yang selama ini berhadapan dengan batas usia serta pilihan status kewarganegaraan anak.",
-        "Dampaknya, apabila revisi disahkan, anak perkawinan campuran dan diaspora terpilih dapat memiliki kepastian hukum yang lebih besar untuk tinggal, bekerja, berkarya, dan berkontribusi di Indonesia. Namun ruang lingkup akhir, syarat, batasan, serta mekanisme pengajuannya masih bergantung pada naskah revisi dan pembahasan bersama DPR. Pemerintah dan parlemen masih harus merumuskan aturan yang melindungi kedaulatan negara sekaligus adil bagi warga. Hingga proses itu selesai, kebijakan ini berstatus rencana revisi dan belum berlaku. Sumber: Bakom, NTVnews."
-      ],
-      "source": "Bakom",
-      "sourceUrl": "https://bakom.go.id/kepala-bakom-arahan-presiden-prabowo-buka-peluang-dwi-kewarganegeraan-bagi-anak-perkawinan-campur/"
-    },
-    {
-      "slug": "bahlil-bbm-lpg-listrik-tak-naik-nataru",
-      "cat": "Ekonomi",
-      "title": "Bahlil Jamin BBM, LPG, dan Listrik Tak Naik hingga 31 Desember 2026",
-      "excerpt": "Stok BBM 17 sampai 96 hari selama Nataru.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bahlil-bbm-lpg-listrik-tak-naik-nataru.jpg",
-      "alt": "SPBU dan truk LPG, warga isi BBM",
-      "score": 9,
-      "body": [
-        "Pemerintah menjamin harga bahan bakar minyak, liquefied petroleum gas, dan listrik tidak naik hingga 31 Desember 2026. Jaminan itu disampaikan Menteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri Energi dan Sumber Daya Mineral, Bahlil Lahadalia, saat membuka Posko Nasional ESDM Natal dan Tahun Baru di kantor BPH Migas, Jakarta, pada Jumat, 18 Desember 2026. Kebijakan ini dimaksudkan menjaga ketenangan masyarakat selama masa libur akhir tahun.",
-        "Bahlil menjelaskan stok energi nasional berada pada tingkat yang dinilai aman. Cadangan bahan bakar minyak tercatat berkisar 17 sampai 96 hari, bergantung jenis produknya. Stok Pertalite berada pada 26,39 hari, sedangkan Solar tercatat 17,05 hari. Untuk LPG, cadangan nasional berada pada kisaran 15 sampai 16 hari. Angka tersebut menjadi dasar pemerintah menyatakan pasokan cukup menghadapi peningkatan kebutuhan selama Natal dan Tahun Baru, ketika mobilitas masyarakat dan aktivitas rumah tangga biasanya meningkat.",
-        "Konsumsi LPG selama periode libur diproyeksikan naik 2,8 persen. Kenaikan itu berkaitan dengan meningkatnya kebutuhan memasak dan aktivitas keluarga, tetapi pemerintah menilai stok yang tersedia masih mampu menutup kebutuhan. Di sektor kelistrikan, cadangan daya saat Natal mencapai 8,6 gigawatt atau sekitar 19 persen. Pada Tahun Baru, cadangan daya diproyeksikan lebih besar, yakni 12,4 gigawatt atau sekitar 30 persen, sehingga sistem kelistrikan dinilai memiliki ruang yang cukup untuk menghadapi beban puncak.",
-        "Posko Nasional ESDM beroperasi sejak 9 Desember 2026 hingga 5 Januari 2027 untuk memantau pasokan, distribusi, dan gangguan layanan energi. Kehadiran posko menjadi jalur koordinasi apabila terjadi lonjakan konsumsi, hambatan distribusi, atau gangguan teknis di lapangan. Latar belakang langkah ini adalah pola tahunan libur Natal dan Tahun Baru yang menekan kebutuhan energi, terutama di jalur perjalanan, kawasan wisata, dan daerah dengan konsumsi rumah tangga tinggi.",
-        "Bagi masyarakat, jaminan tidak ada kenaikan harga hingga akhir tahun memberi kepastian biaya perjalanan dan kebutuhan rumah tangga. Meski demikian, kelancaran di lapangan tetap bergantung pada distribusi yang merata dan pengawasan terhadap penyaluran, terutama untuk LPG dan bahan bakar bersubsidi. Pemerintah menyatakan pemantauan akan terus dilakukan selama posko berjalan, dan masyarakat diminta menggunakan energi secara wajar. Kelanjutan kebijakan harga setelah 31 Desember 2026 akan mengikuti keputusan pemerintah berikutnya. Sumber: Investor, Bloomberg Technoz."
-      ],
-      "source": "Investor",
-      "sourceUrl": "https://investor.id/business/466390/bahlil-pastikan-pasokan-bbmlistrik-aman-harga-tak-naik"
-    },
-    {
-      "slug": "ibu-gluten-free-tersangka-pencemaran",
-      "cat": "Hukum",
-      "title": "Ibu Pelapor Roti Gluten Free Palsu Jadi Tersangka Pencemaran Nama Baik",
-      "excerpt": "Saling lapor berujung dua tersangka.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ibu-gluten-free-tersangka-pencemaran.jpg",
-      "alt": "Toko roti gluten free, ibu dan balita",
-      "score": 9,
-      "body": [
-        "Felicia Elizabeth, ibu yang sebelumnya melaporkan dugaan roti gluten free palsu, kini ditetapkan sebagai tersangka oleh Polres Metro Jakarta Barat. Penetapan itu dilakukan pada 16 Desember 2026 dan dikonfirmasi Wakil Kepala Satuan Reserse Kriminal Polres Metro Jakarta Barat, AKP Diaz Yudhistira Jananuraga, pada Sabtu, 19 Desember 2026. Perkara ini berawal dari unggahan warganet yang kemudian dibagikan ulang, lalu dilaporkan oleh Felicia Novena sebagai dugaan pencemaran nama baik.",
-        "Dalam laporan Felicia Novena, unggahan yang dibagikan ulang oleh Felicia Elizabeth dipersoalkan karena dianggap merugikan nama baik pelapor. Polisi kemudian memproses laporan tersebut hingga Felicia Elizabeth ditetapkan sebagai tersangka. Hingga kabar ini disampaikan, ia belum ditahan. Status tersangka menunjukkan penyidik menilai terdapat cukup bukti awal untuk melanjutkan perkara, tetapi penetapan itu belum merupakan putusan pengadilan dan asas praduga tak bersalah tetap berlaku bagi semua pihak.",
-        "Di sisi lain, Felicia Novena juga berstatus tersangka dalam perkara perlindungan konsumen yang ditangani Polda Metro Jaya. Perkara tersebut berkaitan dengan laporan awal mengenai produk roti yang diklaim gluten free. Dengan demikian, dua proses hukum berjalan beriringan di dua kepolisian berbeda: satu menyangkut dugaan pencemaran nama baik akibat unggahan ulang, dan satu lagi menyangkut dugaan pelanggaran perlindungan konsumen terkait produk yang dipersoalkan. Keduanya masih berada dalam proses dan belum menghasilkan putusan akhir.",
-        "Latar belakang persoalan ini menyentuh kebutuhan keluarga dengan anak berkebutuhan diet khusus. Anak Felicia Elizabeth yang berusia 17 bulan mengalami eksim akut dan menjalani diet eliminasi gluten, telur, susu, serta kacang. Bagi keluarga seperti ini, keakuratan label pangan bukan sekadar urusan dagang, melainkan menyangkut kesehatan anak. Karena itu, dugaan ketidaksesuaian klaim produk memicu perhatian publik dan perdebatan mengenai tanggung jawab produsen, ketepatan informasi label, serta cara konsumen menyampaikan keluhan di ruang digital.",
-        "Dampak perkara ini meluas pada kepercayaan konsumen terhadap klaim pangan khusus dan keberanian masyarakat menyampaikan dugaan pelanggaran. Para pihak kini menunggu kelanjutan penyidikan masing-masing perkara, termasuk pembuktian unsur pidana dan kemungkinan langkah hukum berikutnya. Masyarakat diimbau tidak menyimpulkan kesalahan sebelum ada putusan pengadilan, serta lebih berhati-hati membagikan ulang unggahan yang memuat tuduhan terhadap pihak tertentu. Dua perkara tersebut masih berjalan dan belum ada putusan. Sumber: Lapor.co.id, BeritaBiznis."
-      ],
-      "source": "Lapor.co.id",
-      "sourceUrl": "https://lapor.co.id/berita/ibu-yang-curhat-soal-gluten-free-palsu-jadi-tersangka-pencemaran-nama-baik"
-    },
-    {
-      "slug": "gempa-laut-banda-m57",
-      "cat": "Bencana",
-      "title": "Gempa M5,7 Guncang Laut Banda, BMKG Pastikan Tak Berpotensi Tsunami",
-      "excerpt": "Terasa II sampai III MMI di Banda.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-laut-banda-m57.jpg",
-      "alt": "Kepulauan Banda, Maluku, dari udara",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jakarta-8-rt-sabtu-malam.jpg",
+      "alt": "Permukiman Jakarta terendam banjir",
       "score": 8,
       "body": [
-        "Gempa bumi berkekuatan magnitudo 5,7 mengguncang Laut Banda pada Sabtu, 19 Desember 2026, pukul 13.03 WIB atau 15.03 WIT. Badan Meteorologi, Klimatologi, dan Geofisika mencatat episenter gempa berada pada koordinat 4,94 lintang selatan dan 130,53 bujur timur, sekitar 204 kilometer tenggara Seram Bagian Timur, Maluku. Kedalaman gempa tercatat 10 kilometer, sehingga termasuk gempa dangkal yang getarannya dapat dirasakan di wilayah sekitar episenter.",
-        "Guncangan dirasakan di Banda dengan intensitas II sampai III skala Modified Mercalli Intensity. Pada tingkat tersebut, getaran umumnya dirasakan nyata di dalam rumah dan dapat membuat benda-benda ringan bergetar, tetapi tidak sampai menimbulkan kerusakan berarti. BMKG menyatakan gempa ini tidak berpotensi tsunami. Penjelasan itu penting untuk meredakan kekhawatiran masyarakat pesisir, terutama karena episenter berada di laut dan gempa dangkal di perairan sering menimbulkan pertanyaan mengenai ancaman gelombang tsunami.",
-        "Berdasarkan analisis BMKG, gempa tersebut merupakan gempa dangkal intraslab dengan mekanisme geser. Artinya, sumber guncangan berada di dalam lempeng yang menunjam dan pergerakannya didominasi sesar geser. Informasi awal gempa sempat tercatat berkekuatan magnitudo 5,9 dengan kedalaman 15 kilometer, kemudian direvisi menjadi magnitudo 5,7 dengan kedalaman 10 kilometer setelah data tambahan dianalisis. Revisi seperti ini lazim terjadi pada menit-menit awal pemantauan ketika data sensor masih terus masuk.",
-        "Hingga pukul 13.30 WIB, BMKG belum mencatat gempa susulan. Meski demikian, masyarakat tetap diminta waspada karena gempa dangkal dapat diikuti susulan dengan kekuatan lebih kecil. Warga diimbau menjauhi bangunan yang retak atau rusak akibat guncangan, memeriksa kondisi rumah sebelum kembali masuk, dan mengikuti informasi resmi dari BMKG serta pemerintah daerah. Imbauan ini terutama berlaku bagi warga yang berada dekat episenter dan merasakan getaran cukup jelas.",
-        "Peristiwa ini kembali mengingatkan bahwa Maluku berada di kawasan tektonik aktif dengan pertemuan lempeng yang kompleks, sehingga gempa bumi dapat terjadi sewaktu-waktu. Kesiapsiagaan keluarga, pengetahuan jalur evakuasi, dan kebiasaan memeriksa bangunan setelah guncangan menjadi bagian penting mengurangi risiko. BMKG menyatakan pemantauan terus dilakukan dan informasi akan diperbarui apabila terdapat perkembangan, termasuk gempa susulan atau laporan dampak dari daerah terdampak. Masyarakat diminta tidak menyebarkan kabar yang belum terverifikasi. Sumber: BMKG, Kompasiana."
+        "Hujan deras yang mengguyur Jakarta sejak Sabtu siang hingga sore, 19 Desember 2026, menyebabkan banjir di sejumlah kawasan permukiman dan ruas jalan. Badan Penanggulangan Bencana Daerah DKI Jakarta mencatat, per pukul 19.00 WIB, sebanyak delapan rukun tetangga dan empat ruas jalan masih tergenang. Genangan tersebar di Jakarta Barat, Jakarta Selatan, dan Jakarta Timur, dengan ketinggian air di permukiman berkisar 25 hingga 80 sentimeter.",
+        "Jakarta Barat menjadi wilayah dengan titik permukiman tergenang terbanyak, yakni lima RT. Tiga RT berada di Kedaung Kali Angke, sedangkan dua lainnya masing-masing berada di Kebon Jeruk dan Sukabumi Utara. Di Jakarta Selatan, satu RT di Pancoran tergenang. Sementara itu, dua RT di Lubang Buaya, Jakarta Timur, juga terdampak. Kedaung Kali Angke mencatat genangan tertinggi di kawasan permukiman, mencapai 80 sentimeter.",
+        "Ketinggian air di beberapa titik lain juga cukup mengganggu aktivitas warga. Di Lubang Buaya, genangan di RT 004 mencapai 60 sentimeter setelah sebelumnya berada pada ketinggian 30 sentimeter, sedangkan RT 005 tergenang setinggi 40 sentimeter. Di Sukabumi Utara, RT 008 mencatat ketinggian air 50 sentimeter. BPBD menyebut banjir dipicu curah hujan tinggi yang disertai luapan Anak Kali Cideng. Kepala Pelaksana BPBD DKI Jakarta adalah Marulitua Sijabat.",
+        "Selain permukiman, empat ruas jalan dilaporkan tergenang dengan ketinggian 10 hingga 70 sentimeter. Ruas tersebut meliputi Jalan Bendungan Hilir Raya di depan Rumah Sakit Mintohardjo, Jalan Kemang Utara, Jalan Gaya Motor Barat, dan Jalan Raya Mabes Hankam dekat Universitas Paramadina. Genangan di jalan-jalan itu berpotensi memperlambat arus lalu lintas pada Sabtu malam, terutama bagi pengendara yang melintasi kawasan terdampak setelah hujan deras.",
+        "Laporan terpisah dari warga dan tayangan video juga menyebut genangan di kawasan Blok M Hub dan Blok M Square, area parkir Plaza Senayan, Jalan Sudirman arah Bundaran HI hingga Dukuh Atas, serta kawasan Tendean dan Pondok Karya. Genangan di Tendean dan Pondok Karya dilaporkan lebih dari satu meter akibat Kali Mampang, menurut sumber video Liputan6. Laporan tersebut bersifat atribusi dan berada di luar rincian resmi delapan RT dan empat jalan dari BPBD per pukul 19.00 WIB.",
+        "Banjir Sabtu malam terjadi beberapa hari setelah genangan besar pada 14 Desember 2026 yang berdampak pada 3.889 jiwa di 79 RT. Hingga sumber yang dicek untuk laporan ini, belum ada laporan korban akibat banjir Sabtu. Perkembangan berikutnya bergantung pada pembaruan data resmi BPBD, terutama mengenai surut atau bertambahnya titik genangan. Warga di kawasan terdampak diimbau tetap memantau informasi resmi, mengingat data ketinggian air dapat berubah mengikuti hujan dan kondisi aliran sungai."
       ],
-      "source": "BMKG",
-      "sourceUrl": "https://www.bmkg.go.id/gempabumi/gempabumi-realtime"
+      "source": "Lapor.co.id",
+      "sourceUrl": "https://lapor.co.id/berita/hujan-deras-guyur-jakarta-8-rt-dan-4-jalan-masih-banjir-hingga-malam-ini"
+    },
+    {
+      "slug": "prabowo-hambalang-nataru",
+      "cat": "Politik",
+      "title": "Prabowo Kumpulkan Panglima TNI dan Kapolri di Hambalang Bahas Nataru hingga Malam",
+      "excerpt": "127,78 juta orang diproyeksikan bepergian.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-hambalang-nataru.jpg",
+      "alt": "Kediaman Hambalang di perbukitan Bogor",
+      "score": 8,
+      "body": [
+        "Presiden Prabowo Subianto mengumpulkan sejumlah pejabat tinggi negara dan pimpinan aparat keamanan di kediamannya di Hambalang, Bogor, pada Sabtu, 19 Desember 2026. Pertemuan berlangsung sejak siang hingga malam dan membahas kesiapan menghadapi Natal 2026 serta Tahun Baru 2027, yang biasa disebut Nataru. Presiden juga meminta laporan perkembangan persiapan dan pembaruan kondisi keamanan di berbagai wilayah Indonesia menjelang masa libur akhir tahun.",
+        "Sejumlah pejabat yang hadir antara lain Andi Amran Sulaiman, Menteri Pertahanan Sjafrie Sjamsoeddin, Menteri Sekretaris Negara Prasetyo Hadi, dan Sekretaris Kabinet Teddy Indra Wijaya. Dari unsur keamanan, hadir Panglima TNI Jenderal Agus Subiyanto, Kapolri Jenderal Suyudi Ario Seto, serta Wakil Panglima TNI Jenderal Maruli Simanjuntak. Kehadiran para pejabat itu menunjukkan rapat difokuskan pada koordinasi pemerintah, TNI, dan Polri menghadapi mobilitas masyarakat yang besar.",
+        "Menurut keterangan Sekretaris Kabinet Teddy Indra Wijaya, Presiden Prabowo meminta perkembangan persiapan Nataru dan pembaruan keamanan wilayah. Presiden menginginkan perayaan Natal dan Tahun Baru berlangsung aman, nyaman, dan tenang. Keterangan resmi tidak merinci isi laporan keamanan dari masing-masing wilayah, sehingga rincian kondisi daerah yang dibahas dalam rapat tidak dapat disimpulkan lebih jauh. Satu sumber juga menyebut pesan agar masyarakat tidak memaksakan berangkat saat cuaca buruk dan memperhatikan informasi BMKG.",
+        "Rapat di Hambalang berlangsung di tengah proyeksi pergerakan masyarakat yang sangat besar selama Nataru. Sebanyak 127,78 juta orang diproyeksikan bepergian, sedangkan realisasi pergerakan diperkirakan mencapai 118,09 juta orang. Untuk pengamanan, Operasi Raksha Kasih 2026 mengerahkan 383.376 personel gabungan, sebagaimana diumumkan Kapolri pada 14 Desember 2026. Angka tersebut menggambarkan skala pengamanan yang disiapkan untuk mengawal perjalanan dan perayaan masyarakat di berbagai daerah.",
+        "Sejumlah kebijakan pendukung juga telah disiapkan pemerintah. Pembatasan kendaraan sumbu tiga atau lebih diberlakukan mulai 18 Desember 2026 hingga 5 Januari 2027. Pemerintah mengalokasikan anggaran diskon transportasi sebesar Rp883,37 miliar, sedangkan posko Nataru beroperasi pada 18 Desember 2026 hingga 5 Januari 2027. Puncak arus berangkat diperkirakan terjadi pada 24 Desember 2026, sedangkan puncak arus balik diperkirakan berlangsung pada 2 hingga 3 Januari 2027.",
+        "Dengan mobilitas yang diproyeksikan menembus seratus juta orang, kesiapan aparat dan layanan transportasi menjadi penentu kelancaran libur akhir tahun. Rapat Hambalang menjadi bagian dari koordinasi tingkat atas sebelum puncak pergerakan masyarakat tiba. Kelanjutan yang perlu dicermati adalah pelaksanaan pengamanan di lapangan, kepatuhan terhadap pembatasan kendaraan, serta perkembangan cuaca selama masa perjalanan. Pemerintah berharap rangkaian persiapan itu membuat perayaan Natal dan Tahun Baru berjalan aman, nyaman, dan tenang."
+      ],
+      "source": "SuarKabar",
+      "sourceUrl": "https://suarkabar.id/prabowo-kumpulkan-pejabat-hambalang-bahas-nataru"
+    },
+    {
+      "slug": "konser-15-tahun-jkt48-surabaya",
+      "cat": "Entertainment",
+      "title": "Konser 15 Tahun JKT48 di Surabaya Tiket Ludes, Ayo Senyumlah Akan Dinyanyikan TSH48 dan KLP48",
+      "excerpt": "Graha UNESA Sabtu malam.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/konser-15-tahun-jkt48-surabaya.jpg",
+      "alt": "Konser idol anniversary, fans lightstick",
+      "score": 8,
+      "body": [
+        "Konser ulang tahun ke-15 JKT48 bertajuk AYO SENYUMLAH digelar di Graha UNESA, Surabaya, Sabtu 19 Desember 2026 pukul 18.30 WIB. Konser ini menjadi penutup rangkaian perayaan 15 tahun grup yang dibentuk pada 2011 tersebut. Ulang tahun ke-15 JKT48 sendiri jatuh pada 2 November 2026, sehingga panggung Surabaya menjadi puncak perayaan sebelum kegiatan penggemar dilanjutkan keesokan harinya.",
+        "Seluruh kategori tiket konser dilaporkan habis sejak awal Desember. Penjualan presale untuk Official Fan Club dibuka pada 12 November 2026, sedangkan penjualan umum dimulai 16 November 2026 melalui Loket.com. Harga tiket yang diberitakan berkisar dari sekitar Rp450 ribu untuk kategori terendah hingga Rp3,5 juta untuk kategori tertinggi yang hanya dijual pada presale Official Fan Club. Bagi penggemar yang tidak memperoleh tiket, penyelenggara menyediakan siaran langsung eksklusif melalui IDN App seharga 70 Gold atau sekitar Rp122.500, yang dijual sejak 8 Desember 2026.",
+        "Judul konser diambil dari Ayo Senyumlah, single ke-28 JKT48 yang dirilis pada 24 Oktober 2026. Lagu itu merupakan lagu original keempat JKT48 setelah Rapsodi pada 2020, Flying High pada 2022, dan Magic Hour pada 2024. Ayo Senyumlah diciptakan Aokuri dengan karakter J-Pop ceria yang diberi sentuhan tradisional Indonesia. Single tersebut dibawakan senbatsu terbesar dalam sejarah grup, sekitar 40 member inti dari generasi 3 sampai 12, dengan Jazzlyn Trisha dari generasi 12 sebagai centre untuk pertama kalinya di single utama.",
+        "Pengumuman penting disampaikan dalam konser Sabtu malam itu. Lagu Ayo Senyumlah disebut akan dinyanyikan TSH48 dan KLP48 dalam bahasa masing-masing. Pengumuman tersebut diberitakan sebagai momen bersejarah karena lagu itu menjadi lagu original pertama dari sister group AKB48 di luar Jepang yang dibawakan ulang oleh grup 48 Family lain. Dengan kata lain, karya yang lahir dari JKT48 kini menyeberang ke grup saudara di negara lain, bukan sebaliknya seperti pola yang selama ini lebih dikenal penggemar.",
+        "Panggung konser dirancang dengan dua panggung, yakni panggung utama dan panggung di tengah penonton, yang dihubungkan catwalk. Rangkaian perayaan tidak berhenti pada Sabtu malam. Pada Minggu 20 Desember 2026, kegiatan dilanjutkan dengan Personal Meet and Greet serta sesi 2-shot di Convention Hall Tunjungan Plaza 3 lantai 6, Surabaya, diikuti 40 member inti dan 18 trainee. Photocard meet and greet diberitakan seharga Rp60 ribu, sedangkan 2-shot Rp200 ribu per lembar.",
+        "Di luar konser, JKT48 juga tengah membuka audisi generasi ke-15 yang diumumkan pada 13 November 2026. Pendaftaran berlangsung 15 November 2026 sampai 3 Januari 2027 untuk perempuan berusia 13 sampai 17 tahun. Regenerasi itu menunjukkan perayaan 15 tahun bukan hanya penutup rangkaian ulang tahun, tetapi juga pintu menuju babak berikutnya."
+      ],
+      "source": "KAORI Nusantara",
+      "sourceUrl": "https://www.kaorinusantara.or.id/newsline/249330/ayo-senyumlah-jkt48-tsh48-klp48"
+    },
+    {
+      "slug": "meutya-hafid-arah-ai-global",
+      "cat": "Teknologi",
+      "title": "Meutya Hafid: Indonesia Harus Ikut Tentukan Arah AI Global, Bukan Sekadar Pengguna",
+      "excerpt": "AI Factory Batang 200 MW menuju 1 GW.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/meutya-hafid-arah-ai-global.jpg",
+      "alt": "Pusat data AI dan lab semikonduktor",
+      "score": 8,
+      "body": [
+        "Menteri Komunikasi dan Digital Meutya Hafid menyatakan Indonesia tidak ingin hanya menjadi pengguna kecerdasan artifisial atau AI, tetapi ikut menentukan arah pengembangan dan pengelolaannya di tingkat global. Pernyataan itu disampaikan Sabtu 19 Desember 2026 menanggapi Deklarasi Doral dari KTT G20 di Miami, Amerika Serikat, yang berlangsung 14 sampai 15 Desember 2026. Menurut Meutya, kemitraan teknologi harus memberi Indonesia akses pada teknologi, riset, dan keahlian agar tidak bergantung sepenuhnya pada teknologi asing.",
+        "Deklarasi Doral menekankan kerja sama internasional dalam teknologi baru, termasuk AI, sambil menghormati kedaulatan tiap negara atas kebijakan dan tata kelola teknologinya. Indonesia disebut aktif dalam rangkaian Presidensi G20 Amerika Serikat, termasuk G20 Innovation Ministerial pada September 2026 yang menghasilkan Carolina Principles for Emerging Technologies. Indonesia juga disebut sebagai salah satu pendiri World Artificial Intelligence Cooperation Organization atau WAICO pada Juli 2026.",
+        "Dalam kunjungan Presiden Prabowo Subianto ke Miami, sejumlah kesepakatan Indonesia dan Amerika Serikat dihasilkan. Salah satu yang disorot Meutya adalah kerja sama Danantara dengan Palo Alto Networks senilai 100 juta dolar AS di bidang keamanan siber, komputasi awan, dan penggunaan AI. Secara keseluruhan, kunjungan itu diberitakan menghasilkan tujuh kesepakatan senilai 3,4 miliar dolar AS, termasuk bidang kota pintar dan pusat data.",
+        "Di dalam negeri, pemerintah menyiapkan sejumlah program pendukung menurut keterangan yang disampaikan Meutya. Kemitraan Danantara dan Arm ditargetkan melatih hingga 15.000 insinyur Indonesia dalam desain semikonduktor. AI Factory di Batang, Jawa Tengah, direncanakan memasuki tahap awal pada paruh pertama 2027 dengan kapasitas sekitar 200 megawatt dan dikembangkan hingga 1 gigawatt. Pemerintah juga mengembangkan model bahasa besar Sahabat-AI yang menjangkau berbagai bahasa daerah.",
+        "Pengembangan talenta digital menjadi bagian lain dari agenda tersebut. Program Digital Talent Scholarship Kementerian Komunikasi dan Digital disebut telah diikuti lebih dari 871.000 peserta hingga September 2026. Selain itu, AI Talent Factory dijalankan bersama empat perguruan tinggi. Dua rancangan peraturan presiden juga sedang disusun, yakni Peta Jalan AI Nasional 2026 sampai 2029 dan Etika AI, sebagaimana diberitakan dari pernyataan Meutya.",
+        "Basis pengguna AI di Indonesia memang besar. Laporan e-Conomy SEA 2026 dari Google, Temasek, dan Bain mencatat sekitar 105 juta pengguna AI generatif di Indonesia, atau 54 persen populasi usia produktif. Direktur Jenderal Ekosistem Digital Kementerian Komunikasi dan Digital Edwin Hidayat Abdullah pada 30 November 2026 menekankan AI harus menjangkau pertanian, pedesaan, dan daerah terpencil, bukan hanya perkotaan. Pernyataan Meutya pada Sabtu itu menempatkan angka pengguna yang besar tersebut sebagai modal, tetapi sekaligus pengingat bahwa jumlah pengguna saja belum berarti Indonesia ikut menentukan arah teknologinya."
+      ],
+      "source": "KabarHarian",
+      "sourceUrl": "https://kabarharian.id/post/meutya-hafid-indonesia-harus-ikut-tentukan-arah-ai-global-bukan-sekadar-pengguna"
+    },
+    {
+      "slug": "ieu-cepa-bebas-bea-eropa-2027",
+      "cat": "Ekonomi",
+      "title": "IEU-CEPA Berlaku 1 Januari 2027, 90,4 Persen Produk Indonesia Bebas Bea Masuk Eropa",
+      "excerpt": "Menggantikan GSP tanpa jeda.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ieu-cepa-bebas-bea-eropa-2027.jpg",
+      "alt": "Kontainer ekspor dimuat ke kapal kargo",
+      "score": 8,
+      "body": [
+        "Perjanjian kemitraan ekonomi komprehensif Indonesia dan Uni Eropa atau IEU-CEPA dijadwalkan berlaku sementara mulai 1 Januari 2027. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto memastikan jadwal itu dalam konferensi pers Jumat 18 Desember 2026, setelah Parlemen Eropa menyetujui perjanjian tersebut dalam sidang pleno di Strasbourg pada Rabu 16 Desember 2026. Pemberlakuan sementara dilakukan setelah pertukaran notifikasi antara kedua pihak.",
+        "IEU-CEPA beserta Investment Protection Agreement ditandatangani di Brussels pada 21 November 2026. Persetujuan Parlemen Eropa pada pertengahan Desember menjadi langkah penting menuju pemberlakuan awal tahun depan. Pemerintah memilih jadwal 1 Januari 2027 agar fasilitas perdagangan tidak terputus, karena skema Generalized Scheme of Preferences atau GSP Uni Eropa yang selama ini dinikmati Indonesia berakhir pada 31 Desember 2026.",
+        "Manfaat paling langsung dari perjanjian ini adalah penghapusan bea masuk untuk sebagian besar produk Indonesia. Sebanyak 90,4 persen pos tarif produk Indonesia disebut dikenai bea masuk nol persen sejak hari pertama pemberlakuan. Produk yang termasuk di dalamnya antara lain sawit dan turunannya, tekstil dan produk tekstil, alas kaki, serta produk pertanian dan perikanan bernilai tambah. Bagi eksportir, kepastian tarif nol persen itu menggantikan fasilitas GSP yang akan berakhir.",
+        "Meski jadwal pemberlakuan sudah dipastikan, pekerjaan rumah di dalam negeri belum seluruhnya selesai. Regulasi kepabeanan dan aturan implementasi masih diselesaikan hingga 18 Desember 2026, menurut keterangan yang diberitakan dari konferensi pers Airlangga. Aturan pelaksana itu penting agar eksportir dapat memanfaatkan tarif preferensi secara benar, termasuk memenuhi ketentuan asal barang yang menjadi syarat penggunaan fasilitas perjanjian perdagangan.",
+        "IEU-CEPA membuka akses pasar yang lebih luas ke Uni Eropa, tetapi manfaatnya tidak datang otomatis. Eksportir tetap harus memenuhi standar produk, ketelusuran, dan keberlanjutan yang berlaku di pasar Eropa. Produk sawit dan turunannya, tekstil, alas kaki, serta hasil pertanian dan perikanan bernilai tambah akan menjadi kelompok yang paling awal diuji kesiapannya ketika tarif nol persen mulai berlaku.",
+        "Dengan GSP berakhir pada 31 Desember 2026 dan IEU-CEPA berlaku sementara keesokan harinya, Indonesia menghindari jeda fasilitas perdagangan ke Eropa. Tantangan berikutnya adalah memastikan aturan implementasi selesai tepat waktu dan pelaku usaha memahami prosedurnya, supaya angka 90,4 persen pos tarif bebas bea benar-benar berubah menjadi kenaikan ekspor, bukan sekadar kesepakatan di atas kertas."
+      ],
+      "source": "Cakrawala",
+      "sourceUrl": "https://cakrawala.media/parlemen-eropa-sahkan-ieu-cepa-904-persen-produk-indonesia-bebas-bea-masuk-2027/"
+    },
+    {
+      "slug": "bmkg-21-provinsi-siaga-minggu",
+      "cat": "Bencana",
+      "title": "BMKG: 21 Provinsi Siaga Hujan Lebat Minggu Ini, Jakarta-Jabar-Jatim Awas Senin",
+      "excerpt": "Gelombang Natuna Utara 2,5 sampai 4 meter.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-21-provinsi-siaga-minggu.jpg",
+      "alt": "Awan hujan di pesisir kepulauan Indonesia",
+      "score": 8,
+      "body": [
+        "Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG mengeluarkan peringatan dini cuaca untuk Minggu 20 Desember 2026 dan Senin 21 Desember 2026. Pada Minggu, tidak ada wilayah berstatus Awas, tetapi 21 provinsi berstatus Siaga hujan lebat hingga sangat lebat. Sehari kemudian, tiga provinsi di Jawa naik ke level Awas hujan sangat lebat hingga ekstrem, yakni DKI Jakarta, Jawa Barat, dan Jawa Timur.",
+        "Provinsi berstatus Siaga pada Minggu meliputi Aceh, Sumatera Utara, Jambi, Sumatera Selatan, Kepulauan Bangka Belitung, Bengkulu, Lampung, DKI Jakarta, Jawa Barat, Jawa Tengah, DI Yogyakarta, Jawa Timur, Bali, Nusa Tenggara Barat, Nusa Tenggara Timur, Kalimantan Barat, Kalimantan Tengah, Sulawesi Selatan, Sulawesi Tenggara, Maluku, dan Papua Pegunungan. Selain itu, 13 provinsi berstatus Waspada hujan sedang hingga lebat, antara lain Sumatera Barat, Riau, Kepulauan Riau, Banten, Kalimantan Timur, Kalimantan Utara, dan Kalimantan Selatan.",
+        "Kenaikan status Jakarta, Jawa Barat, dan Jawa Timur pada Senin menjadi perhatian utama karena ketiganya merupakan wilayah padat penduduk dengan riwayat genangan dan banjir. BMKG menyebut dampak yang perlu diwaspadai antara lain genangan, banjir, dan tanah longsor di kawasan rawan. Eskalasi dari Siaga pada Minggu menjadi Awas pada Senin terjadi tepat menjelang puncak perjalanan Natal dan Tahun Baru yang diproyeksikan pada 24 Desember 2026.",
+        "Selain hujan darat, BMKG juga mengingatkan potensi gelombang tinggi di sejumlah perairan. Gelombang 2,5 sampai 4 meter berpotensi terjadi di Laut Natuna Utara, sedangkan gelombang 1,25 sampai 2,5 meter berpotensi di barat Sumatera, selatan Selat Sunda, selatan Jawa sampai Sumba, selatan Nusa Tenggara Timur, serta Pasifik utara Maluku dan Papua. Angin kencang 28 sampai 55 kilometer per jam terutama diwaspadai di Natuna Utara. Awan kumulonimbus juga berpotensi mengganggu penerbangan di sejumlah wilayah melalui turbulensi, hujan lebat, petir, dan angin kencang.",
+        "Untuk mengantisipasi cuaca ekstrem selama libur Natal dan Tahun Baru, operasi modifikasi cuaca BMKG bersama Badan Nasional Penanggulangan Bencana disiagakan dengan status on-call. Prioritasnya meliputi destinasi wisata dan pusat keramaian, daerah rawan banjir berulang dan longsor, serta jalur transportasi darat, laut, dan udara. Posko, pesawat, dan bahan semai disiapkan antara lain di Palembang, Lampung, Jakarta, Bandung, Semarang, dan Surabaya, ditambah posko gabungan di 106 bandara dan 16 pelabuhan utama serta 191 unit pelaksana teknis BMKG yang disiagakan.",
+        "Masyarakat yang akan bepergian diimbau memeriksa peringatan dini berbasis kecamatan dan nowcasting 0 sampai 6 jam melalui aplikasi Info BMKG, serta layanan Digital Weather for Traffic untuk mengecek rute perjalanan. Pengendara juga diminta mengurangi kecepatan saat hujan lebat. Dengan 21 provinsi Siaga pada Minggu dan tiga provinsi Awas pada Senin, kewaspadaan sejak awal pekan menjadi kunci agar perjalanan libur akhir tahun tidak berubah menjadi perjalanan yang berbahaya."
+      ],
+      "source": "Genvoice",
+      "sourceUrl": "https://genvoice.id/19-12-2026/peringatan-dini-cuaca-bmkg-20-21-desember-2026-jakarta-masuk-level-awas-waspada-hujan-ekstrem"
     }
   ],
   "categories": {
     "Politik": [
+      {
+        "slug": "prabowo-hambalang-nataru",
+        "title": "Prabowo Kumpulkan Panglima TNI dan Kapolri di Hambalang Bahas Nataru hingga Malam",
+        "summary": "Prabowo rapat Nataru di Hambalang.",
+        "source": "SuarKabar",
+        "sourceUrl": "https://suarkabar.id/prabowo-kumpulkan-pejabat-hambalang-bahas-nataru",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Presiden Prabowo Subianto mengumpulkan sejumlah pejabat tinggi negara dan pimpinan aparat keamanan di kediamannya di Hambalang, Bogor, pada Sabtu, 19 Desember 2026. Pertemuan berlangsung sejak siang hingga malam dan membahas kesiapan menghadapi Natal 2026 serta Tahun Baru 2027, yang biasa disebut Nataru. Presiden juga meminta laporan perkembangan persiapan dan pembaruan kondisi keamanan di berbagai wilayah Indonesia menjelang masa libur akhir tahun.",
+          "Sejumlah pejabat yang hadir antara lain Andi Amran Sulaiman, Menteri Pertahanan Sjafrie Sjamsoeddin, Menteri Sekretaris Negara Prasetyo Hadi, dan Sekretaris Kabinet Teddy Indra Wijaya. Dari unsur keamanan, hadir Panglima TNI Jenderal Agus Subiyanto, Kapolri Jenderal Suyudi Ario Seto, serta Wakil Panglima TNI Jenderal Maruli Simanjuntak. Kehadiran para pejabat itu menunjukkan rapat difokuskan pada koordinasi pemerintah, TNI, dan Polri menghadapi mobilitas masyarakat yang besar.",
+          "Menurut keterangan Sekretaris Kabinet Teddy Indra Wijaya, Presiden Prabowo meminta perkembangan persiapan Nataru dan pembaruan keamanan wilayah. Presiden menginginkan perayaan Natal dan Tahun Baru berlangsung aman, nyaman, dan tenang. Keterangan resmi tidak merinci isi laporan keamanan dari masing-masing wilayah, sehingga rincian kondisi daerah yang dibahas dalam rapat tidak dapat disimpulkan lebih jauh. Satu sumber juga menyebut pesan agar masyarakat tidak memaksakan berangkat saat cuaca buruk dan memperhatikan informasi BMKG.",
+          "Rapat di Hambalang berlangsung di tengah proyeksi pergerakan masyarakat yang sangat besar selama Nataru. Sebanyak 127,78 juta orang diproyeksikan bepergian, sedangkan realisasi pergerakan diperkirakan mencapai 118,09 juta orang. Untuk pengamanan, Operasi Raksha Kasih 2026 mengerahkan 383.376 personel gabungan, sebagaimana diumumkan Kapolri pada 14 Desember 2026. Angka tersebut menggambarkan skala pengamanan yang disiapkan untuk mengawal perjalanan dan perayaan masyarakat di berbagai daerah.",
+          "Sejumlah kebijakan pendukung juga telah disiapkan pemerintah. Pembatasan kendaraan sumbu tiga atau lebih diberlakukan mulai 18 Desember 2026 hingga 5 Januari 2027. Pemerintah mengalokasikan anggaran diskon transportasi sebesar Rp883,37 miliar, sedangkan posko Nataru beroperasi pada 18 Desember 2026 hingga 5 Januari 2027. Puncak arus berangkat diperkirakan terjadi pada 24 Desember 2026, sedangkan puncak arus balik diperkirakan berlangsung pada 2 hingga 3 Januari 2027.",
+          "Dengan mobilitas yang diproyeksikan menembus seratus juta orang, kesiapan aparat dan layanan transportasi menjadi penentu kelancaran libur akhir tahun. Rapat Hambalang menjadi bagian dari koordinasi tingkat atas sebelum puncak pergerakan masyarakat tiba. Kelanjutan yang perlu dicermati adalah pelaksanaan pengamanan di lapangan, kepatuhan terhadap pembatasan kendaraan, serta perkembangan cuaca selama masa perjalanan. Pemerintah berharap rangkaian persiapan itu membuat perayaan Natal dan Tahun Baru berjalan aman, nyaman, dan tenang."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-hambalang-nataru.jpg"
+      },
       {
         "slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
         "title": "Prabowo Buka Kewarganegaraan Ganda, DPR Dukung Tanpa Batas",
@@ -296,27 +323,28 @@
           "Pada hari yang sama, DPR juga dijadwalkan mengambil keputusan revisi Undang Undang Pemerintahan Aceh. Dasco membenarkan agenda tersebut masuk paripurna 17 Desember 2026. Kehadiran dua agenda besar dalam satu rapat membuat paripurna hari ini menjadi penentu penting, baik bagi tata cara pelaksanaan pidana mati maupun bagi pengaturan pemerintahan Aceh. Namun, karena rapat baru dijadwalkan hari ini, perkembangan yang dapat dilaporkan secara akurat pada pagi hari ialah agenda dan kesiapan pembahasannya, bukan hasil akhirnya."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-paripurna-ruu-pidana-mati-aceh.jpg"
-      },
-      {
-        "slug": "makar-lingkar-istana-diperiksa",
-        "title": "Lima Orang Lingkar Istana Diperiksa Kasus Dugaan Makar, Puan Yakin Penyidikan Transparan",
-        "summary": "Bareskrim Polri memeriksa lima orang lingkar Istana sebagai saksi dalam penyidikan dugaan makar, sementara Ketua DPR Puan Maharani meminta publik menghormati proses hukum dan yakin penyidikan berjalan transparan.",
-        "source": "NTVNews; NewDay; Investor.id",
-        "sourceUrl": "https://www.ntvnews.id/news/01131064/polri-periksa-5-orang-lingkar-istana-dalam-penyidikan-kasus-makar",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Jakarta - Penyidikan dugaan makar terhadap Presiden Prabowo Subianto memasuki babak yang lebih sensitif setelah Badan Reserse Kriminal Polri memeriksa lima orang yang berada di lingkaran Istana Kepresidenan. Direktur Tindak Pidana Umum Bareskrim Polri Brigjen Pol Susatyo Purnomo Condro mengatakan kelima orang itu dimintai keterangan untuk mendalami bagaimana informasi mengenai Presiden dikumpulkan, karena menurut penyidik rangkaian pengumpulan informasi tersebut diduga merupakan bagian dari permufakatan dalam perkara yang sedang ditangani. Keterangan itu disampaikan Susatyo dalam konferensi pers di Jakarta pada Selasa, 15 Desember 2026, dan identitas kelima orang yang diperiksa belum diungkap ke publik.",
-          "Menurut penjelasan penyidik, kelima orang tersebut diduga tergabung dalam grup WhatsApp bernama Garda Melati, tempat berbagai informasi dilaporkan secara intensif. Di dalam grup yang sama, menurut Bareskrim, terdapat sejumlah orang yang kini berstatus tersangka, yakni Ahrie Sonta Nasution, Iman Imanuddin, Rio Wahyu Anggoro, dan Eko Prasetyo, serta dua saksi berinisial F dan D yang perannya masih didalami. Penyidik menduga ada pembagian tugas yang terstruktur, dengan Rio Wahyu Anggoro dan Eko Prasetyo disebut berperan mencari informasi dari orang-orang dekat Presiden, mencakup kondisi kesehatan dan emosional Presiden, agenda kegiatan dan rapat, rencana perombakan kabinet, hingga rencana pergantian Kapolri dan Panglima TNI. Seluruh dugaan peran itu masih harus dibuktikan dalam proses hukum.",
-          "Pemeriksaan lima orang lingkar Istana diumumkan bersamaan dengan penetapan tiga tersangka baru pada Selasa, 15 Desember 2026, yakni Irjen Pol Dedy Murti Haryadi, Kombes Pol Rio Wahyu Anggoro, dan Kombes Pol Eko Prasetyo. Dengan penambahan tersebut, jumlah tersangka dalam perkara dugaan makar ini menjadi sembilan orang, setelah sebelumnya enam orang lebih dulu ditetapkan sebagai tersangka. Penyidik menyebut penetapan itu dilakukan setelah memeriksa ratusan saksi dan sejumlah ahli.",
-          "Ketua DPR RI Puan Maharani menanggapi perkembangan tersebut dengan meminta publik tidak terburu-buru menarik kesimpulan dan menghormati proses hukum yang sedang berlangsung. Berbicara di Kompleks Parlemen, Senayan, Jakarta, pada Rabu, 16 Desember 2026, Puan menyatakan keyakinannya bahwa penyidikan dan penyelidikan akan dilakukan secara transparan, adil, dan terbuka, serta mengingatkan agar hal yang tidak diinginkan tidak terulang kembali. Masyarakat diminta menunggu penjelasan resmi kepolisian, bukan membangun spekulasi.",
-          "Perkara ini menjadi sorotan karena menyeret nama-nama besar dan dugaan aliran informasi dari lingkungan terdekat Presiden. Meski begitu, status lima orang lingkar Istana yang diperiksa sejauh ini adalah saksi yang dimintai keterangan, bukan tersangka, dan penyidik masih mendalami peran dua saksi lain di dalam grup percakapan tersebut. Kelanjutan perkara akan bergantung pada hasil pendalaman keterangan, alat bukti yang dikumpulkan penyidik, dan keputusan hukum berikutnya, sementara publik menunggu keterbukaan aparat agar prosesnya dapat dinilai secara jernih."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/makar-lingkar-istana-diperiksa.jpg"
       }
     ],
     "Ekonomi": [
+      {
+        "slug": "ieu-cepa-bebas-bea-eropa-2027",
+        "title": "IEU-CEPA Berlaku 1 Januari 2027, 90,4 Persen Produk Indonesia Bebas Bea Masuk Eropa",
+        "summary": "Produk RI bebas bea masuk Eropa.",
+        "source": "Cakrawala",
+        "sourceUrl": "https://cakrawala.media/parlemen-eropa-sahkan-ieu-cepa-904-persen-produk-indonesia-bebas-bea-masuk-2027/",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Perjanjian kemitraan ekonomi komprehensif Indonesia dan Uni Eropa atau IEU-CEPA dijadwalkan berlaku sementara mulai 1 Januari 2027. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto memastikan jadwal itu dalam konferensi pers Jumat 18 Desember 2026, setelah Parlemen Eropa menyetujui perjanjian tersebut dalam sidang pleno di Strasbourg pada Rabu 16 Desember 2026. Pemberlakuan sementara dilakukan setelah pertukaran notifikasi antara kedua pihak.",
+          "IEU-CEPA beserta Investment Protection Agreement ditandatangani di Brussels pada 21 November 2026. Persetujuan Parlemen Eropa pada pertengahan Desember menjadi langkah penting menuju pemberlakuan awal tahun depan. Pemerintah memilih jadwal 1 Januari 2027 agar fasilitas perdagangan tidak terputus, karena skema Generalized Scheme of Preferences atau GSP Uni Eropa yang selama ini dinikmati Indonesia berakhir pada 31 Desember 2026.",
+          "Manfaat paling langsung dari perjanjian ini adalah penghapusan bea masuk untuk sebagian besar produk Indonesia. Sebanyak 90,4 persen pos tarif produk Indonesia disebut dikenai bea masuk nol persen sejak hari pertama pemberlakuan. Produk yang termasuk di dalamnya antara lain sawit dan turunannya, tekstil dan produk tekstil, alas kaki, serta produk pertanian dan perikanan bernilai tambah. Bagi eksportir, kepastian tarif nol persen itu menggantikan fasilitas GSP yang akan berakhir.",
+          "Meski jadwal pemberlakuan sudah dipastikan, pekerjaan rumah di dalam negeri belum seluruhnya selesai. Regulasi kepabeanan dan aturan implementasi masih diselesaikan hingga 18 Desember 2026, menurut keterangan yang diberitakan dari konferensi pers Airlangga. Aturan pelaksana itu penting agar eksportir dapat memanfaatkan tarif preferensi secara benar, termasuk memenuhi ketentuan asal barang yang menjadi syarat penggunaan fasilitas perjanjian perdagangan.",
+          "IEU-CEPA membuka akses pasar yang lebih luas ke Uni Eropa, tetapi manfaatnya tidak datang otomatis. Eksportir tetap harus memenuhi standar produk, ketelusuran, dan keberlanjutan yang berlaku di pasar Eropa. Produk sawit dan turunannya, tekstil, alas kaki, serta hasil pertanian dan perikanan bernilai tambah akan menjadi kelompok yang paling awal diuji kesiapannya ketika tarif nol persen mulai berlaku.",
+          "Dengan GSP berakhir pada 31 Desember 2026 dan IEU-CEPA berlaku sementara keesokan harinya, Indonesia menghindari jeda fasilitas perdagangan ke Eropa. Tantangan berikutnya adalah memastikan aturan implementasi selesai tepat waktu dan pelaku usaha memahami prosedurnya, supaya angka 90,4 persen pos tarif bebas bea benar-benar berubah menjadi kenaikan ekspor, bukan sekadar kesepakatan di atas kertas."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ieu-cepa-bebas-bea-eropa-2027.jpg"
+      },
       {
         "slug": "bahlil-bbm-lpg-listrik-tak-naik-nataru",
         "title": "Bahlil Jamin BBM, LPG, dan Listrik Tak Naik hingga 31 Desember 2026",
@@ -444,27 +472,28 @@
           "Tekanan ke rupiah dan emas ke depan disebut akan sangat bergantung pada arah kebijakan The Fed pada Januari 2027. Apabila perkiraan kenaikan bunga AS melunak, tekanan terhadap keduanya berpeluang berkurang. Sebaliknya, selama dolar terus menguat, rupiah berisiko bertahan di sekitar level terlemahnya, dengan dampak lanjutan pada biaya impor, harga energi, dan beban pembayaran utang dalam valuta asing yang perlu dicermati pelaku usaha maupun rumah tangga."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rupiah-rekor-terlemah-18448.jpg"
-      },
-      {
-        "slug": "umk-bekasi-tertinggi-jabodetabek-2027",
-        "title": "UMK Kota Bekasi Tertinggi di Jabodetabek 2027, Rp6,48 Juta per Bulan",
-        "summary": "UMK Kota Bekasi 2027 ditetapkan Rp6.480.058 per bulan, naik 8,01 persen dan menjadi yang tertinggi di Jawa Barat serta Jabodetabek, berlaku mulai 1 Januari 2027.",
-        "source": "Bakesbangpol Jabar (Portal Jabar); Fortune Indonesia; Periskop.id",
-        "sourceUrl": "https://bakesbangpol.jabarprov.go.id/postingan/kdm-tetapkan-umk-di-jabar-2027-kota-bekasi-terbesar-rp6480058-6b079399c696001fac7cc6bc",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Bekasi - Kota Bekasi kembali menempati posisi teratas dalam daftar upah minimum di kawasan Jabodetabek untuk tahun 2027. Upah Minimum Kabupaten/Kota atau UMK Kota Bekasi 2027 ditetapkan sebesar Rp6.480.058 per bulan, naik 8,01 persen atau bertambah Rp480.615 dari UMK 2026 yang sebesar Rp5.999.443. Angka tersebut ditetapkan Gubernur Jawa Barat Dedi Mulyadi melalui Keputusan Gubernur Jawa Barat Nomor 561/Kep.740-Kesra/2026 tertanggal 24 November 2026, dan mulai dibayarkan pada 1 Januari 2027, sehingga pekerja dan pengusaha di Kota Bekasi memiliki kepastian besaran upah minimum sebelum tahun baru dimulai.",
-          "Posisi Kota Bekasi berada di atas Kabupaten Bekasi yang UMK 2027-nya sebesar Rp6.427.656 per bulan, naik 8,23 persen, dengan selisih Rp52.402 per bulan dari Kota Bekasi. Di bawah keduanya terdapat Karawang sebesar Rp6.296.284, sehingga tiga daerah industri di Jawa Barat itu menempati urutan teratas daftar UMK Jawa Barat 2027. Besaran di Kota dan Kabupaten Bekasi juga tercatat lebih tinggi dibandingkan Upah Minimum Provinsi DKI Jakarta 2027 sebesar Rp6.136.941, dengan selisih terhadap Kota Bekasi mencapai Rp343.117 per bulan, yang membuat Bekasi menjadi wilayah dengan upah minimum tertinggi di Jabodetabek pada 2027.",
-          "Penetapan UMK Jawa Barat 2027 mencakup seluruh kabupaten dan kota di provinsi tersebut, dengan kenaikan rata-rata yang dilaporkan sebesar 10,95 persen. Kota Bekasi menjadi yang tertinggi, sedangkan nilai UMK terendah di Jawa Barat adalah Kabupaten Garut dan Kabupaten Pangandaran sebesar Rp3.096.369, menunjukkan rentang yang lebar antara kawasan industri di sekitar Jakarta dan daerah lain di Jawa Barat. Penetapan ini mengacu pada Undang-Undang Nomor 27 Tahun 2026 dan Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Pengupahan.",
-          "Perlu dipahami bahwa Kota Bekasi dan Kabupaten Bekasi adalah dua wilayah upah yang berbeda, sehingga besaran yang berlaku ditentukan oleh lokasi tempat usaha beroperasi. Kantor, toko, dan gudang di wilayah Kota Bekasi memakai UMK Rp6.480.058, sedangkan pabrik di kawasan industri Cikarang, Cibitung, dan Tambun berada di Kabupaten Bekasi sehingga memakai UMK Rp6.427.656. Sesuai keputusan gubernur, UMK hanya berlaku bagi pekerja dengan masa kerja kurang dari satu tahun, sedangkan pekerja yang telah bekerja lebih lama seharusnya menerima upah di atas UMK berdasarkan struktur dan skala upah di perusahaan masing-masing, dan pengusaha dilarang membayar di bawah besaran yang telah ditetapkan.",
-          "Bagi pekerja, kenaikan UMK Kota Bekasi menjadi kabar baik di tengah kebutuhan hidup yang terus meningkat, sementara bagi pengusaha angka ini menjadi acuan penting dalam menyusun anggaran biaya tenaga kerja tahun 2027, termasuk kewajiban iuran jaminan sosial yang dihitung dari upah. Status tertinggi itu mempertegas daya tarik Bekasi bagi pencari kerja. Dengan masa berlaku mulai 1 Januari 2027, seluruh perusahaan di Kota Bekasi wajib menyesuaikan pembayaran upah pekerjanya sesuai ketetapan tersebut."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/umk-bekasi-tertinggi-jabodetabek-2027.jpg"
       }
     ],
     "Hukum": [
+      {
+        "slug": "enji-baskoro-tersangka-senpi-ilegal",
+        "title": "Enji Baskoro Jadi Tersangka Senpi Ilegal, Glock dan 133 Peluru Disita",
+        "summary": "Enji tersangka senpi ilegal.",
+        "source": "Bentara",
+        "sourceUrl": "https://bentara.co/2026/12/20/enji-baskoro-jadi-tersangka-polisi-sita-glock-26-133-peluru-hingga-7-hp-dalam-kasus-kematian-steven/",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Polda Metro Jaya menetapkan Henry Baskoro Hendarso alias Enji Baskoro, 38 tahun, sebagai tersangka dugaan penguasaan senjata api dan amunisi tanpa hak. Penetapan itu diumumkan Direktur Reserse Kriminal Umum Polda Metro Jaya Kombes Imron Ermawan pada Sabtu malam, 19 Desember 2026, setelah penyidik menggelar perkara pada siang harinya. Enji merupakan putra mantan Kapolri Jenderal (Purn) Bambang Hendarso Danuri. Status tersangka tersebut khusus berkaitan dengan dugaan kepemilikan senjata api ilegal.",
+          "Dalam pengumuman itu, polisi memaparkan barang bukti yang telah disita dari perkara tersebut. Barang bukti meliputi satu pucuk pistol Glock 26, 133 butir peluru, dua magasin hitam, satu magasin berisi 15 peluru tajam, satu holster, satu selongsong, dan satu proyektil. Penyidik juga menyita tujuh telepon genggam serta rekaman kamera pengawas atau CCTV. Satu sumber lain menyebut daftar barang bukti dengan jenis Glock yang berbeda, dan perbedaan penyebutan itu belum dijelaskan Polda Metro Jaya.",
+          "Perkara ini mencuat setelah pengusaha showroom mobil Steven Stefanus, 26 tahun, ditemukan tewas dengan luka tembak di rumah Enji di Perumahan Pesona Khayangan, Sukmajaya, Kota Depok, pada Kamis malam, 17 Desember 2026. Temuan itu kemudian ditangani kepolisian, termasuk dengan memeriksa senjata yang berada di lokasi dan mengumpulkan keterangan sejumlah pihak. Kapolres Metro Depok Kombes Christian Rony Putra pada Jumat, 18 Desember 2026, menyatakan pistol tersebut milik Enji dan tidak berizin.",
+          "Kedudukan Enji dalam penyelidikan berubah dari saksi atau pelapor menjadi tersangka, tetapi perubahan itu hanya untuk dugaan penguasaan senjata api dan amunisi tanpa hak. Polisi menegaskan penyebab kematian Steven masih didalami dan belum disimpulkan. Hasil autopsi dan pemeriksaan balistik juga belum diumumkan hingga Sabtu malam. Karena itu, penetapan tersangka senjata api ilegal tidak dapat dibaca sebagai kesimpulan polisi mengenai bagaimana Steven meninggal dunia.",
+          "Atas dugaan penguasaan senjata api tanpa hak, Enji dijerat Pasal 306 KUHP dengan ancaman pidana maksimal 15 tahun penjara. Pasal tersebut menjadi dasar hukum yang disampaikan polisi saat mengumumkan penetapan tersangka. Meski demikian, Enji tetap berhak atas asas praduga tak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap. Proses penyidikan selanjutnya akan menentukan kelengkapan alat bukti sebelum perkara dilimpahkan ke tahap berikutnya.",
+          "Kasus ini menyita perhatian publik karena melibatkan putra mantan Kapolri dan berawal dari kematian seorang pengusaha muda di rumahnya. Bagi kepolisian, pekerjaan berikutnya mencakup pendalaman penyebab kematian Steven, pencocokan proyektil dan selongsong, serta penelusuran asal dan perizinan senjata beserta amunisi yang disita. Publik masih menunggu penjelasan resmi hasil autopsi dan balistik agar rangkaian peristiwa Kamis malam itu dapat dipahami berdasarkan bukti, bukan dugaan."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/enji-baskoro-tersangka-senpi-ilegal.jpg"
+      },
       {
         "slug": "ibu-gluten-free-tersangka-pencemaran",
         "title": "Ibu Pelapor Roti Gluten Free Palsu Jadi Tersangka Pencemaran Nama Baik",
@@ -592,28 +621,28 @@
           "Perkara ini masih berada pada tahap penyidikan, sehingga Adly dan IH berstatus tersangka dan belum ada putusan pengadilan yang menyatakan mereka bersalah. Asas praduga tak bersalah tetap berlaku, dan kebenaran dugaan aliran dana Rp10 miliar itu akan diuji melalui proses hukum. Publik kini menunggu hasil konfrontasi dan penelusuran aliran dana oleh BNN, termasuk apakah ada pihak lain yang ikut menikmati uang dari kartel narkoba tersebut."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/adly-fairuz-rp800-juta-dpo-maboy.jpg"
-      },
-      {
-        "slug": "dakwaan-motor-listrik-bgn-863-miliar",
-        "title": "Lima Terdakwa Korupsi Motor Listrik BGN Didakwa Rugikan Negara Rp863,8 Miliar",
-        "summary": "Dakwaan BGN Rp863,8 miliar, masih tahap dakwaan jaksa.",
-        "source": "NTVnews",
-        "sourceUrl": "https://www.ntvnews.id/news/01131244/mantan-sekretaris-deputi-bgn-didakwa-rugikan-negara-rp86385-m",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Lima terdakwa kasus dugaan korupsi pengadaan motor listrik di Badan Gizi Nasional (BGN) didakwa merugikan keuangan negara sebesar Rp863,8 miliar. Angka itu terungkap saat Jaksa Penuntut Umum (JPU) Kejaksaan Agung membacakan surat dakwaan dalam sidang di Pengadilan Tindak Pidana Korupsi pada Pengadilan Negeri Jakarta Pusat, Rabu (16/12/2026). Perkara ini masih tahap dakwaan dan belum diputus, sehingga tuduhan jaksa masih harus dibuktikan dan asas praduga tak bersalah berlaku.",
-          "Kelima terdakwa adalah mantan Sekretaris Deputi Bidang Penyediaan dan Penyaluran BGN Kolonel Cpl Budi Utomo, yang saat pengadaan menjabat Pejabat Pembuat Komitmen, Komisaris PT Yasa Artha Trimanunggal (YAT) sekaligus Komisaris PT Adlas Sarana Elektrik Andi Mulyono alias Joan, Direktur PT YAT Yenna Yuniana, serta Direktur PT Adlas Sarana Elektrik Abdullah Alwi dan Gunanjar Barokah. Menurut jaksa, kerugian negara berdasarkan hasil audit Badan Pengawasan Keuangan dan Pembangunan mencapai Rp863.846.166.953.",
-          "Dalam dakwaan, JPU Ilhamdi Arfan menyebut salah satu perbuatan yang diduga dilakukan Budi adalah mengabaikan kepemilikan Sertifikat Uji Tipe dan sertifikat Tingkat Komponen Dalam Negeri saat menentukan produk motor listrik dari PT YAT. Jaksa menyatakan motor tersebut tidak dapat dimanfaatkan oleh Sarjana Penggerak Pembangunan Indonesia selaku kepala Satuan Pelayanan Pemenuhan Gizi, padahal kendaraan itu direncanakan untuk mendukung operasional program Makan Bergizi Gratis. Jaksa juga menguraikan dugaan ketidaksesuaian berita acara serah terima pekerjaan dengan kondisi sebenarnya, yang kemudian menjadi dasar proses pembayaran.",
-          "Menurut dakwaan, perkara bermula dari Daftar Isian Pelaksanaan Anggaran revisi kedua pada 17 Februari 2025 untuk pembelian 24.400 unit motor listrik, yang anggarannya masih diblokir Kementerian Keuangan karena satuan pelaksana belum terbentuk dan spesifikasi belum jelas. Kontrak pengadaan antara BGN dan PT YAT kemudian ditandatangani pada Oktober 2025 untuk 25.644 unit senilai Rp1,22 triliun dengan target penyelesaian Desember 2025. Namun, menurut jaksa, realisasi hingga Maret 2026 baru mencapai 2.117 unit, terdiri atas 661 unit motor trail listrik dan 1.456 unit motor bebek listrik, jauh di bawah jumlah 21.801 unit yang disebut dalam dokumen penerimaan.",
-          "Jaksa juga memaparkan aliran dana pengadaan. Dari pembayaran Rp863,8 miliar yang diterima PT YAT, sekitar Rp737,2 miliar disebut ditransfer ke PT Adlas Sarana Elektrik, antara lain untuk pemasok dari China, perakitan, komponen lokal, dan pengapalan, dengan pengeluaran sekitar Rp526,8 miliar. Selain itu, ada pemindahan dana sekitar Rp210,4 miliar dari PT Adlas Sarana Elektrik ke PT YAT yang akan diuji dalam pembuktian.",
-          "Atas perkara tersebut, kelima terdakwa dijerat Pasal 603 juncto Pasal 604 juncto Pasal 20 huruf c KUHP Nasional serta Pasal 18 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah melalui Undang-Undang Nomor 20 Tahun 2001. Sejumlah terdakwa akan mengajukan eksepsi, dan Budi Utomo menyebut ada hal dalam dakwaan yang menurutnya tidak sesuai fakta, sementara Gunanjar Barokah memilih kooperatif tanpa eksepsi. Sidang berikutnya akan menguji dakwaan, saksi, alat bukti, dan pembelaan sebelum hakim memutus."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dakwaan-motor-listrik-bgn-863-miliar.jpg"
       }
     ],
     "Entertainment": [
+      {
+        "slug": "konser-15-tahun-jkt48-surabaya",
+        "title": "Konser 15 Tahun JKT48 di Surabaya Tiket Ludes, Ayo Senyumlah Akan Dinyanyikan TSH48 dan KLP48",
+        "summary": "Konser 15 tahun JKT48 ludes.",
+        "source": "KAORI Nusantara",
+        "sourceUrl": "https://www.kaorinusantara.or.id/newsline/249330/ayo-senyumlah-jkt48-tsh48-klp48",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Konser ulang tahun ke-15 JKT48 bertajuk AYO SENYUMLAH digelar di Graha UNESA, Surabaya, Sabtu 19 Desember 2026 pukul 18.30 WIB. Konser ini menjadi penutup rangkaian perayaan 15 tahun grup yang dibentuk pada 2011 tersebut. Ulang tahun ke-15 JKT48 sendiri jatuh pada 2 November 2026, sehingga panggung Surabaya menjadi puncak perayaan sebelum kegiatan penggemar dilanjutkan keesokan harinya.",
+          "Seluruh kategori tiket konser dilaporkan habis sejak awal Desember. Penjualan presale untuk Official Fan Club dibuka pada 12 November 2026, sedangkan penjualan umum dimulai 16 November 2026 melalui Loket.com. Harga tiket yang diberitakan berkisar dari sekitar Rp450 ribu untuk kategori terendah hingga Rp3,5 juta untuk kategori tertinggi yang hanya dijual pada presale Official Fan Club. Bagi penggemar yang tidak memperoleh tiket, penyelenggara menyediakan siaran langsung eksklusif melalui IDN App seharga 70 Gold atau sekitar Rp122.500, yang dijual sejak 8 Desember 2026.",
+          "Judul konser diambil dari Ayo Senyumlah, single ke-28 JKT48 yang dirilis pada 24 Oktober 2026. Lagu itu merupakan lagu original keempat JKT48 setelah Rapsodi pada 2020, Flying High pada 2022, dan Magic Hour pada 2024. Ayo Senyumlah diciptakan Aokuri dengan karakter J-Pop ceria yang diberi sentuhan tradisional Indonesia. Single tersebut dibawakan senbatsu terbesar dalam sejarah grup, sekitar 40 member inti dari generasi 3 sampai 12, dengan Jazzlyn Trisha dari generasi 12 sebagai centre untuk pertama kalinya di single utama.",
+          "Pengumuman penting disampaikan dalam konser Sabtu malam itu. Lagu Ayo Senyumlah disebut akan dinyanyikan TSH48 dan KLP48 dalam bahasa masing-masing. Pengumuman tersebut diberitakan sebagai momen bersejarah karena lagu itu menjadi lagu original pertama dari sister group AKB48 di luar Jepang yang dibawakan ulang oleh grup 48 Family lain. Dengan kata lain, karya yang lahir dari JKT48 kini menyeberang ke grup saudara di negara lain, bukan sebaliknya seperti pola yang selama ini lebih dikenal penggemar.",
+          "Panggung konser dirancang dengan dua panggung, yakni panggung utama dan panggung di tengah penonton, yang dihubungkan catwalk. Rangkaian perayaan tidak berhenti pada Sabtu malam. Pada Minggu 20 Desember 2026, kegiatan dilanjutkan dengan Personal Meet and Greet serta sesi 2-shot di Convention Hall Tunjungan Plaza 3 lantai 6, Surabaya, diikuti 40 member inti dan 18 trainee. Photocard meet and greet diberitakan seharga Rp60 ribu, sedangkan 2-shot Rp200 ribu per lembar.",
+          "Di luar konser, JKT48 juga tengah membuka audisi generasi ke-15 yang diumumkan pada 13 November 2026. Pendaftaran berlangsung 15 November 2026 sampai 3 Januari 2027 untuk perempuan berusia 13 sampai 17 tahun. Regenerasi itu menunjukkan perayaan 15 tahun bukan hanya penutup rangkaian ulang tahun, tetapi juga pintu menuju babak berikutnya."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/konser-15-tahun-jkt48-surabaya.jpg"
+      },
       {
         "slug": "cita-citata-foto-tanpa-hijab",
         "title": "Cita Citata Siapkan Langkah Hukum, Foto Lama Tanpa Hijab Dipakai Promosi Lagu",
@@ -742,28 +771,28 @@
           "Sumber: Inforiau, TodayStage, LimaPagi."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dunesday-avengers-dune-tayang.jpg"
-      },
-      {
-        "slug": "adly-fairuz-tersangka-makelar-kasus",
-        "title": "Adly Fairuz Jadi Tersangka Makelar Kasus, Diduga Siapkan Rp10,5 Miliar Hapus DPO Bandar Narkoba",
-        "summary": "Adly Fairuz tersangka makelar kasus hapus DPO bandar narkoba.",
-        "source": "AFU",
-        "sourceUrl": "https://afu.id/hukum-kriminal/jadi-tersangka-makelar-kasus-bandar-narkoba-maboy-adly-fairuz-punya-jejak-gagal-di-pileg-hingga-pilkada",
-        "time": "16 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Badan Narkotika Nasional atau BNN menetapkan Adly Fairuz dan seorang berinisial IH sebagai tersangka dugaan tindak pidana pencucian uang dan suap dalam perkara makelar kasus pada Selasa, 15 Desember 2026. Keduanya disebut telah ditahan dan diperiksa sejak sehari sebelumnya. Penetapan itu menempatkan Adly pada posisi tersangka dalam proses hukum yang masih berjalan, sehingga status tersebut belum merupakan putusan bersalah dan praduga tak bersalah tetap berlaku sampai ada putusan pengadilan yang berkekuatan hukum tetap.",
-          "Menurut keterangan yang dikutip sejumlah media, Adly dan IH dijerat Pasal 607 ayat 1 huruf c Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana juncto Pasal 138 Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika. Perkara ini dikaitkan dengan jaringan bandar narkoba asal Kalimantan Timur bernama Muhammad Faturahman alias Fatur alias Maboy. Sebutan alias lain untuk jaringan tersebut diperselisihkan antarsumber, karena satu sumber menyebut alias Badboy, sehingga perbedaan penyebutan itu perlu dicatat dan tidak dapat disimpulkan sebagai satu nama yang sudah pasti.",
-          "Adly diduga menerima uang secara bertahap untuk mengurus penghapusan nama bandar tersebut dari daftar pencarian orang atau DPO. Dalam dugaan penyidik, ia mengaku memiliki rekanan di BNN yang dapat membantu pengurusan itu. Nilai uang yang disebut juga diperselisihkan: sebagian sumber menyebut Rp10,5 miliar, sedangkan sumber lain menyebut Rp10 miliar. Karena kedua angka itu beredar dalam pemberitaan, pembaca perlu membedakan dugaan awal penyidik dari fakta yang kelak harus dibuktikan dalam persidangan, termasuk soal aliran uang dan peran masing-masing tersangka.",
-          "Sehari sebelum penetapan tersangka diumumkan, yakni Senin, 14 Desember 2026, Adly tampil mengenakan baju tahanan berwarna oranye dalam konferensi pers gabungan Polri dan BNN di Lapangan Bhayangkara, Markas Besar Polri. Kemunculan tersebut menjadi penanda bahwa proses penahanan dan pemeriksaan sudah berlangsung sebelum status tersangkanya disampaikan kepada publik pada Selasa. Meski begitu, BNN menegaskan Adly tidak terlibat langsung dalam peredaran sabu dan bukan bagian dari struktur jaringan bandar yang sedang ditangani.",
-          "Penegasan BNN itu penting untuk membedakan dugaan peran Adly sebagai perantara atau makelar kasus dari peran jaringan pengedar narkoba itu sendiri. Jaringan yang dikaitkan dengan perkara ini disebut oleh satu sumber telah mengedarkan 1,68 ton sabu di Kalimantan Timur. Angka tersebut masih merupakan klaim satu sumber dalam pemberitaan, bukan kesimpulan akhir pengadilan. Kelanjutan perkara akan bergantung pada pembuktian penyidik mengenai dugaan penerimaan uang, janji penghapusan DPO, serta hubungan para tersangka dengan jaringan tersebut.",
-          "Sumber: AFU, Espos, dan Ruangkini."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/adly-fairuz-tersangka-makelar-kasus.jpg"
       }
     ],
     "Teknologi": [
+      {
+        "slug": "meutya-hafid-arah-ai-global",
+        "title": "Meutya Hafid: Indonesia Harus Ikut Tentukan Arah AI Global, Bukan Sekadar Pengguna",
+        "summary": "Meutya: RI tentukan arah AI global.",
+        "source": "KabarHarian",
+        "sourceUrl": "https://kabarharian.id/post/meutya-hafid-indonesia-harus-ikut-tentukan-arah-ai-global-bukan-sekadar-pengguna",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Menteri Komunikasi dan Digital Meutya Hafid menyatakan Indonesia tidak ingin hanya menjadi pengguna kecerdasan artifisial atau AI, tetapi ikut menentukan arah pengembangan dan pengelolaannya di tingkat global. Pernyataan itu disampaikan Sabtu 19 Desember 2026 menanggapi Deklarasi Doral dari KTT G20 di Miami, Amerika Serikat, yang berlangsung 14 sampai 15 Desember 2026. Menurut Meutya, kemitraan teknologi harus memberi Indonesia akses pada teknologi, riset, dan keahlian agar tidak bergantung sepenuhnya pada teknologi asing.",
+          "Deklarasi Doral menekankan kerja sama internasional dalam teknologi baru, termasuk AI, sambil menghormati kedaulatan tiap negara atas kebijakan dan tata kelola teknologinya. Indonesia disebut aktif dalam rangkaian Presidensi G20 Amerika Serikat, termasuk G20 Innovation Ministerial pada September 2026 yang menghasilkan Carolina Principles for Emerging Technologies. Indonesia juga disebut sebagai salah satu pendiri World Artificial Intelligence Cooperation Organization atau WAICO pada Juli 2026.",
+          "Dalam kunjungan Presiden Prabowo Subianto ke Miami, sejumlah kesepakatan Indonesia dan Amerika Serikat dihasilkan. Salah satu yang disorot Meutya adalah kerja sama Danantara dengan Palo Alto Networks senilai 100 juta dolar AS di bidang keamanan siber, komputasi awan, dan penggunaan AI. Secara keseluruhan, kunjungan itu diberitakan menghasilkan tujuh kesepakatan senilai 3,4 miliar dolar AS, termasuk bidang kota pintar dan pusat data.",
+          "Di dalam negeri, pemerintah menyiapkan sejumlah program pendukung menurut keterangan yang disampaikan Meutya. Kemitraan Danantara dan Arm ditargetkan melatih hingga 15.000 insinyur Indonesia dalam desain semikonduktor. AI Factory di Batang, Jawa Tengah, direncanakan memasuki tahap awal pada paruh pertama 2027 dengan kapasitas sekitar 200 megawatt dan dikembangkan hingga 1 gigawatt. Pemerintah juga mengembangkan model bahasa besar Sahabat-AI yang menjangkau berbagai bahasa daerah.",
+          "Pengembangan talenta digital menjadi bagian lain dari agenda tersebut. Program Digital Talent Scholarship Kementerian Komunikasi dan Digital disebut telah diikuti lebih dari 871.000 peserta hingga September 2026. Selain itu, AI Talent Factory dijalankan bersama empat perguruan tinggi. Dua rancangan peraturan presiden juga sedang disusun, yakni Peta Jalan AI Nasional 2026 sampai 2029 dan Etika AI, sebagaimana diberitakan dari pernyataan Meutya.",
+          "Basis pengguna AI di Indonesia memang besar. Laporan e-Conomy SEA 2026 dari Google, Temasek, dan Bain mencatat sekitar 105 juta pengguna AI generatif di Indonesia, atau 54 persen populasi usia produktif. Direktur Jenderal Ekosistem Digital Kementerian Komunikasi dan Digital Edwin Hidayat Abdullah pada 30 November 2026 menekankan AI harus menjangkau pertanian, pedesaan, dan daerah terpencil, bukan hanya perkotaan. Pernyataan Meutya pada Sabtu itu menempatkan angka pengguna yang besar tersebut sebagai modal, tetapi sekaligus pengingat bahwa jumlah pengguna saja belum berarti Indonesia ikut menentukan arah teknologinya."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/meutya-hafid-arah-ai-global.jpg"
+      },
       {
         "slug": "sertifikasi-ai-aws-725-orang",
         "title": "725 Orang Indonesia Kantongi Sertifikasi AI AWS, Dua Rekor Dunia Terpecahkan",
@@ -893,28 +922,28 @@
           "Sumber: FoneArena, TalkAndroid, Komunitech."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/google-lyria-4-musik-ai.jpg"
-      },
-      {
-        "slug": "whatsapp-blokir-ai-pesaing",
-        "title": "WhatsApp Blokir AI Pesaing Mulai 14 Desember, Indonesia Tidak Masuk Pengecualian",
-        "summary": "Bot layanan pelanggan bisnis tetap boleh.",
-        "source": "Komunitech",
-        "sourceUrl": "https://komunitech.com/blog/whatsapp/ai-agent-whatsapp-diblokir-meta-14-desember-bot-bisnis-2026/",
-        "time": "16 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Meta mulai menegakkan larangan terhadap asisten kecerdasan buatan serbaguna pihak ketiga di WhatsApp Business API sejak 14 Desember 2026. Kebijakan itu berdampak pada layanan agen AI yang selama ini dapat dihubungi pengguna melalui WhatsApp. Indonesia tidak termasuk negara yang memperoleh pengecualian, sehingga pengguna di Tanah Air ikut terdampak penghentian layanan tersebut. Larangan ini berbeda dari bot layanan pelanggan milik bisnis sendiri, yang menurut Meta tidak terdampak dan tetap dapat beroperasi melalui platform WhatsApp.",
-          "Chief Executive Officer Instinct, Noah Shinn, mengumumkan pada 10 Desember 2026 bahwa agen AI perusahaannya akan dicabut dari WhatsApp. Pengecualian hanya berlaku di Eropa, Brasil, dan Turki, sedangkan Indonesia tidak masuk dalam daftar pengecualian tersebut. Dalam perkembangan lain, layanan Twin disebut diminta meninggalkan WhatsApp dan diberi waktu 30 hari sejak 5 Desember 2026 menurut satu sumber. Ketentuan masa tenggang itu menunjukkan penegakan kebijakan dilakukan melalui pemberitahuan kepada penyedia layanan sebelum akses mereka benar benar dihentikan.",
-          "Kebijakan terbaru ini melanjutkan langkah serupa yang membuat ChatGPT dan Perplexity meninggalkan WhatsApp pada Januari 2026. Dengan aturan yang kini ditegakkan, asisten AI serbaguna dari perusahaan pesaing tidak lagi dapat memanfaatkan WhatsApp Business API untuk melayani pengguna. Meta membedakan layanan tersebut dari bot yang dibuat perusahaan untuk melayani pelanggannya sendiri. Bot bisnis semacam itu tetap diperbolehkan karena fungsinya terikat pada layanan perusahaan pemilik akun, bukan sebagai asisten umum yang bersaing langsung di dalam aplikasi pesan tersebut.",
-          "Di Inggris, kebijakan Meta menghadapi pengawasan regulator. Otoritas Persaingan dan Pasar Inggris atau CMA memulai investigasi pada 9 Desember 2026. Pada 14 Desember 2026, CMA memerintahkan Meta mengizinkan kembali agen AI pesaing di Inggris selama penyelidikan berlangsung. Perintah tersebut hanya berlaku di Inggris dan tidak mengubah penerapan larangan di Indonesia. Dengan demikian, pengguna WhatsApp di Inggris untuk sementara tetap dapat mengakses agen pesaing, sedangkan pengguna di negara lain yang tidak dikecualikan harus menyesuaikan diri dengan penghentian layanan.",
-          "Dampak paling langsung bagi pengguna Indonesia adalah berhentinya agen AI pihak ketiga yang sebelumnya tersedia melalui WhatsApp. Pengguna yang mengandalkan layanan tersebut untuk bertanya atau menjalankan tugas perlu beralih ke aplikasi atau situs resmi penyedia AI yang bersangkutan. Sebaliknya, komunikasi dengan bot layanan pelanggan milik bisnis tidak ikut dihentikan. Perbedaan ini penting agar pengguna tidak mengira seluruh layanan otomatis di WhatsApp telah diblokir, padahal yang dilarang adalah asisten AI serbaguna dari pihak ketiga.",
-          "Sumber: Komunitech, Journalarta, dan Oktafiando."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/whatsapp-blokir-ai-pesaing.jpg"
       }
     ],
     "Olahraga": [
+      {
+        "slug": "mlbb-putra-final-wec-2026",
+        "title": "Comeback atas Malaysia 2-1, MLBB Putra Indonesia ke Final WEC 2026 Lawan Myanmar",
+        "summary": "MLBB putra ke final WEC 2026.",
+        "source": "Esports.id",
+        "sourceUrl": "https://www.esports.id/read/penantian-3-tahun-berakhir-timnas-mlbb-putra-indonesia-kembali-ke-grand-final-iesf-wec-2026-20231",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Tim nasional Mobile Legends: Bang Bang atau MLBB putra Indonesia melaju ke grand final IESF World Esports Championship 2026 setelah menundukkan Malaysia dengan skor 2-1 pada semifinal, Sabtu, 19 Desember 2026. Pertandingan berlangsung di ICE BSD City dalam format best of three. Indonesia sempat tertinggal lebih dahulu, lalu membalikkan keadaan pada dua gim berikutnya untuk memastikan tempat di partai puncak melawan Myanmar.",
+          "Malaysia mengambil gim pertama yang berlangsung selama 18 menit 41 detik. Indonesia merespons dengan kemenangan meyakinkan pada gim kedua selama 13 menit 22 detik, unggul eliminasi 14-7 untuk menyamakan kedudukan. Momentum itu berlanjut pada gim penentu. Indonesia menutup gim ketiga dalam 13 menit 25 detik dengan keunggulan eliminasi 10-4, sekaligus mengakhiri perlawanan Malaysia dan mengunci kemenangan seri 2-1.",
+          "Jull tampil menonjol pada gim penentu dengan menggunakan hero Melissa. Ia dinobatkan sebagai pemain terbaik setelah mencatat KDA 3/0/4 dan mengumpulkan gold sekitar 10,5 ribu. Komposisi permainan Indonesia pada laga itu diisi Aran, Kevin, Drichel, Jull, dan Lyoni. Skuad resmi timnas MLBB putra Indonesia terdiri atas Aldhia Fahmi Aranda, Yonathan Cin, Andric Alfayyadh, Muhammad Rio Adiwijaya, Julio Keven, dan Indra Wijaya.",
+          "Hasil ini mengakhiri penantian Indonesia untuk kembali tampil di grand final nomor tersebut. Terakhir kali Indonesia mencapai partai puncak adalah pada edisi 2023 di Rumania. Pada dua edisi berikutnya, langkah Indonesia selalu terhenti di semifinal. Kemenangan atas Malaysia, yang diraih lewat comeback setelah kalah gim pertama, membuat pencapaian tahun ini terasa lebih berarti karena Indonesia harus bangkit dalam tekanan pertandingan penentuan.",
+          "Di final, Indonesia akan menghadapi Myanmar yang melaju setelah mengalahkan Kamboja dengan skor 2-0 pada semifinal lainnya. Myanmar datang dengan kemenangan dua gim langsung, sedangkan Indonesia membawa modal kemenangan dramatis atas Malaysia. Perbedaan jalur itu memberi warna tersendiri pada final, tetapi hasil akhirnya tetap ditentukan oleh performa kedua tim pada pertandingan Minggu, bukan oleh skor semifinal masing-masing.",
+          "Grand final MLBB putra dijadwalkan berlangsung Minggu, 20 Desember 2026, pukul 15.00 WIB di ICE BSD City dengan format best of five. Pertandingan tersebut belum dimainkan saat berita ini disusun, sehingga belum ada juara yang dapat diklaim. Kejuaraan WEC 2026 sendiri berlangsung pada 15 hingga 20 Desember, diikuti 95 negara, dan mempertandingkan tujuh nomor. Bagi Indonesia, final melawan Myanmar menjadi kesempatan mengakhiri penantian sejak 2023 dengan gelar juara dunia."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putra-final-wec-2026.jpg"
+      },
       {
         "slug": "dota2-indonesia-final-wec-2026",
         "title": "Dota 2 Indonesia Lolos Grand Final WEC 2026, Balas Makedonia Utara 2-0",
@@ -1043,27 +1072,28 @@
           "Bobotoh yang tidak bisa hadir langsung di GBLA tetap dapat mengikuti pertandingan melalui siaran langsung televisi dan layanan streaming yang diumumkan untuk laga ini. Hasil malam ini akan menentukan arah persaingan Grup B pada matchday berikutnya, sekaligus menjadi tolok ukur kekuatan wakil Indonesia menghadapi klub yang selama ini dikenal sebagai salah satu kekuatan utama sepak bola Asia Tenggara. Satu hal yang pasti, Persib membutuhkan kemenangan, dan dukungan publik Bandung menjadi modal yang tidak dimiliki JDT."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-jdt-shopee-cup-gbla.jpg"
-      },
-      {
-        "slug": "bhayangkara-kalah-sada-cruzeiro",
-        "title": "Bhayangkara Presisi Kalah 0-3 dari Sada Cruzeiro, Farhan Halim Cetak 14 Poin",
-        "summary": "Jakarta Bhayangkara Presisi kalah 0-3 dari Sada Cruzeiro pada laga kedua Pool B Kejuaraan Dunia Voli Antarklub 2026 di Katowice, dengan Farhan Halim mencetak 14 poin.",
-        "source": "TentangBola; Akuratnews; Rede 98",
-        "sourceUrl": "https://tentangbola.com/bhayangkara-presisi-sada-cruzeiro-0-3-kejuaraan-dunia-voli-antarklub-2026/",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Katowice - Jakarta Bhayangkara Presisi harus mengakui keunggulan Sada Cruzeiro pada laga kedua Pool B Kejuaraan Dunia Voli Antarklub Putra 2026. Wakil Indonesia itu kalah 0-3 dengan skor set 17-25, 17-25, dan 19-25 di Arena Katowice, Polandia, pada Rabu, 16 Desember 2026, waktu setempat. Kekalahan ini menjadi hasil kedua Bhayangkara di fase grup setelah pada laga debut mereka menang dramatis 3-2 atas wakil Mesir, Al Ahly, sehingga peluang melaju ke semifinal kini bergantung pada hasil pertandingan terakhir grup dan hasil tim lain di Pool B.",
-          "Jalannya pertandingan menunjukkan pola yang berulang di ketiga set. Pada set pertama, Bhayangkara mampu meladeni permainan Cruzeiro hingga skor imbang 8-8, sebelum wakil Brasil itu perlahan menjauh dan menutup set dengan kemenangan 25-17. Set kedua diawali lebih menjanjikan karena Bhayangkara sempat unggul 2-0 dan berlanjut hingga 3-0, lalu kedua tim berbagi angka sampai 5-5 dan 11-11. Setelah itu Cruzeiro kembali mengambil kendali, memimpin 15-11, dan meski Farhan Halim dan kawan-kawan sempat mendekat menjadi 13-15, set kedua tetap berakhir 25-17 untuk Cruzeiro.",
-          "Set ketiga berlangsung dengan cerita serupa. Bhayangkara kembali mampu menempel pada awal set hingga kedudukan 8-8, tetapi Cruzeiro kemudian menjauh menjadi 13-8 dan terus memperlebar jarak hingga 23-13. Bhayangkara berusaha mengejar di poin-poin akhir dan menutup set dengan 19 poin, namun itu tidak cukup untuk memaksakan set keempat. Kemenangan tiga set langsung ini menjadi kemenangan pertama Sada Cruzeiro di turnamen, setelah pada laga pembuka mereka kalah 0-3 dari wakil Italia, Sir Safety Perugia, dengan skor 16-25, 18-25, dan 19-25.",
-          "Dari sisi individu, Farhan Halim menjadi pencetak angka terbanyak Bhayangkara dengan 14 poin, terdiri dari 13 poin lewat serangan dan satu ace, sebuah catatan yang menunjukkan peran sentralnya dalam serangan tim Indonesia meski hasil akhir tidak berpihak. Di kubu Sada Cruzeiro, Welinton Oppenkoski memimpin perolehan poin timnya dengan 21 poin, termasuk 16 poin serangan dan empat blok, menurut catatan pertandingan. Cruzeiro meraih kemenangan ini meski kapten mereka, Wallace, absen karena dislokasi bahu kanan, sehingga hasil tersebut semakin menegaskan kedalaman skuad wakil Brasil itu di level kejuaraan dunia antarklub.",
-          "Dengan hasil ini, Sada Cruzeiro mengoleksi tiga poin dan menyamai perolehan Perugia di puncak sementara Pool B, sedangkan Bhayangkara Presisi mengantongi dua poin dan Al Ahly satu poin sebelum laga-laga penutup grup dimainkan. Bhayangkara masih harus menghadapi Perugia pada pertandingan terakhir, sementara Cruzeiro dijadwalkan bertemu Al Ahly pada Kamis, 17 Desember 2026. Bagi Bhayangkara, pertandingan melawan Perugia menjadi penentu nasib di turnamen debut mereka, karena kemenangan akan membuka peluang besar menuju semifinal, sedangkan kekalahan membuat mereka bergantung pada hitung-hitungan hasil tim lain."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bhayangkara-kalah-sada-cruzeiro.jpg"
       }
     ],
     "Kesehatan": [
+      {
+        "slug": "penyakit-musim-hujan-ispa-dbd",
+        "title": "Empat Penyakit Puncak Musim Hujan: ISPA 17,6 Juta Kasus, Diare 3,9 Juta, Suspek Dengue 391 Ribu",
+        "summary": "Angka kumulatif sampai minggu ke-46.",
+        "source": "Xawd",
+        "sourceUrl": "https://xawd.my.id/news/berita/kemenkes-empat-penyakit-puncak-musim-hujan-ispa-176-juta-dbd-leptospirosis/",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "body": [
+          "Kementerian Kesehatan mengingatkan masyarakat mewaspadai empat penyakit yang kerap meningkat pada puncak musim hujan, yaitu infeksi saluran pernapasan akut atau ISPA, diare akut, demam berdarah dengue, dan leptospirosis. Peringatan itu disampaikan menjelang periode puncak hujan yang menurut BMKG berlangsung pada Desember 2026 hingga Februari 2027, ketika genangan air, banjir, dan aktivitas di ruang tertutup menjadi lebih sering terjadi di berbagai daerah.",
+          "Angka yang disampaikan Kemenkes merupakan data kumulatif sejak awal tahun hingga minggu epidemiologi ke-46 tahun 2026, bukan jumlah kasus dalam sepekan. Hingga periode tersebut, kasus ISPA tercatat sekitar 17,6 juta, diare akut sekitar 3,9 juta, suspek dengue sebanyak 391 ribu, dan suspek leptospirosis sebanyak 5.702 kasus. Data itu disampaikan pada 26 November 2026 dan menjadi dasar kewaspadaan menghadapi puncak musim hujan.",
+          "Untuk leptospirosis, jumlah suspek tertinggi tercatat di Jawa Tengah sebanyak 2.559 kasus, disusul Daerah Istimewa Yogyakarta sebanyak 1.040 kasus, menurut data yang dikutip Halodoc. Penyakit ini berkaitan dengan paparan air atau lumpur yang tercemar bakteri dari kencing tikus, terutama saat banjir. Warga yang beraktivitas di genangan air karena itu diminta lebih berhati-hati, apalagi bila memiliki luka terbuka pada kulit.",
+          "Kemenkes menjelaskan pemicu tiap penyakit berbeda. ISPA mudah menyebar ketika udara lembap dan orang berkumpul di ruang tertutup. Diare berkaitan dengan air serta makanan yang terkontaminasi. Dengue menyebar melalui nyamuk yang berkembang biak di genangan air bersih yang tidak tertutup. Sementara itu, leptospirosis mengintai ketika banjir membawa bakteri dari lingkungan yang tercemar kencing hewan pengerat ke permukiman warga.",
+          "Kepala Biro Komunikasi dan Informasi Publik Kemenkes, Aji Muhawarman, mengimbau masyarakat mengurangi aktivitas di luar rumah saat sedang sakit agar tidak menularkan penyakit kepada orang lain. Ia juga menekankan pentingnya makanan bergizi untuk menjaga daya tahan tubuh. Apabila gejala memburuk, warga diminta segera memeriksakan diri ke fasilitas pelayanan kesehatan terdekat dan tidak menunda penanganan, terutama untuk demam tinggi atau tanda dehidrasi.",
+          "Peringatan ini penting karena mobilitas masyarakat meningkat pada libur Natal dan Tahun Baru, bersamaan dengan puncak musim hujan. Kerumunan di tempat ibadah, pusat perbelanjaan, dan sarana transportasi dapat mempercepat penularan ISPA, sedangkan perjalanan ke daerah banjir meningkatkan risiko penyakit berbasis lingkungan. Kewaspadaan sederhana, mulai dari menjaga kebersihan tangan, menutup penampungan air, hingga menghindari genangan, menjadi langkah awal yang ditekankan Kemenkes."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/penyakit-musim-hujan-ispa-dbd.jpg"
+      },
       {
         "slug": "cek-kesehatan-gratis-1282-juta",
         "title": "Cek Kesehatan Gratis Jangkau 128,2 Juta Peserta, Karies Gigi dan Kurang Gerak Mendominasi",
@@ -1193,28 +1223,28 @@
           "Sumber: Dinkes Sleman, Tujuhcahaya."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dinkes-sleman-penyakit-musim-hujan.jpg"
-      },
-      {
-        "slug": "17-faskes-putus-bpjs",
-        "title": "17 Faskes Putus Kerja Sama BPJS, 8 Lainnya Berpotensi Menyusul pada 2027",
-        "summary": "17 faskes putus kerja sama BPJS, 8 berpotensi menyusul.",
-        "source": "AFU",
-        "sourceUrl": "https://afu.id/nasional/17-rumah-sakit-putus-kerja-sama-dengan-bpjs-kesehatan-di-2026-akibat-fraud-hingga-akreditasi-dewas-dan-dirut-beda-suara",
-        "time": "16 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Sebanyak 17 fasilitas kesehatan rujukan tingkat lanjutan atau FKRTL, yang terdiri atas rumah sakit dan klinik utama, tidak melanjutkan kerja sama dengan BPJS Kesehatan sepanjang 2026. Selain itu, delapan fasilitas kesehatan lain disebut berpotensi tidak melanjutkan kerja sama pada 2027. Putusnya kerja sama ini menimbulkan pertanyaan mengenai kesinambungan layanan bagi peserta Jaminan Kesehatan Nasional, terutama pasien yang sedang menjalani pengobatan rutin atau terapi jangka panjang di fasilitas yang terdampak.",
-          "Menurut BPJS Kesehatan yang dikutip sejumlah media, penyebab tidak dilanjutkannya kerja sama antara lain dugaan fraud atau kecurangan, persoalan akreditasi, izin yang berhenti beroperasi, serta perubahan kepemilikan. Sementara itu, delapan fasilitas yang berpotensi menyusul pada 2027 disebut belum memenuhi jumlah minimal tenaga medis dan komitmen renovasi menyeluruh. Penjelasan tersebut menunjukkan bahwa penghentian kerja sama tidak selalu berasal dari satu sebab, melainkan dapat berkaitan dengan kepatuhan, mutu layanan, perizinan, maupun kesiapan sarana dan sumber daya manusia.",
-          "Anggota Komisi IX DPR Netty Prasetiyani Aher pada Selasa, 15 Desember 2026 meminta agar pengalihan pasien dilakukan dengan menjaga jadwal pengobatan, rekam medis, dokter yang menangani, dan kapasitas layanan. Perhatian khusus diminta untuk layanan hemodialisis, kanker, dan jantung, karena pasien pada layanan tersebut umumnya membutuhkan kesinambungan terapi yang tidak dapat terputus begitu saja. Netty juga meminta pengumuman rumah sakit pengganti serta kanal aduan yang jelas agar peserta mengetahui ke mana mereka harus berobat setelah fasilitas sebelumnya tidak lagi bekerja sama.",
-          "Penyebab putusnya kerja sama ini diperselisihkan di internal pengawas dan manajemen BPJS Kesehatan. Ketua Dewan Pengawas BPJS Kesehatan Stevanus Adrianto Passat mengakui adanya penahanan atau hold tagihan yang terindikasi fraud dan upcoding, yang menurutnya mengganggu arus kas fasilitas kesehatan dan ikut memicu putusnya kerja sama. Sebaliknya, Direktur Utama BPJS Kesehatan Prihati Pujowaskito membantah penjelasan tersebut dan menyatakan persoalannya murni evaluasi rekredensialing. Perbedaan pandangan ini membuat publik belum memperoleh satu penjelasan tunggal mengenai faktor dominan di balik berhentinya 17 fasilitas tersebut.",
-          "Data lain yang dikutip AFU dari Laporan Kinerja Pusat Pembiayaan Kesehatan Kementerian Kesehatan tahun 2025 menyebut klaim pending mencapai Rp5,6 triliun pada Januari sampai Juni 2025 dari sampel 1.172 rumah sakit, dengan porsi terbesar berasal dari rumah sakit pemerintah sebesar Rp2,2 triliun. Di sisi lain, BPJS Kesehatan mengklaim rata-rata pembayaran klaim pada 2025 adalah 13,6 hari kalender untuk berkas yang lengkap. Dua data tersebut menjadi latar penting perdebatan, sementara kelanjutan yang paling mendesak adalah kepastian pengalihan pasien, kejelasan rumah sakit pengganti, dan transparansi alasan setiap fasilitas tidak lagi bekerja sama.",
-          "Sumber: AFU dan MONITOR."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/17-faskes-putus-bpjs.jpg"
       }
     ],
     "Budaya": [
+      {
+        "slug": "pekan-kebudayaan-pascabencana-langsa",
+        "title": "Pekan Kebudayaan Pascabencana Dibuka di Langsa: Tari Aceh hingga Ratoh Jaroe untuk Trauma Healing",
+        "summary": "Program Kemenbud 19-20 Desember.",
+        "source": "Timelinesinews",
+        "sourceUrl": "https://www.timelinesinews.com/2026/12/wali-kota-langsa-buka-pekan-kebudayaan-dorong-pemulihan-masyarakat-pascabencana/",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "body": [
+          "Pekan Kebudayaan Pascabencana dibuka di Lapangan Merdeka, Kota Langsa, Aceh, pada Sabtu malam, 19 Desember 2026. Kegiatan yang berlangsung pada 19 hingga 20 Desember itu dibuka oleh Wali Kota Langsa, Jeffry Sentana S. Putra, sekitar pukul 20.00 WIB. Selama dua hari, warga disuguhi pertunjukan tari, musik, pameran benda bersejarah, serta puluhan stan usaha mikro, kecil, dan menengah.",
+          "Program ini diselenggarakan Kementerian Kebudayaan melalui Balai Pelestarian Kebudayaan Aceh. Pekan kebudayaan tersebut merupakan bagian dari Program Percepatan Rehabilitasi dan Rekonstruksi Pascabencana bidang kebudayaan tahun anggaran 2026. Kehadirannya menunjukkan pemulihan pascabencana tidak hanya menyangkut perbaikan fisik, tetapi juga menghidupkan kembali ekosistem kebudayaan dan ruang berkumpul masyarakat yang terdampak.",
+          "Tujuan kegiatan ini adalah melestarikan kearifan lokal sekaligus membantu pemulihan psikososial warga melalui trauma healing. Seni pertunjukan dipilih karena mampu menghadirkan kembali rasa kebersamaan di tengah masyarakat yang sedang bangkit. Melalui tarian, musik, dan pameran, warga diajak merawat ingatan budaya daerahnya sambil membangun semangat untuk melanjutkan kehidupan setelah bencana.",
+          "Pembukaan dimeriahkan Tari Aceh Mesyuhu, Tari Piasan Meulaot, Ratoh Jaroe, dan Piasan Rapa'i. Penonton juga disuguhi penampilan musik Rumoh Tuha dan Dwitya Maharani. Di area yang sama, pameran benda bersejarah memberi kesempatan kepada pengunjung mengenal warisan Langsa dan Aceh, sedangkan puluhan stan UMKM membuka ruang bagi pelaku usaha lokal memasarkan produknya kepada masyarakat.",
+          "Rangkaian acara berlanjut pada Minggu, 20 Desember 2026. Pagi hari diisi kegiatan car free day, kemudian siang hingga sore digelar Tari Tiga, Seudati, dan Tarek Pukat. Pada malam hari, pengunjung dapat menyaksikan Tari Teut Budee Tring, pertunjukan teaterikal berjudul Tanah Ayah di Kota Langsa dari Cakra Donya, Tari Meuseuraya Belachan, Band Aceh Syndicate, serta penampilan Fahmil Arabi.",
+          "Langsa bukan satu-satunya lokasi program serupa. Kegiatan kebudayaan pascabencana juga digelar di sejumlah kabupaten dan kota lain di Aceh. Dengan melibatkan seniman, komunitas, dan UMKM setempat, program ini diharapkan menggerakkan kembali denyut budaya dan ekonomi kreatif daerah. Bagi warga Langsa, dua hari pertunjukan di Lapangan Merdeka menjadi tanda pemulihan dapat berjalan melalui kebersamaan, kesenian, dan ingatan kolektif."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pekan-kebudayaan-pascabencana-langsa.jpg"
+      },
       {
         "slug": "khanduri-raya-banda-aceh",
         "title": "Khanduri Raya Banda Aceh Hadirkan 208 Idang dari 90 Gampong",
@@ -1343,29 +1373,28 @@
           "Sumber: NTV News, Validnews, Lapor.co.id."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dangdut-zapin-songket-rendang-unesco.jpg"
-      },
-      {
-        "slug": "desa-sade-dibuka-kembali-museum-vr",
-        "title": "Desa Adat Sade Dibuka Kembali Pascakebakaran, Museum Adat Berteknologi VR Diresmikan",
-        "summary": "Rekonstruksi 75 persen, 67 dari 75 rumah adat selesai.",
-        "source": "Pemprov NTB",
-        "sourceUrl": "https://ntbprov.go.id/post/pemprov-ntb-kolaborasi-dengan-pemerintah-pusat-dan-bumn-pulihkan-kawasan-desa-adat-sade",
-        "time": "16 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Desa Adat Sade di Desa Rembitan, Kecamatan Pujut, Kabupaten Lombok Tengah, kembali dibuka untuk wisatawan pada Selasa, 15 Desember 2026. Pembukaan itu menandai berlanjutnya pemulihan kawasan adat tersebut setelah kebakaran yang terjadi pada 22 Agustus 2026. Rehabilitasi dilakukan bertahap agar aktivitas warga dan kunjungan wisata dapat berjalan kembali. Pada kesempatan yang sama, Gubernur Nusa Tenggara Barat Lalu Muhamad Iqbal meresmikan Museum Adat Sade sebagai fasilitas baru untuk memperkenalkan sejarah dan kehidupan masyarakat setempat kepada pengunjung.",
-          "Museum Adat Sade mendapat dukungan PT Amerta Indah Otsuka dan dilengkapi teknologi virtual reality atau VR. Melalui teknologi tersebut, pengunjung dapat melihat gambaran masa lalu Desa Sade secara lebih imersif. Kehadiran museum diharapkan membantu wisatawan memahami nilai budaya kawasan adat itu, bukan sekadar melihat bangunan dan aktivitas warga pada masa kini. Peresmian museum menjadi bagian dari kolaborasi pemerintah daerah, pemerintah pusat, dan pihak swasta dalam memulihkan kawasan yang terdampak kebakaran.",
-          "Asisten II Pemerintah Provinsi NTB, Lalu Moh Faozal, menyampaikan rekonstruksi kawasan telah mencapai sekitar 75 persen. Pekerjaan yang masih tersisa antara lain penyelesaian toilet dan masjid yang progresnya sekitar 70 persen, pemasangan penerangan, serta pembangunan delapan rumah. Dari total 75 rumah yang terdampak kebakaran, sebanyak 67 rumah telah selesai dibangun, sedangkan delapan rumah lainnya masih dalam proses. Kementerian Kebudayaan membantu pembangunan delapan rumah dan lumbung sebagai bagian dari pemulihan kawasan adat tersebut.",
-          "Pemulihan tidak hanya menyasar bangunan. Sebanyak 40 rumah khusus dimanfaatkan oleh warga, sementara Kementerian Pariwisata menyediakan 40 alat tenun untuk mendukung aktivitas masyarakat. Bantuan alat tenun itu penting karena kegiatan menenun merupakan bagian dari kehidupan dan daya tarik Desa Sade bagi wisatawan. Dengan rumah yang kembali dapat dihuni dan peralatan kerja yang tersedia, warga diharapkan dapat melanjutkan kegiatan ekonomi dan budaya setelah kebakaran mengganggu kehidupan mereka selama beberapa bulan.",
-          "Pemerintah juga menyiapkan langkah mitigasi agar kebakaran serupa tidak terulang. Lebih dari 100 alat pemadam api ringan atau APAR disiapkan di kawasan desa, disertai penggunaan pelapis tahan api dan pelatihan bagi masyarakat. Perhatian lain muncul terkait penggunaan semen untuk menggantikan tanah liat pada lantai rumah. Menanggapi hal itu, Gubernur Iqbal menyatakan pilihan bahan harus mengikuti kebutuhan dan kehendak masyarakat setempat. Kepala Desa Rembitan, Lalu Minaksa, menyebut delapan rumah yang tersisa membutuhkan anggaran sekitar Rp1 miliar dan proses konstruksi tradisionalnya didokumentasikan melalui video.",
-          "Pada pembukaan kembali tersebut juga dilakukan penanaman pohon jambu air di gerbang utara desa. Pohon itu disebut sebagai satu satunya pohon yang bertahan dari kebakaran. Penanaman tersebut menjadi penanda pemulihan Desa Sade, sementara penyelesaian delapan rumah, fasilitas ibadah, toilet, dan penerangan masih menjadi pekerjaan lanjutan yang ditunggu warga.",
-          "Sumber: Pemprov NTB dan GETNEWS."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/desa-sade-dibuka-kembali-museum-vr.jpg"
       }
     ],
     "Sains": [
+      {
+        "slug": "supermoon-terbesar-2026-malam-natal",
+        "title": "Supermoon Terbesar 2026 pada Malam Natal 24 Desember, BMKG Ingatkan Pasang Maksimum Pesisir",
+        "summary": "Perige 356.651 km.",
+        "source": "Bewara",
+        "sourceUrl": "https://bewara.co.id/supermoon-terbesar-2026-muncul-pada-malam-natal-catat-jadwalnya",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Langit malam Natal, Kamis, 24 Desember 2026, akan dihiasi supermoon terbesar sepanjang tahun ini. Fenomena tersebut terjadi ketika Bulan purnama berada dekat titik terdekatnya dengan Bumi. BMKG mencatat fase purnama Desember, yang dikenal sebagai Cold Moon, terjadi pukul 08.28 WIB, 09.28 WITA, atau 10.28 WIT pada jarak sekitar 356.740 kilometer dari Bumi.",
+          "Pada hari yang sama, Bulan mencapai perige, yaitu titik terdekat dalam orbitnya mengelilingi Bumi, sekitar pukul 15.29 WIB, 16.29 WITA, atau 17.29 WIT. Jaraknya saat itu sekitar 356.651 kilometer dan disebut BMKG sebagai jarak minimum Bulan dan Bumi sepanjang 2026. Selisih waktu antara fase purnama dan perige hanya sekitar tujuh jam satu menit, sehingga purnama tampak sangat besar.",
+          "Supermoon terjadi karena orbit Bulan berbentuk elips, bukan lingkaran sempurna. Titik terdekatnya disebut perige, sedangkan titik terjauhnya disebut apoge. Ketika purnama bertepatan dengan posisi dekat perige, Bulan tampak lebih besar dan lebih terang. NASA menyebut supermoon dapat tampak hingga 14 persen lebih besar dan 30 persen lebih terang dibandingkan purnama pada titik terjauh atau micromoon.",
+          "Masyarakat dapat mengamati fenomena ini dengan mata telanjang tanpa teleskop dan tanpa pelindung mata khusus. Bulan sudah tampak hampir purnama sejak 22 Desember dan mencapai penampilan terbaiknya pada malam Natal apabila langit cerah. Di Jakarta, Bulan diperkirakan terbit sekitar pukul 18.32 WIB, sedangkan di Makassar sekitar pukul 18.37 WITA, di Jayapura pukul 18.03 WIT, dan di Medan pukul 18.46 WIB.",
+          "Selain menjadi tontonan langit, purnama perige juga masuk pemantauan BMKG terkait potensi pasang maksimum di wilayah pesisir pada akhir tahun. BMKG mengingatkan supermoon tidak serta-merta menyebabkan banjir rob, tetapi gravitasinya dapat memperkuat pasang air laut. Risiko itu perlu diwaspadai karena bertepatan dengan puncak musim hujan dan meningkatnya perjalanan masyarakat pada libur Natal dan Tahun Baru.",
+          "Supermoon malam Natal menjadi penutup rangkaian purnama besar pada 2026. Sebelumnya, Wolf Moon pada 3 Januari berada pada jarak 362.312 kilometer dan Beaver Moon pada 24 November berjarak 360.768 kilometer. Cold Moon pada 24 Desember lebih dekat dari keduanya. Warga pesisir diimbau mengikuti informasi pasang dari BMKG, sementara pengamat langit cukup mencari lokasi terbuka dengan pandangan ke ufuk timur."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/supermoon-terbesar-2026-malam-natal.jpg"
+      },
       {
         "slug": "anggaran-riset-2027-naik-45-persen",
         "title": "Anggaran Riset 2027 Diproyeksikan Naik 45 Persen Berkat Dana Abadi Rp20 Triliun",
@@ -1494,28 +1523,47 @@
           "Sumber: BRIN, Prohealth."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-30-spesies-fauna-baru.jpg"
-      },
-      {
-        "slug": "brin-lelang-hijau-spesies-baru",
-        "title": "BRIN Luncurkan Lelang Hijau, Filantropi Bisa Dukung Riset dan Berkesempatan Menamai Spesies Baru",
-        "summary": "Sekitar 26 spesies disiapkan, dana masuk PNBP.",
-        "source": "BRIN",
-        "sourceUrl": "https://brin.go.id/news/132093/brin-luncurkan-lelang-hijau-untuk-dukung-eksplorasi-dan-penemuan-spesies-baru",
-        "time": "16 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Badan Riset dan Inovasi Nasional atau BRIN meluncurkan program Lelang Hijau untuk mendukung riset keanekaragaman hayati dan penemuan spesies baru di Indonesia. Program bertajuk Exposing New Species Fauna 2026 itu diluncurkan bersama Yayasan Berkat Budaya Sejahtera dan Kompas Gramedia dalam acara Indonesia International Science Expo atau IISE di ICE BSD pada Sabtu, 12 Desember 2026. Laporan BRIN mengenai peluncuran tersebut diterbitkan menjelang 15 Desember 2026. Melalui program ini, masyarakat dan filantropi diajak ikut mendanai penelitian taksonomi dan kegiatan eksplorasi.",
-          "Pendukung program berkesempatan mengusulkan nama bagi spesies baru sebagai bentuk legasi. Namun, kesempatan itu bukan hak eksklusif tanpa syarat. Penamaan tetap harus mengikuti ketentuan ilmiah, menjadi hak prerogatif peneliti, dan tidak boleh bersifat ofensif. Ketentuan tersebut dibuat agar partisipasi publik dalam pendanaan tidak mengabaikan kaidah taksonomi. Dengan kata lain, dukungan filantropi membuka peluang keterlibatan dalam penamaan, tetapi keputusan ilmiah akhir tetap berada di tangan peneliti yang mendeskripsikan spesies tersebut.",
-          "Dana yang terkumpul akan dikelola sebagai penerimaan negara bukan pajak atau PNBP. Pengelolaannya diaudit oleh Inspektorat dan Badan Pemeriksa Keuangan. Skema itu dimaksudkan untuk menjaga akuntabilitas dana publik dan filantropi yang masuk ke kegiatan riset. Menurut Inforiau, alokasi sekitar Rp7 miliar disiapkan untuk ekspedisi yang sedang berjalan. Pendanaan alternatif ini disebut melengkapi pembiayaan negara, bukan menggantikannya, sehingga dukungan masyarakat menjadi tambahan bagi eksplorasi biodiversitas yang membutuhkan biaya lapangan dan penelitian jangka panjang.",
-          "Kepala BRIN Arif Satria memaparkan besarnya kekayaan hayati Indonesia yang menjadi latar program tersebut. Indonesia memiliki 22 ekosistem, sekitar 31.900 jenis flora, 81.200 fauna terestrial, dan 7.800 fauna laut. Sejak 1967 hingga 2026, sekitar 1.600 spesies baru telah ditemukan, terdiri atas 809 fauna dan lebih dari 700 flora. Hingga September 2026 saja tercatat 151 temuan, meliputi 28 flora, 25 fauna, dua funga, dan 96 rekaman. Angka tersebut menunjukkan masih luasnya ruang penemuan ilmiah di berbagai kawasan Indonesia.",
-          "Sekitar 26 spesies sedang disiapkan dalam rangkaian penelitian yang didukung program ini. Di antaranya terdapat Rafflesia dari Sumatera Barat, poksai dari Meratus yang diteliti sejak 1997, serta dua keong mini dari Morotai berukuran hanya 3 hingga 4 milimeter. Contoh tersebut memperlihatkan beragamnya objek riset, mulai dari tumbuhan dan burung hingga hewan sangat kecil yang mudah terlewat dalam survei biasa. Melalui Lelang Hijau, BRIN berharap pendanaan dari masyarakat dan filantropi dapat mempercepat eksplorasi, pendokumentasian, dan penamaan spesies baru sebelum habitatnya berubah atau hilang.",
-          "Sumber: BRIN dan Inforiau."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-lelang-hijau-spesies-baru.jpg"
       }
     ],
     "Bencana": [
+      {
+        "slug": "bmkg-21-provinsi-siaga-minggu",
+        "title": "BMKG: 21 Provinsi Siaga Hujan Lebat Minggu Ini, Jakarta-Jabar-Jatim Awas Senin",
+        "summary": "21 provinsi Siaga hujan lebat.",
+        "source": "Genvoice",
+        "sourceUrl": "https://genvoice.id/19-12-2026/peringatan-dini-cuaca-bmkg-20-21-desember-2026-jakarta-masuk-level-awas-waspada-hujan-ekstrem",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG mengeluarkan peringatan dini cuaca untuk Minggu 20 Desember 2026 dan Senin 21 Desember 2026. Pada Minggu, tidak ada wilayah berstatus Awas, tetapi 21 provinsi berstatus Siaga hujan lebat hingga sangat lebat. Sehari kemudian, tiga provinsi di Jawa naik ke level Awas hujan sangat lebat hingga ekstrem, yakni DKI Jakarta, Jawa Barat, dan Jawa Timur.",
+          "Provinsi berstatus Siaga pada Minggu meliputi Aceh, Sumatera Utara, Jambi, Sumatera Selatan, Kepulauan Bangka Belitung, Bengkulu, Lampung, DKI Jakarta, Jawa Barat, Jawa Tengah, DI Yogyakarta, Jawa Timur, Bali, Nusa Tenggara Barat, Nusa Tenggara Timur, Kalimantan Barat, Kalimantan Tengah, Sulawesi Selatan, Sulawesi Tenggara, Maluku, dan Papua Pegunungan. Selain itu, 13 provinsi berstatus Waspada hujan sedang hingga lebat, antara lain Sumatera Barat, Riau, Kepulauan Riau, Banten, Kalimantan Timur, Kalimantan Utara, dan Kalimantan Selatan.",
+          "Kenaikan status Jakarta, Jawa Barat, dan Jawa Timur pada Senin menjadi perhatian utama karena ketiganya merupakan wilayah padat penduduk dengan riwayat genangan dan banjir. BMKG menyebut dampak yang perlu diwaspadai antara lain genangan, banjir, dan tanah longsor di kawasan rawan. Eskalasi dari Siaga pada Minggu menjadi Awas pada Senin terjadi tepat menjelang puncak perjalanan Natal dan Tahun Baru yang diproyeksikan pada 24 Desember 2026.",
+          "Selain hujan darat, BMKG juga mengingatkan potensi gelombang tinggi di sejumlah perairan. Gelombang 2,5 sampai 4 meter berpotensi terjadi di Laut Natuna Utara, sedangkan gelombang 1,25 sampai 2,5 meter berpotensi di barat Sumatera, selatan Selat Sunda, selatan Jawa sampai Sumba, selatan Nusa Tenggara Timur, serta Pasifik utara Maluku dan Papua. Angin kencang 28 sampai 55 kilometer per jam terutama diwaspadai di Natuna Utara. Awan kumulonimbus juga berpotensi mengganggu penerbangan di sejumlah wilayah melalui turbulensi, hujan lebat, petir, dan angin kencang.",
+          "Untuk mengantisipasi cuaca ekstrem selama libur Natal dan Tahun Baru, operasi modifikasi cuaca BMKG bersama Badan Nasional Penanggulangan Bencana disiagakan dengan status on-call. Prioritasnya meliputi destinasi wisata dan pusat keramaian, daerah rawan banjir berulang dan longsor, serta jalur transportasi darat, laut, dan udara. Posko, pesawat, dan bahan semai disiapkan antara lain di Palembang, Lampung, Jakarta, Bandung, Semarang, dan Surabaya, ditambah posko gabungan di 106 bandara dan 16 pelabuhan utama serta 191 unit pelaksana teknis BMKG yang disiagakan.",
+          "Masyarakat yang akan bepergian diimbau memeriksa peringatan dini berbasis kecamatan dan nowcasting 0 sampai 6 jam melalui aplikasi Info BMKG, serta layanan Digital Weather for Traffic untuk mengecek rute perjalanan. Pengendara juga diminta mengurangi kecepatan saat hujan lebat. Dengan 21 provinsi Siaga pada Minggu dan tiga provinsi Awas pada Senin, kewaspadaan sejak awal pekan menjadi kunci agar perjalanan libur akhir tahun tidak berubah menjadi perjalanan yang berbahaya."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-21-provinsi-siaga-minggu.jpg"
+      },
+      {
+        "slug": "banjir-jakarta-8-rt-sabtu-malam",
+        "title": "Hujan Deras Sabtu Sore, Jakarta Banjir di 8 RT dan 4 Jalan hingga Malam",
+        "summary": "Banjir Jakarta rendam 8 RT.",
+        "source": "Lapor.co.id",
+        "sourceUrl": "https://lapor.co.id/berita/hujan-deras-guyur-jakarta-8-rt-dan-4-jalan-masih-banjir-hingga-malam-ini",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Hujan deras yang mengguyur Jakarta sejak Sabtu siang hingga sore, 19 Desember 2026, menyebabkan banjir di sejumlah kawasan permukiman dan ruas jalan. Badan Penanggulangan Bencana Daerah DKI Jakarta mencatat, per pukul 19.00 WIB, sebanyak delapan rukun tetangga dan empat ruas jalan masih tergenang. Genangan tersebar di Jakarta Barat, Jakarta Selatan, dan Jakarta Timur, dengan ketinggian air di permukiman berkisar 25 hingga 80 sentimeter.",
+          "Jakarta Barat menjadi wilayah dengan titik permukiman tergenang terbanyak, yakni lima RT. Tiga RT berada di Kedaung Kali Angke, sedangkan dua lainnya masing-masing berada di Kebon Jeruk dan Sukabumi Utara. Di Jakarta Selatan, satu RT di Pancoran tergenang. Sementara itu, dua RT di Lubang Buaya, Jakarta Timur, juga terdampak. Kedaung Kali Angke mencatat genangan tertinggi di kawasan permukiman, mencapai 80 sentimeter.",
+          "Ketinggian air di beberapa titik lain juga cukup mengganggu aktivitas warga. Di Lubang Buaya, genangan di RT 004 mencapai 60 sentimeter setelah sebelumnya berada pada ketinggian 30 sentimeter, sedangkan RT 005 tergenang setinggi 40 sentimeter. Di Sukabumi Utara, RT 008 mencatat ketinggian air 50 sentimeter. BPBD menyebut banjir dipicu curah hujan tinggi yang disertai luapan Anak Kali Cideng. Kepala Pelaksana BPBD DKI Jakarta adalah Marulitua Sijabat.",
+          "Selain permukiman, empat ruas jalan dilaporkan tergenang dengan ketinggian 10 hingga 70 sentimeter. Ruas tersebut meliputi Jalan Bendungan Hilir Raya di depan Rumah Sakit Mintohardjo, Jalan Kemang Utara, Jalan Gaya Motor Barat, dan Jalan Raya Mabes Hankam dekat Universitas Paramadina. Genangan di jalan-jalan itu berpotensi memperlambat arus lalu lintas pada Sabtu malam, terutama bagi pengendara yang melintasi kawasan terdampak setelah hujan deras.",
+          "Laporan terpisah dari warga dan tayangan video juga menyebut genangan di kawasan Blok M Hub dan Blok M Square, area parkir Plaza Senayan, Jalan Sudirman arah Bundaran HI hingga Dukuh Atas, serta kawasan Tendean dan Pondok Karya. Genangan di Tendean dan Pondok Karya dilaporkan lebih dari satu meter akibat Kali Mampang, menurut sumber video Liputan6. Laporan tersebut bersifat atribusi dan berada di luar rincian resmi delapan RT dan empat jalan dari BPBD per pukul 19.00 WIB.",
+          "Banjir Sabtu malam terjadi beberapa hari setelah genangan besar pada 14 Desember 2026 yang berdampak pada 3.889 jiwa di 79 RT. Hingga sumber yang dicek untuk laporan ini, belum ada laporan korban akibat banjir Sabtu. Perkembangan berikutnya bergantung pada pembaruan data resmi BPBD, terutama mengenai surut atau bertambahnya titik genangan. Warga di kawasan terdampak diimbau tetap memantau informasi resmi, mengingat data ketinggian air dapat berubah mengikuti hujan dan kondisi aliran sungai."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jakarta-8-rt-sabtu-malam.jpg"
+      },
       {
         "slug": "gempa-laut-banda-m57",
         "title": "Gempa M5,7 Guncang Laut Banda, BMKG Pastikan Tak Berpotensi Tsunami",
@@ -1624,46 +1672,28 @@
           "BPBD dan instansi terkait diharapkan terus memperbarui data titik genangan agar warga dapat menentukan rute aman dan mengetahui wilayah yang masih harus dihindari. Bagi warga yang rumahnya mulai surut, pembersihan lumpur dan sisa kotoran menjadi pekerjaan berikutnya. Banjir kali ini kembali mengingatkan bahwa persoalan genangan Jakarta belum selesai hanya dengan surutnya air. Perbaikan drainase, pengelolaan sampah, dan kesiapsiagaan warga tetap menjadi kunci agar dampak banjir berikutnya tidak sebesar ini."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jakarta-menyusut-43-rt.jpg"
-      },
-      {
-        "slug": "banjir-jabodetabek-79-rt",
-        "title": "Banjir Jabodetabek Meluas, 79 RT Jakarta Terendam hingga 2,1 Meter, Bekasi Evakuasi Warga",
-        "summary": "79 RT Jakarta terendam hingga 2,1 meter, Bekasi evakuasi warga.",
-        "source": "Lapor.co.id",
-        "sourceUrl": "https://lapor.co.id/berita/jabodetabek-diterjang-banjir-dan-longsor",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Banjir melanda kawasan Jakarta, Bogor, Depok, Tangerang, dan Bekasi setelah hujan mengguyur ibu kota dan wilayah hulu sejak Rabu (16/12/2026) hingga Kamis (17/12/2026). Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat 79 rukun tetangga (RT) dan dua ruas jalan terendam pada Kamis pagi, dengan ketinggian air di permukiman berkisar 10 hingga 210 sentimeter atau sekitar 2,1 meter di titik terdalam.",
-          "Di Jakarta Selatan, banjir merendam 48 RT yang tersebar di sepuluh kelurahan, antara lain Petogogan sebanyak 19 RT dan Pejaten Timur sebanyak 13 RT. Di Jakarta Timur, genangan tercatat di 31 RT, dengan sebaran terluas di Kampung Melayu sebanyak 19 RT, disusul Cawang 7 RT, Bidara Cina 3 RT, dan Cililitan 2 RT. Kepala Pelaksana BPBD DKI Jakarta Marulitua Sijabat menyebut banjir dipicu curah hujan tinggi serta luapan Kali Ciliwung, Kali Krukut, dan Kali Pulo, setelah hujan di ibu kota dan hulu menaikkan muka air di sejumlah pos pemantauan dan pintu air.",
-          "Sebanyak 21 jiwa dari tujuh kepala keluarga di Pejaten Timur mengungsi ke Mushala Raudahatul Jannah. Dua ruas jalan ikut tergenang, yakni Jalan Komplek Mutiara V di Cilandak Barat dan Jalan M. Kahfi II di Ciganjur, Jagakarsa, dengan ketinggian sekitar 30 hingga 40 sentimeter. Memasuki pukul 10.00 WIB, jumlah RT yang masih terendam di Jakarta berkurang menjadi 52 RT dengan ketinggian 30 hingga 170 sentimeter, sementara sejumlah kawasan seperti Petogogan, Lenteng Agung, dan Rawajati dinyatakan telah surut.",
-          "Di Kota Bekasi, air mulai masuk ke permukiman Kampung Lebak, Kelurahan Teluk Pucung, Kecamatan Bekasi Utara, pada Rabu pukul 21.50 WIB dan terus naik hingga 20 sampai 100 sentimeter menjelang tengah malam. Pada Kamis subuh, petugas mulai mengevakuasi warga yang terjebak, dan hingga pagi hari ketinggian air di wilayah itu masih berkisar 50 hingga 200 sentimeter. Warga terdampak dilaporkan bertahan dan mengungsi di musala, sementara banjir juga dilaporkan di Perumahan Villa Jatirasa, Gang Mawar 6 di Margahayu, dan Kampung Lengkak di Bekasi Jaya, yang sebagian mulai surut menjelang siang.",
-          "Di Kabupaten Bogor tercatat 29 kejadian bencana dalam satu hari pada Rabu, terdiri atas 6 angin kencang, 15 tanah longsor, dan 8 banjir di 14 kecamatan. Di Depok, luapan Kali Jantung merendam Sukamaju dan berdampak pada 80 kepala keluarga, sedangkan Desa Pasir Bolang di Tigaraksa, Kabupaten Tangerang, terendam hingga 1 meter selama berhari-hari dan warga mengungsi ke Masjid Ar-Rahmah.",
-          "BPBD DKI Jakarta mengerahkan personel untuk memantau genangan dan berkoordinasi dengan Dinas Sumber Daya Air, Dinas Bina Marga, serta Dinas Penanggulangan Kebakaran dan Penyelamatan, dengan target genangan surut dalam waktu cepat dan kebutuhan dasar warga terdampak disiapkan. Masyarakat diimbau tetap waspada terhadap potensi genangan susulan apabila hujan kembali turun, dan warga yang menghadapi keadaan darurat diminta menghubungi layanan Jakarta Siaga 112 yang beroperasi gratis selama 24 jam."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jabodetabek-79-rt.jpg"
-      },
-      {
-        "slug": "banjir-jaksel-kali-krukut-130cm",
-        "title": "Kali Krukut Meluap, Enam RT di Jakarta Selatan Terendam hingga 130 Sentimeter",
-        "summary": "Hujan deras dan luapan Kali Krukut merendam enam RT di Jakarta Selatan hingga 130 sentimeter pada Rabu, 16 Desember 2026, menurut BPBD DKI Jakarta.",
-        "source": "Lapor.co.id; Harian Pelita; Lintas Kanal",
-        "sourceUrl": "https://lapor.co.id/berita/hujan-deras-6-rt-di-jaksel-terendam-banjir-hingga-130-cm",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Jakarta - Hujan deras yang mengguyur Jakarta dan kawasan hulu pada Rabu, 16 Desember 2026, membuat Kali Krukut meluap dan merendam sejumlah permukiman di Jakarta Selatan. Badan Penanggulangan Bencana Daerah DKI Jakarta mencatat enam rukun tetangga dan satu ruas jalan masih tergenang hingga pukul 18.00 WIB, dengan ketinggian air di permukiman berkisar antara 30 hingga 130 sentimeter. Kepala Pelaksana BPBD DKI Jakarta Marulitua Sijabat menyebut genangan dipicu oleh curah hujan yang tinggi disertai luapan Kali Krukut, sehingga air masuk ke kawasan permukiman yang berada di bantaran dan dataran rendah di sekitar aliran kali tersebut.",
-          "Enam RT yang terdampak tersebar di tiga kelurahan. Satu RT berada di Kelurahan Pondok Labu, tiga RT di Kelurahan Cipete Utara, dan dua RT di Kelurahan Cilandak Timur, menjadikan Cipete Utara wilayah dengan jumlah RT terdampak terbanyak pada pendataan sore itu. Ketinggian genangan tidak merata, mulai dari sekitar 30 sentimeter hingga mencapai 130 sentimeter atau sekitar 1,3 meter di titik terdalam, kondisi yang membuat aktivitas warga terganggu dan sebagian rumah terendam cukup dalam.",
-          "Selain permukiman, genangan juga menutup ruas jalan. Hingga pukul 18.00 WIB, Jalan Komplek Puri Mutiara V di RT 006 RW 011, Kelurahan Cilandak Barat, tergenang setinggi sekitar 50 sentimeter. Pada pendataan berikutnya hingga pukul 19.00 WIB, jumlah ruas jalan yang tergenang bertambah menjadi dua, dengan tambahan Jalan M Kahfi II di Kelurahan Ciganjur, Kecamatan Jagakarsa, yang juga dilaporkan tergenang sekitar 50 sentimeter. Di sisi lain, genangan di Jalan Margasatwa Raya, Kelurahan Pondok Labu, dilaporkan telah surut, menunjukkan kondisi di lapangan berubah dari jam ke jam mengikuti intensitas hujan dan aliran air.",
-          "Pemantauan tinggi muka air menunjukkan tekanan dari wilayah hulu. Pada pukul 17.00 WIB, tiga pos pantau berstatus Siaga 3, yakni Pos Krukut Hulu, Pos Pesanggrahan, dan Pos Cipinang Hulu. Status itu menandakan debit sungai meningkat dan genangan susulan masih mungkin terjadi. BPBD DKI Jakarta mengerahkan personel untuk memantau kondisi di titik-titik genangan dan berkoordinasi dengan organisasi perangkat daerah terkait guna mempercepat penanganan serta memastikan warga yang terdampak mendapat bantuan bila diperlukan.",
-          "Bagi warga Jakarta Selatan, banjir kali ini kembali mengingatkan kerentanan kawasan di sekitar Kali Krukut setiap hujan deras turun bersamaan dengan kiriman air dari hulu. Warga yang membutuhkan bantuan dalam keadaan darurat dapat menghubungi layanan Jakarta Siaga 112 yang beroperasi selama 24 jam dan tidak dipungut biaya. Hingga laporan terakhir pada Rabu malam, enam RT masih tercatat tergenang, dan perkembangan berikutnya bergantung pada reda atau berlanjutnya hujan serta kecepatan surutnya air di permukiman dan ruas jalan yang terdampak."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-jaksel-kali-krukut-130cm.jpg"
       }
     ],
     "Peristiwa": [
+      {
+        "slug": "tiket-kereta-diskon-nataru",
+        "title": "Tiket Kereta Diskon 30 Persen Nataru Terjual 830.317, Sisa 213.579",
+        "summary": "24 Desember paling diminati.",
+        "source": "Madania",
+        "sourceUrl": "https://madania.co.id/tiket-diskon-nataru-kai-ludes-79-persen-tersisa-213-ribu/",
+        "time": "20 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Tiket kereta api program diskon tarif 30 persen untuk libur Natal dan Tahun Baru terus menipis. Hingga Sabtu, 19 Desember 2026, pukul 07.00 WIB, PT Kereta Api Indonesia mencatat 830.317 tiket telah terjual. Jumlah itu setara 79,54 persen dari kuota 1.043.896 tiket stimulus pemerintah yang diselenggarakan bersama Direktorat Jenderal Perkeretaapian Kementerian Perhubungan dan KAI.",
+          "Dengan penjualan tersebut, sisa tiket diskon tinggal 213.579 lembar. Program ini berlaku untuk kereta api ekonomi komersial tertentu dengan keberangkatan pada 22 Desember 2026 hingga 4 Januari 2027. Pemesanan dilakukan melalui aplikasi Access by KAI dan kanal resmi lainnya. KAI menyarankan calon penumpang mempertimbangkan alternatif tanggal atau jadwal apabila kereta yang diinginkan sudah penuh.",
+          "Tanggal keberangkatan paling diminati adalah 24 Desember 2026 dengan penjualan 79.671 tiket. Berikutnya, keberangkatan 27 Desember terjual 78.979 tiket dan 23 Desember sebanyak 77.272 tiket. Pola itu menunjukkan perjalanan menjelang Natal dan di tengah libur akhir tahun menjadi pilihan utama masyarakat, sejalan dengan meningkatnya mobilitas selama periode angkutan Natal dan Tahun Baru.",
+          "Kereta terlaris dalam program stimulus adalah KA Joglosemarkerto dengan 35.610 tiket, disusul Pangrango sebanyak 29.300 tiket, Sawunggalih 28.375 tiket, Jayakarta 27.513 tiket, dan Kertajaya 25.859 tiket. Relasi yang paling banyak dipilih penumpang adalah Lempuyangan menuju Pasarsenen dengan 17.997 tiket. Data tersebut memperlihatkan kuatnya permintaan perjalanan antara Jawa Tengah, Daerah Istimewa Yogyakarta, dan Jakarta.",
+          "Pergerakan penumpang juga sudah ramai sebelum periode diskon dimulai. Pada hari ketiga Angkutan Nataru, Sabtu, 19 Desember 2026, Daerah Operasi 1 Jakarta mencatat 76.098 penumpang naik dan turun, terdiri atas 36.901 penumpang berangkat dan 39.197 penumpang tiba. Secara kumulatif pada 17 hingga 19 Desember, jumlahnya mencapai 215.300 penumpang di wilayah tersebut.",
+          "Di Daerah Operasi 6 Yogyakarta, sebanyak 279.268 dari 421.128 tempat duduk untuk periode 17 Desember 2026 hingga 3 Januari 2027 telah terjual hingga Sabtu pukul 11.00 WIB. Artinya, tingkat penjualan mencapai 66,3 persen dan tersisa 141.860 tempat duduk. Dengan kuota diskon yang sudah terjual hampir 80 persen, masyarakat yang berencana naik kereta pada tanggal favorit disarankan segera memesan melalui kanal resmi."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiket-kereta-diskon-nataru.jpg"
+      },
       {
         "slug": "panglima-tni-insubordinasi-papua",
         "title": "Panglima TNI: Bintara Menolak Penempatan Papua Adalah Insubordinasi",
@@ -1790,24 +1820,6 @@
           "Hingga berita ini disusun, penyebab kebakaran dan asal suara ledakan belum dapat dipastikan, dan belum ada keterangan resmi mengenai korban maupun kerugian material. Polisi menyatakan masih melakukan penyelidikan untuk mengungkap sumber api serta kemungkinan kaitannya dengan ledakan yang terdengar. Manajemen PT Duniatex dan instansi terkait diharapkan segera menyampaikan keterangan resmi lanjutan, termasuk status akhir pemadaman dan dampak kebakaran terhadap operasional pabrik serta para pekerjanya."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kebakaran-21-rumah-baduy-luar-lebak.jpg"
-      },
-      {
-        "slug": "longsor-parungkuda-ka-pangrango",
-        "title": "Penanganan Longsor Rel Parungkuda Selesai, Perjalanan KA Pangrango Kembali Normal",
-        "summary": "KAI menyatakan penanganan longsor di petak Cicurug Parungkuda selesai setelah dua gerbong ekonomi dievakuasi Rabu malam. Perjalanan KA Pangrango pada Kamis, 17 Desember 2026, dipastikan kembali normal.",
-        "source": "Scrollink Media dan Jakarta Forum",
-        "sourceUrl": "https://m.scrollinkmedia.com/id/news/detail/22867507",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Penanganan tanah longsor yang menutup jalur rel antara Stasiun Cicurug dan Stasiun Parungkuda, Kabupaten Sukabumi, Jawa Barat, dinyatakan selesai pada Rabu malam, 16 Desember 2026. PT Kereta Api Indonesia memastikan perjalanan Kereta Api Pangrango relasi Bogor Sukabumi pada Kamis, 17 Desember 2026, kembali normal. Kepastian itu disampaikan Manager Humas KAI Daerah Operasi 1 Jakarta, Franoto Wibowo, setelah dua kereta kelas ekonomi yang sempat tertinggal di lokasi berhasil dievakuasi dan ditarik menuju Stasiun Parungkuda, lalu diberangkatkan ke Stasiun Sukabumi.",
-          "Longsor terjadi pada Rabu sekitar pukul 13.50 WIB di kilometer 34+000 petak jalan Cicurug Parungkuda. Material tanah menutup badan rel sehingga KA Pangrango nomor 268 relasi Bogor Sukabumi tertahan sebelum mencapai titik longsoran. KAI memastikan tidak ada korban jiwa maupun luka luka. Sebanyak 435 penumpang KA 268, terdiri atas 54 pelanggan kelas eksekutif dan 381 pelanggan kelas ekonomi, beserta seluruh kru dinyatakan selamat. Untuk mengantar penumpang yang tertahan, KAI Daop 1 Jakarta mengerahkan sembilan bus sebagai transportasi alternatif.",
-          "Pemeriksaan di lapangan menemukan dua titik longsoran, masing masing di kilometer 34+000 dan kilometer 33+5/6. Saat penanganan berlangsung, longsoran kembali terjadi di titik kedua. Luapan air dan material longsoran disebut menimpa dua gerbong kelas ekonomi, yakni kereta nomor empat dan lima dari rangkaian KA Pangrango 268. Setelah pembersihan material dan pengamanan prasarana, rangkaian utama berhasil meninggalkan lokasi terdampak pada pukul 16.50 WIB dan tiba di Stasiun Parungkuda pada pukul 16.59 WIB sebelum melanjutkan perjalanan menuju Sukabumi. Dua gerbong ekonomi kosong sempat ditinggal untuk dievakuasi menyusul.",
-          "Dampak gangguan tidak hanya dirasakan penumpang KA 268. KAI membatalkan perjalanan KA 269 relasi Sukabumi Bogor dengan 464 penumpang dan KA 270 relasi Bogor Sukabumi dengan 262 penumpang. Dengan demikian, total pelanggan yang terdampak pada laporan awal mencapai 1.161 orang. Laporan lain pada Rabu malam menyebut pembatalan bertambah menjadi empat perjalanan, termasuk KA 271 dan KA 272, demi mengutamakan keselamatan selama normalisasi jalur. Bagi pelanggan yang perjalanannya dibatalkan, KAI memberikan pengembalian bea tiket sebesar 100 persen yang dapat diajukan di loket stasiun maksimal hingga tujuh hari sejak jadwal keberangkatan.",
-          "Berdasarkan pemeriksaan sementara, KAI menduga longsor dipicu tingginya intensitas hujan yang mengguyur kawasan Parungkuda dan sekitarnya sejak siang hari. Material tanah yang turun menutupi rel juga dilaporkan ikut menyeret tiang listrik di sekitar lintasan. Petugas jalan rel dan jembatan kemudian membersihkan material, mengevakuasi gerbong, dan mengamankan prasarana sebelum jalur dinyatakan dapat dilalui. Dua kereta ekonomi terakhir masuk Stasiun Parungkuda pukul 19.49 WIB. Dengan selesainya evakuasi itu, KAI menyatakan penanganan longsoran tuntas dan perjalanan KA Pangrango pada Kamis kembali normal, meski kewaspadaan terhadap hujan lebat di lintasan tetap diperlukan."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/longsor-parungkuda-ka-pangrango.jpg"
       }
     ]
   },

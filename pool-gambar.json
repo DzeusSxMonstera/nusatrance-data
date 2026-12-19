@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:43:47",
+  "generated": "2026-12-19T21:44:31",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -179,6 +179,12 @@
           "source_slug": "icj-myanmar-genosida-rohingya",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "mlbb-putra-final-wec-2026.jpg",
+          "source_slug": "mlbb-putra-final-wec-2026",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -602,7 +608,7 @@
           "file": "konser-15-tahun-jkt48-surabaya.jpg",
           "source_slug": "konser-15-tahun-jkt48-surabaya",
           "first_used": "2026-12-19",
-          "last_used": "2026-12-19"
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -978,6 +984,12 @@
           "source_slug": "banjir-bekasi-35-meter-1408-jiwa",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
+        },
+        {
+          "file": "banjir-jakarta-8-rt-sabtu-malam.jpg",
+          "source_slug": "banjir-jakarta-8-rt-sabtu-malam",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -1105,6 +1117,12 @@
           "source_slug": "bmkg-20-provinsi-siaga-kamis",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        },
+        {
+          "file": "bmkg-21-provinsi-siaga-minggu.jpg",
+          "source_slug": "bmkg-21-provinsi-siaga-minggu",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -1261,7 +1279,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-19"
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -1386,6 +1404,12 @@
           "source_slug": "panglima-tni-insubordinasi-papua",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
+        },
+        {
+          "file": "prabowo-hambalang-nataru.jpg",
+          "source_slug": "prabowo-hambalang-nataru",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -2059,7 +2083,7 @@
           "file": "kebakaran-21-rumah-baduy-luar-lebak.jpg",
           "source_slug": "kebakaran-21-rumah-baduy-luar-lebak",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-19"
+          "last_used": "2026-12-20"
         },
         {
           "file": "kebakaran-apms-dedai-sintang.jpg",
@@ -5241,7 +5265,7 @@
           "file": "kewarganegaraan-ganda-anak-perkawinan-campur.jpg",
           "source_slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
           "first_used": "2026-12-19",
-          "last_used": "2026-12-19"
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -5313,7 +5337,7 @@
           "file": "xlsmart-5g.jpg",
           "source_slug": "xlsmart-5g",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-19"
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -13816,6 +13840,41 @@
       "file": "gempa-laut-banda-m57.jpg",
       "title": "Gempa M5,7 Guncang Laut Banda, BMKG Pastikan Tak Berpotensi Tsunami",
       "first_used": "2026-12-19"
+    },
+    "enji-baskoro-tersangka-senpi-ilegal": {
+      "file": "enji-baskoro-tersangka-senpi-ilegal.jpg",
+      "title": "Enji Baskoro Jadi Tersangka Senpi Ilegal, Glock dan 133 Peluru Disita",
+      "first_used": "2026-12-20"
+    },
+    "mlbb-putra-final-wec-2026": {
+      "file": "mlbb-putra-final-wec-2026.jpg",
+      "title": "Comeback atas Malaysia 2-1, MLBB Putra Indonesia ke Final WEC 2026 Lawan Myanmar",
+      "first_used": "2026-12-20"
+    },
+    "banjir-jakarta-8-rt-sabtu-malam": {
+      "file": "banjir-jakarta-8-rt-sabtu-malam.jpg",
+      "title": "Hujan Deras Sabtu Sore, Jakarta Banjir di 8 RT dan 4 Jalan hingga Malam",
+      "first_used": "2026-12-20"
+    },
+    "prabowo-hambalang-nataru": {
+      "file": "prabowo-hambalang-nataru.jpg",
+      "title": "Prabowo Kumpulkan Panglima TNI dan Kapolri di Hambalang Bahas Nataru hingga Malam",
+      "first_used": "2026-12-20"
+    },
+    "meutya-hafid-arah-ai-global": {
+      "file": "meutya-hafid-arah-ai-global.jpg",
+      "title": "Meutya Hafid: Indonesia Harus Ikut Tentukan Arah AI Global, Bukan Sekadar Pengguna",
+      "first_used": "2026-12-20"
+    },
+    "ieu-cepa-bebas-bea-eropa-2027": {
+      "file": "ieu-cepa-bebas-bea-eropa-2027.jpg",
+      "title": "IEU-CEPA Berlaku 1 Januari 2027, 90,4 Persen Produk Indonesia Bebas Bea Masuk Eropa",
+      "first_used": "2026-12-20"
+    },
+    "bmkg-21-provinsi-siaga-minggu": {
+      "file": "bmkg-21-provinsi-siaga-minggu.jpg",
+      "title": "BMKG: 21 Provinsi Siaga Hujan Lebat Minggu Ini, Jakarta-Jabar-Jatim Awas Senin",
+      "first_used": "2026-12-20"
     }
   }
 }
