@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T08:02:18",
+  "generated": "2026-12-19T10:06:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -150,6 +150,12 @@
         {
           "file": "lima-pekerja-hambalang-dugaan-makar.jpg",
           "source_slug": "lima-pekerja-hambalang-dugaan-makar",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        },
+        {
+          "file": "ferli-hidayat-tersangka-ke-10-makar.jpg",
+          "source_slug": "ferli-hidayat-tersangka-ke-10-makar",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
         }
@@ -966,6 +972,12 @@
           "source_slug": "banjir-sumatera-barat-580-dievakuasi",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
+        },
+        {
+          "file": "banjir-bekasi-35-meter-1408-jiwa.jpg",
+          "source_slug": "banjir-bekasi-35-meter-1408-jiwa",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -1368,6 +1380,12 @@
           "source_slug": "sjafrie-bantah-ganti-panglima",
           "first_used": "2026-11-21",
           "last_used": "2026-11-23"
+        },
+        {
+          "file": "panglima-tni-insubordinasi-papua.jpg",
+          "source_slug": "panglima-tni-insubordinasi-papua",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -1610,6 +1628,12 @@
           "source_slug": "gempa-sabu-raijua-m6-3",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
+        },
+        {
+          "file": "gempa-laut-banda-m57.jpg",
+          "source_slug": "gempa-laut-banda-m57",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -5212,6 +5236,12 @@
           "source_slug": "dpr-sahkan-uu-pemerintahan-aceh",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        },
+        {
+          "file": "kewarganegaraan-ganda-anak-perkawinan-campur.jpg",
+          "source_slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
         }
       ]
     },
@@ -13706,6 +13736,46 @@
     "konser-15-tahun-jkt48-surabaya": {
       "file": "konser-15-tahun-jkt48-surabaya.jpg",
       "title": "Tiket Ludes, JKT48 Rayakan 15 Tahun lewat Konser Ayo Senyumlah di Surabaya Malam Ini",
+      "first_used": "2026-12-19"
+    },
+    "ferli-hidayat-tersangka-ke-10-makar": {
+      "file": "ferli-hidayat-tersangka-ke-10-makar.jpg",
+      "title": "Kombes Ferli Hidayat Jadi Tersangka ke-10 Kasus Dugaan Makar terhadap Prabowo",
+      "first_used": "2026-12-19"
+    },
+    "banjir-bekasi-35-meter-1408-jiwa": {
+      "file": "banjir-bekasi-35-meter-1408-jiwa.jpg",
+      "title": "Banjir Kiriman Bogor Rendam Bekasi hingga 3,5 Meter, 1.408 Jiwa Terdampak",
+      "first_used": "2026-12-19"
+    },
+    "mercy-tabrak-12-motor-bulungan": {
+      "file": "mercy-tabrak-12-motor-bulungan.jpg",
+      "title": "Mercy Tabrak 12 Motor Parkir di Bulungan, Sopir Kabur Dikejar dan Dikeroyok Massa",
+      "first_used": "2026-12-19"
+    },
+    "panglima-tni-insubordinasi-papua": {
+      "file": "panglima-tni-insubordinasi-papua.jpg",
+      "title": "Panglima TNI: Bintara Menolak Penempatan Papua Adalah Insubordinasi",
+      "first_used": "2026-12-19"
+    },
+    "kewarganegaraan-ganda-anak-perkawinan-campur": {
+      "file": "kewarganegaraan-ganda-anak-perkawinan-campur.jpg",
+      "title": "Prabowo Buka Kewarganegaraan Ganda, DPR Dukung Tanpa Batas",
+      "first_used": "2026-12-19"
+    },
+    "bahlil-bbm-lpg-listrik-tak-naik-nataru": {
+      "file": "bahlil-bbm-lpg-listrik-tak-naik-nataru.jpg",
+      "title": "Bahlil Jamin BBM, LPG, dan Listrik Tak Naik hingga 31 Desember 2026",
+      "first_used": "2026-12-19"
+    },
+    "ibu-gluten-free-tersangka-pencemaran": {
+      "file": "ibu-gluten-free-tersangka-pencemaran.jpg",
+      "title": "Ibu Pelapor Roti Gluten Free Palsu Jadi Tersangka Pencemaran Nama Baik",
+      "first_used": "2026-12-19"
+    },
+    "gempa-laut-banda-m57": {
+      "file": "gempa-laut-banda-m57.jpg",
+      "title": "Gempa M5,7 Guncang Laut Banda, BMKG Pastikan Tak Berpotensi Tsunami",
       "first_used": "2026-12-19"
     }
   }
