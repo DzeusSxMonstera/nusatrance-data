@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:03:13",
+  "generated": "2026-12-19T04:44:02",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10100,6 +10100,19 @@
         {
           "file": "img/pool/contoh-soal-latihan-tiu-analogi-kata-dan-pembahasannya.jpg",
           "source_slug": "contoh-soal-latihan-tiu-analogi-kata-dan-pembahasannya",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "BAFTA GTA 6 longlist penghargaan London": {
+      "aliases": [
+        "bafta gta 6 longlist penghargaan london"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-pimpin-longlist-bafta-games-awards-2027-12-entri.jpg",
+          "source_slug": "gta-6-pimpin-longlist-bafta-games-awards-2027-12-entri",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
         }
