@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T04:44:02",
+  "generated": "2026-12-19T08:02:18",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10113,6 +10113,19 @@
         {
           "file": "img/pool/gta-6-pimpin-longlist-bafta-games-awards-2027-12-entri.jpg",
           "source_slug": "gta-6-pimpin-longlist-bafta-games-awards-2027-12-entri",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "tkp pelayanan publik cpns": {
+      "aliases": [
+        "tkp pelayanan publik cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/contoh-soal-latihan-tkp-pelayanan-publik-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-tkp-pelayanan-publik-dan-pembahasannya",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
         }
