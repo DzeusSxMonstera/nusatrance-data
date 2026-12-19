@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T21:44:31",
+  "generated": "2026-12-19T23:55:11",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10219,6 +10219,32 @@
         {
           "file": "sebulan-gta-6-update-melambat-11-hari-tanpa-patch-baru-catatan-palsu-beredar.jpg",
           "source_slug": "sebulan-gta-6-update-melambat-11-hari-tanpa-patch-baru-catatan-palsu-beredar",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        }
+      ]
+    },
+    "menghafal kosakata": {
+      "aliases": [
+        "menghafal kosakata"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-menghafal-kosakata-baru-supaya-tidak-cepat-hilang.jpg",
+          "source_slug": "cara-menghafal-kosakata-baru-supaya-tidak-cepat-hilang",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        }
+      ]
+    },
+    "melempar kail pemula": {
+      "aliases": [
+        "melempar kail pemula"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kesalahan-pemula-saat-melempar-kail-pertama-kali.jpg",
+          "source_slug": "kesalahan-pemula-saat-melempar-kail-pertama-kali",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
         }
