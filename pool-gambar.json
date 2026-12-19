@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T23:57:34",
+  "generated": "2026-12-19T00:03:13",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10087,6 +10087,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/cara-membaca-arus-sungai-untuk-menemukan-tempat-ikan-berkumpul.jpg",
           "source_slug": "cara-membaca-arus-sungai-untuk-menemukan-tempat-ikan-berkumpul",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "analogi kata tiu cpns": {
+      "aliases": [
+        "analogi kata tiu cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/contoh-soal-latihan-tiu-analogi-kata-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-tiu-analogi-kata-dan-pembahasannya",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
         }
