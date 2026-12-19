@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:06:53",
+  "generated": "2026-12-19T12:43:29",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10156,6 +10156,19 @@
         {
           "file": "img/pool/contoh-soal-latihan-tkp-pelayanan-publik-dan-pembahasannya.jpg",
           "source_slug": "contoh-soal-latihan-tkp-pelayanan-publik-dan-pembahasannya",
+          "first_used": "2026-12-19",
+          "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "gta-6-playstation-platinum": {
+      "aliases": [
+        "gta-6-playstation-platinum"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/gta-6-raih-9-trofi-platinum-playstation-blog-game-of-the-year-2026-rockstar-studio-terbaik.jpg",
+          "source_slug": "gta-6-raih-9-trofi-platinum-playstation-blog-game-of-the-year-2026-rockstar-studio-terbaik",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
         }
