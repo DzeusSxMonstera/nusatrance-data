@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:43:29",
+  "generated": "2026-12-19T16:01:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10171,6 +10171,19 @@
           "source_slug": "gta-6-raih-9-trofi-platinum-playstation-blog-game-of-the-year-2026-rockstar-studio-terbaik",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
+        }
+      ]
+    },
+    "tkp kerja sama": {
+      "aliases": [
+        "tkp kerja sama"
+      ],
+      "images": [
+        {
+          "file": "img/pool/contoh-soal-latihan-tkp-kerja-sama-dan-pembahasannya.jpg",
+          "source_slug": "contoh-soal-latihan-tkp-kerja-sama-dan-pembahasannya",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
         }
       ]
     }
