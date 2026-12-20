@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T08:00:50",
+  "generated": "2026-12-20T10:04:43",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -692,6 +692,12 @@
           "source_slug": "timnas-raih-guinness-world-records",
           "first_used": "2026-12-11",
           "last_used": "2026-12-11"
+        },
+        {
+          "file": "dota2-indonesia-juara-dunia-wec-2026.jpg",
+          "source_slug": "dota2-indonesia-juara-dunia-wec-2026",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
         }
       ]
     },
@@ -988,6 +994,12 @@
         {
           "file": "banjir-jakarta-8-rt-sabtu-malam.jpg",
           "source_slug": "banjir-jakarta-8-rt-sabtu-malam",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        },
+        {
+          "file": "banjir-lima-puluh-kota-solok.jpg",
+          "source_slug": "banjir-lima-puluh-kota-solok",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
         }
@@ -13926,6 +13938,46 @@
     "bmkg-21-provinsi-siaga-minggu": {
       "file": "bmkg-21-provinsi-siaga-minggu.jpg",
       "title": "BMKG: 21 Provinsi Siaga Hujan Lebat Minggu Ini, Jakarta-Jabar-Jatim Awas Senin",
+      "first_used": "2026-12-20"
+    },
+    "dota2-indonesia-juara-dunia-wec-2026": {
+      "file": "dota2-indonesia-juara-dunia-wec-2026.jpg",
+      "title": "Timnas Dota 2 Indonesia Juara Dunia IESF WEC 2026, Bungkam Belarusia 2-0",
+      "first_used": "2026-12-20"
+    },
+    "hijrah-masud-tersangka-korupsi-alkes": {
+      "file": "hijrah-masud-tersangka-korupsi-alkes.jpg",
+      "title": "Adik Gubernur Kaltim Hijrah Mas'ud Tersangka Korupsi Alkes Rp150 Miliar",
+      "first_used": "2026-12-20"
+    },
+    "amran-hoaks-papua-67-tewas": {
+      "file": "amran-hoaks-papua-67-tewas.jpg",
+      "title": "Wapres Amran: Hoaks Papua Tewaskan 67 Orang, Polri Diminta Tindak Tegas",
+      "first_used": "2026-12-20"
+    },
+    "video-kapolri-copot-kalung-akpol": {
+      "file": "video-kapolri-copot-kalung-akpol.jpg",
+      "title": "Video Kapolri Copot Kalung Perwira Akpol Viral, Akpol Sebut Tindakan Korektif",
+      "first_used": "2026-12-20"
+    },
+    "bos-net89-divonis-15-tahun": {
+      "file": "bos-net89-divonis-15-tahun.jpg",
+      "title": "Dua Bos Robot Trading NET89 Divonis 15 Tahun In Absentia, Aset Rp1,5 Triliun Disita",
+      "first_used": "2026-12-20"
+    },
+    "as-blacklist-dua-perusahaan-cip-ai": {
+      "file": "as-blacklist-dua-perusahaan-cip-ai.jpg",
+      "title": "AS Masukkan 2 Perusahaan Indonesia ke Entity List soal Risiko Pengalihan Cip AI",
+      "first_used": "2026-12-20"
+    },
+    "banjir-lima-puluh-kota-solok": {
+      "file": "banjir-lima-puluh-kota-solok.jpg",
+      "title": "Banjir 1-1,5 Meter Rendam Lima Puluh Kota dan Solok Selatan, SAR Evakuasi Warga",
+      "first_used": "2026-12-20"
+    },
+    "perijove-belum-terdeteksi-indonesia": {
+      "file": "perijove-belum-terdeteksi-indonesia.jpg",
+      "title": "Kemenkes: Subvarian Covid-19 PJ.2.1 Perijove Belum Terdeteksi di Indonesia",
       "first_used": "2026-12-20"
     }
   }
