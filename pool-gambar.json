@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:04:43",
+  "generated": "2026-12-20T12:43:18",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10283,6 +10283,19 @@
         {
           "file": "img/pool/cara-membuat-bank-soal-latihan-sendiri-dari-materi-resmi.jpg",
           "source_slug": "cara-membuat-bank-soal-latihan-sendiri-dari-materi-resmi",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        }
+      ]
+    },
+    "nexus mods gta 6 pc": {
+      "aliases": [
+        "nexus mods gta 6 pc"
+      ],
+      "images": [
+        {
+          "file": "img/pool/nexus-mods-buka-hub-gta-6-vortex-modathon-menunggu-versi-pc-resmi.jpg",
+          "source_slug": "nexus-mods-buka-hub-gta-6-vortex-modathon-menunggu-versi-pc-resmi",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
         }
