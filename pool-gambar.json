@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T00:01:18",
+  "generated": "2026-12-20T08:00:50",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10258,6 +10258,19 @@
         {
           "file": "simulasi-mini-skd-20-soal-latihan-dengan-waktu.jpg",
           "source_slug": "simulasi-mini-skd-20-soal-latihan-dengan-waktu",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        }
+      ]
+    },
+    "bank soal latihan cpns": {
+      "aliases": [
+        "bank soal latihan cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-membuat-bank-soal-latihan-sendiri-dari-materi-resmi.jpg",
+          "source_slug": "cara-membuat-bank-soal-latihan-sendiri-dari-materi-resmi",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
         }
