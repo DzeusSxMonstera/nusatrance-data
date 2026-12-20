@@ -1,182 +1,192 @@
 {
   "edition": {
-    "date": "Minggu, 20 Desember 2026",
-    "label": "Edisi Malam"
+    "date": "Senin, 21 Desember 2026",
+    "label": "Edisi Pagi"
   },
   "ticker": [
-    "Timnas Dota 2 Indonesia Juara Dunia IESF WEC 2026, Bungkam Belarusia 2-0",
-    "Adik Gubernur Kaltim Hijrah Mas'ud Tersangka Korupsi Alkes Rp150 Miliar",
-    "Wapres Amran: Hoaks Papua Tewaskan 67 Orang, Polri Diminta Tindak Tegas",
-    "Video Kapolri Copot Kalung Perwira Akpol Viral, Akpol Sebut Tindakan Korektif",
-    "Dua Bos Robot Trading NET89 Divonis 15 Tahun In Absentia, Aset Rp1,5 Triliun Disita",
-    "AS Masukkan 2 Perusahaan Indonesia ke Entity List soal Risiko Pengalihan Cip AI",
-    "Banjir 1-1,5 Meter Rendam Lima Puluh Kota dan Solok Selatan, SAR Evakuasi Warga",
-    "Kemenkes: Subvarian Covid-19 PJ.2.1 Perijove Belum Terdeteksi di Indonesia"
+    "Persib Comeback Dramatis 6-3 atas Arema di Kanjuruhan",
+    "MLBB Putra Tekuk Myanmar 3-1, Indonesia Juara Umum IESF WEC 2026",
+    "Jelang Vonis Kuota Haji Yaqut 22 Desember, Dituntut 7,5 Tahun",
+    "Perahu Karam di Sungai Kayan Bulungan, 2 Tewas dan 4 Hilang",
+    "BNPB: Banjir dan Cuaca Ekstrem di Enam Daerah, Balita Dompu Meninggal",
+    "Pemerintah Siapkan Program Khusus Kelas Menengah Desil 5-8 pada 2027",
+    "Danantara-Palo Alto Networks USD100 Juta untuk Siber, Cloud, dan AI",
+    "Avengers Doomsday Tembus 3,68 Juta Penonton, 3726 MDPL Bertahan"
   ],
   "headlines": [
     {
-      "slug": "dota2-indonesia-juara-dunia-wec-2026",
+      "slug": "persib-comeback-arema-6-3",
       "cat": "Olahraga",
-      "title": "Timnas Dota 2 Indonesia Juara Dunia IESF WEC 2026, Bungkam Belarusia 2-0",
-      "excerpt": "Emas kedua Indonesia di ICE BSD.",
+      "title": "Persib Comeback Dramatis 6-3 atas Arema di Kanjuruhan",
+      "excerpt": "Tertinggal 2-3, empat gol pengujung laga.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dota2-indonesia-juara-dunia-wec-2026.jpg",
-      "alt": "Tim esports Indonesia angkat trofi di arena",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-comeback-arema-6-3.jpg",
+      "alt": "Suporter biru merayakan gol di stadion",
       "score": 9,
       "body": [
-        "Tim nasional Dota 2 Indonesia menutup akhir pekan dengan gelar juara dunia pada ajang IESF World Esports Championship 2026. Pada partai grand final yang digelar Minggu, 20 Desember 2026, di ICE BSD City, Banten, Indonesia mengalahkan Belarusia dengan skor telak 2-0. Format pertandingan best of three membuat kemenangan dua gim langsung sudah cukup untuk mengunci trofi, tanpa perlu gim penentuan. Hasil ini menjadi emas kedua Indonesia pada WEC26, setelah sebelumnya tim Mobile Legends putri lebih dulu menyumbang emas.",
-        "Jalannya final menunjukkan Indonesia tidak sekadar menang, tetapi juga mengendalikan tempo sejak awal. Pada gim pertama, Indonesia unggul 25-18 dalam waktu 40 menit 46 detik, dengan keunggulan net worth mencapai 26,8 ribu gold. Gim kedua berlangsung lebih lama dan sempat ketat, termasuk ketika kedudukan kill imbang 14-14 pada menit ke-28. Namun Indonesia kemudian menjauh dan menutup gim kedua dengan skor 32-22 dalam 47 menit 8 detik, dengan keunggulan net worth 29,5 ribu gold.",
-        "Kemenangan ini diraih oleh lima pemain dengan peran yang saling melengkapi. Jikroy bermain sebagai carry, Mikoto mengisi posisi mid, dan Fbz menjadi offlane. Jhocam berperan sebagai soft support, sedangkan Whitemon, yang bernama lengkap Matthew Filemon, menjadi hard support sekaligus kapten tim. Tiga nama di antaranya, yakni Mikoto, Jhocam, dan Whitemon, juga merupakan bagian dari tim Indonesia yang menjadi juara pada edisi 2022 di Bali. Pengalaman juara dunia sebelumnya itu disebut menjadi modal berharga ketika tekanan final meningkat.",
-        "Jalan Indonesia menuju trofi juga tidak selalu mulus. Pada fase grup, satu-satunya kekalahan Indonesia datang dari Makedonia Utara. Kekalahan itu kemudian dibalas pada babak semifinal, ketika Indonesia menang 2-0 atas lawan yang sama. Sebelumnya, pada perempat final, Indonesia menyingkirkan Argentina dengan skor 2-0. Rangkaian hasil tersebut memperlihatkan kemampuan tim memperbaiki permainan setelah kekalahan, lalu tampil lebih rapi pada fase gugur. Pelatih Muslih Wahyudi Rachman mengungkapkan para pemain tiba dari luar negeri kurang dari 24 jam sebelum turnamen dimulai, sehingga persiapan bersama disebut sangat singkat.",
-        "Dari sisi hadiah, juara nomor Dota 2 menerima 45.000 dolar AS, yang dalam laporan disebut setara sekitar Rp828 juta. Total hadiah nomor Dota 2 pada kejuaraan ini mencapai 100.000 dolar AS dan diikuti 12 negara. Meski demikian, sorotan utama tetap tertuju pada capaian olahraga dan kebanggaan membawa nama Indonesia, apalagi gelar ini mengulang kejayaan Bali 2022.",
-        "Ke depan, gelar di ICE BSD City ini menjadi penanda bahwa Indonesia tetap diperhitungkan pada nomor Dota 2 tingkat dunia. Untuk malam ini, fakta yang tercatat jelas: Indonesia juara dunia, Belarusia dikalahkan 2-0, dan emas kedua WEC26 resmi menjadi milik tuan rumah. Prestasi tersebut layak dirayakan, sambil tetap menanti langkah tim Indonesia pada ajang berikutnya."
-      ],
-      "source": "Esports.id",
-      "sourceUrl": "https://www.esports.id/read/timnas-dota-2-indonesia-juara-dunia-iesf-wec-2026-20241"
-    },
-    {
-      "slug": "hijrah-masud-tersangka-korupsi-alkes",
-      "cat": "Hukum",
-      "title": "Adik Gubernur Kaltim Hijrah Mas'ud Tersangka Korupsi Alkes Rp150 Miliar",
-      "excerpt": "OTT Rp1 miliar, sitaan Rp4,067 miliar.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hijrah-masud-tersangka-korupsi-alkes.jpg",
-      "alt": "Penyidik bawa kotak barang bukti alkes",
-      "score": 9,
-      "body": [
-        "Kejaksaan Agung menetapkan Hijrah Mas'ud, adik Gubernur Kalimantan Timur Rudy Mas'ud, sebagai tersangka dugaan korupsi pengadaan alat kesehatan. Penetapan itu diumumkan pada Minggu, 20 Desember 2026, oleh Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus, Saiful Bahri Siregar, di Jakarta Selatan. Hijrah yang berinisial HMSD disebut berstatus swasta. Ia tidak ditetapkan sendirian, karena penyidik juga menetapkan GST, pejabat pengadaan Dinas Kesehatan Kalimantan Timur, serta KHR alias Iing yang juga berstatus swasta. Ketiga penetapan tersangka dilakukan pada Sabtu, 19 Desember 2026.",
-        "Perkara ini berawal dari operasi tangkap tangan pada Jumat, 18 Desember 2026. Dalam operasi tersebut, penyidik menemukan penyerahan uang Rp1 miliar dari vendor alat kesehatan Dinas Kesehatan Kalimantan Timur. Temuan awal itu kemudian dikembangkan menjadi penyidikan yang lebih luas. Nilai perkara disebut mencapai Rp150 miliar, terkait sarana dan prasarana Rumah Sakit Abdul Wahab Sjahranie pada 2026, dengan tahun anggaran 2025 sampai 2026.",
-        "Menurut Kejaksaan Agung, Hijrah diduga meminta Kepala Dinas Kesehatan berinisial JM untuk mengakomodasi perusahaan rekomendasi melalui KHR. Perusahaan tersebut diduga diarahkan agar menjadi pemenang pengadaan. Hijrah disebut pernah menjadi anggota Tim Ahli Gubernur atau TAGUPP pada 2025, lalu dicopot pada 26 April 2026. Dugaan peran itu masih harus dibuktikan dalam proses hukum, termasuk melalui pemeriksaan saksi, dokumen pengadaan, dan alat bukti lain. Karena itu, status tersangka tidak sama dengan vonis bersalah, dan asas praduga tak bersalah tetap berlaku bagi semua pihak yang ditetapkan.",
-        "Dalam pengembangan penyidikan, Kejaksaan Agung menyita uang Rp4.067.067.850 serta sejumlah mata uang asing, antara lain ringgit, dolar Singapura, dolar Amerika Serikat, lira, dan riyal. Penyidik juga menyita empat mobil, 50 sak dokumen, dan 15 barang bukti elektronik. Sebanyak 10 orang telah diperiksa dan empat lokasi digeledah. Rangkaian penyitaan itu menunjukkan penyidik sedang menelusuri aliran uang, dokumen pengadaan, serta komunikasi yang diduga berkaitan dengan perkara.",
-        "Ketiga tersangka ditahan selama 20 hari sejak 19 Desember 2026 di Rumah Tahanan Salemba. Penahanan tersebut memberi waktu bagi penyidik untuk melengkapi berkas dan mendalami kemungkinan keterlibatan pihak lain. Hingga pengumuman disampaikan, tidak ada keterangan yang menyebut Gubernur Kalimantan Timur Rudy Mas'ud sebagai tersangka. Apabila penyidikan menemukan bukti baru, Kejaksaan Agung dapat menyampaikan perkembangan berikutnya secara resmi.",
-        "Dampak perkara ini terasa pada kepercayaan publik terhadap pengadaan alat kesehatan, karena dana yang dibahas berkaitan dengan layanan rumah sakit yang dibutuhkan masyarakat. Publik kini menunggu kejelasan mengenai perusahaan yang diduga diarahkan, mekanisme pemenangan pengadaan, serta pertanggungjawaban setiap pihak. Kelanjutan penyidikan, termasuk kemungkinan penetapan tersangka tambahan dan pelimpahan berkas ke pengadilan, akan menentukan apakah dugaan tersebut terbukti. Sampai proses itu selesai, informasi yang beredar harus dibaca dengan atribusi yang jelas dan tanpa mendahului putusan hakim."
-      ],
-      "source": "Kabar18",
-      "sourceUrl": "https://kabar18.com/kejagung-tetapkan-tiga-tersangka-korupsi-alkes-di-kalimantan-timur"
-    },
-    {
-      "slug": "amran-hoaks-papua-67-tewas",
-      "cat": "Politik",
-      "title": "Wapres Amran: Hoaks Papua Tewaskan 67 Orang, Polri Diminta Tindak Tegas",
-      "excerpt": "Data awal Polri mencatat 62 meninggal.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/amran-hoaks-papua-67-tewas.jpg",
-      "alt": "Permukiman pegunungan Papua dan posko bantuan",
-      "score": 9,
-      "body": [
-        "Wakil Presiden Andi Amran Sulaiman meminta Kepolisian Negara Republik Indonesia menindak tegas penyebar hoaks yang disebut memicu kerusuhan di Papua. Permintaan itu disampaikan Amran di kediamannya di Jakarta pada Minggu, 20 Desember 2026, sebagaimana diberitakan ANTARA pada pukul 11.55 WIB. Amran mengaku sudah berdiskusi dengan Kapolri Jenderal Polisi Suyudi Ario Seto mengenai penanganan persoalan tersebut.",
-        "Dalam pernyataannya, Amran menyebut 67 orang meninggal dunia dan puluhan ribu orang mengungsi. Angka itu perlu dibaca sebagai versi yang disampaikan Wakil Presiden. Sebagai pembanding, data Polri pada 4 dan 7 Desember 2026 mencatat 62 orang meninggal, termasuk 39 orang di Wamena, serta 69 orang luka dan 11.111 orang mengungsi. Dengan demikian terdapat selisih lima korban meninggal antara angka yang disebut Amran dan data awal Polri. Selisih tersebut belum dirinci secara resmi, sehingga jumlah korban dalam pemberitaan harus selalu disertai atribusi sumbernya dan tidak digabungkan begitu saja.",
-        "Pemicu kerusuhan, menurut penjelasan pemerintah, adalah hoaks mengenai 18 orang Papua yang disebut meninggal dalam insiden di Kendari, Sulawesi Tenggara, pada 1 sampai 2 Desember 2026. Pemerintah menyebut korban meninggal di Kendari berjumlah satu orang. Ketika kabar belum terverifikasi dibagikan berulang kali, masyarakat yang jauh dari lokasi kejadian dapat terprovokasi sebelum klarifikasi resmi sempat menjangkau mereka.",
-        "Penegakan hukum terhadap dugaan penyebaran hoaks juga sudah berjalan. Badan Reserse Kriminal Polri menetapkan JF dan RV sebagai tersangka hoaks atau konten provokatif yang terkait dengan peristiwa Kendari. Laporan lain menyebut total delapan tersangka dan dua orang dalam daftar pencarian orang per 7 Desember 2026. Penetapan tersangka tersebut masih berada dalam proses hukum, sehingga dugaan terhadap setiap orang harus dibuktikan melalui penyidikan dan peradilan. Polri diharapkan menjelaskan peran masing-masing tersangka agar publik dapat membedakan penyebar awal, pengunggah ulang, dan pihak yang diduga sengaja memprovokasi.",
-        "Amran menyatakan Papua kini aman dan damai, lalu menyebut langkah berikutnya adalah peningkatan kesejahteraan. Sebelum menyampaikan pernyataan di Jakarta, Amran juga diketahui mengunjungi Wamena pada 14 Desember 2026. Pernyataan mengenai keamanan itu menjadi sinyal pemerintah ingin menggeser fokus dari penanganan kerusuhan menuju pemulihan kehidupan warga.",
-        "Ke depan, publik menunggu dua hal sekaligus: penindakan yang tegas dan terukur terhadap penyebar hoaks, serta penjelasan resmi yang menyatukan data korban. Apabila angka 67 versi Amran dan angka 62 versi data awal Polri belum dijelaskan selisihnya, ruang spekulasi akan tetap terbuka. Pemerintah dan Polri perlu menyampaikan pembaruan data secara berkala, termasuk identitas wilayah terdampak dan jumlah pengungsi terbaru. Dengan data yang jernih dan proses hukum yang transparan, kepercayaan masyarakat dapat dipulihkan dan kerusuhan serupa diharapkan tidak terulang."
-      ],
-      "source": "Harian.id",
-      "sourceUrl": "https://www.harian.id/article/wapres-amran-polri-tindak-tegas-penyebar-hoaks-papua-2026"
-    },
-    {
-      "slug": "video-kapolri-copot-kalung-akpol",
-      "cat": "Peristiwa",
-      "title": "Video Kapolri Copot Kalung Perwira Akpol Viral, Akpol Sebut Tindakan Korektif",
-      "excerpt": "Lokasi dan tanggal diperselisihkan antarmedia.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/video-kapolri-copot-kalung-akpol.jpg",
-      "alt": "Upacara taruna akademi kepolisian",
-      "score": 8,
-      "body": [
-        "Sebuah video yang memperlihatkan Kapolri Jenderal Polisi Suyudi Ario Seto menarik kalung seorang perwira remaja atau siswa Akademi Kepolisian hingga terlepas menjadi viral di media sosial. Rekaman itu beredar di TikTok, Instagram, X, dan Facebook sejak Sabtu, 19 Desember 2026. Sejumlah laporan menyebut kalung tersebut kemudian dilempar ke arah wajah atau perwira yang bersangkutan. Video itu dilaporkan ditonton jutaan kali dan memicu perdebatan publik mengenai batas antara pembinaan disiplin dan perlakuan yang dinilai berlebihan terhadap calon perwira.",
-        "Kepolisian memberikan klarifikasi melalui Gubernur Akademi Kepolisian, Inspektur Jenderal Polisi R. Yoseph Wihastono Yoga Pranoto. Keterangan yang disampaikan melalui Divisi Hubungan Masyarakat Polri pada Sabtu, 19 Desember 2026, dan diterbitkan ulang Tribratanews pada 20 Desember 2026 pukul 13.43, menyebut tindakan Kapolri sebagai corrective action atau tindakan korektif. Menurut Gubernur Akpol, tindakan itu merupakan bagian dari pembinaan kedisiplinan dan karakter, bukan arogansi. Penjelasan tersebut menjadi posisi resmi institusi mengenai rekaman yang beredar luas.",
-        "Dasar aturan yang dirujuk dalam klarifikasi antara lain Keputusan Gubernur Akpol KEP/163/VII/2025. Selain itu, Peraturan Kapolri Nomor 6 Tahun 2018 disebut melarang penggunaan perhiasan tambahan ketika berseragam. Dengan rujukan itu, kepolisian menilai kalung yang dikenakan perwira remaja tersebut merupakan pelanggaran ketentuan penampilan dan disiplin. Bagi institusi pendidikan kepolisian, keseragaman dan kepatuhan terhadap aturan seragam memang menjadi bagian dari pembentukan karakter. Meski demikian, cara penegakan aturan tetap menjadi sorotan karena terjadi di depan umum dan terekam kamera.",
-        "Sejumlah detail peristiwa masih diperselisihkan antarmedia. Ada laporan yang menyebut kejadian berlangsung di Gedung Utaryo Sespim Lemdiklat Polri, Lembang, pada Rabu, 16 Desember 2026. Laporan lain menyebut peristiwa itu terjadi saat kunjungan ke Akademi Kepolisian di Semarang pada Jumat, 18 Desember 2026. Perbedaan lokasi dan tanggal tersebut belum diselesaikan dengan pengumuman resmi yang rinci. Karena itu, pemberitaan yang bertanggung jawab harus menyebut kedua versi sebagai keterangan yang diperselisihkan, bukan memilih salah satu seolah sudah pasti.",
-        "Polri juga belum mengumumkan nama perwira yang kalungnya dilepas maupun sanksi lanjutan dari Divisi Profesi dan Pengamanan. Ketiadaan keterangan itu membuat publik belum mengetahui apakah pembinaan berhenti pada tindakan korektif di tempat atau berlanjut menjadi pemeriksaan disiplin. Di sisi lain, identitas perwira remaja tidak harus dibuka secara berlebihan, mengingat proses pembinaan internal dan hak yang bersangkutan. Yang lebih dibutuhkan publik adalah penjelasan mengenai prosedur, batas tindakan korektif, dan mekanisme pengawasan agar penegakan disiplin tidak menimbulkan tafsir yang merugikan institusi.",
-        "Peristiwa ini menunjukkan tantangan kepolisian pada era media sosial, ketika tindakan internal dapat menyebar dalam hitungan jam dan dinilai masyarakat luas. Klarifikasi resmi sudah disampaikan, tetapi perbedaan keterangan mengenai lokasi dan tanggal masih menyisakan pertanyaan. Kelanjutan yang ditunggu adalah penjelasan kronologi yang konsisten serta kepastian mengenai tindak lanjut pembinaan. Dengan keterangan yang lengkap, publik dapat menilai peristiwa ini berdasarkan fakta dan aturan, bukan hanya potongan video yang beredar tanpa konteks utuh."
-      ],
-      "source": "Tribratanews",
-      "sourceUrl": "https://tribratanews.polri.go.id/article/gubernur-akpol-kapolri-tegas-terhadap-pelanggaran-disiplin-calon-perwira"
-    },
-    {
-      "slug": "bos-net89-divonis-15-tahun",
-      "cat": "Hukum",
-      "title": "Dua Bos Robot Trading NET89 Divonis 15 Tahun In Absentia, Aset Rp1,5 Triliun Disita",
-      "excerpt": "7.871 korban, red notice Interpol.",
-      "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bos-net89-divonis-15-tahun.jpg",
-      "alt": "Palu hakim dan grafik robot trading",
-      "score": 8,
-      "body": [
-        "Dua pimpinan PT Simbiotik Multitalenta Indonesia (SMI), perusahaan di balik robot trading NET89, dijatuhi hukuman 15 tahun penjara oleh Pengadilan Negeri Jakarta Barat. Keduanya adalah Andreas Andreyanto selaku CEO dan Lauw Swan Hie Samuel selaku direktur. Vonis itu dijatuhkan tanpa kehadiran terdakwa atau in absentia karena keduanya masih buron. Keterangan tersebut disampaikan Direktur Tindak Pidana Ekonomi Khusus Bareskrim Polri Brigjen Pol Suhasto pada Minggu, 20 Desember 2026.",
-        "Menurut Suhasto, vonis 15 tahun penjara disertai denda Rp5 miliar itu tertuang dalam Putusan Nomor 40 tertanggal 9 Juli 2026. Andreas dan Lauw Swan Hie Samuel hingga kini belum tertangkap dan telah masuk daftar red notice Interpol. Artinya, pencarian terhadap keduanya tidak hanya dilakukan di dalam negeri, tetapi juga melalui jaringan kepolisian internasional. Meski begitu, belum ada keterangan resmi mengenai keberadaan terakhir kedua buronan tersebut.",
-        "Perkara NET89 tidak hanya menyeret dua nama itu. Total ada 14 terdakwa perseorangan yang telah divonis Pengadilan Negeri Jakarta Barat. Terdakwa lain menerima hukuman yang lebih ringan, berkisar dari dua tahun lebih hingga enam tahun delapan bulan penjara. Salah satunya Rusdi yang divonis enam tahun delapan bulan. Perbedaan hukuman itu menunjukkan majelis hakim menilai peran tiap terdakwa tidak sama dalam perkara robot trading tersebut.",
-        "Di sisi pemulihan kerugian, penyidik menyita aset senilai sekitar Rp1,5 triliun. Aset itu terdiri atas uang tunai Rp57 miliar, 11 kendaraan, mesin mining milik PT Cipta Aset Digital, serta 35 bidang tanah dan bangunan yang tersebar di 10 provinsi. Nilai tersebut dihitung memakai harga tiga tahun lalu, sehingga nilai riilnya saat ini disebut bisa melampaui Rp1,5 triliun. Angka sitaan itu setara dengan kerugian korban yang terverifikasi.",
-        "Lembaga Perlindungan Saksi dan Korban atau LPSK memverifikasi 7.871 korban dengan total kerugian sekitar Rp1,5 triliun. Aset sitaan nantinya dapat dilelang untuk kepentingan para korban setelah putusan berkekuatan hukum tetap atau inkracht. Prosesnya masih berlanjut karena korporasi PT SMI juga diproses hukum. Berkas korporasi dinyatakan lengkap atau P21 pada 1 Desember, dilanjutkan Tahap II pada 10 Desember, dan aset sitaan diserahkan kepada Kejaksaan Agung pada 15 Desember 2026.",
-        "Bagi ribuan korban, vonis terhadap dua bos NET89 adalah kepastian hukum yang penting, tetapi belum berarti uang mereka segera kembali. Dua hal masih menentukan kelanjutannya, yakni penangkapan kedua buronan dan selesainya proses hukum hingga inkracht agar lelang aset bisa dilakukan. Publik kini menunggu apakah nilai aset yang disita benar-benar cukup menutup kerugian 7.871 korban yang telah terverifikasi LPSK."
+        "Persib Bandung memenangi laga dramatis sembilan gol dengan skor 6-3 atas tuan rumah Arema FC pada pekan ke-15 BRI Super League 2026/2027 di Stadion Kanjuruhan, Kabupaten Malang, Minggu, 20 Desember 2026. Pertandingan yang disaksikan 18.095 penonton menurut catatan I.League yang dikutip ANTARA itu berjalan terbuka sejak awal. Persib bahkan masih tertinggal 2-3 hingga menit ke-81 sebelum membalikkan keadaan secara meyakinkan pada pengujung laga.",
+        "Arema membuka keunggulan cepat melalui Matheus Blade pada menit ke-4. Persib menyamakan kedudukan lewat Luka Menalo pada menit ke-16, tetapi tuan rumah kembali memimpin setelah Careca mencetak gol dari titik penalti pada menit ke-21. Menjelang turun minum, Mariano Peralta membuat skor imbang 2-2 pada menit ke-44. Babak pertama pun berakhir dengan kedua tim sama kuat dan pertandingan masih sangat terbuka untuk segala kemungkinan.",
+        "Memasuki babak kedua, Arema kembali unggul melalui gol kedua Careca pada menit ke-72. Skor 3-2 bertahan hingga sepuluh menit terakhir, sebelum Persib mencetak empat gol beruntun yang mengubah jalannya pertandingan. Adam Alis menyamakan kedudukan pada menit ke-82, lalu Balsa Sekulic membawa Persib berbalik unggul pada menit ke-86. Berguinho menambah gol pada menit ke-89, dan Sekulic menutup pesta gol tim tamu pada menit ke-90+4.",
+        "Kemenangan ini menjadi kemenangan ketiga beruntun Persib sekaligus mengangkat mereka ke peringkat keempat klasemen sementara dengan 28 poin dari 14 pertandingan. Sebaliknya, Arema tertahan di peringkat ke-11 dengan 18 poin dari 15 laga. Hasil tersebut menunjukkan ketajaman lini serang Persib pada momen penentuan, tetapi juga menyoroti rapuhnya pertahanan Arema yang kebobolan empat gol hanya dalam kurun sekitar dua belas menit terakhir pertandingan.",
+        "Bagi Persib, tambahan tiga poin menjaga mereka tetap berada di papan atas dan memberi modal kepercayaan diri untuk pertandingan berikutnya. Bagi Arema, kekalahan di kandang sendiri menjadi bahan evaluasi serius, terutama soal konsentrasi dan pengelolaan keunggulan pada menit-menit akhir. Satu sumber awal sempat menulis skor 5-3, namun laporan ANTARA, Skor, dan Sportradar sama-sama mencatat hasil akhir 6-3 untuk kemenangan Persib Bandung. Kemenangan tandang dengan skor besar ini juga memperkuat posisi Persib dalam persaingan papan atas Super League musim ini."
       ],
       "source": "Lapor.co.id",
-      "sourceUrl": "https://lapor.co.id/berita/divonis-15-tahun-penjara-2-bos-robot-trading-net89-diburu-interpol"
+      "sourceUrl": "https://lapor.co.id/berita/drama-sembilan-gol-persib-bangkit-dan-hajar-arema-6-3"
     },
     {
-      "slug": "as-blacklist-dua-perusahaan-cip-ai",
-      "cat": "Teknologi",
-      "title": "AS Masukkan 2 Perusahaan Indonesia ke Entity List soal Risiko Pengalihan Cip AI",
-      "excerpt": "Megaspeed dan Novagate, efektif 18 Desember.",
+      "slug": "mlbb-putra-juara-umum-wec-2026",
+      "cat": "Olahraga",
+      "title": "MLBB Putra Tekuk Myanmar 3-1, Indonesia Juara Umum IESF WEC 2026",
+      "excerpt": "3 emas 1 perunggu, gelar ketiga.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/as-blacklist-dua-perusahaan-cip-ai.jpg",
-      "alt": "Cip AI dan server pusat data",
-      "score": 8,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putra-juara-umum-wec-2026.jpg",
+      "alt": "Tim esports angkat trofi di arena",
+      "score": 9,
       "body": [
-        "Pemerintah Amerika Serikat memasukkan dua perusahaan yang beroperasi di Indonesia ke dalam Entity List, daftar hitam ekspor yang dikelola Bureau of Industry and Security atau BIS Departemen Perdagangan AS. Kedua perusahaan itu adalah PT Megaspeed International Indonesia dan PT Novagate Cloud Indonesia. Kebijakan tersebut berlaku efektif Jumat, 18 Desember 2026, sebagai bagian dari penambahan 47 entitas dari 12 negara dan wilayah ke daftar yang sama.",
-        "Alasan pencantuman kedua perusahaan Indonesia itu, menurut dokumen AS, adalah adanya risiko signifikan keterlibatan dalam pengalihan komoditas komputasi canggih kepada pengguna akhir yang menjadi perhatian Amerika Serikat. Risiko itu termasuk penyediaan komputasi dalam volume besar kepada pengguna jarak jauh. Penting dicatat, penilaian tersebut adalah penilaian risiko menurut pemerintah AS, bukan vonis pengadilan yang menyatakan kedua perusahaan terbukti menyelundupkan cip kecerdasan buatan.",
-        "Dokumen Federal Register bernomor 2026-26009 menjadi dasar kebijakan ini, dengan publikasi formal dijadwalkan pada 22 Desember 2026. Dalam dokumen itu, Novagate Indonesia dicantumkan bersama induknya di Singapura serta afiliasi di Brasil, Prancis, Malaysia, dan Thailand. Dokumen tersebut tidak menyatakan Megaspeed dan Novagate berada dalam satu grup yang sama. Alamat unit Indonesia kedua perusahaan dilaporkan berada di Bekasi dan Jakarta Selatan.",
-        "Akibat pencantuman ke Entity List cukup berat bagi kegiatan usaha. Setiap ekspor, re-ekspor, atau transfer barang dan teknologi yang tunduk pada aturan ekspor AS, termasuk cip AI dan server, kini wajib mengantongi lisensi khusus. Permohonan lisensi itu dinilai dengan prinsip presumption of denial, yang berarti pada dasarnya cenderung ditolak. Pengiriman yang sudah dalam perjalanan pada 18 Desember masih boleh dituntaskan hingga 19 Januari 2027.",
-        "Menanggapi pencantuman itu, Megaspeed menyatakan bisnisnya berjalan secara sah. Di sisi lain, penyelidikan bersama AS dan Singapura sejak 2024 mengenai dugaan pengalihan cip Nvidia ke China masih berstatus dugaan dan belum menghasilkan putusan. Karena itu, publik perlu membedakan antara langkah administratif berupa pembatasan ekspor dan pembuktian pidana atas dugaan pengalihan teknologi tersebut.",
-        "Dampak langsung kebijakan ini adalah menyempitnya akses kedua perusahaan terhadap teknologi komputasi canggih asal AS. Dampak yang lebih luas, kasus ini menunjukkan Indonesia ikut terseret dalam pengawasan ketat perdagangan cip AI global. Kelanjutannya bergantung pada apakah kedua perusahaan mengajukan keberatan atau permohonan lisensi, serta bagaimana hasil penyelidikan dugaan pengalihan cip yang masih berjalan itu."
+        "Tim nasional Mobile Legends: Bang Bang putra Indonesia menjuarai IESF World Esports Championship 2026 setelah mengalahkan Myanmar dengan skor 3-1 pada grand final di ICE BSD City, Banten, Minggu, 20 Desember 2026. Kemenangan tersebut melengkapi rangkaian prestasi Indonesia pada kejuaraan dunia esports edisi ke-18 yang berlangsung sejak 15 Desember. Indonesia akhirnya keluar sebagai juara umum dengan raihan tiga medali emas dan satu perunggu dari tujuh nomor yang dipertandingkan.",
+        "Roster MLBB putra Indonesia diperkuat Aran, Kevin, Drichel, Jull, dan Lyoni. Mereka menutup final melawan Myanmar dengan kemenangan 3-1, memastikan medali emas ketiga bagi kontingen Indonesia. Hasil itu sekaligus menegaskan konsistensi Indonesia pada nomor Mobile Legends, karena tim putri sebelumnya juga meraih emas setelah mengalahkan Mesir dengan skor 3-2 pada final Jumat, 18 Desember 2026.",
+        "Selain dua emas dari MLBB putra dan putri, Indonesia meraih emas dari nomor Dota 2 serta perunggu dari PUBG Mobile. Kombinasi tiga emas dan satu perunggu menempatkan Indonesia di puncak perolehan medali dan mengantar gelar juara umum. Pencapaian ini menjadi gelar juara umum ketiga bagi Indonesia pada ajang tersebut, setelah sebelumnya diraih pada 2022 dan 2024, sehingga keberhasilan tahun ini melanjutkan tradisi kuat esports Indonesia di level dunia.",
+        "Keberhasilan di kandang sendiri memberi arti lebih karena diraih di hadapan publik Indonesia di ICE BSD City. Tujuh nomor yang dipertandingkan selama 15 sampai 20 Desember mempertemukan tim-tim terbaik dunia, dan Indonesia mampu menjaga performa pada nomor-nomor andalannya. Sapu bersih gelar MLBB putra dan putri menjadi sorotan utama, sementara emas Dota 2 dan perunggu PUBG Mobile memperlihatkan kedalaman kekuatan kontingen pada lebih dari satu gim.",
+        "Gelar juara umum ini menjadi modal penting bagi pembinaan esports nasional, terutama dalam menjaga regenerasi atlet dan daya saing pada kejuaraan berikutnya. Para pemain yang tampil di final telah membuktikan kemampuan mereka di panggung dunia, dan prestasi kolektif kontingen memberi sinyal bahwa Indonesia tetap menjadi kekuatan utama esports global. Tantangan berikutnya adalah mempertahankan konsistensi tersebut ketika kejuaraan digelar di luar negeri dengan tekanan yang berbeda."
       ],
-      "source": "MediaFakta",
-      "sourceUrl": "https://www.mediafakta.id/as-masukkan-2-perusahaan-di-indonesia-ke-daftar-hitam-ekspor-terkait-kasus-cip-ai/"
+      "source": "Esports.id",
+      "sourceUrl": "https://www.esports.id/read/indonesia-juara-umum-iesf-wec-2026-ketiga-kalinya-dalam-empat-tahun-20249"
     },
     {
-      "slug": "banjir-lima-puluh-kota-solok",
+      "slug": "vonis-yaqut-kuota-haji-22-desember",
+      "cat": "Hukum",
+      "title": "Jelang Vonis Kuota Haji Yaqut 22 Desember, Dituntut 7,5 Tahun",
+      "excerpt": "Dugaan kerugian negara Rp622 miliar menurut BPK.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/vonis-yaqut-kuota-haji-22-desember.jpg",
+      "alt": "Gedung pengadilan dan palu hakim",
+      "score": 9,
+      "body": [
+        "Perkara dugaan korupsi kuota haji yang menjerat mantan Menteri Agama Yaqut Cholil Qoumas memasuki tahap penentuan. Majelis hakim Pengadilan Tindak Pidana Korupsi Jakarta Pusat dijadwalkan membacakan putusan pada Selasa, 22 Desember 2026. Menjelang vonis, Komisi Pemberantasan Korupsi dan penasihat hukum terdakwa menyampaikan sikap masing-masing. KPK menyatakan yakin majelis hakim menilai bukti secara objektif, sedangkan kubu Yaqut meminta putusan bebas dari tekanan publik maupun politik.",
+        "Pernyataan KPK disampaikan Juru Bicara KPK Budi Prasetyo pada Minggu, 20 Desember 2026. Di pihak lain, penasihat hukum Arie Nobelta Kaban dalam keterangan tertulis pada hari yang sama meminta hakim mengesampingkan tekanan publik dan politik dalam memutus perkara. Dua pernyataan itu menunjukkan kedua pihak sama-sama menaruh perhatian pada independensi majelis hakim menjelang pembacaan putusan yang dinanti publik.",
+        "Dalam tuntutannya, jaksa meminta majelis hakim menjatuhkan hukuman 7,5 tahun penjara kepada Yaqut, ditambah denda Rp300 juta subsider 100 hari kurungan. Tuntutan tersebut berkaitan dengan dugaan kerugian negara sebesar Rp622.090.207.166,41 sebagaimana dicatat dalam laporan pemeriksaan investigatif Badan Pemeriksa Keuangan. Angka itu merupakan dugaan kerugian negara menurut BPK dan menjadi salah satu dasar penting dalam proses persidangan perkara kuota haji ini.",
+        "Kubu Yaqut mempersoalkan sejumlah hal dalam dakwaan, termasuk dugaan penerimaan fee sebesar US$271.500 yang didakwakan kepadanya. Dalam pembelaannya pada 7 Desember, Yaqut membantah melakukan korupsi menurut laporan yang beredar. Perbedaan pandangan antara penuntut dan pembela tersebut kini berada di tangan majelis hakim, yang akan menilai seluruh bukti dan keterangan yang telah disampaikan selama persidangan sebelum menjatuhkan putusan.",
+        "Putusan pada 22 Desember akan menjadi penentu nasib hukum Yaqut sekaligus babak penting penanganan perkara kuota haji. Apabila majelis hakim sejalan dengan tuntutan jaksa, hukuman penjara dan denda akan menanti terdakwa. Sebaliknya, apabila majelis menilai bukti tidak cukup atau menerima argumen pembelaan, hasil putusan dapat berbeda dari tuntutan. Apa pun hasilnya, vonis ini diperkirakan menyita perhatian luas karena menyangkut pengelolaan kuota haji dan dugaan kerugian negara dalam jumlah besar. Sidang pembacaan putusan pada Selasa mendatang karena itu menjadi momen yang ditunggu, baik oleh pihak yang menuntut maupun pihak yang membela terdakwa dalam perkara ini."
+      ],
+      "source": "NewsHive",
+      "sourceUrl": "https://www.newshive.id/read/hukum/kpk-yakin-hakim-cermati-perkara-kuota-haji"
+    },
+    {
+      "slug": "perahu-karam-sungai-kayan-bulungan",
+      "cat": "Peristiwa",
+      "title": "Perahu Karam di Sungai Kayan Bulungan, 2 Tewas dan 4 Hilang",
+      "excerpt": "21 orang di kapal, 15 selamat.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perahu-karam-sungai-kayan-bulungan.jpg",
+      "alt": "Perahu penyeberangan dan tim SAR di sungai Kalimantan",
+      "score": 9,
+      "body": [
+        "Sebuah perahu penyeberangan yang membawa 21 orang karam di Dermaga Long Bia, Kecamatan Peso, Kabupaten Bulungan, Kalimantan Utara, Minggu, 20 Desember 2026, sekitar pukul 14.00 WITA. Perahu tersebut sedang menyeberang dari Long Bia menuju Long Peso ketika kecelakaan terjadi. Hingga Minggu malam, 15 orang dilaporkan selamat, dua orang meninggal dunia, dan empat orang lainnya masih dalam pencarian tim SAR gabungan.",
+        "Kepala Kantor SAR Tarakan Syahril pada Minggu malam mengatakan air masuk melalui bagian haluan perahu, lalu kapal karam. Keterangan awal itu menjadi dasar penjelasan mengenai kronologi kejadian, sementara penyebab pasti masuknya air ke haluan belum dirinci lebih lanjut dalam laporan yang tersedia. Peristiwa ini terjadi di perairan sungai yang menjadi jalur penyeberangan warga setempat, sehingga keselamatan angkutan sungai kembali menjadi sorotan.",
+        "Tim SAR gabungan melakukan pencarian terhadap empat korban yang belum ditemukan hingga pukul 22.00 WITA pada Minggu malam, tetapi belum membuahkan hasil. Operasi pencarian kemudian dihentikan sementara pada malam hari dan dijadwalkan dilanjutkan pada Senin, 21 Desember 2026, mulai pukul 06.30 WITA. Penghentian sementara pada malam hari dilakukan setelah pencarian sejak sore tidak menemukan tanda-tanda keberadaan para korban yang hilang.",
+        "Dari total 21 orang di atas perahu, 15 orang berhasil selamat, dua orang ditemukan meninggal dunia, dan empat orang masih dicari. Angka tersebut disampaikan berdasarkan data sementara dari pihak SAR pada Minggu malam dan dapat berubah mengikuti perkembangan pencarian pada Senin pagi. Keluarga korban dan warga setempat menanti kabar lanjutan dari tim gabungan yang kembali menyisir lokasi kejadian di sekitar Dermaga Long Bia dan jalur penyeberangan menuju Long Peso.",
+        "Kecelakaan ini menambah daftar peristiwa karamnya angkutan penyeberangan sungai di daerah dan mengingatkan pentingnya keselamatan pelayaran rakyat, termasuk kondisi perahu dan kesiapan menghadapi keadaan darurat di perairan. Fokus utama petugas saat ini adalah menemukan empat korban yang masih hilang. Hasil pencarian Senin pagi serta keterangan resmi lanjutan dari Kantor SAR Tarakan akan menentukan perkembangan berikutnya, termasuk kepastian jumlah korban dan penjelasan lebih lengkap mengenai penyebab karamnya perahu. Warga di sekitar lokasi penyeberangan juga berharap seluruh korban yang belum ditemukan dapat segera diketahui keberadaannya oleh tim pencari gabungan."
+      ],
+      "source": "Scrollink Media",
+      "sourceUrl": "https://m.scrollinkmedia.com/id/news/detail/22901978"
+    },
+    {
+      "slug": "banjir-cuaca-ekstrem-enam-daerah-bnpb",
       "cat": "Bencana",
-      "title": "Banjir 1-1,5 Meter Rendam Lima Puluh Kota dan Solok Selatan, SAR Evakuasi Warga",
-      "excerpt": "200 rumah terdampak, 19 warga dievakuasi.",
+      "title": "BNPB: Banjir dan Cuaca Ekstrem di Enam Daerah, Balita Dompu Meninggal",
+      "excerpt": "Bandung 2.836 rumah terdampak.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-lima-puluh-kota-solok.jpg",
-      "alt": "Permukiman Sumbar terendam banjir, perahu SAR",
-      "score": 8,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-cuaca-ekstrem-enam-daerah-bnpb.jpg",
+      "alt": "Permukiman terendam banjir, evakuasi perahu",
+      "score": 9,
       "body": [
-        "Banjir merendam permukiman warga di Kabupaten Lima Puluh Kota dan Kabupaten Solok Selatan, Sumatera Barat, pada Minggu dini hari, 20 Desember 2026. Air setinggi 1,5 meter dilaporkan masuk ke rumah warga di Lima Puluh Kota, sementara di Solok Selatan luapan sungai merendam ratusan rumah. Tim SAR dikerahkan untuk mengevakuasi warga yang terjebak, termasuk balita dan lansia.",
-        "Banjir dipicu hujan dengan intensitas tinggi yang turun sejak Sabtu, 19 Desember 2026, sekitar pukul 18.00 WIB. Laporan Pusat Pengendalian Operasi atau Pusdalops Lima Puluh Kota diterima Minggu pukul 01.05 WIB, disusul laporan Solok Selatan pukul 01.07 WIB. Basarnas Kelas A Padang di bawah Abdul Malik kemudian mengerahkan tiga tim yang masing-masing berisi lima personel pada pukul 01.20 hingga 01.22 WIB untuk membantu evakuasi.",
-        "Di Nagari Talang Maur, Kecamatan Mungka, Kabupaten Lima Puluh Kota, sebanyak 55 kepala keluarga terdampak banjir. Rinciannya, 50 kepala keluarga berada di Kampung Tangah dan lima kepala keluarga di Air Busuk. Menurut BPBD setempat melalui Ririanto Eko Putra, 19 warga dievakuasi dari lokasi tersebut, termasuk balita dan lansia, ketika ketinggian air mencapai 1,5 meter.",
-        "Sementara itu di Nagari Sungai Kunyit, Kecamatan Sangir Balai Janggo, Kabupaten Solok Selatan, banjir terjadi akibat luapan Sungai Batang Pangian. Data sementara kepolisian mencatat 200 rumah terdampak, terdiri atas 118 rumah di Taratak Sungai Sungkai dan 82 rumah di Pasar Sungai Sungkai, dengan kerugian diperkirakan sekitar Rp300 juta. Di lokasi lain, 25 warga terdampak, yakni 21 orang di Sungai Mintan dan empat orang di Sungai Lambai.",
-        "Air di Solok Selatan dilaporkan mulai surut sekitar pukul 06.00 WIB. Namun proses evakuasi warga di Sungai Sungkai sempat terkendala jalan yang tertutup longsor, sehingga akses menuju lokasi terdampak tidak mudah dilalui. Kondisi itu membuat pendataan korban dan kerusakan secara keseluruhan masih terus dilakukan petugas di lapangan hingga laporan terakhir diterima.",
-        "Banjir di dua kabupaten ini kembali menunjukkan kerentanan permukiman di bantaran sungai Sumatera Barat saat hujan deras turun berjam-jam. Setelah air surut, pekerjaan warga dan petugas belum selesai karena rumah yang terendam perlu dibersihkan dan kerugian dihitung. Pemerintah daerah kini ditunggu langkah lanjutannya, terutama memastikan bantuan bagi keluarga terdampak dan penanganan akses jalan yang tertutup longsor."
+        "Badan Nasional Penanggulangan Bencana atau BNPB mencatat banjir dan cuaca ekstrem melanda enam daerah pada 19 sampai 20 Desember 2026. Keterangan itu disampaikan Pelaksana Tugas Kepala Pusat Data BNPB, Berton SP Panjaitan, pada Minggu, 20 Desember 2026. Catatan tersebut menunjukkan dampak bencana tidak terpusat di satu wilayah, melainkan tersebar dari Jawa Barat, Sumatera Utara, sampai Nusa Tenggara Barat, dengan ribuan rumah dan ribuan jiwa terdampak dalam waktu berdekatan menjelang libur akhir tahun.",
+        "Di Kabupaten Bandung, Jawa Barat, banjir terjadi di Kecamatan Dayeuhkolot setelah anak Sungai Citarum dan Sungai Cikapundung meluap. Menurut BNPB, air merendam tiga desa dan satu kelurahan. Sebanyak 2.836 rumah terdampak dan 5.083 jiwa tercatat merasakan dampaknya. Dari jumlah itu, 173 orang mengungsi. Angka tersebut menggambarkan besarnya tekanan di kawasan permukiman yang berada dekat aliran sungai, ketika debit air meningkat dan genangan masuk ke rumah warga.",
+        "Dampak besar juga tercatat di Kecamatan Percut Sei Tuan, Kabupaten Deli Serdang, Sumatera Utara. BNPB menyebut 1.332 kepala keluarga atau 5.395 jiwa terdampak, dengan 1.332 rumah tergenang. Ketinggian air di rumah warga dilaporkan sekitar 5 sampai 10 sentimeter, sedangkan genangan di jalan mencapai 30 sampai 70 sentimeter. Kondisi jalan yang lebih dalam dari lantai rumah menunjukkan mobilitas warga ikut terganggu, terutama untuk kendaraan kecil dan aktivitas harian di lingkungan permukiman.",
+        "Korban jiwa dilaporkan dari Kabupaten Dompu, Nusa Tenggara Barat. Satu balita meninggal dunia, dan 54 kepala keluarga terdampak. Peristiwa itu disebut terjadi di Desa Bara dan Desa Mbuju, dengan ejaan nama kecamatan yang berbeda antar sumber, yakni Woja atau Wajo serta Kilo. Selain Bandung, Deli Serdang, dan Dompu, BNPB juga mencatat Riau serta Serang atau Bogor dalam rangkaian kejadian banjir dan cuaca ekstrem pada periode yang sama, sehingga total daerah terdampak mencapai enam.",
+        "Catatan BNPB ini menjadi peringatan penting karena kejadian berlangsung saat masyarakat mulai bergerak untuk libur Natal dan Tahun Baru. Banjir yang merendam ribuan rumah bukan hanya soal genangan, tetapi juga keselamatan anak, kesehatan lingkungan, akses jalan, dan kebutuhan pengungsian. Pemerintah daerah dan warga di wilayah rawan sungai perlu memantau perkembangan cuaca dan ketinggian air, sementara pendataan korban serta kebutuhan dasar menjadi langkah lanjutan yang menentukan kecepatan pemulihan di tiap daerah terdampak."
       ],
-      "source": "Sakato",
-      "sourceUrl": "https://sakato.co.id/banjir-terjang-50-kota-dan-solok-selatan-tim-sar-padang-dikerahkan-evakuasi-warga-yang-terjebak/"
+      "source": "BicaraNews",
+      "sourceUrl": "https://bicaranews.com/peristiwa/bnpb-catat-banjir-dan-cuaca-ekstrem-di-enam-daerah-satu-balita-meninggal-dunia/"
     },
     {
-      "slug": "perijove-belum-terdeteksi-indonesia",
-      "cat": "Kesehatan",
-      "title": "Kemenkes: Subvarian Covid-19 PJ.2.1 Perijove Belum Terdeteksi di Indonesia",
-      "excerpt": "403 positif dari 13.903 spesimen, tanpa kematian.",
+      "slug": "program-kelas-menengah-desil-5-8",
+      "cat": "Ekonomi",
+      "title": "Pemerintah Siapkan Program Khusus Kelas Menengah Desil 5-8 pada 2027",
+      "excerpt": "Bentuk program belum dirinci.",
       "read": "2 mnt baca",
-      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perijove-belum-terdeteksi-indonesia.jpg",
-      "alt": "Petugas kesehatan di terminal liburan",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/program-kelas-menengah-desil-5-8.jpg",
+      "alt": "Keluarga kelas menengah di depan rumah dan kota",
       "score": 8,
       "body": [
-        "Kementerian Kesehatan memastikan subvarian Covid-19 PJ.2.1 yang dikenal dengan sebutan Perijove belum terdeteksi di Indonesia. Kepastian itu disampaikan Kepala Biro Komunikasi dan Informasi Publik Kemenkes Aji Muhawarman pada Minggu, 20 Desember 2026, menjelang masa libur Natal dan Tahun Baru. Masyarakat diminta tetap waspada, terutama saat berada di kerumunan dan ketika mengalami gejala flu.",
-        "Menurut Aji, hingga minggu ke-49 tahun 2026 tercatat 403 kasus positif Covid-19 dari 13.903 spesimen yang diperiksa. Dengan jumlah itu, tingkat positivity rate berada di angka 2,90 persen. Hingga laporan tersebut disampaikan, tidak ada laporan kematian akibat Covid-19. Kasus positif terbanyak tercatat di DKI Jakarta, Jawa Timur, dan Banten.",
-        "Hasil surveilans genomik terhadap kasus influenza like illness atau ILI dan severe acute respiratory infection atau SARI juga belum menemukan subvarian PJ.2.1. Varian yang saat ini dominan beredar di Indonesia adalah RE.1 dan RE.1.1.5, yang merupakan turunan Omicron. Meski begitu, Kemenkes mengingatkan jumlah spesimen genomik yang diperiksa masih terbatas, sehingga penafsiran hasil surveilans perlu dilakukan secara hati-hati.",
-        "Di tingkat global, Organisasi Kesehatan Dunia atau WHO telah memasukkan PJ.2.1 ke dalam kategori Variant Under Monitoring, yaitu varian yang dipantau perkembangannya. Hingga November 2026, risiko tambahan yang ditimbulkan varian ini terhadap kesehatan masyarakat global dinilai masih rendah. Penilaian itu menjadi salah satu dasar Kemenkes menyatakan situasi saat ini terkendali, sambil tetap melanjutkan pemantauan.",
-        "Sebagai langkah pencegahan, Kemenkes mengimbau masyarakat memakai masker ketika bergejala flu atau berada di tengah kerumunan. Vaksinasi Covid-19 juga dianjurkan, terutama bagi kelompok berisiko tinggi. Imbauan ini relevan memasuki libur akhir tahun, ketika mobilitas masyarakat meningkat dan pertemuan keluarga maupun perjalanan antarkota menjadi lebih padat dari biasanya. Langkah sederhana seperti mencuci tangan, menutup mulut saat batuk, dan beristirahat di rumah ketika demam juga membantu menekan penularan penyakit pernapasan di lingkungan keluarga maupun tempat kerja selama musim libur.",
-        "Belum terdeteksinya Perijove adalah kabar baik, tetapi bukan alasan untuk lengah. Keterbatasan spesimen genomik berarti kewaspadaan tetap bergantung pada perilaku masyarakat dan keberlanjutan surveilans. Kelanjutannya, Kemenkes diharapkan terus memperbarui data kasus dan hasil pemeriksaan genomik agar publik mengetahui perkembangan varian ini secara terbuka selama masa libur Nataru. Dengan data yang terbuka, masyarakat dapat menilai risiko secara jernih tanpa panik, tetapi juga tanpa mengabaikan tanda-tanda awal penyebaran varian baru."
+        "Pemerintah menyiapkan program khusus untuk kelas menengah pada kelompok desil 5 sampai 8 yang ditargetkan berjalan pada 2027. Rencana itu disampaikan Wakil Menteri Koordinator Bidang Perekonomian, Dradjad Hari Wibowo, dalam keterangan pada Minggu, 20 Desember 2026, setelah pernyataan awalnya di tvOne pada Jumat, 18 Desember 2026. Program ini disiapkan agar manfaat pertumbuhan ekonomi dirasakan lebih merata, termasuk oleh kelompok yang selama ini berpenghasilan tetap tetapi masih menghadapi tekanan biaya hidup.",
+        "Menurut Dradjad, kelompok kelas menengah tersebut masih mengalami kesulitan dalam memenuhi kebutuhan pendidikan, kesehatan, dan transportasi. Pernyataan itu penting karena kelas menengah sering berada di posisi serba tanggung. Mereka tidak selalu masuk kelompok penerima bantuan sosial, tetapi penghasilan tetap belum tentu cukup menutup biaya sekolah, layanan kesehatan, dan mobilitas harian, apalagi ketika harga kebutuhan dan ongkos perjalanan bergerak naik mengikuti dinamika ekonomi.",
+        "Meski arah kebijakannya sudah disampaikan, Kementerian Koordinator Bidang Perekonomian belum memerinci bentuk program, besaran anggaran, dan mekanisme pelaksanaannya. Artinya, publik belum bisa menilai apakah dukungan itu akan berupa subsidi, keringanan biaya, fasilitas layanan, atau skema lain. Rincian tersebut akan menentukan siapa yang benar benar terbantu, bagaimana data penerima disusun, dan apakah program mampu menjangkau keluarga desil 5 sampai 8 secara tepat sasaran.",
+        "Rencana ini muncul bersamaan dengan optimisme pemerintah bahwa ekonomi Indonesia pada 2027 dapat tumbuh hingga 6 persen di tengah ketidakpastian global. Untuk menjaga daya beli dan aktivitas ekonomi, pemerintah juga menyiapkan stimulus 2027 sekitar Rp31,7 triliun. Stimulus itu mencakup bidang ketenagakerjaan, perpajakan, jaminan sosial, dan perumahan. Salah satu unsur yang disebut adalah pajak penghasilan pasal 21 yang ditanggung pemerintah untuk gaji sampai Rp10 juta per bulan.",
+        "Dengan demikian, program kelas menengah desil 5 sampai 8 dapat dibaca sebagai upaya memperluas perlindungan ekonomi di luar kelompok paling rentan. Dampaknya akan terasa bila desain program jelas, anggarannya memadai, dan pelaksanaannya tidak berbelit. Sebaliknya, tanpa rincian yang terukur, janji perlindungan berisiko berhenti sebagai wacana. Kelanjutan yang ditunggu publik adalah penjelasan resmi pemerintah mengenai bentuk bantuan, sumber dana, syarat penerima, dan jadwal pelaksanaan pada 2027."
       ],
-      "source": "BuserOnline",
-      "sourceUrl": "https://www.buseronline.com/kesehatan/104076/kemenkes-pastikan-varian-covid19-perijove-belum-masuk-indonesia-masyarakat-diminta-waspada-saat-nataru/"
+      "source": "Investor.id",
+      "sourceUrl": "https://investor.id/macroeconomy/466589/pemerintah-siapkan-program-khusus-untuk-kelas-menengah-pada-2027"
+    },
+    {
+      "slug": "danantara-palo-alto-100-juta-dolar",
+      "cat": "Teknologi",
+      "title": "Danantara-Palo Alto Networks USD100 Juta untuk Siber, Cloud, dan AI",
+      "excerpt": "Komitmen MoU, belum dana cair.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/danantara-palo-alto-100-juta-dolar.jpg",
+      "alt": "Pusat data dan perisai keamanan siber",
+      "score": 8,
+      "body": [
+        "Kerja sama Danantara dengan Palo Alto Networks senilai 100 juta dolar Amerika Serikat menjadi salah satu kesepakatan yang disorot dari rangkaian diplomasi Indonesia di Amerika Serikat. Menteri Komunikasi dan Digital, Meutya Hafid, di Jakarta pada Sabtu, 19 Desember 2026, menyebut kerja sama itu mencakup teknologi keamanan siber, keamanan komputasi awan, dan pemanfaatan kecerdasan buatan atau AI. Nilai tersebut diumumkan sebagai komitmen kerja sama, bukan bukti bahwa dana telah dicairkan.",
+        "Pengumuman itu disampaikan setelah Indonesia-US CEO Forum 2026 di Miami pada Minggu, 13 Desember 2026, dan disebut sejalan dengan Deklarasi Doral G20. Kerja sama Danantara dan Palo Alto Networks merupakan bagian dari tujuh kesepakatan bisnis Indonesia dan Amerika Serikat senilai total 3,4 miliar dolar Amerika Serikat. Rangkaian kesepakatan itu mencakup energi, sumber daya manusia, keamanan siber, dan industri pertahanan, menurut keterangan yang dilaporkan dari lawatan Presiden Prabowo Subianto ke KTT G20 Miami.",
+        "Bagi Indonesia, fokus keamanan siber dan cloud dinilai strategis karena layanan digital pemerintah, bisnis, dan masyarakat semakin bergantung pada infrastruktur data. Keamanan komputasi awan berkaitan dengan perlindungan data yang disimpan dan diproses melalui sistem berbasis internet. Sementara itu, pemanfaatan AI membutuhkan tata kelola, keamanan, dan sumber daya manusia yang mampu mengoperasikan teknologi tersebut secara bertanggung jawab, agar manfaatnya tidak dibarengi risiko kebocoran data atau serangan siber.",
+        "Pemerintah juga menyebut kemitraan lain dalam rangkaian yang sama, termasuk Danantara dengan Arm yang menargetkan pelatihan 15.000 insinyur semikonduktor. Selain itu disebut model bahasa Sahabat-AI dan rencana AI Factory di Batang, Jawa Tengah. Rangkaian ini menunjukkan arah kebijakan digital yang tidak hanya mengejar investasi, tetapi juga penguatan talenta, infrastruktur, dan ekosistem teknologi nasional. Meski begitu, rincian proyek, jadwal, dan skema pendanaan kerja sama Palo Alto Networks belum dirinci pemerintah.",
+        "Karena statusnya masih komitmen atau nota kesepahaman, dampak nyata kerja sama ini akan ditentukan oleh tindak lanjut teknis dan realisasi investasi. Publik perlu melihat kejelasan proyek yang dibangun, pihak yang terlibat, lokasi pelaksanaan, serta manfaat langsung bagi keamanan digital Indonesia. Bila terealisasi, kerja sama 100 juta dolar ini dapat memperkuat pertahanan siber dan kapasitas cloud nasional. Bila berhenti di pengumuman, nilainya hanya menjadi angka besar tanpa perubahan yang terasa."
+      ],
+      "source": "InfoPublik",
+      "sourceUrl": "https://infopublik.id/kategori/siaran-pers/1002204/siaran-pers-menkomdigi-diplomasi-presiden-prabowo-di-miami-buka-penguatan-industri-keamanan-siber"
+    },
+    {
+      "slug": "avengers-doomsday-368-juta-penonton",
+      "cat": "Entertainment",
+      "title": "Avengers Doomsday Tembus 3,68 Juta Penonton, 3726 MDPL Bertahan",
+      "excerpt": "Film lokal bertahan di empat besar.",
+      "read": "2 mnt baca",
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/avengers-doomsday-368-juta-penonton.jpg",
+      "alt": "Bioskop penuh penonton film superhero",
+      "score": 8,
+      "body": [
+        "Film Avengers: Doomsday memimpin box office Indonesia dengan total 3.684.200 penonton, berdasarkan data Cinepoint yang dilaporkan RRI pada Minggu, 20 Desember 2026. Tambahan penonton dalam sehari mencapai 903.198 orang, angka harian yang sangat besar dan menunjukkan daya tarik film Marvel tersebut masih kuat di bioskop Tanah Air. Capaian itu menempatkan Avengers: Doomsday di posisi teratas, jauh meninggalkan pesaing terdekatnya pada hari yang sama.",
+        "Di peringkat kedua, Dune: Part Three mencatat tambahan 45.415 penonton harian dengan total 193.449 penonton. Perbandingan angka harian tersebut memperlihatkan jarak yang lebar antara film pemuncak dan peringkat berikutnya. Tambahan penonton Avengers: Doomsday dalam sehari bahkan beberapa kali lipat dari total penonton Dune: Part Three sampai saat data itu dilaporkan. Kondisi ini menegaskan dominasi film superhero tersebut dalam perebutan layar dan perhatian penonton Indonesia.",
+        "Meski film impor memimpin, dua film dalam negeri tetap bertahan di empat besar. Film 3726 MDPL berada di peringkat ketiga dengan tambahan 29.312 penonton harian dan total 3.220.161 penonton. Sementara itu, Pulang Kampung menempati peringkat keempat dengan tambahan 16.995 penonton harian dan total 1.370.766 penonton dari 33.901 jadwal penayangan. Pulang Kampung juga mencatat pertumbuhan penonton harian sebesar 11 persen, tanda minat penonton terhadap film lokal itu masih bergerak naik.",
+        "Capaian 3726 MDPL menjadi sorotan tersendiri karena total penontonnya sudah melewati 3,2 juta dan bersaing di papan atas bersama film global. Kehadiran dua judul Indonesia di empat besar menunjukkan penonton lokal tidak hanya datang untuk film franchise luar negeri, tetapi juga memberi ruang bagi cerita dalam negeri yang kuat. Di sisi lain, dominasi Avengers: Doomsday memperlihatkan betapa besar pengaruh merek superhero global terhadap pilihan tontonan masyarakat, terutama pada musim liburan.",
+        "Ke depan, persaingan box office akan ditentukan oleh daya tahan tiap film menjaga jumlah penonton harian dan jadwal tayang di bioskop. Avengers: Doomsday berpeluang terus menambah total penonton bila animo harian bertahan, sedangkan 3726 MDPL dan Pulang Kampung perlu menjaga momentum agar tidak tergeser judul baru. Data Cinepoint berikutnya akan menunjukkan apakah dominasi Marvel berlanjut, atau film Indonesia mampu memperkecil jarak di tengah ramainya musim tontonan akhir tahun."
+      ],
+      "source": "KayoNews",
+      "sourceUrl": "https://kayonews.co.id/avengers-doomsday-tembus-368-juta-penonton-3726-mdpl-masih-bertahan/"
     }
   ],
   "categories": {
     "Politik": [
+      {
+        "slug": "dpr-tunggu-surpres-dwikewarganegaraan",
+        "title": "DPR Tunggu Surpres Dwikewarganegaraan Anak Perkawinan Campuran dan Diaspora",
+        "summary": "RUU inisiatif pemerintah Prolegnas 2027.",
+        "source": "Literasi Hukum",
+        "sourceUrl": "https://literasihukum.com/berita/komisi-xiii-dpr-tunggu-surpres-dwikewarganegaraan",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Dewan Perwakilan Rakyat masih menunggu draf rancangan undang-undang dan surat presiden sebelum membahas revisi aturan kewarganegaraan yang membuka peluang dwikewarganegaraan. Wakil Ketua Komisi XIII DPR Andreas Hugo Pareira menyampaikan sikap itu pada Minggu, 20 Desember 2026. Menurutnya, pembahasan belum dapat dimulai sebelum pemerintah mengirimkan dokumen resmi tersebut kepada DPR. Rancangan undang-undang itu merupakan inisiatif pemerintah dan telah masuk Program Legislasi Nasional atau Prolegnas 2027. Karena itu, jadwal pembahasan akan bergantung pada kesiapan pemerintah menyerahkan draf beserta surat presidennya.",
+          "Kepala Badan Komunikasi Pemerintah Syahganda Nainggolan, Sabtu, 19 Desember 2026, menyebut sasaran revisi ini adalah anak hasil perkawinan campuran warga negara Indonesia dengan warga negara asing. Selain itu, diaspora Indonesia yang berprestasi atau memegang pekerjaan penting di luar negeri juga disebut menjadi kelompok yang disasar. Dua kelompok tersebut selama ini menjadi pusat perdebatan karena ikatan keluarga, tempat tinggal, dan aktivitas profesional mereka kerap melintasi lebih dari satu negara. Pemerintah dan DPR masih membahas seberapa luas cakupan kewarganegaraan ganda yang akan diatur dalam revisi undang-undang tersebut.",
+          "Aturan yang berlaku saat ini membatasi kewarganegaraan ganda anak perkawinan campuran hanya sampai usia 18 tahun atau sampai yang bersangkutan menikah. Setelah batas itu tercapai, anak tersebut wajib memilih salah satu kewarganegaraan. Pilihan harus dilakukan paling lambat tiga tahun setelah batas usia atau perkawinan tersebut. Ketentuan itu menjadi latar belakang munculnya usulan revisi Undang-Undang Nomor 12 Tahun 2006. Bagi keluarga campuran, kewajiban memilih dipandang menentukan status hukum anak ketika memasuki usia dewasa, termasuk hubungan kewarganegaraannya dengan Indonesia dan negara asal orang tua lainnya.",
+          "Dukungan terhadap perubahan juga disampaikan Wakil Ketua Komisi XIII DPR Sugiat Santoso. Menurut laporan terpisah, Sugiat mendukung kewarganegaraan ganda tanpa batas. Sikap itu menunjukkan pembahasan di parlemen tidak hanya menyangkut anak perkawinan campuran, tetapi juga kemungkinan pengaturan yang lebih luas bagi diaspora. Meski demikian, cakupan akhir belum diputuskan. Pemerintah sebagai pengusul dan DPR sebagai pembahas masih perlu menyepakati siapa saja yang berhak, syarat yang harus dipenuhi, serta batas waktu pemberlakuan status tersebut. Tanpa draf resmi, rincian itu belum dapat dipastikan.",
+          "Dampak revisi ini akan terasa langsung bagi anak perkawinan campuran yang mendekati usia 18 tahun dan bagi diaspora yang bekerja atau berprestasi di luar negeri. Kepastian aturan akan menentukan apakah mereka tetap dapat mempertahankan kewarganegaraan Indonesia bersama kewarganegaraan negara lain. Untuk saat ini, kelanjutannya berada di tangan pemerintah. DPR menyatakan menunggu surat presiden dan draf revisi Undang-Undang Nomor 12 Tahun 2006, sementara agenda legislasi menempatkan rancangan tersebut dalam Prolegnas 2027. Pembahasan resmi baru dapat berjalan setelah dokumen dari pemerintah diterima."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-tunggu-surpres-dwikewarganegaraan.jpg"
+      },
       {
         "slug": "amran-hoaks-papua-67-tewas",
         "title": "Wapres Amran: Hoaks Papua Tewaskan 67 Orang, Polri Diminta Tindak Tegas",
@@ -305,28 +315,27 @@
           "Bagi Aceh, kepastian Dana Otsus dua dekade memberi ruang perencanaan pembangunan yang lebih panjang, dari infrastruktur hingga layanan publik di tingkat gampong. Tantangan berikutnya berada pada pelaksanaan, yakni memastikan dana yang masuk ke APBA dan APBK benar-benar terserap untuk kebutuhan masyarakat serta diawasi secara transparan. Pemerintah dan DPR kini ditunggu langkah turunannya, termasuk aturan pelaksana yang menerjemahkan undang-undang baru ini ke dalam praktik pemerintahan sehari-hari."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-pemerintahan-aceh.jpg"
-      },
-      {
-        "slug": "dpr-sahkan-uu-pidana-mati",
-        "title": "Tok! DPR Sahkan UU Tata Cara Pelaksanaan Pidana Mati, Eksekusi Wajib Lewat 10 Tahun Percobaan",
-        "summary": "UU Pidana Mati disahkan, eksekusi lewat 10 tahun percobaan.",
-        "source": "Validnews",
-        "sourceUrl": "https://validnews.id/nasional/2026/12/17/dpr-sahkan-uu-pidana-mati-110000921",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Dewan Perwakilan Rakyat (DPR) resmi mengesahkan Rancangan Undang-Undang tentang Tata Cara Pelaksanaan Pidana Mati menjadi undang-undang dalam Rapat Paripurna ke-15 Masa Persidangan II Tahun Sidang 2026-2027 di Gedung DPR, Jakarta, Kamis (17/12/2026). Pengesahan dipimpin Wakil Ketua DPR Saan Mustopa dan disetujui seluruh delapan fraksi di parlemen, tanpa satu pun penolakan yang disampaikan dalam forum paripurna.",
-          "Persetujuan diambil setelah Komisi III DPR menyampaikan laporan hasil pembahasan rancangan tersebut. Sebelumnya, Komisi III bersama pemerintah telah menyepakati penyelesaian pembahasan pada Rabu (9/12/2026) melalui rapat kerja yang dipimpin Wakil Ketua Komisi III Ahmad Sahroni, dan seluruh delapan fraksi di Komisi III menyatakan persetujuan atas laporan Panitia Kerja. Dengan pengesahan di paripurna, regulasi tata cara eksekusi pidana mati kini naik tingkat menjadi undang-undang.",
-          "Wakil Ketua Panitia Kerja RUU Tata Cara Pelaksanaan Pidana Mati, Soedeson Tandra, memaparkan enam pokok pengaturan yang menjadi fokus pembahasan. Pokok pertama adalah penegasan dasar konstitusional, asas penghormatan hak asasi manusia, serta perluasan definisi dan batasan waktu terkait terpidana mati, masa percobaan, dan masa tunggu. Pokok kedua mengatur mekanisme pembinaan terpidana mati, pemenuhan hak dan pelaksanaan kewajibannya, serta kesempatan menyampaikan pesan terakhir sebelum pelaksanaan pidana mati.",
-          "Pokok ketiga mengatur penilaian perilaku terpidana selama masa percobaan serta mekanisme perubahan pidana mati menjadi pidana penjara seumur hidup, sejalan dengan ketentuan masa percobaan 10 tahun sebelum eksekusi dapat dilaksanakan. Pokok keempat mengatur pemeriksaan kesehatan terpidana mati, termasuk kondisi medis dan keadaan tertentu yang dapat menyebabkan penundaan atau tidak dapat dilaksanakannya pidana mati. Pokok kelima menegaskan persyaratan pelaksanaan putusan, kewenangan Jaksa Agung, mekanisme pengajuan keberatan, pertimbangan Presiden, serta tata cara pemberitahuan dan administrasi pelaksanaan. Pokok keenam mengatur persiapan dan metode pelaksanaan, termasuk kemungkinan penggunaan metode lain, pengawasan, pendanaan, serta ketentuan peralihan.",
-          "Menurut Soedeson, penyusunan beleid ini bertujuan memperketat sekaligus memperjelas tata cara pelaksanaan pidana mati di Indonesia. Karena Kitab Undang-Undang Hukum Pidana (KUHP) masih memberlakukan ancaman pidana mati, kehadiran aturan pelaksana di tingkat undang-undang dinilai menjadi keharusan agar tidak ada lagi penafsiran di bawah yang menghambat pelaksanaan. Pengesahan ini merupakan bagian dari penyesuaian sistem hukum pidana nasional menyusul keberlakuan KUHP baru yang tetap menempatkan pidana mati sebagai pidana khusus yang bersifat alternatif.",
-          "Sebelumnya, ketentuan teknis mengenai eksekusi pidana mati diatur dalam regulasi lama yang dinilai perlu diperbarui agar selaras dengan prinsip kepastian hukum dan hak asasi manusia. Dengan berlakunya undang-undang baru ini, pemerintah dan aparat penegak hukum memiliki pedoman yang lebih terukur dan mengikat dalam menjalankan putusan pengadilan yang telah berkekuatan hukum tetap, termasuk soal pembinaan, penilaian perilaku, dan peluang perubahan hukuman bagi terpidana mati selama masa percobaan."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dpr-sahkan-uu-pidana-mati.jpg"
       }
     ],
     "Ekonomi": [
+      {
+        "slug": "program-kelas-menengah-desil-5-8",
+        "title": "Pemerintah Siapkan Program Khusus Kelas Menengah Desil 5-8 pada 2027",
+        "summary": "Program kelas menengah disiapkan 2027.",
+        "source": "Investor.id",
+        "sourceUrl": "https://investor.id/macroeconomy/466589/pemerintah-siapkan-program-khusus-untuk-kelas-menengah-pada-2027",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Pemerintah menyiapkan program khusus untuk kelas menengah pada kelompok desil 5 sampai 8 yang ditargetkan berjalan pada 2027. Rencana itu disampaikan Wakil Menteri Koordinator Bidang Perekonomian, Dradjad Hari Wibowo, dalam keterangan pada Minggu, 20 Desember 2026, setelah pernyataan awalnya di tvOne pada Jumat, 18 Desember 2026. Program ini disiapkan agar manfaat pertumbuhan ekonomi dirasakan lebih merata, termasuk oleh kelompok yang selama ini berpenghasilan tetap tetapi masih menghadapi tekanan biaya hidup.",
+          "Menurut Dradjad, kelompok kelas menengah tersebut masih mengalami kesulitan dalam memenuhi kebutuhan pendidikan, kesehatan, dan transportasi. Pernyataan itu penting karena kelas menengah sering berada di posisi serba tanggung. Mereka tidak selalu masuk kelompok penerima bantuan sosial, tetapi penghasilan tetap belum tentu cukup menutup biaya sekolah, layanan kesehatan, dan mobilitas harian, apalagi ketika harga kebutuhan dan ongkos perjalanan bergerak naik mengikuti dinamika ekonomi.",
+          "Meski arah kebijakannya sudah disampaikan, Kementerian Koordinator Bidang Perekonomian belum memerinci bentuk program, besaran anggaran, dan mekanisme pelaksanaannya. Artinya, publik belum bisa menilai apakah dukungan itu akan berupa subsidi, keringanan biaya, fasilitas layanan, atau skema lain. Rincian tersebut akan menentukan siapa yang benar benar terbantu, bagaimana data penerima disusun, dan apakah program mampu menjangkau keluarga desil 5 sampai 8 secara tepat sasaran.",
+          "Rencana ini muncul bersamaan dengan optimisme pemerintah bahwa ekonomi Indonesia pada 2027 dapat tumbuh hingga 6 persen di tengah ketidakpastian global. Untuk menjaga daya beli dan aktivitas ekonomi, pemerintah juga menyiapkan stimulus 2027 sekitar Rp31,7 triliun. Stimulus itu mencakup bidang ketenagakerjaan, perpajakan, jaminan sosial, dan perumahan. Salah satu unsur yang disebut adalah pajak penghasilan pasal 21 yang ditanggung pemerintah untuk gaji sampai Rp10 juta per bulan.",
+          "Dengan demikian, program kelas menengah desil 5 sampai 8 dapat dibaca sebagai upaya memperluas perlindungan ekonomi di luar kelompok paling rentan. Dampaknya akan terasa bila desain program jelas, anggarannya memadai, dan pelaksanaannya tidak berbelit. Sebaliknya, tanpa rincian yang terukur, janji perlindungan berisiko berhenti sebagai wacana. Kelanjutan yang ditunggu publik adalah penjelasan resmi pemerintah mengenai bentuk bantuan, sumber dana, syarat penerima, dan jadwal pelaksanaan pada 2027."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/program-kelas-menengah-desil-5-8.jpg"
+      },
       {
         "slug": "ftse-14-saham-keluar-ihsg",
         "title": "14 Saham Keluar Indeks FTSE Efektif Senin, IHSG 5.191,49 dan Rupiah Rp18.413",
@@ -455,27 +464,27 @@
           "Investor kini mencermati apakah IHSG mampu bertahan di atas 5.000 pada perdagangan Jumat. Jika level itu jebol, tekanan psikologis bisa membesar dan memicu penjualan lanjutan. Sebaliknya, jika indeks mampu menahan penurunan dan bergerak mendekati batas atas kisaran 5.100, pasar berpeluang bernapas setelah lima hari melemah. Untuk sementara, proyeksi sideways menggambarkan pasar yang masih menunggu katalis baru sebelum menentukan arah berikutnya. Bagi investor ritel, kondisi seperti ini menuntut kehati hatian dalam menambah posisi, karena pergerakan mendatar setelah penurunan beruntun belum tentu berarti tekanan jual sudah benar benar berakhir."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-turun-lima-hari-sideways.jpg"
-      },
-      {
-        "slug": "bsu-17-juta-buruh-belum-terima",
-        "title": "1,7 Juta Buruh Belum Terima BSU Rp600 Ribu, Penyaluran via Pos Masih Berlangsung",
-        "summary": "1,7 juta buruh belum terima BSU Rp600 ribu.",
-        "source": "Lapor.co.id",
-        "sourceUrl": "https://lapor.co.id/berita/1-7-juta-buruh-belum-terima-bsu-penyaluran-via-pos-masih-berlangsung",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Sebanyak 1,7 juta buruh tercatat belum menerima Bantuan Subsidi Upah atau BSU 2026 sebesar Rp600 ribu hingga pertengahan Desember ini. Kementerian Ketenagakerjaan mencatat penerima bantuan hingga 16 Desember 2026 telah mencapai 10,5 juta pekerja dari target 12,2 juta penerima. Selisih itulah yang kini dikejar penyelesaiannya, terutama melalui penyaluran lewat PT Pos Indonesia yang dinyatakan masih berlangsung pada Kamis, 17 Desember 2026.",
-          "Direktur Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja Kemnaker, Indah Anggoro Putri, menjelaskan penyaluran dilakukan melalui enam lembaga, yakni BNI, BRI, Bank Mandiri, BTN, Bank Syariah Indonesia, dan PT Pos Indonesia. Penyaluran melalui perbankan telah dilaksanakan pada 10 sampai 11 Desember 2026. Sementara itu, distribusi melalui PT Pos Indonesia dimulai sejak 14 Desember 2026 dan hingga keterangan tertulis Kamis ini masih berjalan untuk menyelesaikan sisa penerima.",
-          "BSU 2026 diberikan sebesar Rp600 ribu kepada pekerja atau buruh yang memenuhi kriteria. Sasaran utamanya adalah pekerja dengan gaji atau upah paling banyak Rp3,5 juta per bulan, atau paling banyak sebesar Upah Minimum Provinsi dan Upah Minimum Kabupaten atau Kota tahun 2026. Skema ini menempatkan bantuan pada kelompok pekerja berupah rendah yang paling rentan terhadap tekanan biaya hidup, sehingga ketepatan data penerima menjadi kunci keberhasilan program.",
-          "Kemnaker menyebut data calon penerima bersumber dari BPJS Ketenagakerjaan yang telah melalui proses penyaringan, kemudian dipadankan dengan data kementerian dan lembaga terkait sesuai Peraturan Menteri Ketenagakerjaan Nomor 18 Tahun 2026. Penetapan penerima melewati filterisasi, pemadanan data, serta verifikasi dan validasi oleh bank dan Pos penyalur. Rangkaian tahapan itu dimaksudkan agar bantuan tepat sasaran, meski di sisi lain membuat sebagian penerima harus menunggu lebih lama.",
-          "Bagi 1,7 juta buruh yang belum menerima, penyaluran via Pos menjadi jalur penentu dalam beberapa hari ke depan. Pekerja yang merasa memenuhi kriteria disarankan memantau informasi resmi Kemnaker dan penyalur, serta memastikan data kepesertaan BPJS Ketenagakerjaan mereka aktif dan sesuai. Pemerintah diharapkan menuntaskan distribusi sesuai target 12,2 juta penerima, agar bantuan yang dijanjikan benar-benar sampai sebelum pergantian tahun. Kejelasan jadwal penyaluran juga penting agar buruh penerima tidak perlu bolak-balik mengecek ke kantor pos atau bank penyalur tanpa kepastian."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bsu-17-juta-buruh-belum-terima.jpg"
       }
     ],
     "Hukum": [
+      {
+        "slug": "vonis-yaqut-kuota-haji-22-desember",
+        "title": "Jelang Vonis Kuota Haji Yaqut 22 Desember, Dituntut 7,5 Tahun",
+        "summary": "Vonis Yaqut dibacakan 22 Desember.",
+        "source": "NewsHive",
+        "sourceUrl": "https://www.newshive.id/read/hukum/kpk-yakin-hakim-cermati-perkara-kuota-haji",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Perkara dugaan korupsi kuota haji yang menjerat mantan Menteri Agama Yaqut Cholil Qoumas memasuki tahap penentuan. Majelis hakim Pengadilan Tindak Pidana Korupsi Jakarta Pusat dijadwalkan membacakan putusan pada Selasa, 22 Desember 2026. Menjelang vonis, Komisi Pemberantasan Korupsi dan penasihat hukum terdakwa menyampaikan sikap masing-masing. KPK menyatakan yakin majelis hakim menilai bukti secara objektif, sedangkan kubu Yaqut meminta putusan bebas dari tekanan publik maupun politik.",
+          "Pernyataan KPK disampaikan Juru Bicara KPK Budi Prasetyo pada Minggu, 20 Desember 2026. Di pihak lain, penasihat hukum Arie Nobelta Kaban dalam keterangan tertulis pada hari yang sama meminta hakim mengesampingkan tekanan publik dan politik dalam memutus perkara. Dua pernyataan itu menunjukkan kedua pihak sama-sama menaruh perhatian pada independensi majelis hakim menjelang pembacaan putusan yang dinanti publik.",
+          "Dalam tuntutannya, jaksa meminta majelis hakim menjatuhkan hukuman 7,5 tahun penjara kepada Yaqut, ditambah denda Rp300 juta subsider 100 hari kurungan. Tuntutan tersebut berkaitan dengan dugaan kerugian negara sebesar Rp622.090.207.166,41 sebagaimana dicatat dalam laporan pemeriksaan investigatif Badan Pemeriksa Keuangan. Angka itu merupakan dugaan kerugian negara menurut BPK dan menjadi salah satu dasar penting dalam proses persidangan perkara kuota haji ini.",
+          "Kubu Yaqut mempersoalkan sejumlah hal dalam dakwaan, termasuk dugaan penerimaan fee sebesar US$271.500 yang didakwakan kepadanya. Dalam pembelaannya pada 7 Desember, Yaqut membantah melakukan korupsi menurut laporan yang beredar. Perbedaan pandangan antara penuntut dan pembela tersebut kini berada di tangan majelis hakim, yang akan menilai seluruh bukti dan keterangan yang telah disampaikan selama persidangan sebelum menjatuhkan putusan.",
+          "Putusan pada 22 Desember akan menjadi penentu nasib hukum Yaqut sekaligus babak penting penanganan perkara kuota haji. Apabila majelis hakim sejalan dengan tuntutan jaksa, hukuman penjara dan denda akan menanti terdakwa. Sebaliknya, apabila majelis menilai bukti tidak cukup atau menerima argumen pembelaan, hasil putusan dapat berbeda dari tuntutan. Apa pun hasilnya, vonis ini diperkirakan menyita perhatian luas karena menyangkut pengelolaan kuota haji dan dugaan kerugian negara dalam jumlah besar. Sidang pembacaan putusan pada Selasa mendatang karena itu menjadi momen yang ditunggu, baik oleh pihak yang menuntut maupun pihak yang membela terdakwa dalam perkara ini."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/vonis-yaqut-kuota-haji-22-desember.jpg"
+      },
       {
         "slug": "bos-net89-divonis-15-tahun",
         "title": "Dua Bos Robot Trading NET89 Divonis 15 Tahun In Absentia, Aset Rp1,5 Triliun Disita",
@@ -606,27 +615,27 @@
           "Bareskrim menyebut dugaan makar itu direncanakan sejak sebelum Prabowo dilantik sebagai presiden dan diduga berkaitan dengan upaya mempertahankan jabatan Kapolri. Sanksi pemberhentian tidak dengan hormat telah dijatuhkan kepada Listyo, Ahrie, Eko Hadi, Slamet, Iman, dan Tedjo. Seluruh rangkaian tersebut masih merupakan dugaan penyidik dan belum menjadi putusan pengadilan, sehingga para pihak tetap berhak membela diri dalam proses hukum."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/lima-pekerja-hambalang-dugaan-makar.jpg"
-      },
-      {
-        "slug": "uu-tata-cara-pidana-mati-30-hari",
-        "title": "DPR Sahkan UU Tata Cara Pelaksanaan Pidana Mati, Pemberitahuan Eksekusi Jadi 30 Hari",
-        "summary": "Dari 3 hari menjadi 30 hari.",
-        "source": "JDIH DPR",
-        "sourceUrl": "https://jdih.dpr.go.id/berita/detail/id/71884/t/javascript",
-        "time": "18 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Dewan Perwakilan Rakyat resmi mengesahkan Rancangan Undang-Undang tentang Tata Cara Pelaksanaan Pidana Mati menjadi undang-undang dalam Rapat Paripurna ke-15 Masa Persidangan II Tahun Sidang 2026 sampai 2027 di Gedung Nusantara II, Kompleks Parlemen, Senayan, Jakarta, Kamis, 17 Desember 2026. Pengesahan dipimpin Wakil Ketua DPR Saan Mustopa. Seluruh delapan fraksi di parlemen menyatakan persetujuan, dan tidak ada satu pun fraksi yang menyampaikan penolakan saat persetujuan diminta di forum paripurna.",
-          "Wakil Ketua Panitia Kerja RUU tersebut, Soedeson Tandra, menjelaskan pembentukan undang-undang ini diperlukan untuk memberikan kepastian hukum dalam pelaksanaan pidana mati sekaligus memastikan prosesnya berjalan dengan memperhatikan prinsip kemanusiaan. Menurutnya, aturan itu memberi landasan hukum yang jelas, terukur, dan berkeadilan, serta menjamin setiap tahap dijalankan dengan menghormati harkat dan martabat manusia. Anggota Komisi III DPR itu juga menekankan penyusunan beleid bertujuan memperketat sekaligus memperjelas tata cara pelaksanaan pidana mati di Indonesia.",
-          "Kebutuhan aturan pelaksana muncul karena Kitab Undang-Undang Hukum Pidana melalui Undang-Undang Nomor 1 Tahun 2023 tetap memberlakukan ancaman pidana mati sebagai pidana khusus yang bersifat alternatif, tetapi tata cara pelaksanaannya masih membutuhkan pengaturan lebih terperinci. Ketentuan teknis lama dinilai perlu diperbarui agar selaras dengan prinsip kepastian hukum dan hak asasi manusia. Undang-undang baru diharapkan menjadi pedoman yang memberikan batasan dan kepastian bagi aparat penegak hukum maupun terpidana mati, termasuk mencegah salah tafsir di lapangan.",
-          "Salah satu substansi yang mendapat perhatian adalah pemberitahuan pelaksanaan eksekusi kepada keluarga terpidana. Jangka waktu pemberitahuan yang sebelumnya tiga hari diperpanjang menjadi 30 hari. Undang-undang ini juga mengatur masa percobaan bagi terpidana mati yang mulai diperhitungkan setelah putusan memperoleh kekuatan hukum tetap. Pengaturan itu berkaitan dengan mekanisme evaluasi terhadap terpidana, termasuk kemungkinan perubahan pidana mati menjadi pidana penjara seumur hidup berdasarkan persyaratan yang ditentukan dalam undang-undang.",
-          "Perlindungan kelompok rentan turut diatur secara khusus. Perempuan yang sedang hamil, melahirkan, atau menyusui tidak boleh dilaksanakan hukuman mati terhadapnya. Perlindungan serupa berlaku bagi terpidana mati yang mengalami penyakit terminal atau kondisi kesehatan tertentu, yakni kondisi medis serius yang tidak dapat disembuhkan dan terus memburuk. Secara keseluruhan, pengaturan mencakup prinsip pelaksanaan, hak dan kewajiban terpidana, mekanisme penilaian selama masa percobaan, persyaratan pelaksanaan putusan, pemeriksaan kesehatan, hingga tahapan persiapan dan pelaksanaan pidana mati."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/uu-tata-cara-pidana-mati-30-hari.jpg"
       }
     ],
     "Entertainment": [
+      {
+        "slug": "avengers-doomsday-368-juta-penonton",
+        "title": "Avengers Doomsday Tembus 3,68 Juta Penonton, 3726 MDPL Bertahan",
+        "summary": "Avengers Doomsday pimpin box office.",
+        "source": "KayoNews",
+        "sourceUrl": "https://kayonews.co.id/avengers-doomsday-tembus-368-juta-penonton-3726-mdpl-masih-bertahan/",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Film Avengers: Doomsday memimpin box office Indonesia dengan total 3.684.200 penonton, berdasarkan data Cinepoint yang dilaporkan RRI pada Minggu, 20 Desember 2026. Tambahan penonton dalam sehari mencapai 903.198 orang, angka harian yang sangat besar dan menunjukkan daya tarik film Marvel tersebut masih kuat di bioskop Tanah Air. Capaian itu menempatkan Avengers: Doomsday di posisi teratas, jauh meninggalkan pesaing terdekatnya pada hari yang sama.",
+          "Di peringkat kedua, Dune: Part Three mencatat tambahan 45.415 penonton harian dengan total 193.449 penonton. Perbandingan angka harian tersebut memperlihatkan jarak yang lebar antara film pemuncak dan peringkat berikutnya. Tambahan penonton Avengers: Doomsday dalam sehari bahkan beberapa kali lipat dari total penonton Dune: Part Three sampai saat data itu dilaporkan. Kondisi ini menegaskan dominasi film superhero tersebut dalam perebutan layar dan perhatian penonton Indonesia.",
+          "Meski film impor memimpin, dua film dalam negeri tetap bertahan di empat besar. Film 3726 MDPL berada di peringkat ketiga dengan tambahan 29.312 penonton harian dan total 3.220.161 penonton. Sementara itu, Pulang Kampung menempati peringkat keempat dengan tambahan 16.995 penonton harian dan total 1.370.766 penonton dari 33.901 jadwal penayangan. Pulang Kampung juga mencatat pertumbuhan penonton harian sebesar 11 persen, tanda minat penonton terhadap film lokal itu masih bergerak naik.",
+          "Capaian 3726 MDPL menjadi sorotan tersendiri karena total penontonnya sudah melewati 3,2 juta dan bersaing di papan atas bersama film global. Kehadiran dua judul Indonesia di empat besar menunjukkan penonton lokal tidak hanya datang untuk film franchise luar negeri, tetapi juga memberi ruang bagi cerita dalam negeri yang kuat. Di sisi lain, dominasi Avengers: Doomsday memperlihatkan betapa besar pengaruh merek superhero global terhadap pilihan tontonan masyarakat, terutama pada musim liburan.",
+          "Ke depan, persaingan box office akan ditentukan oleh daya tahan tiap film menjaga jumlah penonton harian dan jadwal tayang di bioskop. Avengers: Doomsday berpeluang terus menambah total penonton bila animo harian bertahan, sedangkan 3726 MDPL dan Pulang Kampung perlu menjaga momentum agar tidak tergeser judul baru. Data Cinepoint berikutnya akan menunjukkan apakah dominasi Marvel berlanjut, atau film Indonesia mampu memperkecil jarak di tengah ramainya musim tontonan akhir tahun."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/avengers-doomsday-368-juta-penonton.jpg"
+      },
       {
         "slug": "yayaya-fest-2026-cibubur",
         "title": "YAYAYA Fest 2026 Dibuka di Trans Studio Cibubur, Festival Keluarga Akhir Tahun",
@@ -757,27 +766,27 @@
           "Dengan proyeksi ratusan ribu penonton dan siaran bioskop ke puluhan negara, konser BTS menjadi salah satu acara hiburan terbesar di Indonesia pada penghujung 2026. Pemerintah berharap dampaknya tidak berhenti pada penjualan tiket, melainkan berlanjut pada kunjungan wisata, belanja penggemar asing, dan penguatan posisi Jakarta dalam peta tur konser dunia, di tengah rangkaian acara internasional lain yang juga digelar di ibu kota."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bts-gbk-180-ribu-penonton.jpg"
-      },
-      {
-        "slug": "avengers-doomsday-presale-review",
-        "title": "Avengers Doomsday, Presale Tembus Satu Juta Tiket di Indonesia, Review Awal Beragam",
-        "summary": "Data Cinepoint mencatat presale Avengers: Doomsday mencapai 1.001.476 tiket di Indonesia per 8 Desember 2026. Film tayang 16 Desember 2026, sementara ulasan awal kritikus internasional terbelah antara pujian untuk Doctor Doom dan kritik atas cerita yang padat.",
-        "source": "Flores Pos dan MovieWeb",
-        "sourceUrl": "https://www.florespos.co.id/avengers-doomsday-juta-tiket-presale-indonesia",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Antusiasme penonton Indonesia terhadap Avengers: Doomsday sudah terlihat jauh sebelum film itu tayang. Data Cinepoint yang diberitakan sejumlah media mencatat penjualan tiket presale mencapai 1.001.476 lembar per 8 Desember 2026. Angka tersebut diraih delapan hari sebelum penayangan perdana di Indonesia pada Rabu, 16 Desember 2026. Penjualan awal dibuka pada 4 Desember 2026 untuk jadwal pemutaran 16 sampai 22 Desember 2026. Perlu dicatat, angka satu juta itu adalah tiket yang sudah dibeli untuk jadwal mendatang, bukan jumlah penonton yang telah menyaksikan filmnya.",
-          "Jaringan bioskop CGV Indonesia dan Cinepolis Indonesia mengonfirmasi capaian tersebut melalui media sosial. Keduanya menyampaikan lebih dari satu juta penonton di Tanah Air telah mengamankan tiket untuk menyaksikan kedatangan Doctor Doom. Minat pembelian terlihat sejak hari pertama penjualan, terutama untuk kursi studio premium Infinity Vision. Dalam catatan perfilman nasional, Avengers: Doomsday menjadi film ke-29 yang menembus angka satu juta penonton di Indonesia sepanjang 2026.",
-          "Film yang disutradarai Joe Russo dan Anthony Russo ini menjadi proyek Avengers pertama sejak Avengers: Endgame yang dirilis pada 2019. Ceritanya mempertemukan karakter dari Marvel Cinematic Universe, Fantastic Four, dan X-Men dalam satu ancaman besar. Daya tarik lain ialah kembalinya Robert Downey Jr. ke semesta Marvel dengan peran yang sangat berbeda. Ia tidak lagi memerankan Tony Stark alias Iron Man, melainkan Victor Von Doom atau Doctor Doom, tokoh yang menjadi ancaman utama. Deretan pemeran lain yang disebut antara lain Chris Hemsworth, Chris Evans, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Sebastian Stan, dan Tom Hiddleston.",
-          "Di Indonesia, film ini mulai tayang pada 16 Desember 2026, dua hari lebih awal dibandingkan jadwal Amerika Serikat pada 18 Desember 2026. Durasi yang disebut lembaga klasifikasi film Inggris BBFC ialah 151 menit atau dua jam 31 menit. Namun, sambutan kritikus internasional sejauh ini beragam dan cenderung terbelah. Sejumlah penghitungan reaksi awal menunjukkan pujian terbesar tertuju pada penampilan Robert Downey Jr. sebagai Doctor Doom dan skala spektakelnya, sedangkan kritik paling sering menyasar cerita yang padat, banyak penjelasan, dan terlalu banyak karakter serta benang cerita.",
-          "Skor agregator pun bergerak seiring bertambahnya ulasan. Laporan pada 16 Desember 2026 mencatat skor Rotten Tomatoes berada di kisaran 46 sampai 51 persen pada tahap awal penghitungan, di bawah ambang 60 persen untuk kategori segar, sementara Metacritic mencatat skor sekitar 41 dari 100. Angka itu masih dapat berubah ketika ulasan baru masuk. Dengan presale yang sudah menembus satu juta tiket di Indonesia, pertanyaan berikutnya ialah apakah antusiasme awal itu bertahan setelah penonton menyaksikan filmnya secara utuh."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/avengers-doomsday-presale-review.jpg"
       }
     ],
     "Teknologi": [
+      {
+        "slug": "danantara-palo-alto-100-juta-dolar",
+        "title": "Danantara-Palo Alto Networks USD100 Juta untuk Siber, Cloud, dan AI",
+        "summary": "Danantara gandeng Palo Alto Networks.",
+        "source": "InfoPublik",
+        "sourceUrl": "https://infopublik.id/kategori/siaran-pers/1002204/siaran-pers-menkomdigi-diplomasi-presiden-prabowo-di-miami-buka-penguatan-industri-keamanan-siber",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Kerja sama Danantara dengan Palo Alto Networks senilai 100 juta dolar Amerika Serikat menjadi salah satu kesepakatan yang disorot dari rangkaian diplomasi Indonesia di Amerika Serikat. Menteri Komunikasi dan Digital, Meutya Hafid, di Jakarta pada Sabtu, 19 Desember 2026, menyebut kerja sama itu mencakup teknologi keamanan siber, keamanan komputasi awan, dan pemanfaatan kecerdasan buatan atau AI. Nilai tersebut diumumkan sebagai komitmen kerja sama, bukan bukti bahwa dana telah dicairkan.",
+          "Pengumuman itu disampaikan setelah Indonesia-US CEO Forum 2026 di Miami pada Minggu, 13 Desember 2026, dan disebut sejalan dengan Deklarasi Doral G20. Kerja sama Danantara dan Palo Alto Networks merupakan bagian dari tujuh kesepakatan bisnis Indonesia dan Amerika Serikat senilai total 3,4 miliar dolar Amerika Serikat. Rangkaian kesepakatan itu mencakup energi, sumber daya manusia, keamanan siber, dan industri pertahanan, menurut keterangan yang dilaporkan dari lawatan Presiden Prabowo Subianto ke KTT G20 Miami.",
+          "Bagi Indonesia, fokus keamanan siber dan cloud dinilai strategis karena layanan digital pemerintah, bisnis, dan masyarakat semakin bergantung pada infrastruktur data. Keamanan komputasi awan berkaitan dengan perlindungan data yang disimpan dan diproses melalui sistem berbasis internet. Sementara itu, pemanfaatan AI membutuhkan tata kelola, keamanan, dan sumber daya manusia yang mampu mengoperasikan teknologi tersebut secara bertanggung jawab, agar manfaatnya tidak dibarengi risiko kebocoran data atau serangan siber.",
+          "Pemerintah juga menyebut kemitraan lain dalam rangkaian yang sama, termasuk Danantara dengan Arm yang menargetkan pelatihan 15.000 insinyur semikonduktor. Selain itu disebut model bahasa Sahabat-AI dan rencana AI Factory di Batang, Jawa Tengah. Rangkaian ini menunjukkan arah kebijakan digital yang tidak hanya mengejar investasi, tetapi juga penguatan talenta, infrastruktur, dan ekosistem teknologi nasional. Meski begitu, rincian proyek, jadwal, dan skema pendanaan kerja sama Palo Alto Networks belum dirinci pemerintah.",
+          "Karena statusnya masih komitmen atau nota kesepahaman, dampak nyata kerja sama ini akan ditentukan oleh tindak lanjut teknis dan realisasi investasi. Publik perlu melihat kejelasan proyek yang dibangun, pihak yang terlibat, lokasi pelaksanaan, serta manfaat langsung bagi keamanan digital Indonesia. Bila terealisasi, kerja sama 100 juta dolar ini dapat memperkuat pertahanan siber dan kapasitas cloud nasional. Bila berhenti di pengumuman, nilainya hanya menjadi angka besar tanpa perubahan yang terasa."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/danantara-palo-alto-100-juta-dolar.jpg"
+      },
       {
         "slug": "as-blacklist-dua-perusahaan-cip-ai",
         "title": "AS Masukkan 2 Perusahaan Indonesia ke Entity List soal Risiko Pengalihan Cip AI",
@@ -908,27 +917,45 @@
           "Fitur ini lebih dulu terlihat di versi beta dan peluncurannya bertahap, sehingga belum semua akun melihat opsinya. Pengguna yang belum mendapatkannya disarankan memperbarui aplikasi lewat toko resmi dan menunggu. Bagi keluarga, komunitas, dan kelompok penggemar, tema bersama dapat membangun identitas percakapan yang seragam, selama kenyamanan anggota lain tetap diperhatikan."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/whatsapp-tema-chat-bersama.jpg"
-      },
-      {
-        "slug": "xlsmart-kaspersky-bundel-perlindungan-siber-paket-flexmax",
-        "title": "Paket Data FLEXMAX XL Kini Dibundel Perlindungan Siber Kaspersky Satu Bulan",
-        "summary": "XLSmart dan Kaspersky mengumumkan pada 16 Desember 2026 bundel Kaspersky Consumer Suite satu bulan untuk satu perangkat bagi pelanggan prabayar XL pembeli paket bulanan FLEXMAX, di tengah catatan BSSN soal 3,1 miliar anomali lalu lintas siber hingga Oktober 2026.",
-        "source": "ItWorks dan InfoDigital",
-        "sourceUrl": "https://www.itworks.id/85039/kaspersky-dan-xlsmart-hadirkan-perlindungan-keamanan-siber-lewat-paket-data-flexmax.html",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 7,
-        "body": [
-          "Pelanggan prabayar XL yang membeli paket data bulanan FLEXMAX kini memperoleh perlindungan keamanan siber sebagai bagian dari paket yang sama. XLSmart dan Kaspersky mengumumkan kerja sama tersebut pada Rabu, 16 Desember 2026. Pelanggan yang memenuhi syarat akan otomatis mendapatkan langganan Kaspersky Consumer Suite selama satu bulan untuk satu perangkat, tanpa membeli layanan keamanan secara terpisah. Layanan itu disebut memberikan perlindungan berlapis berbasis kecerdasan buatan terhadap berbagai skenario penipuan dan ancaman digital yang kerap menyasar pengguna ponsel.",
-          "Skema bundel ini membagi peran di antara tiga pihak. Kaspersky menyediakan lisensi Kaspersky Plus, PT LINKIT sebagai mitra lokal menangani integrasi teknis dan pengelolaan penagihan, sedangkan XLSmart mempromosikan penawaran dan mengelola pembebanan biaya melalui paket data bulanan FLEXMAX. Kerja sama ini bukan langkah pertama kedua perusahaan. Kemitraan mereka sudah dimulai sejak tahun lalu melalui penawaran khusus bagi pelanggan setia XLSmart, lalu kini diperdalam menjadi paket terintegrasi yang menyematkan perlindungan langsung ke dalam layanan data seluler.",
-          "Alasan di balik bundel ini adalah besarnya aktivitas berbahaya di ruang siber Indonesia. Data Badan Siber dan Sandi Negara yang dikutip kedua perusahaan mencatat sekitar 3,1 miliar anomali lalu lintas siber hingga Oktober 2026, dengan lebih dari 85 persen kasus yang terdeteksi berkaitan dengan perangkat lunak berbahaya atau malware. Telemetri Kaspersky juga mencatat 14.909.665 ancaman berbasis web yang dideteksi dan diblokir di Indonesia sepanjang 2025, setara sekitar 40.848 upaya serangan per hari. Angka tersebut menunjukkan ancaman digital bukan lagi persoalan sesekali, melainkan risiko harian bagi pengguna yang mengandalkan ponsel untuk berkomunikasi, bertransaksi, dan mengakses layanan daring.",
-          "Head of B2C Channel Kaspersky untuk Asia Pasifik, Choon Hong Chee, menilai perlindungan keamanan siber tidak seharusnya hanya dinikmati kalangan bisnis atau penggemar teknologi. Menurutnya, setiap pengguna perangkat seluler berhak atas perlindungan yang andal seiring makin pentingnya konektivitas digital dalam kehidupan sehari-hari. Dari sisi XLSmart, Direktur sekaligus Chief Information Technology Officer Yessie D. Yosetya menekankan bahwa inovasi tidak berarti tanpa keamanan, dan kerangka kecerdasan buatan, analitik, serta keamanan siber perusahaan diarahkan untuk menjaga kepercayaan digital pelanggan.",
-          "Ke depan, kedua pihak membuka peluang memperluas kolaborasi ke layanan konektivitas lain, termasuk produk broadband rumahan XLSatu, meski untuk saat ini fokusnya tetap pelanggan prabayar XL dan paket bulanan FLEXMAX. Pengumuman kemitraan belum merinci seluruh fitur yang aktif, cara aktivasi, maupun biaya perpanjangan setelah masa satu bulan berakhir. Karena itu, pelanggan yang berminat sebaiknya memeriksa ketentuan lengkap melalui kanal resmi XL sebelum mengandalkan layanan ini, dan tetap waspada karena perlindungan perangkat tidak menggantikan kehati-hatian terhadap tautan, pesan, dan permintaan data pribadi yang mencurigakan."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/xlsmart-5g.jpg"
       }
     ],
     "Olahraga": [
+      {
+        "slug": "mlbb-putra-juara-umum-wec-2026",
+        "title": "MLBB Putra Tekuk Myanmar 3-1, Indonesia Juara Umum IESF WEC 2026",
+        "summary": "Indonesia juara umum WEC 2026.",
+        "source": "Esports.id",
+        "sourceUrl": "https://www.esports.id/read/indonesia-juara-umum-iesf-wec-2026-ketiga-kalinya-dalam-empat-tahun-20249",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Tim nasional Mobile Legends: Bang Bang putra Indonesia menjuarai IESF World Esports Championship 2026 setelah mengalahkan Myanmar dengan skor 3-1 pada grand final di ICE BSD City, Banten, Minggu, 20 Desember 2026. Kemenangan tersebut melengkapi rangkaian prestasi Indonesia pada kejuaraan dunia esports edisi ke-18 yang berlangsung sejak 15 Desember. Indonesia akhirnya keluar sebagai juara umum dengan raihan tiga medali emas dan satu perunggu dari tujuh nomor yang dipertandingkan.",
+          "Roster MLBB putra Indonesia diperkuat Aran, Kevin, Drichel, Jull, dan Lyoni. Mereka menutup final melawan Myanmar dengan kemenangan 3-1, memastikan medali emas ketiga bagi kontingen Indonesia. Hasil itu sekaligus menegaskan konsistensi Indonesia pada nomor Mobile Legends, karena tim putri sebelumnya juga meraih emas setelah mengalahkan Mesir dengan skor 3-2 pada final Jumat, 18 Desember 2026.",
+          "Selain dua emas dari MLBB putra dan putri, Indonesia meraih emas dari nomor Dota 2 serta perunggu dari PUBG Mobile. Kombinasi tiga emas dan satu perunggu menempatkan Indonesia di puncak perolehan medali dan mengantar gelar juara umum. Pencapaian ini menjadi gelar juara umum ketiga bagi Indonesia pada ajang tersebut, setelah sebelumnya diraih pada 2022 dan 2024, sehingga keberhasilan tahun ini melanjutkan tradisi kuat esports Indonesia di level dunia.",
+          "Keberhasilan di kandang sendiri memberi arti lebih karena diraih di hadapan publik Indonesia di ICE BSD City. Tujuh nomor yang dipertandingkan selama 15 sampai 20 Desember mempertemukan tim-tim terbaik dunia, dan Indonesia mampu menjaga performa pada nomor-nomor andalannya. Sapu bersih gelar MLBB putra dan putri menjadi sorotan utama, sementara emas Dota 2 dan perunggu PUBG Mobile memperlihatkan kedalaman kekuatan kontingen pada lebih dari satu gim.",
+          "Gelar juara umum ini menjadi modal penting bagi pembinaan esports nasional, terutama dalam menjaga regenerasi atlet dan daya saing pada kejuaraan berikutnya. Para pemain yang tampil di final telah membuktikan kemampuan mereka di panggung dunia, dan prestasi kolektif kontingen memberi sinyal bahwa Indonesia tetap menjadi kekuatan utama esports global. Tantangan berikutnya adalah mempertahankan konsistensi tersebut ketika kejuaraan digelar di luar negeri dengan tekanan yang berbeda."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putra-juara-umum-wec-2026.jpg"
+      },
+      {
+        "slug": "persib-comeback-arema-6-3",
+        "title": "Persib Comeback Dramatis 6-3 atas Arema di Kanjuruhan",
+        "summary": "Persib menang 6-3 atas Arema.",
+        "source": "Lapor.co.id",
+        "sourceUrl": "https://lapor.co.id/berita/drama-sembilan-gol-persib-bangkit-dan-hajar-arema-6-3",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Persib Bandung memenangi laga dramatis sembilan gol dengan skor 6-3 atas tuan rumah Arema FC pada pekan ke-15 BRI Super League 2026/2027 di Stadion Kanjuruhan, Kabupaten Malang, Minggu, 20 Desember 2026. Pertandingan yang disaksikan 18.095 penonton menurut catatan I.League yang dikutip ANTARA itu berjalan terbuka sejak awal. Persib bahkan masih tertinggal 2-3 hingga menit ke-81 sebelum membalikkan keadaan secara meyakinkan pada pengujung laga.",
+          "Arema membuka keunggulan cepat melalui Matheus Blade pada menit ke-4. Persib menyamakan kedudukan lewat Luka Menalo pada menit ke-16, tetapi tuan rumah kembali memimpin setelah Careca mencetak gol dari titik penalti pada menit ke-21. Menjelang turun minum, Mariano Peralta membuat skor imbang 2-2 pada menit ke-44. Babak pertama pun berakhir dengan kedua tim sama kuat dan pertandingan masih sangat terbuka untuk segala kemungkinan.",
+          "Memasuki babak kedua, Arema kembali unggul melalui gol kedua Careca pada menit ke-72. Skor 3-2 bertahan hingga sepuluh menit terakhir, sebelum Persib mencetak empat gol beruntun yang mengubah jalannya pertandingan. Adam Alis menyamakan kedudukan pada menit ke-82, lalu Balsa Sekulic membawa Persib berbalik unggul pada menit ke-86. Berguinho menambah gol pada menit ke-89, dan Sekulic menutup pesta gol tim tamu pada menit ke-90+4.",
+          "Kemenangan ini menjadi kemenangan ketiga beruntun Persib sekaligus mengangkat mereka ke peringkat keempat klasemen sementara dengan 28 poin dari 14 pertandingan. Sebaliknya, Arema tertahan di peringkat ke-11 dengan 18 poin dari 15 laga. Hasil tersebut menunjukkan ketajaman lini serang Persib pada momen penentuan, tetapi juga menyoroti rapuhnya pertahanan Arema yang kebobolan empat gol hanya dalam kurun sekitar dua belas menit terakhir pertandingan.",
+          "Bagi Persib, tambahan tiga poin menjaga mereka tetap berada di papan atas dan memberi modal kepercayaan diri untuk pertandingan berikutnya. Bagi Arema, kekalahan di kandang sendiri menjadi bahan evaluasi serius, terutama soal konsentrasi dan pengelolaan keunggulan pada menit-menit akhir. Satu sumber awal sempat menulis skor 5-3, namun laporan ANTARA, Skor, dan Sportradar sama-sama mencatat hasil akhir 6-3 untuk kemenangan Persib Bandung. Kemenangan tandang dengan skor besar ini juga memperkuat posisi Persib dalam persaingan papan atas Super League musim ini."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-comeback-arema-6-3.jpg"
+      },
       {
         "slug": "dota2-indonesia-juara-dunia-wec-2026",
         "title": "Timnas Dota 2 Indonesia Juara Dunia IESF WEC 2026, Bungkam Belarusia 2-0",
@@ -1041,45 +1068,27 @@
           "Seluruh pertandingan disiarkan melalui kanal YouTube dan Twitch IESF. Bagi Indonesia, final malam ini bukan hanya soal mempertahankan gelar, tetapi juga membuktikan konsistensi tim putri setelah dua gelar dunia beruntun. Lawan dari Mesir atau Turki sama-sama telah merasakan kekalahan 0-2 dari Indonesia, namun final best of five memberi ruang penyesuaian strategi yang lebih besar. Tim MLBB putra Indonesia sendiri baru bermain lagi di semifinal pada Sabtu, 19 Desember 2026, pukul 16.00 WIB."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/final-mlbb-putri-indonesia-wec26.jpg"
-      },
-      {
-        "slug": "mlbb-putri-indonesia-final-dunia",
-        "title": "MLBB Putri Indonesia Selangkah Lagi Juara Dunia, Final Malam Ini",
-        "summary": "MLBB putri Indonesia final dunia malam ini.",
-        "source": "Skor.id",
-        "sourceUrl": "https://skor.id/posts/798379/timnas-esports-indonesia-amankan-tiket-final-pertama",
-        "time": "18 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Tim Mobile Legends: Bang Bang putri Indonesia melangkah ke partai puncak kejuaraan dunia WEC 2026 setelah menutup rangkaian pertandingan dengan dua kemenangan meyakinkan. Indonesia menundukkan Turki dengan skor 2-0, lalu mengulangi hasil yang sama saat menghadapi Mesir. Dua kemenangan tanpa kehilangan satu gim pun itu menempatkan wakil Merah Putih di grand final dan membuka peluang pulang membawa gelar juara dunia, sebuah pencapaian yang kini tinggal berjarak satu pertandingan lagi dari kenyataan.",
-          "Grand final dijadwalkan berlangsung Jumat malam pukul 19.00 WIB. Lawan Indonesia belum ditentukan ketika kabar ini disusun, karena masih menunggu pemenang pertandingan antara Mesir dan Turki. Artinya, tim putri Indonesia akan menghadapi salah satu dari dua lawan yang sudah mereka kalahkan pada fase sebelumnya. Situasi itu memberi gambaran awal mengenai kekuatan calon lawan, tetapi pertandingan final tetap menuntut kewaspadaan penuh karena hasil pertemuan sebelumnya tidak menjamin hasil yang sama terulang.",
-          "Kemenangan 2-0 atas dua negara berbeda menunjukkan konsistensi permainan Indonesia sepanjang turnamen. Skor bersih dalam dua pertandingan beruntun biasanya lahir dari persiapan yang matang, komunikasi tim yang rapi, dan kemampuan membaca strategi lawan sejak gim pertama. Meski begitu, rincian jalannya tiap gim, susunan pemain, dan strategi yang digunakan tidak dirinci dalam laporan yang menjadi dasar berita ini, sehingga penilaian teknis lebih jauh sebaiknya menunggu keterangan resmi tim setelah final.",
-          "Hari yang sama juga menjadi hari manis bagi kontingen esports Indonesia secara keseluruhan, karena tim putra turut melaju ke babak playoff. Capaian dua tim dalam satu ajang dunia memperlihatkan bahwa pembinaan esports Indonesia tidak hanya bertumpu pada satu nomor atau satu kelompok pemain. Kehadiran tim putri di final sekaligus menegaskan bahwa atlet perempuan Indonesia mampu bersaing di level tertinggi dan layak mendapat sorotan yang setara dalam pemberitaan olahraga nasional.",
-          "Publik kini menunggu apakah Indonesia mampu menuntaskan langkah terakhir pada Jumat malam. Gelar juara dunia akan menjadi penutup sempurna atas perjalanan yang sudah ditandai dua kemenangan bersih, sedangkan kekalahan di final pun tidak menghapus fakta bahwa tim putri Indonesia telah mencapai partai puncak. Apa pun hasilnya nanti, pencapaian ini sudah menempatkan MLBB putri Indonesia di jajaran elite dunia dan menjadi modal berharga untuk turnamen berikutnya."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mlbb-putri-indonesia-final-dunia.jpg"
-      },
-      {
-        "slug": "persib-ditahan-jdt-0-0-gbla",
-        "title": "Dominan 70 Persen, Persib Tetap Ditahan JDT 0-0 di GBLA",
-        "summary": "Persib ditahan JDT 0-0 meski dominan 70 persen.",
-        "source": "Bola.net",
-        "sourceUrl": "https://www.bola.net/indonesia/hasil-persib-vs-jdt-penguasaan-bola-70-persen-maung-bandung-hanya-kurang-cetak-gol-8a4b36.html",
-        "time": "18 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Persib Bandung harus puas berbagi poin setelah ditahan imbang 0-0 oleh Johor Darul Ta'zim atau JDT pada lanjutan Grup B ASEAN Club Championship Shopee Cup 2026/27. Bermain di Stadion Gelora Bandung Lautan Api, Maung Bandung tampil dominan dan menguasai bola hingga sekitar 70 persen. Namun dominasi itu tidak berbuah gol, sehingga pertandingan berakhir tanpa pemenang dan kedua tim membawa pulang satu poin.",
-          "Laga berjalan tidak sepenuhnya mulus sejak awal. Kick-off pertandingan mundur sekitar 30 menit karena hujan yang mengguyur kawasan stadion. Kondisi tersebut membuat ritme awal laga perlu penyesuaian, meski Persib kemudian mampu mengambil kendali permainan. Penguasaan bola yang jauh lebih besar menunjukkan Persib lebih banyak menekan dan memegang inisiatif, tetapi JDT bertahan cukup rapat untuk menjaga gawangnya tetap bersih.",
-          "Drama lain muncul pada menit ke-23 atau ke-24 ketika lampu stadion padam. Insiden mati lampu itu sempat mengganggu jalannya pertandingan dan menjadi salah satu sorotan malam tersebut. Setelah pertandingan dilanjutkan, Persib tetap berusaha mencari gol pembuka. Akan tetapi, peluang yang dibangun belum ada yang benar benar menjadi gol, sementara JDT memilih lebih berhati hati dan tidak membuka ruang terlalu lebar.",
-          "Hasil imbang ini membuat posisi kedua tim di klasemen Grup B tetap berjarak. JDT mengoleksi 10 poin, sedangkan Persib mengantongi 7 poin. Bagi Persib, satu poin di kandang terasa kurang maksimal karena mereka menguasai jalannya laga. Bagi JDT, hasil seri di Bandung adalah modal berharga untuk menjaga jarak aman di puncak persaingan grup, apalagi mereka pulang tanpa kebobolan.",
-          "Persib kini dituntut lebih tajam pada pertandingan berikutnya. Penguasaan bola 70 persen membuktikan tim mampu mengendalikan permainan, tetapi sepak bola tetap ditentukan oleh penyelesaian akhir. Jika ketajaman tidak segera membaik, dominasi hanya akan menjadi catatan statistik. Sebaliknya, JDT pulang dengan kepercayaan diri karena mampu menahan tekanan tuan rumah, meski mereka juga harus mengevaluasi minimnya kendali bola sepanjang pertandingan. Dukungan suporter di GBLA pun belum cukup mengubah hasil akhir, sehingga evaluasi penyelesaian peluang menjadi pekerjaan rumah paling mendesak bagi tim pelatih Persib sebelum laga berikutnya dimulai."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-ditahan-jdt-0-0-gbla.jpg"
       }
     ],
     "Kesehatan": [
+      {
+        "slug": "2120-pos-kesehatan-nataru",
+        "title": "Kemenkes Siagakan 2.120 Pos Kesehatan 24 Jam Selama Libur Nataru",
+        "summary": "Dokter, perawat, ambulans, dan obat.",
+        "source": "Matras News",
+        "sourceUrl": "https://www.matrasnews.com/kemenkes-siagakan-2-120-pos-kesehatan-selama-libur-natal-2026-dan-tahun-baru-2027/gaya-hidup-sehat/",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Kementerian Kesehatan menyiagakan 2.120 pos kesehatan yang beroperasi selama 24 jam untuk mengantisipasi gangguan kesehatan masyarakat selama libur Natal 2026 dan Tahun Baru 2027. Kesiapsiagaan itu disampaikan Kemenkes di Jakarta pada Minggu, 20 Desember 2026. Pos-pos tersebut disiapkan di jalur perjalanan agar masyarakat yang bepergian selama masa libur dapat memperoleh pertolongan dan pemeriksaan kesehatan. Langkah ini menjadi bagian dari persiapan pemerintah menghadapi pergerakan masyarakat pada periode Natal dan Tahun Baru, yang lazim disebut Nataru.",
+          "Kesiapsiagaan bidang kesehatan tersebut mengacu pada Surat Edaran Nomor HK.02.01/MENKES/1473/2026 tentang Kesiapsiagaan Bidang Kesehatan dalam Menghadapi Libur Hari Raya Natal 2026 dan Tahun Baru 2027. Melalui surat edaran itu, layanan kesehatan diarahkan untuk siap menghadapi kebutuhan masyarakat selama libur panjang. Setiap pos kesehatan menyediakan dokter dan perawat yang bertugas melayani pemeriksaan. Pos juga dilengkapi pengemudi ambulans, tempat pemeriksaan, obat-obatan, serta perlengkapan kegawatdaruratan. Kelengkapan tersebut disiapkan agar penanganan awal dapat dilakukan di lokasi sebelum pasien dirujuk apabila kondisinya membutuhkan perawatan lanjutan.",
+          "Kemenkes mengingatkan masyarakat mewaspadai sejumlah gangguan kesehatan yang dapat muncul selama perjalanan dan liburan. Gangguan yang disebut antara lain infeksi saluran pernapasan akut atau ISPA, flu, diare, keracunan makanan, hipertensi, dan kelelahan. Pada musim hujan, masyarakat juga diminta mewaspadai demam berdarah dengue dan leptospirosis. Peringatan ini penting karena perubahan cuaca, kepadatan perjalanan, serta pola makan dan istirahat yang berubah selama liburan dapat meningkatkan risiko keluhan kesehatan, terutama bagi kelompok yang rentan.",
+          "Bagi pengemudi, Kemenkes menyarankan istirahat selama 15 sampai 30 menit setiap empat jam perjalanan. Saran tersebut ditujukan untuk mengurangi kelelahan yang dapat mengganggu konsentrasi selama berkendara jarak jauh. Pos kesehatan di jalur perjalanan dapat dimanfaatkan pengemudi dan penumpang untuk beristirahat sekaligus memeriksakan kondisi tubuh. Dengan layanan yang siaga 24 jam, masyarakat tidak harus menunggu jam layanan biasa apabila mengalami keluhan di tengah perjalanan. Kehadiran dokter, perawat, dan ambulans di pos juga mempercepat pertolongan apabila terjadi keadaan darurat.",
+          "Kesiagaan 2.120 pos ini diharapkan menjaga keselamatan dan kesehatan masyarakat selama libur Natal 2026 dan Tahun Baru 2027. Pemerintah melalui Kemenkes menekankan pencegahan melalui kewaspadaan terhadap penyakit, pengaturan waktu istirahat, dan pemanfaatan pos kesehatan yang tersedia. Masyarakat yang merasa tidak sehat selama perjalanan diimbau tidak memaksakan diri dan segera mendatangi pos terdekat. Dengan dukungan tenaga kesehatan, obat, dan perlengkapan kegawatdaruratan, pos-pos tersebut menjadi garda awal layanan kesehatan selama masa pergerakan libur akhir tahun."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/2120-pos-kesehatan-nataru.jpg"
+      },
       {
         "slug": "perijove-belum-terdeteksi-indonesia",
         "title": "Kemenkes: Subvarian Covid-19 PJ.2.1 Perijove Belum Terdeteksi di Indonesia",
@@ -1210,27 +1219,27 @@
           "Selama perjalanan, masyarakat dianjurkan menerapkan perilaku hidup bersih dan sehat, mencakup penggunaan masker saat mengalami gejala flu atau berada di kerumunan padat dan ruangan tertutup, mencuci tangan dengan sabun dan air mengalir, serta menerapkan etika batuk dan bersin. Kemenkes juga mengingatkan pentingnya istirahat cukup dan makanan bergizi, memantau perkembangan penyakit menular di negara tujuan bagi yang bepergian ke luar negeri, dan segera memeriksakan diri ke fasilitas kesehatan apabila gejala semakin berat atau tidak kunjung membaik."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemenkes-varian-re1-nataru.jpg"
-      },
-      {
-        "slug": "kemenkes-subvarian-perijove-belum-terdeteksi-indonesia",
-        "title": "Kemenkes Pastikan Subvarian Perijove Belum Terdeteksi di Indonesia Jelang Nataru",
-        "summary": "Kemenkes memastikan subvarian COVID-19 PJ.2.1 atau Perijove belum terdeteksi hingga minggu ke-49 tahun 2026, dengan 403 kasus positif dari 13.903 spesimen dan positivity rate 2,90 persen tanpa laporan kematian.",
-        "source": "Kementerian Kesehatan RI dan Focus Kaltim",
-        "sourceUrl": "https://kemkes.go.id/id/perijove-belum-terdeteksi-di-indonesia-kemenkes-imbau-masyarakat-tetap-waspada-selama-libur-nataru",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 7,
-        "body": [
-          "Kementerian Kesehatan memastikan subvarian COVID-19 PJ.2.1 atau Perijove belum terdeteksi di Indonesia hingga minggu ke-49 tahun 2026. Kepastian itu disampaikan di Jakarta pada Rabu, 16 Desember 2026, menjelang libur Natal dan Tahun Baru ketika mobilitas serta aktivitas berkumpul bersama keluarga meningkat. Situasi COVID-19 nasional dinyatakan masih terkendali, tetapi masyarakat tetap diimbau waspada terhadap risiko penularan penyakit infeksi saluran pernapasan selama masa liburan.",
-          "Data Kemenkes hingga minggu ke-49 mencatat 403 kasus positif COVID-19 dari 13.903 spesimen yang diperiksa, dengan positivity rate sebesar 2,90 persen dan tanpa laporan kematian. Kasus terbanyak dilaporkan di DKI Jakarta, Jawa Timur, dan Banten. Hasil surveilans genomik melalui pemantauan penyakit Influenza-Like Illness dan Severe Acute Respiratory Infection juga belum menemukan Perijove di Indonesia. Varian yang dominan terdeteksi saat ini adalah RE.1 dan RE.1.1.5, yang merupakan turunan Omicron. Kemenkes mengingatkan jumlah spesimen untuk analisis genomik masih terbatas, sehingga hasil pemantauan perlu ditafsirkan secara hati-hati.",
-          "Di tingkat global, Organisasi Kesehatan Dunia memasukkan PJ.2.1 ke dalam kategori Variant Under Monitoring, yaitu varian yang terus dipantau perkembangannya. Berdasarkan bukti yang tersedia hingga November 2026, risiko tambahan terhadap kesehatan masyarakat global dinilai rendah, meskipun tingkat keyakinan terhadap bukti yang tersedia juga masih rendah. Hingga kini belum ada bukti Perijove menyebabkan penyakit lebih berat, meningkatkan rawat inap, atau menimbulkan kematian lebih tinggi dibandingkan varian lain. Gejalanya pun tidak menunjukkan ciri khusus dan umumnya menyerupai infeksi saluran pernapasan, seperti demam, batuk, sakit kepala, sakit tenggorokan, dan hidung tersumbat.",
-          "Untuk mengantisipasi kemungkinan masuknya varian baru, Kemenkes memperkuat pemantauan dan deteksi dini melalui surveilans penyakit pernapasan, pemeriksaan genomik, serta pencatatan dan pelaporan dari fasilitas pelayanan kesehatan. Pengawasan juga dilakukan di pintu masuk negara, antara lain melalui deklarasi kesehatan digital All Indonesia, pemantauan suhu tubuh, dan observasi kesehatan pelaku perjalanan sesuai kebutuhan. Kemenkes turut berkoordinasi dengan WHO dan otoritas kesehatan negara lain untuk mengikuti perkembangan situasi global.",
-          "Kepala Biro Komunikasi dan Informasi Publik Kemenkes, Aji Muhawarman, mengatakan masyarakat tidak perlu khawatir secara berlebihan, tetapi kebiasaan menjaga kesehatan tetap perlu dilakukan agar liburan berjalan aman dan nyaman. Warga yang mengalami demam, batuk, pilek, atau sakit tenggorokan disarankan menunda perjalanan dan beristirahat, atau memakai masker dan menghindari kontak dekat bila terpaksa bepergian. Perhatian khusus perlu diberikan kepada lanjut usia, orang dengan penyakit penyerta, individu dengan gangguan kekebalan tubuh, balita, ibu hamil, dan tenaga kesehatan. Vaksinasi disebut tetap berperan mengurangi risiko sakit berat dan kematian pada kelompok berisiko, disertai perilaku hidup bersih dan sehat."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemenkes-subvarian-perijove-belum-terdeteksi-indonesia.jpg"
       }
     ],
     "Budaya": [
+      {
+        "slug": "festival-pantun-nusantara-pekanbaru",
+        "title": "500 Pendekar Pantun Indonesia dan ASEAN Berkumpul di Pekanbaru",
+        "summary": "Festival Pantun Nusantara 20-22 Desember.",
+        "source": "Cakra Republik",
+        "sourceUrl": "https://cakrarepublik.com/24272-2/",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 7,
+        "body": [
+          "Sekitar 500 peserta dari berbagai daerah di Indonesia dan sejumlah negara ASEAN berkumpul di Pekanbaru untuk mengikuti Festival Pantun Nusantara 2026. Festival tersebut berlangsung pada 20 sampai 22 Desember 2026 dan digagas Perkumpulan Rumah Seni Asnur atau PERRUAS. Peserta dari luar negeri datang dari Malaysia, Singapura, Brunei Darussalam, dan Thailand. Pertemuan para pendekar pantun ini mengangkat tema Memartabatkan Pantun, Menjunjung Marwah Bangsa. Pembukaan festival dipusatkan di Anjung Seni Idrus Tintin, Pekanbaru, pada Minggu, 20 Desember 2026.",
+          "Selama tiga hari, peserta mengikuti rangkaian kegiatan yang mempertemukan tradisi berpantun dari berbagai daerah dan negara serumpun. Pada Senin, 21 Desember 2026, agenda dilanjutkan dengan Seminar Pantun Internasional di Universitas Lancang Kuning. Pada hari yang sama peserta juga mengikuti Pawai Pantun dan Malam Anugerah Pantun 2026. Rangkaian seminar memberi ruang pembahasan mengenai pantun sebagai warisan budaya, sedangkan pawai dan malam anugerah menampilkan pantun dalam suasana perayaan publik. Kombinasi kegiatan itu menunjukkan festival tidak hanya berisi pertunjukan, tetapi juga forum pengetahuan dan apresiasi.",
+          "Festival ditutup pada Selasa, 22 Desember 2026, melalui wisata budaya dan pentas pantun di Istana Siak Sri Indrapura, Kabupaten Siak. Perpindahan lokasi penutup dari Pekanbaru ke Siak memperluas jangkauan festival ke kawasan yang memiliki kaitan sejarah dengan kebudayaan Melayu. Dengan peserta dari Indonesia dan empat negara ASEAN, kegiatan ini menjadi ajang silaturahmi lintas daerah dan lintas negara. Para peserta membawa tradisi pantun dari komunitas masing-masing, lalu mempertemukannya dalam satu panggung bersama di Riau.",
+          "Pantun sendiri telah ditetapkan UNESCO sebagai Warisan Budaya Takbenda pada 17 Desember 2020. Penetapan itu diperoleh melalui pengajuan bersama Indonesia dan Malaysia. Status tersebut menegaskan pantun sebagai tradisi lisan yang hidup dan diwariskan antargenerasi di kawasan Melayu. Festival Pantun Nusantara 2026 menjadi salah satu upaya merawat tradisi tersebut melalui pertemuan langsung para pelaku, seminar internasional, pawai, dan pemberian anugerah. Tema yang diangkat menempatkan pantun bukan sekadar hiburan berima, melainkan bagian dari martabat dan marwah bangsa.",
+          "Kehadiran sekitar 500 peserta menunjukkan minat terhadap pantun masih kuat di Indonesia dan negara-negara ASEAN. Bagi Pekanbaru dan Siak, festival ini juga memperkenalkan kekayaan budaya Melayu kepada peserta dari berbagai daerah dan negara. Kelanjutan yang diharapkan dari pertemuan ini adalah semakin eratnya jejaring pelaku pantun serta tumbuhnya minat generasi muda mempelajari tradisi tersebut. Setelah pembukaan di Anjung Seni Idrus Tintin, seminar di Universitas Lancang Kuning, dan penutup di Istana Siak Sri Indrapura, festival ini menegaskan pantun sebagai warisan bersama yang terus dipentaskan dan dibahas."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/festival-pantun-nusantara-pekanbaru.jpg"
+      },
       {
         "slug": "rekor-1032-wbtbi-2026",
         "title": "Rekor 1.032 Warisan Budaya Takbenda Ditetapkan Sepanjang 2026 dari 38 Provinsi",
@@ -1360,27 +1369,27 @@
           "Perayaan tahun ini berlanjut ke Festival Pantun Nusantara 2026 di Pekanbaru pada 20 sampai 22 Desember 2026, dengan tema Memartabatkan Pantun, Menjunjung Marwah Bangsa. Sekitar 500 peserta diperkirakan datang dari berbagai penjuru Indonesia serta Malaysia, Singapura, Brunei Darussalam, dan Thailand, sebagian besar guru dan dosen. Rangkaian acara meliputi seminar pantun internasional, pawai pantun, malam anugerah, hingga peluncuran kitab pantun, tanda pantun bergerak dari tradisi lisan menjadi literasi yang terdokumentasi."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hari-pantun-nasional-unesco.jpg"
-      },
-      {
-        "slug": "wayang-kulit-gamelan-chicago-600-penonton",
-        "title": "Wayang Kulit dan Gamelan Indonesia Pukau 600 Penonton di Chicago",
-        "summary": "Pagelaran wayang kulit Gathotkaca Boma Tanding dan gamelan selama empat jam di Epiphany Center for the Arts, Chicago, menarik sedikitnya 600 penonton dan menjadi panggung penyerahan Anugerah Kebudayaan Indonesia kepada Friends of the Gamelan.",
-        "source": "Validnews dan Espos.id",
-        "sourceUrl": "https://validnews.id/kultura/2026/12/16/wayang-kulit-dan-gamelan-memikat-publik-chicago-140900859",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 7,
-        "body": [
-          "Pertunjukan wayang kulit dan gamelan Indonesia menarik sedikitnya 600 penonton di Epiphany Center for the Arts, Chicago, Amerika Serikat, pada Minggu, 13 Desember 2026. Pagelaran berdurasi empat jam itu diselenggarakan Kementerian Kebudayaan bersama Konsulat Jenderal Republik Indonesia di Chicago dan Friends of the Gamelan atau FROG. Keterangan mengenai acara tersebut diterima di Jakarta pada Selasa, 15 Desember 2026, dan diberitakan pada 16 Desember 2026 sebagai bagian dari diplomasi serta promosi kebudayaan Indonesia di luar negeri.",
-          "Lakon yang dibawakan adalah Gathotkaca Boma Tanding, yang berakar dari wiracarita Mahabharata dan dibawakan dalang Ki Midiyanto. Cerita tersebut mengangkat nilai tanggung jawab, kehormatan, keberanian, serta konsekuensi ambisi dan perebutan kekuasaan. Pertunjukan melibatkan maestro dan seniman Indonesia, yakni Wakidi Dwidjomartono, Darsono Hadiraharjo, Heni Savitri, serta komponis dan vokalis Peni Candra Rini. Mereka berkolaborasi dengan Marc Benamou dan pemusik FROG Javanese Ensemble di bawah arahan direktur artistik Alex Yoffe, sehingga panggung Chicago mempertemukan seniman Indonesia dan pemusik gamelan Amerika Serikat dalam satu pertunjukan.",
-          "Salah satu unsur yang membantu penonton mengikuti pagelaran adalah penerjemahan simultan dialog berbahasa Jawa ke bahasa Inggris oleh pakar seni pertunjukan wayang Indonesia, Dr. Kitsie Emerson. Penerjemahan itu memungkinkan penonton memahami alur cerita, dialog, humor, hingga pesan filosofis pertunjukan. Menteri Kebudayaan Fadli Zon mengatakan ratusan penonton, termasuk banyak anak-anak, antusias mengikuti pertunjukan hingga akhir. Menurutnya, antusiasme tersebut menunjukkan wayang dan gamelan memiliki daya tarik universal yang mampu melampaui batas bahasa, budaya, dan generasi.",
-          "Dalam kesempatan yang sama, Fadli Zon menyerahkan Anugerah Kebudayaan Indonesia kepada FROG, yang diwakili presidennya, Mike Awe. Penghargaan itu menjadi apresiasi atas kontribusi komunitas tersebut dalam melestarikan dan memperkenalkan kebudayaan Indonesia di Amerika Serikat. FROG adalah organisasi nirlaba di Chicago yang aktif mengenalkan musik gamelan Indonesia sejak 1980. Selama lebih dari empat dekade, komunitas ini mendedikasikan diri untuk melestarikan, mempertunjukkan, dan mewariskan tradisi musik Indonesia melalui kegiatan pertunjukan dan pewarisan gamelan.",
-          "Fadli juga mengingatkan wayang dan gamelan merupakan dua warisan budaya takbenda Indonesia yang telah mendapatkan pengakuan UNESCO. Kegiatan di Chicago ini diharapkan tidak berhenti sebagai tontonan satu malam, melainkan memperkuat hubungan antarmasyarakat dan membuka peluang kolaborasi antara seniman, akademisi, dan komunitas kebudayaan kedua negara. Kehadiran ratusan penonton yang bertahan selama empat jam memberi sinyal bahwa seni tradisi Indonesia masih menemukan ruang apresiasi di kota besar Amerika Serikat, terutama ketika didukung komunitas lokal yang merawatnya selama puluhan tahun dan jembatan bahasa yang membuat cerita terasa dekat."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wayang-kulit-gamelan-chicago-600-penonton.jpg"
       }
     ],
     "Sains": [
+      {
+        "slug": "terumbu-karang-terancam-pemutihan",
+        "title": "86 Persen Terumbu Karang Indonesia Terancam Pemutihan Parah",
+        "summary": "Desember 2026-Mei 2027, termasuk Raja Ampat.",
+        "source": "Kabar Bursa",
+        "sourceUrl": "https://www.kabarbursa.com/ekonomi-hijau/terumbu-karang-raja-ampat-terancam-memutih-ketergantungan-fosil-memperparah-krisis-laut",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 8,
+        "body": [
+          "Sebanyak 86 persen terumbu karang di Zona Ekonomi Eksklusif Indonesia diperkirakan berisiko mengalami pemutihan parah pada Desember 2026 sampai Mei 2027. Perkiraan itu dimuat dalam laporan Climate Risk Lab berjudul Climate change drives mass coral bleaching during the 2026/2027 super El Niño. Wilayah yang terancam termasuk Raja Ampat, kawasan yang dikenal sebagai bagian penting Segitiga Karang. Laporan tersebut menempatkan Indonesia dalam ancaman pemutihan massal yang dipicu paparan panas laut selama periode El Niño kuat yang diperkirakan berlangsung pada akhir 2026 hingga awal 2027.",
+          "Paparan panas tertinggi diperkirakan terjadi di barat daya Segitiga Karang. Suhu laut di kawasan itu dapat mencapai hingga 30 derajat Celsius. Kondisi tersebut diperkirakan memicu pemutihan besar pada 33 sampai 67 persen terumbu karang pada 2027. Pemutihan itu diperkirakan memengaruhi lebih dari 30 persen koloni karang. Angka-angka tersebut menunjukkan ancaman tidak terbatas pada satu lokasi, melainkan meluas ke sebagian besar terumbu karang Indonesia. Raja Ampat disebut secara khusus karena posisinya dalam kawasan Segitiga Karang yang menjadi pusat keanekaragaman hayati laut.",
+          "Direktur Climate Risk Lab Christopher Trisos, Sabtu, 19 Desember 2026, menekankan El Niño bukan penyebab tunggal ancaman pemutihan tersebut. Menurut laporan itu, tanpa pemanasan akibat aktivitas manusia, risiko pemutihan parah hanya sebesar 30,4 persen. Perbandingan antara 86 persen dan 30,4 persen menunjukkan pemanasan yang didorong manusia memperbesar ancaman jauh melampaui pengaruh El Niño semata. Ketergantungan pada energi fosil disebut memperparah krisis laut karena mendorong pemanasan yang membuat terumbu karang semakin rentan ketika suhu laut meningkat.",
+          "Ancaman juga meluas ke kawasan lain di sekitar Indonesia. Pada akhir 2026 sampai awal 2027, sebanyak 92 persen terumbu karang di Segitiga Karang, Great Barrier Reef, dan Samudra Hindia berisiko mengalami pemutihan sedang. Selain itu, 77 persen terumbu di kawasan tersebut berisiko mengalami pemutihan parah. Data itu memperlihatkan peristiwa yang dihadapi Indonesia merupakan bagian dari ancaman regional yang lebih besar. Meski demikian, porsi 86 persen untuk Zona Ekonomi Eksklusif Indonesia menunjukkan hampir seluruh terumbu karang nasional berada dalam zona risiko tinggi selama periode tersebut.",
+          "Pemutihan parah mengancam kelangsungan koloni karang yang menjadi habitat berbagai biota laut. Apabila paparan panas berlangsung sesuai perkiraan laporan Climate Risk Lab, dampaknya dapat dirasakan pada ekosistem terumbu di Raja Ampat dan wilayah lain di Indonesia. Periode Desember 2026 sampai Mei 2027 menjadi masa yang perlu diawasi untuk melihat apakah pemutihan benar terjadi seluas perkiraan. Laporan ini juga menjadi peringatan bahwa penanganan krisis terumbu karang tidak cukup hanya menunggu El Niño berlalu, karena pemanasan akibat manusia disebut sebagai faktor yang memperbesar risiko."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/terumbu-karang-terancam-pemutihan.jpg"
+      },
       {
         "slug": "mind-id-brin-hilirisasi",
         "title": "MIND ID Gandeng BRIN Perkuat Hilirisasi Mineral dan Batu Bara, MoU Lima Tahun",
@@ -1510,27 +1519,27 @@
           "Perbedaan pandangan ini menunjukkan pentingnya verifikasi ilmiah sebelum sebuah temuan viral disimpulkan sebagai situs sejarah. Dorongan penelitian dari Ketua DPD dapat menjadi pintu masuk kajian arkeologis yang lebih luas mengenai warisan Sriwijaya, sementara kesimpulan BPK menjadi pengingat agar masyarakat tidak terburu-buru menyebut tebing itu peninggalan kuno. Ke depan, hasil penelitian para ahli diharapkan memberi kepastian, sekaligus menjaga agar informasi warisan budaya disampaikan berdasarkan bukti yang dapat dipertanggungjawabkan."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tebing-mirip-candi-bengkulu.jpg"
-      },
-      {
-        "slug": "brin-bnn-telusuri-genetik-ganja-lokal-lamteuba",
-        "title": "BRIN dan BNN Telusuri Peta Genetik Ganja Lokal Lamteuba, Publikasi Ditargetkan 2027",
-        "summary": "BRIN dan BNN meneliti sampel ganja dari Lamteuba, Aceh Besar, melalui Whole Genome Sequencing dan analisis transkriptomik untuk memetakan variasi genetik serta gen kandidat biosintesis CBD dan THC, dengan target publikasi ilmiah pada 2027.",
-        "source": "Megapolitanews/Warta Bela Negara dan BNN",
-        "sourceUrl": "https://megapolitanews.com/brin-dan-bnn-telusuri-genetik-ganja-lokal-pengobatan-dalam-terapi-medis-berita-sindikasi/",
-        "time": "17 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 7,
-        "body": [
-          "Sampel tanaman ganja dari kawasan Lamteuba, Kabupaten Aceh Besar, menjadi objek penelitian kolaboratif Badan Riset dan Inovasi Nasional dan Badan Narkotika Nasional. Penelitian yang dimulai sejak Maret 2026 itu tidak hanya mengukur kandungan senyawa aktif, tetapi juga diarahkan mengungkap karakteristik genetik tanaman lokal menggunakan teknologi Whole Genome Sequencing dan analisis transkriptomik. Hasil kajian ditargetkan masuk publikasi jurnal ilmiah pada 2027.",
-          "Sampel yang digunakan berasal dari tanaman ganja hasil pengungkapan ladang oleh Direktorat Narkotika Deputi Bidang Pemberantasan BNN. Pengambilan spesimen dilakukan pada 4 November 2026 di Gampong Pulo, Kemukiman Lamteuba, Kecamatan Seulimeum, Kabupaten Aceh Besar, Provinsi Aceh. Peneliti mengambil akar, batang, daun, bunga, dan biji karena setiap bagian memiliki karakteristik berbeda. Kerja sama melibatkan Pusat Laboratorium Narkotika BNN dan Pusat Riset Botani Terapan, Organisasi Riset Hayati dan Lingkungan BRIN, dengan tema Riset Tanaman Cannabis spp. di Indonesia dari Aspek Morfologi, Molekuler dan Kandungan Metabolit.",
-          "Pemeriksaan awal Pusat Laboratorium Narkotika BNN menunjukkan kandungan tetrahydrocannabinol atau THC dan cannabidiol atau CBD dengan kadar bervariasi pada bagian tanaman yang diperiksa. Konsentrasi kedua senyawa teridentifikasi paling tinggi pada bunga, kemudian diikuti daun. THC merupakan senyawa berefek psikoaktif, sedangkan CBD tidak menghasilkan efek memabukkan seperti THC, meski tetap memiliki potensi efek samping dan interaksi obat. BNN memberi catatan hasil tersebut masih berasal dari sampel satu lokasi, sehingga belum dapat digunakan menyimpulkan karakteristik seluruh tanaman ganja di berbagai wilayah Indonesia.",
-          "Dalam peta jalan riset 2026 sampai 2027, BRIN menyusun tahapan karakterisasi morfologi dan herbarium, pengukuran biomassa dan fisiologi, hingga pendekatan molekuler melalui Whole Genome Sequencing dan analisis transkriptomik. Whole Genome Sequencing membaca keseluruhan urutan DNA organisme untuk mempelajari variasi genetik, sedangkan analisis transkriptomik mempelajari RNA yang diekspresikan sel atau jaringan pada kondisi tertentu. Keduanya diarahkan mengidentifikasi gen kandidat yang berkaitan dengan biosintesis CBD dan THC. Kepala Pusat Riset Botani Terapan BRIN, Muhammad Imam Surya, menyebut eksplorasi CBD juga menjadi bagian pengembangan ilmu pengetahuan dan bahan baku farmasi, dengan tantangan regulasi, pemetaan lokasi tumbuh, identifikasi subspesies, dan pembuktian potensi terapeutik.",
-          "Keberadaan senyawa berpotensi medis tidak otomatis membuktikan tanaman tersebut dapat digunakan sebagai obat. Pembuktian manfaat membutuhkan pengujian keamanan, dosis, efektivitas, dan efek samping melalui penelitian klinis. Di sisi hukum, berdasarkan Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika, tanaman ganja masih termasuk Narkotika Golongan I, dengan pengecualian terbatas bagi kepentingan ilmu pengetahuan dan teknologi serta reagensia diagnostik dan laboratorium sesuai ketentuan. BNN menegaskan penelitian bersama BRIN merupakan penguatan basis pengetahuan dan data ilmiah, bukan keputusan untuk melegalkan ganja medis."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-bnn-telusuri-genetik-ganja-lokal-lamteuba.jpg"
       }
     ],
     "Bencana": [
+      {
+        "slug": "banjir-cuaca-ekstrem-enam-daerah-bnpb",
+        "title": "BNPB: Banjir dan Cuaca Ekstrem di Enam Daerah, Balita Dompu Meninggal",
+        "summary": "Banjir enam daerah, balita meninggal.",
+        "source": "BicaraNews",
+        "sourceUrl": "https://bicaranews.com/peristiwa/bnpb-catat-banjir-dan-cuaca-ekstrem-di-enam-daerah-satu-balita-meninggal-dunia/",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Badan Nasional Penanggulangan Bencana atau BNPB mencatat banjir dan cuaca ekstrem melanda enam daerah pada 19 sampai 20 Desember 2026. Keterangan itu disampaikan Pelaksana Tugas Kepala Pusat Data BNPB, Berton SP Panjaitan, pada Minggu, 20 Desember 2026. Catatan tersebut menunjukkan dampak bencana tidak terpusat di satu wilayah, melainkan tersebar dari Jawa Barat, Sumatera Utara, sampai Nusa Tenggara Barat, dengan ribuan rumah dan ribuan jiwa terdampak dalam waktu berdekatan menjelang libur akhir tahun.",
+          "Di Kabupaten Bandung, Jawa Barat, banjir terjadi di Kecamatan Dayeuhkolot setelah anak Sungai Citarum dan Sungai Cikapundung meluap. Menurut BNPB, air merendam tiga desa dan satu kelurahan. Sebanyak 2.836 rumah terdampak dan 5.083 jiwa tercatat merasakan dampaknya. Dari jumlah itu, 173 orang mengungsi. Angka tersebut menggambarkan besarnya tekanan di kawasan permukiman yang berada dekat aliran sungai, ketika debit air meningkat dan genangan masuk ke rumah warga.",
+          "Dampak besar juga tercatat di Kecamatan Percut Sei Tuan, Kabupaten Deli Serdang, Sumatera Utara. BNPB menyebut 1.332 kepala keluarga atau 5.395 jiwa terdampak, dengan 1.332 rumah tergenang. Ketinggian air di rumah warga dilaporkan sekitar 5 sampai 10 sentimeter, sedangkan genangan di jalan mencapai 30 sampai 70 sentimeter. Kondisi jalan yang lebih dalam dari lantai rumah menunjukkan mobilitas warga ikut terganggu, terutama untuk kendaraan kecil dan aktivitas harian di lingkungan permukiman.",
+          "Korban jiwa dilaporkan dari Kabupaten Dompu, Nusa Tenggara Barat. Satu balita meninggal dunia, dan 54 kepala keluarga terdampak. Peristiwa itu disebut terjadi di Desa Bara dan Desa Mbuju, dengan ejaan nama kecamatan yang berbeda antar sumber, yakni Woja atau Wajo serta Kilo. Selain Bandung, Deli Serdang, dan Dompu, BNPB juga mencatat Riau serta Serang atau Bogor dalam rangkaian kejadian banjir dan cuaca ekstrem pada periode yang sama, sehingga total daerah terdampak mencapai enam.",
+          "Catatan BNPB ini menjadi peringatan penting karena kejadian berlangsung saat masyarakat mulai bergerak untuk libur Natal dan Tahun Baru. Banjir yang merendam ribuan rumah bukan hanya soal genangan, tetapi juga keselamatan anak, kesehatan lingkungan, akses jalan, dan kebutuhan pengungsian. Pemerintah daerah dan warga di wilayah rawan sungai perlu memantau perkembangan cuaca dan ketinggian air, sementara pendataan korban serta kebutuhan dasar menjadi langkah lanjutan yang menentukan kecepatan pemulihan di tiap daerah terdampak."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-cuaca-ekstrem-enam-daerah-bnpb.jpg"
+      },
       {
         "slug": "banjir-lima-puluh-kota-solok",
         "title": "Banjir 1-1,5 Meter Rendam Lima Puluh Kota dan Solok Selatan, SAR Evakuasi Warga",
@@ -1660,27 +1669,27 @@
           "Hujan deras juga memicu tanah longsor di sejumlah titik Kabupaten Agam, termasuk longsor susulan di Jorong Kayu Pasak, Nagari Salareh Aia, Kecamatan Palembayan, yang menutup badan jalan sekitar 10 meter dengan material setebal 1,5 meter. Banjir ini terjadi kurang dari sepekan setelah banjir dan longsor di Padang Pariaman berdampak pada 472 jiwa. Pemerintah daerah masih membahas kemungkinan status tanggap darurat, sementara jadwal bantuan lanjutan dan waktu warga kembali ke rumah belum diumumkan."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-sumatera-barat-580-dievakuasi.jpg"
-      },
-      {
-        "slug": "gempa-sabu-raijua-m6-3",
-        "title": "Gempa M6,3 Guncang Sabu Raijua NTT, BMKG Pastikan Tak Berpotensi Tsunami",
-        "summary": "Gempa M6,3 Sabu Raijua, tak berpotensi tsunami.",
-        "source": "BMKG",
-        "sourceUrl": "https://www.bmkg.go.id/gempabumi/20261218140942",
-        "time": "18 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 9,
-        "body": [
-          "Gempa bumi tektonik mengguncang wilayah Sabu Raijua, Nusa Tenggara Timur, pada Jumat, 18 Desember 2026, pukul 14.06.49 WIB atau 15.06.49 WITA. Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG menyatakan hasil pemodelan menunjukkan gempa tersebut tidak berpotensi tsunami. Kepastian itu menjadi informasi utama bagi warga pesisir yang merasakan guncangan pada siang hari, karena ancaman gelombang tsunami tidak menyertai peristiwa tersebut menurut analisis resmi BMKG.",
-          "Parameter awal BMKG mencatat magnitudo 6,8 dengan kedalaman 98 kilometer, tetapi hasil analisis berikutnya memperbarui magnitudo menjadi 6,3 pada kedalaman 104 kilometer. Episenter berada di laut pada koordinat 9,77 derajat lintang selatan dan 121,36 derajat bujur timur, atau sekitar 101 kilometer barat laut Sabu Raijua. Perubahan angka tersebut merupakan pemutakhiran parameter gempa, bukan dua gempa berbeda yang terjadi pada waktu yang sama.",
-          "BMKG menjelaskan gempa ini tergolong gempa menengah akibat deformasi batuan di dalam lempeng. Analisis mekanisme sumber menunjukkan sesar naik dengan kombinasi mendatar atau oblique thrust fault. Laporan masyarakat mencatat intensitas IV sampai V MMI di Kabupaten Sabu Raijua, yang berarti getaran dirasakan hampir semua penduduk. Intensitas IV MMI tercatat di Sumba Timur, sedangkan sejumlah wilayah di Nusa Tenggara Barat dan Nusa Tenggara Timur merasakan III sampai IV MMI.",
-          "Guncangan yang lebih lemah juga dilaporkan di Manggarai Barat, Manggarai, Sikka, Rote, Lembata, Kupang, Kota Kupang, Sumba Barat Daya, Denpasar, dan Timor Tengah Selatan. Hingga pukul 14.35 WIB, pemantauan BMKG belum menunjukkan aktivitas gempa susulan. Sampai keterangan awal diterbitkan, belum ada laporan resmi mengenai korban jiwa maupun kerusakan bangunan. Karena itu, dampak fisik gempa masih menunggu pendataan pemerintah daerah dan instansi terkait di wilayah yang merasakan guncangan.",
-          "BMKG mengimbau masyarakat tetap tenang, berhati-hati terhadap kemungkinan gempa susulan, dan menghindari bangunan yang retak atau rusak akibat guncangan. Warga juga diminta tidak menyebarkan isu yang belum dapat dipertanggungjawabkan kebenarannya. Informasi resmi diminta hanya dirujuk dari kanal BMKG yang terverifikasi, termasuk situs bmkg.go.id, media sosial @infoBMKG, aplikasi InfoBMKG, dan inatews.bmkg.go.id. BMKG menyatakan pemantauan aktivitas susulan terus dilakukan dan pemutakhiran akan disampaikan kepada pemangku kepentingan serta masyarakat."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-sabu-raijua-m6-3.jpg"
       }
     ],
     "Peristiwa": [
+      {
+        "slug": "perahu-karam-sungai-kayan-bulungan",
+        "title": "Perahu Karam di Sungai Kayan Bulungan, 2 Tewas dan 4 Hilang",
+        "summary": "Perahu karam di Bulungan, pencarian berlanjut.",
+        "source": "Scrollink Media",
+        "sourceUrl": "https://m.scrollinkmedia.com/id/news/detail/22901978",
+        "time": "21 Dec 2026",
+        "read": "2 mnt baca",
+        "score": 9,
+        "body": [
+          "Sebuah perahu penyeberangan yang membawa 21 orang karam di Dermaga Long Bia, Kecamatan Peso, Kabupaten Bulungan, Kalimantan Utara, Minggu, 20 Desember 2026, sekitar pukul 14.00 WITA. Perahu tersebut sedang menyeberang dari Long Bia menuju Long Peso ketika kecelakaan terjadi. Hingga Minggu malam, 15 orang dilaporkan selamat, dua orang meninggal dunia, dan empat orang lainnya masih dalam pencarian tim SAR gabungan.",
+          "Kepala Kantor SAR Tarakan Syahril pada Minggu malam mengatakan air masuk melalui bagian haluan perahu, lalu kapal karam. Keterangan awal itu menjadi dasar penjelasan mengenai kronologi kejadian, sementara penyebab pasti masuknya air ke haluan belum dirinci lebih lanjut dalam laporan yang tersedia. Peristiwa ini terjadi di perairan sungai yang menjadi jalur penyeberangan warga setempat, sehingga keselamatan angkutan sungai kembali menjadi sorotan.",
+          "Tim SAR gabungan melakukan pencarian terhadap empat korban yang belum ditemukan hingga pukul 22.00 WITA pada Minggu malam, tetapi belum membuahkan hasil. Operasi pencarian kemudian dihentikan sementara pada malam hari dan dijadwalkan dilanjutkan pada Senin, 21 Desember 2026, mulai pukul 06.30 WITA. Penghentian sementara pada malam hari dilakukan setelah pencarian sejak sore tidak menemukan tanda-tanda keberadaan para korban yang hilang.",
+          "Dari total 21 orang di atas perahu, 15 orang berhasil selamat, dua orang ditemukan meninggal dunia, dan empat orang masih dicari. Angka tersebut disampaikan berdasarkan data sementara dari pihak SAR pada Minggu malam dan dapat berubah mengikuti perkembangan pencarian pada Senin pagi. Keluarga korban dan warga setempat menanti kabar lanjutan dari tim gabungan yang kembali menyisir lokasi kejadian di sekitar Dermaga Long Bia dan jalur penyeberangan menuju Long Peso.",
+          "Kecelakaan ini menambah daftar peristiwa karamnya angkutan penyeberangan sungai di daerah dan mengingatkan pentingnya keselamatan pelayaran rakyat, termasuk kondisi perahu dan kesiapan menghadapi keadaan darurat di perairan. Fokus utama petugas saat ini adalah menemukan empat korban yang masih hilang. Hasil pencarian Senin pagi serta keterangan resmi lanjutan dari Kantor SAR Tarakan akan menentukan perkembangan berikutnya, termasuk kepastian jumlah korban dan penjelasan lebih lengkap mengenai penyebab karamnya perahu. Warga di sekitar lokasi penyeberangan juga berharap seluruh korban yang belum ditemukan dapat segera diketahui keberadaannya oleh tim pencari gabungan."
+        ],
+        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perahu-karam-sungai-kayan-bulungan.jpg"
+      },
       {
         "slug": "video-kapolri-copot-kalung-akpol",
         "title": "Video Kapolri Copot Kalung Perwira Akpol Viral, Akpol Sebut Tindakan Korektif",
@@ -1809,24 +1818,6 @@
           "Penyebab pasti kecelakaan belum ditetapkan. Dugaan gangguan pengereman akibat panas berlebih masih merupakan dugaan awal yang harus dibuktikan melalui penyelidikan dan analisis menyeluruh, termasuk keterangan pengemudi truk yang mengalami luka ringan dan telah mendapat perawatan medis. Hasil TAA diharapkan membantu penyidik mengungkap rangkaian kejadian secara objektif dan menjadi dasar penanganan perkara selanjutnya. Kepolisian belum menyampaikan kesimpulan akhir mengenai faktor kendaraan, jalan, maupun pengemudi dalam peristiwa yang menewaskan sembilan orang tersebut."
         ],
         "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/rekonstruksi-kecelakaan-pasuruan-9-tewas.jpg"
-      },
-      {
-        "slug": "pasutri-semarang-hp-raib",
-        "title": "Pasutri Pemilik Toko Sembako di Semarang Ditemukan Meninggal, HP Korban Raib",
-        "summary": "Pasutri Semarang ditemukan meninggal, HP raib.",
-        "source": "Espos",
-        "sourceUrl": "https://regional.espos.id/polda-jateng-olah-tkp-lanjutan-kasus-pasutri-di-semarang-hp-korban-raib-2276507/amp",
-        "time": "18 Dec 2026",
-        "read": "2 mnt baca",
-        "score": 8,
-        "body": [
-          "Pasangan suami istri pemilik toko sembako di Jalan Suyudono, Semarang, ditemukan meninggal dunia pada Rabu malam sekitar pukul 23.00 WIB. Korban diketahui berinisial RAS yang berusia 72 tahun dan FEB yang berusia 69 tahun. Peristiwa ini menggegerkan warga sekitar karena kedua korban dikenal sebagai pemilik toko kebutuhan sehari hari di lingkungan tersebut. Polisi kemudian melakukan penyelidikan untuk mengungkap penyebab kematian keduanya.",
-          "Polda Jawa Tengah bersama jajaran terkait melakukan olah tempat kejadian perkara lanjutan. Langkah itu dilakukan untuk mengumpulkan petunjuk tambahan yang mungkin terlewat pada pemeriksaan awal. Dalam proses penyelidikan, polisi juga memeriksa empat orang saksi. Keterangan para saksi diharapkan membantu menyusun kronologi, termasuk aktivitas terakhir korban dan pihak pihak yang sempat berada di sekitar lokasi sebelum keduanya ditemukan meninggal.",
-          "Salah satu petunjuk yang menjadi perhatian adalah telepon genggam milik korban yang dilaporkan raib. Hilangnya HP tersebut membuka kemungkinan adanya pihak lain yang mengambil barang dari lokasi, meski polisi belum menyimpulkan motif peristiwa ini. Penyidik juga menelusuri rekaman kamera pengawas atau CCTV di sekitar tempat kejadian. Rekaman itu diharapkan dapat menunjukkan pergerakan mencurigakan sebelum atau sesudah waktu kejadian.",
-          "Sejumlah media menyebut polisi menyelidiki dugaan pembunuhan dalam kasus ini. Namun dugaan tersebut masih harus dibuktikan melalui hasil penyelidikan, pemeriksaan saksi, dan temuan di tempat kejadian perkara. Karena itu, publik diminta tidak menyimpulkan sendiri pelaku maupun motif sebelum ada keterangan resmi. Atribusi dugaan penting dijaga agar informasi yang beredar tidak berubah menjadi tuduhan kepada pihak yang belum tentu terlibat.",
-          "Kasus ini menjadi perhatian karena korban adalah pasangan lanjut usia yang menjalankan usaha toko sembako. Rasa aman warga sekitar ikut terguncang, terlebih bila pelaku belum diketahui. Polisi diharapkan segera mengungkap rangkaian peristiwa secara terang, termasuk keberadaan HP korban yang hilang dan hasil penelusuran CCTV. Kejelasan penyelidikan bukan hanya penting bagi keluarga korban, tetapi juga untuk mengembalikan ketenangan warga di sekitar Jalan Suyudono. Keluarga korban dan warga sekitar berharap penyidikan berjalan cepat, tetapi tetap cermat, supaya setiap kesimpulan yang diumumkan polisi benar benar berdiri di atas bukti yang kuat."
-        ],
-        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pasutri-semarang-hp-raib.jpg"
       }
     ]
   },

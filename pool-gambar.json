@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T12:43:18",
+  "generated": "2026-12-20T21:39:37",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -185,6 +185,12 @@
           "source_slug": "mlbb-putra-final-wec-2026",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
+        },
+        {
+          "file": "mlbb-putra-juara-umum-wec-2026.jpg",
+          "source_slug": "mlbb-putra-juara-umum-wec-2026",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -1247,6 +1253,12 @@
           "source_slug": "persib-ditahan-jdt-0-0-gbla",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
+        },
+        {
+          "file": "persib-comeback-arema-6-3.jpg",
+          "source_slug": "persib-comeback-arema-6-3",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -1291,7 +1303,7 @@
           "file": "ckg-128-juta.jpg",
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-20"
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -1369,6 +1381,12 @@
           "source_slug": "korban-bencana-sumatera-995-jiwa",
           "first_used": "2026-12-13",
           "last_used": "2026-12-13"
+        },
+        {
+          "file": "banjir-cuaca-ekstrem-enam-daerah-bnpb.jpg",
+          "source_slug": "banjir-cuaca-ekstrem-enam-daerah-bnpb",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -5277,7 +5295,7 @@
           "file": "kewarganegaraan-ganda-anak-perkawinan-campur.jpg",
           "source_slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
           "first_used": "2026-12-19",
-          "last_used": "2026-12-20"
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -13992,6 +14010,46 @@
       "file": "perijove-belum-terdeteksi-indonesia.jpg",
       "title": "Kemenkes: Subvarian Covid-19 PJ.2.1 Perijove Belum Terdeteksi di Indonesia",
       "first_used": "2026-12-20"
+    },
+    "persib-comeback-arema-6-3": {
+      "file": "persib-comeback-arema-6-3.jpg",
+      "title": "Persib Comeback Dramatis 6-3 atas Arema di Kanjuruhan",
+      "first_used": "2026-12-21"
+    },
+    "mlbb-putra-juara-umum-wec-2026": {
+      "file": "mlbb-putra-juara-umum-wec-2026.jpg",
+      "title": "MLBB Putra Tekuk Myanmar 3-1, Indonesia Juara Umum IESF WEC 2026",
+      "first_used": "2026-12-21"
+    },
+    "vonis-yaqut-kuota-haji-22-desember": {
+      "file": "vonis-yaqut-kuota-haji-22-desember.jpg",
+      "title": "Jelang Vonis Kuota Haji Yaqut 22 Desember, Dituntut 7,5 Tahun",
+      "first_used": "2026-12-21"
+    },
+    "perahu-karam-sungai-kayan-bulungan": {
+      "file": "perahu-karam-sungai-kayan-bulungan.jpg",
+      "title": "Perahu Karam di Sungai Kayan Bulungan, 2 Tewas dan 4 Hilang",
+      "first_used": "2026-12-21"
+    },
+    "banjir-cuaca-ekstrem-enam-daerah-bnpb": {
+      "file": "banjir-cuaca-ekstrem-enam-daerah-bnpb.jpg",
+      "title": "BNPB: Banjir dan Cuaca Ekstrem di Enam Daerah, Balita Dompu Meninggal",
+      "first_used": "2026-12-21"
+    },
+    "program-kelas-menengah-desil-5-8": {
+      "file": "program-kelas-menengah-desil-5-8.jpg",
+      "title": "Pemerintah Siapkan Program Khusus Kelas Menengah Desil 5-8 pada 2027",
+      "first_used": "2026-12-21"
+    },
+    "danantara-palo-alto-100-juta-dolar": {
+      "file": "danantara-palo-alto-100-juta-dolar.jpg",
+      "title": "Danantara-Palo Alto Networks USD100 Juta untuk Siber, Cloud, dan AI",
+      "first_used": "2026-12-21"
+    },
+    "avengers-doomsday-368-juta-penonton": {
+      "file": "avengers-doomsday-368-juta-penonton.jpg",
+      "title": "Avengers Doomsday Tembus 3,68 Juta Penonton, 3726 MDPL Bertahan",
+      "first_used": "2026-12-21"
     }
   }
 }
