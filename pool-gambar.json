@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:55:11",
+  "generated": "2026-12-20T00:01:18",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10245,6 +10245,19 @@
         {
           "file": "img/pool/kesalahan-pemula-saat-melempar-kail-pertama-kali.jpg",
           "source_slug": "kesalahan-pemula-saat-melempar-kail-pertama-kali",
+          "first_used": "2026-12-20",
+          "last_used": "2026-12-20"
+        }
+      ]
+    },
+    "simulasi-skd": {
+      "aliases": [
+        "simulasi-skd"
+      ],
+      "images": [
+        {
+          "file": "simulasi-mini-skd-20-soal-latihan-dengan-waktu.jpg",
+          "source_slug": "simulasi-mini-skd-20-soal-latihan-dengan-waktu",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
         }
