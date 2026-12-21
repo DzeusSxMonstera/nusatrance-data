@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T08:00:51",
+  "generated": "2026-12-21T10:20:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -615,6 +615,12 @@
           "source_slug": "konser-15-tahun-jkt48-surabaya",
           "first_used": "2026-12-19",
           "last_used": "2026-12-20"
+        },
+        {
+          "file": "tiket-bts-gbk-penukaran-dimulai.jpg",
+          "source_slug": "tiket-bts-gbk-penukaran-dimulai",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -1008,6 +1014,12 @@
           "source_slug": "banjir-lima-puluh-kota-solok",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
+        },
+        {
+          "file": "banjir-longsor-lima-puluh-kota.jpg",
+          "source_slug": "banjir-longsor-lima-puluh-kota",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
         }
       ]
     },
@@ -10383,6 +10395,201 @@
           "last_used": "2026-12-21"
         }
       ]
+    },
+    "ftse-russell-depak-14-saham": {
+      "aliases": [
+        "ftse-russell-depak-14-saham"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ftse-russell-depak-14-saham.jpg",
+          "source_slug": "ftse-russell-depak-14-saham",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "peta-jalan-ai-nasional-2026-2029": {
+      "aliases": [
+        "peta-jalan-ai-nasional-2026-2029"
+      ],
+      "images": [
+        {
+          "file": "img/pool/peta-jalan-ai-nasional-2026-2029.jpg",
+          "source_slug": "peta-jalan-ai-nasional-2026-2029",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "speling-jateng-1940-kali": {
+      "aliases": [
+        "speling-jateng-1940-kali"
+      ],
+      "images": [
+        {
+          "file": "img/pool/speling-jateng-1940-kali.jpg",
+          "source_slug": "speling-jateng-1940-kali",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "budaya-go-594-tim": {
+      "aliases": [
+        "budaya-go-594-tim"
+      ],
+      "images": [
+        {
+          "file": "img/pool/budaya-go-594-tim.jpg",
+          "source_slug": "budaya-go-594-tim",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "spbu-melawi-terbakar": {
+      "aliases": [
+        "spbu-melawi-terbakar"
+      ],
+      "images": [
+        {
+          "file": "img/pool/spbu-melawi-terbakar.jpg",
+          "source_slug": "spbu-melawi-terbakar",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "semeru-erupsi-tiga-kali-senin": {
+      "aliases": [
+        "semeru-erupsi-tiga-kali-senin"
+      ],
+      "images": [
+        {
+          "file": "img/pool/semeru-erupsi-tiga-kali-senin.jpg",
+          "source_slug": "semeru-erupsi-tiga-kali-senin",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "mauricio-souza-pelatih-arema": {
+      "aliases": [
+        "mauricio-souza-pelatih-arema"
+      ],
+      "images": [
+        {
+          "file": "img/pool/mauricio-souza-pelatih-arema.jpg",
+          "source_slug": "mauricio-souza-pelatih-arema",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "danur-film-terlaris-2026": {
+      "aliases": [
+        "danur-film-terlaris-2026"
+      ],
+      "images": [
+        {
+          "file": "img/pool/danur-film-terlaris-2026.jpg",
+          "source_slug": "danur-film-terlaris-2026",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "rupiah-rp18402-apbn-2027": {
+      "aliases": [
+        "rupiah-rp18402-apbn-2027"
+      ],
+      "images": [
+        {
+          "file": "img/pool/rupiah-rp18402-apbn-2027.jpg",
+          "source_slug": "rupiah-rp18402-apbn-2027",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "hasto-usul-komisioner-kpu-kampus": {
+      "aliases": [
+        "hasto-usul-komisioner-kpu-kampus"
+      ],
+      "images": [
+        {
+          "file": "img/pool/hasto-usul-komisioner-kpu-kampus.jpg",
+          "source_slug": "hasto-usul-komisioner-kpu-kampus",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "sidang-etik-ribut-hari-wibowo": {
+      "aliases": [
+        "sidang-etik-ribut-hari-wibowo"
+      ],
+      "images": [
+        {
+          "file": "img/pool/sidang-etik-ribut-hari-wibowo.jpg",
+          "source_slug": "sidang-etik-ribut-hari-wibowo",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "banjir-jaktim-surut-2-rt": {
+      "aliases": [
+        "banjir-jaktim-surut-2-rt"
+      ],
+      "images": [
+        {
+          "file": "img/pool/banjir-jaktim-surut-2-rt.jpg",
+          "source_slug": "banjir-jaktim-surut-2-rt",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "bus-tabrak-guru-cilacap": {
+      "aliases": [
+        "bus-tabrak-guru-cilacap"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bus-tabrak-guru-cilacap.jpg",
+          "source_slug": "bus-tabrak-guru-cilacap",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "starship-flight-16-ditunda": {
+      "aliases": [
+        "starship-flight-16-ditunda"
+      ],
+      "images": [
+        {
+          "file": "img/pool/starship-flight-16-ditunda.jpg",
+          "source_slug": "starship-flight-16-ditunda",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "google-blokir-ai-sekolah": {
+      "aliases": [
+        "google-blokir-ai-sekolah"
+      ],
+      "images": [
+        {
+          "file": "img/pool/google-blokir-ai-sekolah.jpg",
+          "source_slug": "google-blokir-ai-sekolah",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -14114,6 +14321,46 @@
     "avengers-doomsday-368-juta-penonton": {
       "file": "avengers-doomsday-368-juta-penonton.jpg",
       "title": "Avengers Doomsday Tembus 3,68 Juta Penonton, 3726 MDPL Bertahan",
+      "first_used": "2026-12-21"
+    },
+    "mu-juru-kunci-natal-1936": {
+      "file": "mu-juru-kunci-natal-1936.jpg",
+      "title": "MU Juru Kunci saat Natal Pertama Kali Sejak 1936, Kalah 2-3 dari Arsenal",
+      "first_used": "2026-12-21"
+    },
+    "tiket-bts-gbk-penukaran-dimulai": {
+      "file": "tiket-bts-gbk-penukaran-dimulai.jpg",
+      "title": "Penukaran Tiket Konser BTS di GBK Dimulai, Tiga Hari Sold Out",
+      "first_used": "2026-12-21"
+    },
+    "rp5-miliar-per-desa-akumulasi": {
+      "file": "rp5-miliar-per-desa-akumulasi.jpg",
+      "title": "Rp5 Miliar per Desa Bukan Tunai, Akumulasi Program Pusat Rp472 Triliun",
+      "first_used": "2026-12-21"
+    },
+    "bupati-pemalang-didakwa-rp83-miliar": {
+      "file": "bupati-pemalang-didakwa-rp83-miliar.jpg",
+      "title": "Bupati Nonaktif Pemalang Didakwa Peras dan Gratifikasi Rp8,3 Miliar",
+      "first_used": "2026-12-21"
+    },
+    "tiga-kombes-saksi-febrie-adriansyah": {
+      "file": "tiga-kombes-saksi-febrie-adriansyah.jpg",
+      "title": "Tiga Kombes Polri Jadi Saksi Sidang Eks Jampidsus Febrie Adriansyah",
+      "first_used": "2026-12-21"
+    },
+    "banjir-longsor-lima-puluh-kota": {
+      "file": "banjir-longsor-lima-puluh-kota.jpg",
+      "title": "Banjir dan Longsor Lima Puluh Kota, 952 KK Terdampak dan 2 Meninggal",
+      "first_used": "2026-12-21"
+    },
+    "merapi-14-awan-panas-siaga": {
+      "file": "merapi-14-awan-panas-siaga.jpg",
+      "title": "Merapi 14 Kali Awan Panas dalam 3 Hari, Luncuran Terjauh 2,5 Km",
+      "first_used": "2026-12-21"
+    },
+    "openai-hentikan-eksperimen-eim1": {
+      "file": "openai-hentikan-eksperimen-eim1.jpg",
+      "title": "OpenAI Hentikan Eksperimen EIM1, Agen AI Kejar Tujuan Sendiri",
       "first_used": "2026-12-21"
     }
   }
