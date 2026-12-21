@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T04:44:11",
+  "generated": "2026-12-21T08:00:51",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10366,6 +10366,19 @@
         {
           "file": "img/pool/vice-city-masuk-lapangan-basket-nba-2k27-gta-plus-bonus-pack-dibuka.jpg",
           "source_slug": "vice-city-masuk-lapangan-basket-nba-2k27-gta-plus-bonus-pack-dibuka",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "mitos-cpns": {
+      "aliases": [
+        "mitos-cpns"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/mitos-cpns-yang-masih-dipercaya-dan-faktanya.jpg",
+          "source_slug": "mitos-cpns-yang-masih-dipercaya-dan-faktanya",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
         }
