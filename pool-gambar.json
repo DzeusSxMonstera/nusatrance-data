@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:44:24",
+  "generated": "2026-12-21T16:01:39",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10601,6 +10601,19 @@
           "source_slug": "gta-6-raih-multi-platinum-di-jerman-tembus-600-ribu-kopi-dalam-12-hari-pertama",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "joki bocoran soal cpns": {
+      "aliases": [
+        "joki bocoran soal cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/jangan-percaya-joki-dan-bocoran-soal-cpns.jpg",
+          "source_slug": "jangan-percaya-joki-dan-bocoran-soal-cpns",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
         }
       ]
     }
