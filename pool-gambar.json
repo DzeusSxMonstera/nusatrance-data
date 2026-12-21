@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T00:01:28",
+  "generated": "2026-12-21T04:44:11",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10353,6 +10353,19 @@
         {
           "file": "img/pool/7-kesalahan-paling-umum-peserta-cpns-pemula.jpg",
           "source_slug": "7-kesalahan-paling-umum-peserta-cpns-pemula",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "NBA 2K27 GTA+ Bonus Pack Vice City": {
+      "aliases": [
+        "nba 2k27 gta+ bonus pack vice city"
+      ],
+      "images": [
+        {
+          "file": "img/pool/vice-city-masuk-lapangan-basket-nba-2k27-gta-plus-bonus-pack-dibuka.jpg",
+          "source_slug": "vice-city-masuk-lapangan-basket-nba-2k27-gta-plus-bonus-pack-dibuka",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
         }
