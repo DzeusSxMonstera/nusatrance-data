@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:44:23",
+  "generated": "2026-12-21T21:52:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1020,6 +1020,12 @@
           "source_slug": "banjir-longsor-lima-puluh-kota",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
+        },
+        {
+          "file": "banjir-longsor-aceh-papua-20-21-desember.jpg",
+          "source_slug": "banjir-longsor-aceh-papua-20-21-desember",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
         }
       ]
     },
@@ -1153,6 +1159,18 @@
           "source_slug": "bmkg-21-provinsi-siaga-minggu",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
+        },
+        {
+          "file": "bmkg-awas-kalsel-sulsel-22-24-desember.jpg",
+          "source_slug": "bmkg-awas-kalsel-sulsel-22-24-desember",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        },
+        {
+          "file": "supermoon-24-desember-rob-pesisir.jpg",
+          "source_slug": "supermoon-24-desember-rob-pesisir",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
         }
       ]
     },
@@ -2023,6 +2041,12 @@
           "source_slug": "rupiah-rekor-terlemah-18448",
           "first_used": "2026-12-17",
           "last_used": "2026-12-17"
+        },
+        {
+          "file": "emas-74-kg-sidang-febrie-adriansyah.jpg",
+          "source_slug": "emas-74-kg-sidang-febrie-adriansyah",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
         }
       ]
     },
@@ -5307,7 +5331,7 @@
           "file": "kewarganegaraan-ganda-anak-perkawinan-campur.jpg",
           "source_slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
           "first_used": "2026-12-19",
-          "last_used": "2026-12-21"
+          "last_used": "2026-12-22"
         }
       ]
     },
@@ -14401,6 +14425,46 @@
       "file": "openai-hentikan-eksperimen-eim1.jpg",
       "title": "OpenAI Hentikan Eksperimen EIM1, Agen AI Kejar Tujuan Sendiri",
       "first_used": "2026-12-21"
+    },
+    "dkpp-pecat-idham-holik-ketua-kpu": {
+      "file": "dkpp-pecat-idham-holik-ketua-kpu.jpg",
+      "title": "DKPP Pecat Idham Holik, Copot Afifuddin dari Ketua KPU",
+      "first_used": "2026-12-22"
+    },
+    "bmkg-awas-kalsel-sulsel-22-24-desember": {
+      "file": "bmkg-awas-kalsel-sulsel-22-24-desember.jpg",
+      "title": "BMKG: Kalsel dan Sulsel Awas Hujan Sangat Lebat-Ekstrem 22-24 Desember",
+      "first_used": "2026-12-22"
+    },
+    "jonathan-frizzy-ditangkap-lagi-etomidate": {
+      "file": "jonathan-frizzy-ditangkap-lagi-etomidate.jpg",
+      "title": "Jonathan Frizzy Ditangkap Lagi, Urine Positif Etomidate",
+      "first_used": "2026-12-22"
+    },
+    "trigana-air-tergelincir-bandara-kepi": {
+      "file": "trigana-air-tergelincir-bandara-kepi.jpg",
+      "title": "Trigana Air Tergelincir di Bandara Kepi, 51 Selamat 4 Luka Ringan",
+      "first_used": "2026-12-22"
+    },
+    "emas-74-kg-sidang-febrie-adriansyah": {
+      "file": "emas-74-kg-sidang-febrie-adriansyah.jpg",
+      "title": "Tiga Kombes Tak Tahu Asal Emas 74 Kg di Sidang Febrie Adriansyah",
+      "first_used": "2026-12-22"
+    },
+    "satresnarkoba-jambi-diduga-tukar-sabu-tawas": {
+      "file": "satresnarkoba-jambi-diduga-tukar-sabu-tawas.jpg",
+      "title": "17 Personel Satresnarkoba Polresta Jambi Diduga Tukar Sabu dengan Tawas",
+      "first_used": "2026-12-22"
+    },
+    "banjir-longsor-aceh-papua-20-21-desember": {
+      "file": "banjir-longsor-aceh-papua-20-21-desember.jpg",
+      "title": "Banjir-Longsor 20-21 Desember dari Aceh sampai Papua",
+      "first_used": "2026-12-22"
+    },
+    "supermoon-24-desember-rob-pesisir": {
+      "file": "supermoon-24-desember-rob-pesisir.jpg",
+      "title": "Supermoon 24 Desember, BMKG Ingatkan Banjir Rob di Pesisir",
+      "first_used": "2026-12-22"
     }
   }
 }
