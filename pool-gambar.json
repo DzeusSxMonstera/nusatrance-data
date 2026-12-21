@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T10:20:05",
+  "generated": "2026-12-21T12:44:24",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10586,6 +10586,19 @@
         {
           "file": "img/pool/google-blokir-ai-sekolah.jpg",
           "source_slug": "google-blokir-ai-sekolah",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "gta 6 multi platinum jerman": {
+      "aliases": [
+        "gta 6 multi platinum jerman"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-raih-multi-platinum-di-jerman-tembus-600-ribu-kopi-dalam-12-hari-pertama.jpg",
+          "source_slug": "gta-6-raih-multi-platinum-di-jerman-tembus-600-ribu-kopi-dalam-12-hari-pertama",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
         }
