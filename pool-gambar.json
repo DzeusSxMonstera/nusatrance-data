@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T23:55:09",
+  "generated": "2026-12-21T00:01:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10340,6 +10340,19 @@
         {
           "file": "img/pool/cara-merawat-joran-dan-reel-supaya-awet-bertahun-tahun.jpg",
           "source_slug": "cara-merawat-joran-dan-reel-supaya-awet-bertahun-tahun",
+          "first_used": "2026-12-21",
+          "last_used": "2026-12-21"
+        }
+      ]
+    },
+    "kesalahan peserta cpns pemula": {
+      "aliases": [
+        "kesalahan peserta cpns pemula"
+      ],
+      "images": [
+        {
+          "file": "img/pool/7-kesalahan-paling-umum-peserta-cpns-pemula.jpg",
+          "source_slug": "7-kesalahan-paling-umum-peserta-cpns-pemula",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
         }
