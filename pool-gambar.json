@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:52:55",
+  "generated": "2026-12-21T23:55:03",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10649,6 +10649,32 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/vice-city-dreamin-album-radio-gta-6-maret-2027.jpg",
           "source_slug": "vice-city-dreamin-album-radio-gta-6-maret-2027",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "menulis paragraf": {
+      "aliases": [
+        "menulis paragraf"
+      ],
+      "images": [
+        {
+          "file": "cara-menulis-paragraf-yang-rapi-dan-mudah-diikuti.jpg",
+          "source_slug": "cara-menulis-paragraf-yang-rapi-dan-mudah-diikuti",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "memancing pantai": {
+      "aliases": [
+        "memancing pantai"
+      ],
+      "images": [
+        {
+          "file": "memancing-di-laut-dari-pinggir-pantai-untuk-pemula.jpg",
+          "source_slug": "memancing-di-laut-dari-pinggir-pantai-untuk-pemula",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
         }
