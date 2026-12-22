@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T23:55:03",
+  "generated": "2026-12-22T04:44:54",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10675,6 +10675,19 @@
         {
           "file": "memancing-di-laut-dari-pinggir-pantai-untuk-pemula.jpg",
           "source_slug": "memancing-di-laut-dari-pinggir-pantai-untuk-pemula",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "gta-6-iran": {
+      "aliases": [
+        "gta-6-iran"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/gta-6-dilarang-dijual-di-iran-sepuluh-hari-setelah-irak.jpg",
+          "source_slug": "gta-6-dilarang-dijual-di-iran-sepuluh-hari-setelah-irak",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
         }
