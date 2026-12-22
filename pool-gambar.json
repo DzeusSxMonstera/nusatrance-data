@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:59:23",
+  "generated": "2026-12-22T16:02:04",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11001,6 +11001,19 @@
           "source_slug": "salah-pilih-formasi-kesalahan-yang-paling-mahal",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "SKD CPNS subtes": {
+      "aliases": [
+        "skd cpns subtes"
+      ],
+      "images": [
+        {
+          "file": "terlalu-fokus-satu-subtes-dan-mengabaikan-dua-lainnya.jpg",
+          "source_slug": "terlalu-fokus-satu-subtes-dan-mengabaikan-dua-lainnya",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     }
