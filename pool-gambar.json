@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:43:36",
+  "generated": "2026-12-22T13:59:23",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -10986,6 +10986,19 @@
         {
           "file": "img/pool/gta-6-game-of-the-year-2026-versi-vgc-rockstar-melebihi-ekspektasi.jpg",
           "source_slug": "gta-6-game-of-the-year-2026-versi-vgc-rockstar-melebihi-ekspektasi",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "formasi-cpns": {
+      "aliases": [
+        "formasi-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/salah-pilih-formasi-kesalahan-yang-paling-mahal.jpg",
+          "source_slug": "salah-pilih-formasi-kesalahan-yang-paling-mahal",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
         }
