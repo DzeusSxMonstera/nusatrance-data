@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:02:04",
+  "generated": "2026-12-22T20:44:21",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11012,6 +11012,19 @@
         {
           "file": "terlalu-fokus-satu-subtes-dan-mengabaikan-dua-lainnya.jpg",
           "source_slug": "terlalu-fokus-satu-subtes-dan-mengabaikan-dua-lainnya",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "ending GTA 6 Vice City penthouse": {
+      "aliases": [
+        "ending gta 6 vice city penthouse"
+      ],
+      "images": [
+        {
+          "file": "img/pool/rockstar-jelaskan-gta-6-tidak-punya-dunia-setelah-ending-vice-city-bukan-rumah.jpg",
+          "source_slug": "rockstar-jelaskan-gta-6-tidak-punya-dunia-setelah-ending-vice-city-bukan-rumah",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
         }
