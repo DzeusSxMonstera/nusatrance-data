@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:43:47",
+  "generated": "2026-12-22T23:55:51",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11043,6 +11043,32 @@
         {
           "file": "img/pool/rockstar-jelaskan-gta-6-tidak-punya-dunia-setelah-ending-vice-city-bukan-rumah.jpg",
           "source_slug": "rockstar-jelaskan-gta-6-tidak-punya-dunia-setelah-ending-vice-city-bukan-rumah",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "tanda baca menulis": {
+      "aliases": [
+        "tanda baca menulis"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tanda-baca-yang-paling-sering-salah-dipakai-dan-cara-memperbaikinya.jpg",
+          "source_slug": "tanda-baca-yang-paling-sering-salah-dipakai-dan-cara-memperbaikinya",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "memancing tangkap lepas ikan": {
+      "aliases": [
+        "memancing tangkap lepas ikan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/memancing-tangkap-lepas-cara-melepas-ikan-dengan-aman.jpg",
+          "source_slug": "memancing-tangkap-lepas-cara-melepas-ikan-dengan-aman",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
         }
