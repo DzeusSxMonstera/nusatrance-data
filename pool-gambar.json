@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T04:44:54",
+  "generated": "2026-12-22T10:12:35",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -493,6 +493,12 @@
           "source_slug": "google-mitra-ai-timnas-tiga-tahun",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "google-sempat-down-20261222.jpg",
+          "source_slug": "google-sempat-down-indonesia-kemenkomdigi-telusuri-penyebab",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
         }
       ]
     },
@@ -1024,6 +1030,12 @@
         {
           "file": "banjir-longsor-aceh-papua-20-21-desember.jpg",
           "source_slug": "banjir-longsor-aceh-papua-20-21-desember",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        },
+        {
+          "file": "banjir-longsor-sumbar-20261222.jpg",
+          "source_slug": "banjir-longsor-sumbar-14-wilayah-9765-kk-empat-meninggal",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
         }
@@ -10692,6 +10704,279 @@
           "last_used": "2026-12-22"
         }
       ]
+    },
+    "yaqut-cholil-qoumas": {
+      "aliases": [
+        "yaqut-cholil-qoumas"
+      ],
+      "images": [
+        {
+          "file": "yaqut-cholil-qoumas-20261222.jpg",
+          "source_slug": "yaqut-cholil-qoumas-divonis-6-tahun-penjara-korupsi-kuota-haji",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "prabowo-saksikan-penyerahan": {
+      "aliases": [
+        "prabowo-saksikan-penyerahan"
+      ],
+      "images": [
+        {
+          "file": "prabowo-saksikan-penyerahan-20261222.jpg",
+          "source_slug": "prabowo-saksikan-penyerahan-rp2397-triliun-satgas-pkh-di-kejagung",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "rupiah-ditutup-rp18446": {
+      "aliases": [
+        "rupiah-ditutup-rp18446"
+      ],
+      "images": [
+        {
+          "file": "rupiah-ditutup-rp18446-20261222.jpg",
+          "source_slug": "rupiah-ditutup-rp18446-per-dolar-as-nyaris-rekor-terlemah",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "enji-baskoro-ditahan": {
+      "aliases": [
+        "enji-baskoro-ditahan"
+      ],
+      "images": [
+        {
+          "file": "enji-baskoro-ditahan-20261222.jpg",
+          "source_slug": "enji-baskoro-ditahan-tersangka-senpi-ilegal",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "kemenkes-pantau-mers": {
+      "aliases": [
+        "kemenkes-pantau-mers"
+      ],
+      "images": [
+        {
+          "file": "kemenkes-pantau-mers-20261222.jpg",
+          "source_slug": "kemenkes-pantau-mers-cov-dua-suspek-baru-belum-ada-terkonfirmasi",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "desta-amankan-balita": {
+      "aliases": [
+        "desta-amankan-balita"
+      ],
+      "images": [
+        {
+          "file": "desta-amankan-balita-20261222.jpg",
+          "source_slug": "desta-amankan-balita-di-tengah-pertengkaran-orang-tuanya",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "influencer-ri-live": {
+      "aliases": [
+        "influencer-ri-live"
+      ],
+      "images": [
+        {
+          "file": "influencer-ri-live-20261222.jpg",
+          "source_slug": "influencer-ri-live-shopping-dari-pabrik-china-mendag-turun-tangan",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "google-sempat-down": {
+      "aliases": [
+        "google-sempat-down"
+      ],
+      "images": [
+        {
+          "file": "google-sempat-down-20261222.jpg",
+          "source_slug": "google-sempat-down-indonesia-kemenkomdigi-telusuri-penyebab",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "banjir-longsor-sumbar": {
+      "aliases": [
+        "banjir-longsor-sumbar"
+      ],
+      "images": [
+        {
+          "file": "banjir-longsor-sumbar-20261222.jpg",
+          "source_slug": "banjir-longsor-sumbar-14-wilayah-9765-kk-empat-meninggal",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "starship-flight-16": {
+      "aliases": [
+        "starship-flight-16"
+      ],
+      "images": [
+        {
+          "file": "starship-flight-16-20261222.jpg",
+          "source_slug": "starship-flight-16-super-heavy-ditangkap-mechazilla",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "derbi-jatim-persebaya": {
+      "aliases": [
+        "derbi-jatim-persebaya"
+      ],
+      "images": [
+        {
+          "file": "derbi-jatim-persebaya-20261222.jpg",
+          "source_slug": "derbi-jatim-persebaya-vs-persik-malam-ini",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "hari-ibu-ke": {
+      "aliases": [
+        "hari-ibu-ke"
+      ],
+      "images": [
+        {
+          "file": "hari-ibu-ke-20261222.jpg",
+          "source_slug": "hari-ibu-ke-98-kongres-perempuan-1928",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "august-mellaz-plt": {
+      "aliases": [
+        "august-mellaz-plt"
+      ],
+      "images": [
+        {
+          "file": "august-mellaz-plt-20261222.jpg",
+          "source_slug": "august-mellaz-plt-ketua-kpu-gantikan-afifuddin",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "sidang-perdana-silva": {
+      "aliases": [
+        "sidang-perdana-silva"
+      ],
+      "images": [
+        {
+          "file": "sidang-perdana-silva-20261222.jpg",
+          "source_slug": "sidang-perdana-silva-empat-terdakwa-anak-pembunuhan-berencana",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "tembok-lama-ambruk": {
+      "aliases": [
+        "tembok-lama-ambruk"
+      ],
+      "images": [
+        {
+          "file": "tembok-lama-ambruk-20261222.jpg",
+          "source_slug": "tembok-lama-ambruk-klampis-surabaya-dua-pekerja-tewas",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "ieu-cepa-berlaku": {
+      "aliases": [
+        "ieu-cepa-berlaku"
+      ],
+      "images": [
+        {
+          "file": "ieu-cepa-berlaku-20261222.jpg",
+          "source_slug": "ieu-cepa-berlaku-1-januari-2027-90-4-persen-pos-tarif-bebas-bea",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "bandar-antariksa-biak": {
+      "aliases": [
+        "bandar-antariksa-biak"
+      ],
+      "images": [
+        {
+          "file": "bandar-antariksa-biak-20261222.jpg",
+          "source_slug": "bandar-antariksa-biak-pemprov-papua-brin-kerja-sama",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "christmas-carol-colossal": {
+      "aliases": [
+        "christmas-carol-colossal"
+      ],
+      "images": [
+        {
+          "file": "christmas-carol-colossal-20261222.jpg",
+          "source_slug": "christmas-carol-colossal-bundaran-hi-3000-peserta",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "kado-ulang-tahun": {
+      "aliases": [
+        "kado-ulang-tahun"
+      ],
+      "images": [
+        {
+          "file": "kado-ulang-tahun-20261222.jpg",
+          "source_slug": "kado-ulang-tahun-istri-komika-uus-jalani-vasektomi",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "komdigi-minta-platform": {
+      "aliases": [
+        "komdigi-minta-platform"
+      ],
+      "images": [
+        {
+          "file": "komdigi-minta-platform-20261222.jpg",
+          "source_slug": "komdigi-minta-platform-perketat-patroli-siber-konten-kekerasan",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
+    },
+    "solstis-desember-bmkg": {
+      "aliases": [
+        "solstis-desember-bmkg"
+      ],
+      "images": [
+        {
+          "file": "solstis-desember-bmkg-20261222.jpg",
+          "source_slug": "solstis-desember-bmkg-bukan-pemicu-bencana",
+          "first_used": "2026-12-22",
+          "last_used": "2026-12-22"
+        }
+      ]
     }
   },
   "by_slug": {
@@ -14503,6 +14788,46 @@
     "supermoon-24-desember-rob-pesisir": {
       "file": "supermoon-24-desember-rob-pesisir.jpg",
       "title": "Supermoon 24 Desember, BMKG Ingatkan Banjir Rob di Pesisir",
+      "first_used": "2026-12-22"
+    },
+    "yaqut-cholil-qoumas-divonis-6-tahun-penjara-korupsi-kuota-haji": {
+      "file": "yaqut-cholil-qoumas-20261222.jpg",
+      "title": "Yaqut Cholil Qoumas Divonis 6 Tahun Penjara Korupsi Kuota Haji",
+      "first_used": "2026-12-22"
+    },
+    "prabowo-saksikan-penyerahan-rp2397-triliun-satgas-pkh-di-kejagung": {
+      "file": "prabowo-saksikan-penyerahan-20261222.jpg",
+      "title": "Prabowo Saksikan Penyerahan Rp23,97 Triliun Satgas PKH di Kejagung",
+      "first_used": "2026-12-22"
+    },
+    "rupiah-ditutup-rp18446-per-dolar-as-nyaris-rekor-terlemah": {
+      "file": "rupiah-ditutup-rp18446-20261222.jpg",
+      "title": "Rupiah Ditutup Rp18.446 per Dolar AS, Nyaris Rekor Terlemah",
+      "first_used": "2026-12-22"
+    },
+    "enji-baskoro-ditahan-tersangka-senpi-ilegal": {
+      "file": "enji-baskoro-ditahan-20261222.jpg",
+      "title": "Enji Baskoro Ditahan, Tersangka Senpi Ilegal",
+      "first_used": "2026-12-22"
+    },
+    "google-sempat-down-indonesia-kemenkomdigi-telusuri-penyebab": {
+      "file": "google-sempat-down-20261222.jpg",
+      "title": "Google Sempat Down di Indonesia, Kemenkomdigi Telusuri Penyebabnya",
+      "first_used": "2026-12-22"
+    },
+    "banjir-longsor-sumbar-14-wilayah-9765-kk-empat-meninggal": {
+      "file": "banjir-longsor-sumbar-20261222.jpg",
+      "title": "Banjir-Longsor Sumbar Meluas ke 14 Wilayah: 9.765 KK Terdampak, Korban Meninggal Jadi Empat",
+      "first_used": "2026-12-22"
+    },
+    "starship-flight-16-super-heavy-ditangkap-mechazilla": {
+      "file": "starship-flight-16-20261222.jpg",
+      "title": "Starship Flight 16: Super Heavy Ditangkap Mechazilla, 24 Satelit Starlink V3 Dilepas ke Orbit",
+      "first_used": "2026-12-22"
+    },
+    "derbi-jatim-persebaya-vs-persik-malam-ini": {
+      "file": "derbi-jatim-persebaya-20261222.jpg",
+      "title": "Derbi Jatim Malam Ini: Persebaya Terpuruk, Persik Datang dengan Dua Kemenangan",
       "first_used": "2026-12-22"
     }
   }
