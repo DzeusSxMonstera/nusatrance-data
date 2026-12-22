@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:44:21",
+  "generated": "2026-12-22T21:43:47",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -499,6 +499,12 @@
           "source_slug": "google-sempat-down-indonesia-kemenkomdigi-telusuri-penyebab",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
+        },
+        {
+          "file": "kuota-internet-hangus-komdigi-operator.jpg",
+          "source_slug": "kuota-internet-hangus-komdigi-operator",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -1183,6 +1189,12 @@
           "source_slug": "supermoon-24-desember-rob-pesisir",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
+        },
+        {
+          "file": "bmkg-awas-hujan-ekstrem-kalsel-ntt-23-desember.jpg",
+          "source_slug": "bmkg-awas-hujan-ekstrem-kalsel-ntt-23-desember",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -1730,6 +1742,12 @@
           "source_slug": "gempa-laut-banda-m57",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
+        },
+        {
+          "file": "gempa-m51-selat-sunda-tanggamus.jpg",
+          "source_slug": "gempa-m51-selat-sunda-tanggamus",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -14881,6 +14899,46 @@
       "file": "derbi-jatim-persebaya-20261222.jpg",
       "title": "Derbi Jatim Malam Ini: Persebaya Terpuruk, Persik Datang dengan Dua Kemenangan",
       "first_used": "2026-12-22"
+    },
+    "prabowo-ditawari-sogokan-us1-miliar": {
+      "file": "prabowo-ditawari-sogokan-us1-miliar.jpg",
+      "title": "Prabowo Mengaku Ditawari Sogokan US$1 Miliar Belum Sebulan Menjabat",
+      "first_used": "2026-12-23"
+    },
+    "kejagung-geledah-dinkes-kaltim-rumah-dinas-gubernur": {
+      "file": "kejagung-geledah-dinkes-kaltim-rumah-dinas-gubernur.jpg",
+      "title": "Kejagung Geledah Dinkes Kaltim dan Rumah Dinas Gubernur, Dua Kepala Biro Diperiksa",
+      "first_used": "2026-12-23"
+    },
+    "persija-bantai-persijap-4-1-puncak-klasemen": {
+      "file": "persija-bantai-persijap-4-1-puncak-klasemen.jpg",
+      "title": "Persija Bantai Persijap 4-1, Rebut Puncak Klasemen",
+      "first_used": "2026-12-23"
+    },
+    "persebaya-kalah-0-2-persik-derbi-jatim": {
+      "file": "persebaya-kalah-0-2-persik-derbi-jatim.jpg",
+      "title": "Persebaya Kalah 0-2 dari Persik di GBT, Sembilan Laga Tanpa Menang",
+      "first_used": "2026-12-23"
+    },
+    "jonathan-frizzy-frustrasi-masalah-keluarga-etomidate": {
+      "file": "jonathan-frizzy-frustrasi-masalah-keluarga-etomidate.jpg",
+      "title": "Jonathan Frizzy Kembali Konsumsi Etomidate, Polisi: Frustrasi Masalah Keluarga",
+      "first_used": "2026-12-23"
+    },
+    "gempa-m51-selat-sunda-tanggamus": {
+      "file": "gempa-m51-selat-sunda-tanggamus.jpg",
+      "title": "Gempa M5,1 Guncang Selat Sunda, Terasa di Empat Wilayah Lampung",
+      "first_used": "2026-12-23"
+    },
+    "bmkg-awas-hujan-ekstrem-kalsel-ntt-23-desember": {
+      "file": "bmkg-awas-hujan-ekstrem-kalsel-ntt-23-desember.jpg",
+      "title": "BMKG Awas Hujan Ekstrem Kalsel dan NTT Hari Ini, Waspada Banjir-Longsor",
+      "first_used": "2026-12-23"
+    },
+    "kuota-internet-hangus-komdigi-operator": {
+      "file": "kuota-internet-hangus-komdigi-operator.jpg",
+      "title": "Kuota Internet Masih Hangus, Komdigi Desak Operator Berbenah",
+      "first_used": "2026-12-23"
     }
   }
 }
