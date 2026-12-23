@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T08:01:35",
+  "generated": "2026-12-23T10:18:08",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -505,6 +505,12 @@
           "source_slug": "kuota-internet-hangus-komdigi-operator",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        },
+        {
+          "file": "video-bps-rp22-ribu-hoaks-ai.jpg",
+          "source_slug": "video-bps-rp22-ribu-hoaks-ai",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -633,6 +639,12 @@
           "source_slug": "tiket-bts-gbk-penukaran-dimulai",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
+        },
+        {
+          "file": "konser-sahwan-sampang-tetap-digelar.jpg",
+          "source_slug": "konser-sahwan-sampang-tetap-digelar",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -1044,6 +1056,12 @@
           "source_slug": "banjir-longsor-sumbar-14-wilayah-9765-kk-empat-meninggal",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
+        },
+        {
+          "file": "waduk-koto-panjang-banjir-pelalawan.jpg",
+          "source_slug": "waduk-koto-panjang-banjir-pelalawan",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -1313,6 +1331,12 @@
           "source_slug": "persib-comeback-arema-6-3",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
+        },
+        {
+          "file": "persib-jamu-bhayangkara-gbla.jpg",
+          "source_slug": "persib-jamu-bhayangkara-gbla",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
         }
       ]
     },
@@ -15003,6 +15027,46 @@
     "kuota-internet-hangus-komdigi-operator": {
       "file": "kuota-internet-hangus-komdigi-operator.jpg",
       "title": "Kuota Internet Masih Hangus, Komdigi Desak Operator Berbenah",
+      "first_used": "2026-12-23"
+    },
+    "spx-17500-paket-hangus-semarang": {
+      "file": "spx-17500-paket-hangus-semarang.jpg",
+      "title": "17.500 Paket SPX Hangus Terbakar di Semarang, Kerugian Ditaksir Rp700 Juta",
+      "first_used": "2026-12-23"
+    },
+    "rudy-masud-mangkir-panggilan-kejagung": {
+      "file": "rudy-masud-mangkir-panggilan-kejagung.jpg",
+      "title": "Gubernur Kaltim Rudy Mas'ud Mangkir Panggilan Saksi Kejagung, Minta Geser ke 6 Januari",
+      "first_used": "2026-12-23"
+    },
+    "yaqut-gus-alex-vonis-6-tahun-haji": {
+      "file": "yaqut-gus-alex-vonis-6-tahun-haji.jpg",
+      "title": "Eks Menag Yaqut dan Gus Alex Sama-sama Divonis 6 Tahun, Kerugian Negara Rp622 Miliar",
+      "first_used": "2026-12-23"
+    },
+    "akad-71000-rumah-subsidi-malang": {
+      "file": "akad-71000-rumah-subsidi-malang.jpg",
+      "title": "Akad Massal 71.000 Rumah Subsidi di Malang, Prabowo Targetkan Naik ke 4 Juta Unit",
+      "first_used": "2026-12-23"
+    },
+    "video-bps-rp22-ribu-hoaks-ai": {
+      "file": "video-bps-rp22-ribu-hoaks-ai.jpg",
+      "title": "Video Kepala BPS \"Rp22 Ribu Sehari Tak Miskin\" Ternyata Rekayasa AI, Komdigi Cap Hoaks",
+      "first_used": "2026-12-23"
+    },
+    "persib-jamu-bhayangkara-gbla": {
+      "file": "persib-jamu-bhayangkara-gbla.jpg",
+      "title": "Persib Jamu Bhayangkara Tanpa Julio Cesar, Maung Terpaut 8 Poin dari Puncak",
+      "first_used": "2026-12-23"
+    },
+    "konser-sahwan-sampang-tetap-digelar": {
+      "file": "konser-sahwan-sampang-tetap-digelar.jpg",
+      "title": "Sempat Ditolak Ulama, Konser Sahwan DA8 di Sampang Tetap Digelar Malam Ini",
+      "first_used": "2026-12-23"
+    },
+    "waduk-koto-panjang-banjir-pelalawan": {
+      "file": "waduk-koto-panjang-banjir-pelalawan.jpg",
+      "title": "Tiga Pintu Waduk Koto Panjang Dibuka, Banjir Pelalawan yang Sudah 3 Pekan Terancam Meluas",
       "first_used": "2026-12-23"
     }
   }
