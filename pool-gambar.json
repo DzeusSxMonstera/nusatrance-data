@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T23:55:51",
+  "generated": "2026-12-23T00:02:00",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11069,6 +11069,19 @@
         {
           "file": "img/pool/memancing-tangkap-lepas-cara-melepas-ikan-dengan-aman.jpg",
           "source_slug": "memancing-tangkap-lepas-cara-melepas-ikan-dengan-aman",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "belajar mendadak semalam ujian cpns": {
+      "aliases": [
+        "belajar mendadak semalam ujian cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/belajar-mendadak-semalam-sebelum-ujian-kenapa-tidak-berhasil.jpg",
+          "source_slug": "belajar-mendadak-semalam-sebelum-ujian-kenapa-tidak-berhasil",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
         }
