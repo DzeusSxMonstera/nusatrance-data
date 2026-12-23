@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:43:59",
+  "generated": "2026-12-23T21:39:11",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -511,6 +511,12 @@
           "source_slug": "video-bps-rp22-ribu-hoaks-ai",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        },
+        {
+          "file": "komdigi-larang-biaya-tambahan-sisa-kuota.jpg",
+          "source_slug": "komdigi-larang-biaya-tambahan-sisa-kuota",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
         }
       ]
     },
@@ -1213,6 +1219,18 @@
           "source_slug": "bmkg-awas-hujan-ekstrem-kalsel-ntt-23-desember",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        },
+        {
+          "file": "supermoon-malam-natal-24-desember-rob.jpg",
+          "source_slug": "supermoon-malam-natal-24-desember-rob",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
+        },
+        {
+          "file": "bmkg-ntt-awas-hujan-ekstrem-malam-natal.jpg",
+          "source_slug": "bmkg-ntt-awas-hujan-ekstrem-malam-natal",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
         }
       ]
     },
@@ -1337,6 +1355,12 @@
           "source_slug": "persib-jamu-bhayangkara-gbla",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        },
+        {
+          "file": "persib-ditahan-bhayangkara-0-0-var.jpg",
+          "source_slug": "persib-ditahan-bhayangkara-0-0-var",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
         }
       ]
     },
@@ -1465,6 +1489,12 @@
           "source_slug": "banjir-cuaca-ekstrem-enam-daerah-bnpb",
           "first_used": "2026-12-21",
           "last_used": "2026-12-21"
+        },
+        {
+          "file": "bnpb-2758-bencana-8-banjir-baru.jpg",
+          "source_slug": "bnpb-2758-bencana-8-banjir-baru",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
         }
       ]
     },
@@ -15107,6 +15137,46 @@
       "file": "waduk-koto-panjang-banjir-pelalawan.jpg",
       "title": "Tiga Pintu Waduk Koto Panjang Dibuka, Banjir Pelalawan yang Sudah 3 Pekan Terancam Meluas",
       "first_used": "2026-12-23"
+    },
+    "puncak-mudik-natal-24-desember-2095-juta": {
+      "file": "puncak-mudik-natal-24-desember-2095-juta.jpg",
+      "title": "Puncak Mudik Natal Hari Ini: 20,95 Juta Orang Bergerak 24 Desember",
+      "first_used": "2026-12-24"
+    },
+    "tiga-warga-batam-bantah-suntik-mati": {
+      "file": "tiga-warga-batam-bantah-suntik-mati.jpg",
+      "title": "Tiga Warga Batam Bantah Ajukan Suntik Mati, Polda Kepri Selidiki Pengumpulan Identitas",
+      "first_used": "2026-12-24"
+    },
+    "persib-ditahan-bhayangkara-0-0-var": {
+      "file": "persib-ditahan-bhayangkara-0-0-var.jpg",
+      "title": "Gol Dianulir, Penalti Dibatalkan VAR: Persib Ditahan 0-0 Bhayangkara di GBLA",
+      "first_used": "2026-12-24"
+    },
+    "komdigi-larang-biaya-tambahan-sisa-kuota": {
+      "file": "komdigi-larang-biaya-tambahan-sisa-kuota.jpg",
+      "title": "Komdigi Larang Operator Pungut Biaya Tambahan atas Sisa Kuota Internet",
+      "first_used": "2026-12-24"
+    },
+    "supermoon-malam-natal-24-desember-rob": {
+      "file": "supermoon-malam-natal-24-desember-rob.jpg",
+      "title": "Supermoon Malam Natal 24 Desember, BMKG Ingatkan Banjir Rob Pesisir",
+      "first_used": "2026-12-24"
+    },
+    "cabai-rawit-merah-rp105-ribu-jelang-natal": {
+      "file": "cabai-rawit-merah-rp105-ribu-jelang-natal.jpg",
+      "title": "Cabai Rawit Merah Tembus Rp105 Ribu Jelang Natal, Telur Rp30.600",
+      "first_used": "2026-12-24"
+    },
+    "bnpb-2758-bencana-8-banjir-baru": {
+      "file": "bnpb-2758-bencana-8-banjir-baru.jpg",
+      "title": "BNPB Catat 2.758 Bencana hingga 23 Desember, 8 Banjir Baru dalam Dua Hari",
+      "first_used": "2026-12-24"
+    },
+    "bmkg-ntt-awas-hujan-ekstrem-malam-natal": {
+      "file": "bmkg-ntt-awas-hujan-ekstrem-malam-natal.jpg",
+      "title": "Malam Natal NTT Status Awas Hujan Ekstrem, 11 Provinsi Siaga",
+      "first_used": "2026-12-24"
     }
   }
 }
