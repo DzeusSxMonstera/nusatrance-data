@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:44:34",
+  "generated": "2026-12-23T16:01:36",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11147,6 +11147,19 @@
           "source_slug": "gangguan-xbox-22-desember-gta-6-gagal-dibuka-cara-main-offline",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "pemberkasan-cpns": {
+      "aliases": [
+        "pemberkasan-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pemberkasan-cpns-dokumen-yang-harus-disiapkan.jpg",
+          "source_slug": "pemberkasan-cpns-dokumen-yang-harus-disiapkan",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
         }
       ]
     }
