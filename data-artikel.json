@@ -8746,6 +8746,55 @@
           "url": "https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%2014/rasch-born-2013-about-sleep-s-role-in-memory.pdf"
         }
       ]
+    },
+    {
+      "slug": "build-pc-tidak-resmi-gta-6-hampir-30-fps-take-two-takedown-github",
+      "title": "Build PC Tidak Resmi GTA 6 Jalan Hampir 30 FPS, Take-Two Balas dengan Takedown GitHub",
+      "excerpt": "Grand Theft Auto VI sudah bisa dimainkan di PC, tetapi kalimat itu perlu dibaca sampai selesai. Yang berjalan di komputer bukan versi resmi dari Rockstar Games, melainkan build tidak resmi yang dirakit penggemar dari build pengembangan Xbox yang bocor, dengan bantuan alat pemrograman kecerdasan buatan.",
+      "category": "Hobi",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-23",
+      "dateLabel": "23 Desember 2026",
+      "tags": [
+        "GTA 6",
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "Take-Two",
+        "PC"
+      ],
+      "body": [
+        "Grand Theft Auto VI sudah bisa dimainkan di PC, tetapi kalimat itu perlu dibaca sampai selesai. Yang berjalan di komputer bukan versi resmi dari Rockstar Games, melainkan build tidak resmi yang dirakit penggemar dari build pengembangan Xbox yang bocor, dengan bantuan alat pemrograman kecerdasan buatan. CNBC melaporkan pada 19 Desember 2026 bahwa satu build semacam itu berjalan di kisaran hampir 30 frame per detik, mendekati performa konsol, pada PC kelas atas. Pada saat yang sama, Take-Two Interactive selaku perusahaan induk Rockstar menekan dari sisi hukum: pemberitahuan penghapusan hak cipta di GitHub diterbitkan pada 15 Desember 2026, dan laporan lanjutan menyebut perusahaan itu mulai menghubungi para pengembangnya langsung. Dua kabar itu berjalan beriringan dan menunjukkan tarik menarik yang sama: permintaan versi PC begitu besar sampai penggemar membangunnya sendiri, sementara pemilik haknya belum mengumumkan apa pun secara resmi.",
+        "Konteksnya perlu diluruskan sejak awal. GTA 6 dirilis pada 19 November 2026 hanya untuk PlayStation 5 dan Xbox Series X|S, dengan harga standar 79,99 dolar, berlatar Vice City di negara bagian fiktif Leonida dan dibintangi dua protagonis, Lucia dan Jason. Sampai artikel ini ditulis, Rockstar belum mengumumkan versi PC, belum membuka halaman toko PC, dan belum menerbitkan kebutuhan sistem resmi. Mode online juga belum dirilis. Jadi setiap berkas yang beredar dengan label GTA 6 PC saat ini bukan produk Rockstar, apa pun nama yang dipakai penjual atau pengunggahnya. Pembedaan ini bukan soal istilah, melainkan soal keamanan dan legalitas bagi pemain yang tergoda mencobanya.",
+        "Apa yang sebenarnya dilihat CNBC? Dalam sesi yang digambarkan laporan itu, seorang pemain berkendara melintasi Vice City, menjalani misi perampokan, mengunjungi klub pantai, lalu menutup sesi dengan baku tembak melawan polisi yang melibatkan helikopter, tim SWAT, dan ledakan. Urutan itu penting karena menunjukkan build tersebut bukan sekadar menu pembuka atau potongan peta kosong, melainkan potongan permainan yang utuh dari berkendara sampai pertempuran. Mesin yang dipakai adalah PC relatif kelas atas dengan kartu grafis Nvidia GeForce RTX 4070 Super, prosesor AMD Ryzen 7 7800X3D, dan RAM 32 GB. Angka hampir 30 fps di perangkat seperti itu terdengar mengesankan untuk hasil rakitan penggemar, tetapi sekaligus menjadi peringatan: belum ada bukti build ini berjalan layak di PC rata rata milik kebanyakan pemain.",
+        "Asal usulnya menjelaskan kenapa build ini bisa ada. Menurut CNBC, titik berangkatnya adalah build pengembangan Xbox yang bocor, lalu penggemar memakai alat pemrograman berbasis AI, terutama model Claude dari Anthropic, untuk membantu menyesuaikan kode konsol itu agar bisa berjalan di Windows. Di sinilah cerita ini berubah dari sekadar kebocoran menjadi potret zaman. Pekerjaan porting yang dulu menuntut tim berpengalaman dan waktu panjang kini dicoba oleh komunitas dengan bantuan asisten kode AI. Biayanya pun tidak kecil. Satu pengembang dengan nama Java membagikan dasbor pada 26 November yang menunjukkan biaya API Claude sebesar 2.026 dolar untuk sedikit lebih dari 12 jam pekerjaan pada satu build tidak resmi. Angka itu, bila akurat, menunjukkan keseriusan proyek komunitas ini sekaligus mahalnya jalan pintas yang mereka tempuh.",
+        "Motif para pembuatnya disampaikan cukup jujur. Pencipta PortWatch, situs yang melacak kemajuan build tidak resmi ini dan memakai nama samaran 4lwayz, mengatakan kepada CNBC bahwa versi bajakan semacam ini ada karena sebagian pemain tidak ingin membeli konsol hanya untuk satu game, dan ia menyebut pekerjaan itu sebagai proyek yang lahir dari kegemaran. PortWatch sendiri menghimpun angka performa dari ratusan penguji, dan hasilnya berbeda beda menurut build dan perangkat keras. Penjelasan itu masuk akal dari sisi permintaan. GTA 6 adalah game yang membuat banyak orang mempertimbangkan membeli konsol, dan bagi pemain PC yang sudah menghabiskan dana besar untuk rig mereka, menunggu tanpa kepastian tanggal terasa seperti hukuman. Namun motif yang bisa dipahami tidak mengubah status hukumnya: bahan bakunya adalah berkas bocoran milik perusahaan lain.",
+        "Respons Take-Two bergerak dalam dua tahap. Tahap pertama adalah jalur platform. Pada 15 Desember 2026, GitHub menerbitkan pemberitahuan penghapusan hak cipta dari Take-Two yang menyasar beberapa proyek build PC tidak resmi, termasuk yang bernama LARP dan Foxhound. Chip Dispatch melaporkan pengajuan itu memuat 10 pemberitahuan, masing masing menuntut penghapusan proyek beserta seluruh fork-nya, dan menyebutnya sebagai putaran ketiga setelah pemberitahuan pada 25 November dan 5 Desember. Tahap kedua lebih personal. Notebookcheck melaporkan pada 19 Desember 2026 bahwa Take-Two mulai menghubungi para pengembangnya langsung, dan dua pengembang Project Whiplash, salah satu upaya port PC tidak resmi, meninggalkan proyek setelah dihubungi perusahaan itu, menurut pesan mendesak yang dibagikan H4NK kepada pengikut Whiplash. Rockstar dan Take-Two sendiri tidak menanggapi permintaan komentar CNBC.",
+        "Pertanyaan bisnisnya kemudian muncul: apakah build bajakan ini akan menggerus penjualan versi PC resmi kelak? Para analis yang dikutip CNBC cenderung menjawab tidak banyak. Narinder Kapur dari Niko Partners memperkirakan adopsi di kalangan pemain umum akan terbatas karena langkah teknis yang harus dilalui untuk menjalankan build semacam ini tidak sederhana. Doug Creutz, analis TD Cowen, memperkirakan versi PC resmi akan datang pada 2027 dan menilai dampak build tidak resmi terhadap penjualan resminya kecil. Dua penilaian itu perlu dibaca sebagai perkiraan analis, bukan pengumuman. Tahun 2027 yang disebut Creutz bukan tanggal rilis dari Rockstar, dan sampai ada pernyataan resmi, pemain PC tidak punya jadwal apa pun untuk dipegang. Yang bisa disimpulkan hanyalah bahwa pasar resmi dan pasar rakitan ini melayani dua kelompok yang sangat berbeda: yang satu membeli kemudahan dan kepastian, yang lain mengejar akses lebih dulu dengan segala risikonya.",
+        "Ulasan kami, ada tiga pelajaran dari peristiwa ini. Pertama, kecepatan komunitas mengadaptasi build bocoran dengan bantuan AI menunjukkan bahwa jarak teknis antara konsol dan PC kini bisa dijembatani jauh lebih cepat daripada era sebelumnya, dan perusahaan game harus memperhitungkan itu dalam strategi rilis bertahap mereka. Kedua, angka hampir 30 fps di PC kelas atas belum berarti pengalaman yang setara konsol, karena stabilitas, kelengkapan konten, dan keamanan berkasnya tidak terjamin, apalagi build yang beredar berasal dari versi pengembangan yang lebih tua daripada versi rilis. Ketiga, eskalasi dari takedown repositori ke menghubungi pengembang langsung menandakan Take-Two memperlakukan proyek ini sebagai ancaman nyata terhadap kendali distribusinya, bukan sekadar gangguan kecil yang bisa dibiarkan.",
+        "Bagi pemain di Indonesia, sikap paling aman tetap sama seperti sebulan terakhir. Jangan mengunduh berkas apa pun yang mengaku GTA 6 untuk PC, karena yang beredar adalah berkas bocoran atau, lebih buruk, umpan malware yang mencuri kata sandi, pola penipuan yang sudah pernah kami laporkan sebelumnya. Jangan pula membayar pihak mana pun yang menjual akses build ini. Satu satunya cara sah memainkan GTA 6 hari ini adalah di PS5 atau Xbox Series X|S, dan satu satunya kabar PC yang layak dipercaya adalah yang datang dari Rockstar sendiri. Bila versi resmi akhirnya diumumkan, pemain akan mendapatkan halaman toko, kebutuhan sistem, dan dukungan patch yang tidak akan pernah bisa diberikan build rakitan mana pun.",
+        "Kelanjutannya kini bergantung pada dua pihak yang bergerak berlawanan. Komunitas akan terus mencoba, karena permintaan PC tidak akan surut selama Rockstar diam. Take-Two akan terus menekan, karena membiarkan distribusi berkas bocoran menggerus kendali mereka atas produk terbesar dekade ini. Di tengah tarik menarik itu, angka hampir 30 fps dari laporan CNBC akan dikenang sebagai penanda momen ketika penggemar, dibantu AI, untuk pertama kalinya benar benar mendahului penerbitnya. Apakah Rockstar menjawab dengan pengumuman PC resmi lebih cepat, atau tetap membiarkan pemain PC menunggu tanpa tanggal, itulah pertanyaan yang menentukan babak berikutnya.",
+        "Sumber: CNBC, laporan build PC tidak resmi GTA 6 hampir 30 fps (19 Desember 2026); Leonida Waypoint, CNBC Played a Bootleg GTA 6 PC Build at Nearly 30 FPS (19 Desember 2026); AllAboutGTA, Unofficial GTA 6 PC builds are running at nearly 30 FPS (20 Desember 2026); GlobeLetter, GTA VI Runs on PC Via Leaked Build and AI Coding Tools (19 Desember 2026)."
+      ],
+      "readMinutes": 7,
+      "_words": 1235,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/build-pc-tidak-resmi-gta-6-hampir-30-fps-take-two-takedown-github.jpg",
+      "alt": "Ilustrasi Build PC Tidak Resmi GTA 6 Jalan Hampir 30 FPS, Take-Two Balas dengan Takedown GitHub NusaTrance",
+      "source": "CNBC, laporan build PC tidak resmi GTA 6 hampir 30 fps (19 Desember 2026)",
+      "sourceUrl": "https://leonidawaypoint.com/news/gta-6-bootleg-pc-builds-analysts-cnbc",
+      "sources": [
+        {
+          "name": "CNBC via Leonida Waypoint, CNBC Played a Bootleg GTA 6 PC Build at Nearly 30 FPS (19 Desember 2026)",
+          "url": "https://leonidawaypoint.com/news/gta-6-bootleg-pc-builds-analysts-cnbc"
+        },
+        {
+          "name": "AllAboutGTA, Unofficial GTA 6 PC builds are running at nearly 30 FPS, CNBC reports (20 Desember 2026)",
+          "url": "https://allaboutgta.com/news/gta-6-bootleg-pc-builds-near-30fps-cnbc-take-two-takedowns"
+        },
+        {
+          "name": "GlobeLetter, GTA VI Runs on PC Via Leaked Build and AI Coding Tools (19 Desember 2026)",
+          "url": "https://globeletter.com/posts/gta-vi-unofficial-pc-build-ai/"
+        }
+      ]
     }
   ],
   "artikel": [
@@ -17490,6 +17539,55 @@
         {
           "name": "Rasch dan Born (2013), About Sleep's Role in Memory, Physiological Reviews",
           "url": "https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%2014/rasch-born-2013-about-sleep-s-role-in-memory.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "build-pc-tidak-resmi-gta-6-hampir-30-fps-take-two-takedown-github",
+      "title": "Build PC Tidak Resmi GTA 6 Jalan Hampir 30 FPS, Take-Two Balas dengan Takedown GitHub",
+      "excerpt": "Grand Theft Auto VI sudah bisa dimainkan di PC, tetapi kalimat itu perlu dibaca sampai selesai. Yang berjalan di komputer bukan versi resmi dari Rockstar Games, melainkan build tidak resmi yang dirakit penggemar dari build pengembangan Xbox yang bocor, dengan bantuan alat pemrograman kecerdasan buatan.",
+      "category": "Hobi",
+      "author": "Redaksi NusaTrance",
+      "date": "2026-12-23",
+      "dateLabel": "23 Desember 2026",
+      "tags": [
+        "GTA 6",
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "Take-Two",
+        "PC"
+      ],
+      "body": [
+        "Grand Theft Auto VI sudah bisa dimainkan di PC, tetapi kalimat itu perlu dibaca sampai selesai. Yang berjalan di komputer bukan versi resmi dari Rockstar Games, melainkan build tidak resmi yang dirakit penggemar dari build pengembangan Xbox yang bocor, dengan bantuan alat pemrograman kecerdasan buatan. CNBC melaporkan pada 19 Desember 2026 bahwa satu build semacam itu berjalan di kisaran hampir 30 frame per detik, mendekati performa konsol, pada PC kelas atas. Pada saat yang sama, Take-Two Interactive selaku perusahaan induk Rockstar menekan dari sisi hukum: pemberitahuan penghapusan hak cipta di GitHub diterbitkan pada 15 Desember 2026, dan laporan lanjutan menyebut perusahaan itu mulai menghubungi para pengembangnya langsung. Dua kabar itu berjalan beriringan dan menunjukkan tarik menarik yang sama: permintaan versi PC begitu besar sampai penggemar membangunnya sendiri, sementara pemilik haknya belum mengumumkan apa pun secara resmi.",
+        "Konteksnya perlu diluruskan sejak awal. GTA 6 dirilis pada 19 November 2026 hanya untuk PlayStation 5 dan Xbox Series X|S, dengan harga standar 79,99 dolar, berlatar Vice City di negara bagian fiktif Leonida dan dibintangi dua protagonis, Lucia dan Jason. Sampai artikel ini ditulis, Rockstar belum mengumumkan versi PC, belum membuka halaman toko PC, dan belum menerbitkan kebutuhan sistem resmi. Mode online juga belum dirilis. Jadi setiap berkas yang beredar dengan label GTA 6 PC saat ini bukan produk Rockstar, apa pun nama yang dipakai penjual atau pengunggahnya. Pembedaan ini bukan soal istilah, melainkan soal keamanan dan legalitas bagi pemain yang tergoda mencobanya.",
+        "Apa yang sebenarnya dilihat CNBC? Dalam sesi yang digambarkan laporan itu, seorang pemain berkendara melintasi Vice City, menjalani misi perampokan, mengunjungi klub pantai, lalu menutup sesi dengan baku tembak melawan polisi yang melibatkan helikopter, tim SWAT, dan ledakan. Urutan itu penting karena menunjukkan build tersebut bukan sekadar menu pembuka atau potongan peta kosong, melainkan potongan permainan yang utuh dari berkendara sampai pertempuran. Mesin yang dipakai adalah PC relatif kelas atas dengan kartu grafis Nvidia GeForce RTX 4070 Super, prosesor AMD Ryzen 7 7800X3D, dan RAM 32 GB. Angka hampir 30 fps di perangkat seperti itu terdengar mengesankan untuk hasil rakitan penggemar, tetapi sekaligus menjadi peringatan: belum ada bukti build ini berjalan layak di PC rata rata milik kebanyakan pemain.",
+        "Asal usulnya menjelaskan kenapa build ini bisa ada. Menurut CNBC, titik berangkatnya adalah build pengembangan Xbox yang bocor, lalu penggemar memakai alat pemrograman berbasis AI, terutama model Claude dari Anthropic, untuk membantu menyesuaikan kode konsol itu agar bisa berjalan di Windows. Di sinilah cerita ini berubah dari sekadar kebocoran menjadi potret zaman. Pekerjaan porting yang dulu menuntut tim berpengalaman dan waktu panjang kini dicoba oleh komunitas dengan bantuan asisten kode AI. Biayanya pun tidak kecil. Satu pengembang dengan nama Java membagikan dasbor pada 26 November yang menunjukkan biaya API Claude sebesar 2.026 dolar untuk sedikit lebih dari 12 jam pekerjaan pada satu build tidak resmi. Angka itu, bila akurat, menunjukkan keseriusan proyek komunitas ini sekaligus mahalnya jalan pintas yang mereka tempuh.",
+        "Motif para pembuatnya disampaikan cukup jujur. Pencipta PortWatch, situs yang melacak kemajuan build tidak resmi ini dan memakai nama samaran 4lwayz, mengatakan kepada CNBC bahwa versi bajakan semacam ini ada karena sebagian pemain tidak ingin membeli konsol hanya untuk satu game, dan ia menyebut pekerjaan itu sebagai proyek yang lahir dari kegemaran. PortWatch sendiri menghimpun angka performa dari ratusan penguji, dan hasilnya berbeda beda menurut build dan perangkat keras. Penjelasan itu masuk akal dari sisi permintaan. GTA 6 adalah game yang membuat banyak orang mempertimbangkan membeli konsol, dan bagi pemain PC yang sudah menghabiskan dana besar untuk rig mereka, menunggu tanpa kepastian tanggal terasa seperti hukuman. Namun motif yang bisa dipahami tidak mengubah status hukumnya: bahan bakunya adalah berkas bocoran milik perusahaan lain.",
+        "Respons Take-Two bergerak dalam dua tahap. Tahap pertama adalah jalur platform. Pada 15 Desember 2026, GitHub menerbitkan pemberitahuan penghapusan hak cipta dari Take-Two yang menyasar beberapa proyek build PC tidak resmi, termasuk yang bernama LARP dan Foxhound. Chip Dispatch melaporkan pengajuan itu memuat 10 pemberitahuan, masing masing menuntut penghapusan proyek beserta seluruh fork-nya, dan menyebutnya sebagai putaran ketiga setelah pemberitahuan pada 25 November dan 5 Desember. Tahap kedua lebih personal. Notebookcheck melaporkan pada 19 Desember 2026 bahwa Take-Two mulai menghubungi para pengembangnya langsung, dan dua pengembang Project Whiplash, salah satu upaya port PC tidak resmi, meninggalkan proyek setelah dihubungi perusahaan itu, menurut pesan mendesak yang dibagikan H4NK kepada pengikut Whiplash. Rockstar dan Take-Two sendiri tidak menanggapi permintaan komentar CNBC.",
+        "Pertanyaan bisnisnya kemudian muncul: apakah build bajakan ini akan menggerus penjualan versi PC resmi kelak? Para analis yang dikutip CNBC cenderung menjawab tidak banyak. Narinder Kapur dari Niko Partners memperkirakan adopsi di kalangan pemain umum akan terbatas karena langkah teknis yang harus dilalui untuk menjalankan build semacam ini tidak sederhana. Doug Creutz, analis TD Cowen, memperkirakan versi PC resmi akan datang pada 2027 dan menilai dampak build tidak resmi terhadap penjualan resminya kecil. Dua penilaian itu perlu dibaca sebagai perkiraan analis, bukan pengumuman. Tahun 2027 yang disebut Creutz bukan tanggal rilis dari Rockstar, dan sampai ada pernyataan resmi, pemain PC tidak punya jadwal apa pun untuk dipegang. Yang bisa disimpulkan hanyalah bahwa pasar resmi dan pasar rakitan ini melayani dua kelompok yang sangat berbeda: yang satu membeli kemudahan dan kepastian, yang lain mengejar akses lebih dulu dengan segala risikonya.",
+        "Ulasan kami, ada tiga pelajaran dari peristiwa ini. Pertama, kecepatan komunitas mengadaptasi build bocoran dengan bantuan AI menunjukkan bahwa jarak teknis antara konsol dan PC kini bisa dijembatani jauh lebih cepat daripada era sebelumnya, dan perusahaan game harus memperhitungkan itu dalam strategi rilis bertahap mereka. Kedua, angka hampir 30 fps di PC kelas atas belum berarti pengalaman yang setara konsol, karena stabilitas, kelengkapan konten, dan keamanan berkasnya tidak terjamin, apalagi build yang beredar berasal dari versi pengembangan yang lebih tua daripada versi rilis. Ketiga, eskalasi dari takedown repositori ke menghubungi pengembang langsung menandakan Take-Two memperlakukan proyek ini sebagai ancaman nyata terhadap kendali distribusinya, bukan sekadar gangguan kecil yang bisa dibiarkan.",
+        "Bagi pemain di Indonesia, sikap paling aman tetap sama seperti sebulan terakhir. Jangan mengunduh berkas apa pun yang mengaku GTA 6 untuk PC, karena yang beredar adalah berkas bocoran atau, lebih buruk, umpan malware yang mencuri kata sandi, pola penipuan yang sudah pernah kami laporkan sebelumnya. Jangan pula membayar pihak mana pun yang menjual akses build ini. Satu satunya cara sah memainkan GTA 6 hari ini adalah di PS5 atau Xbox Series X|S, dan satu satunya kabar PC yang layak dipercaya adalah yang datang dari Rockstar sendiri. Bila versi resmi akhirnya diumumkan, pemain akan mendapatkan halaman toko, kebutuhan sistem, dan dukungan patch yang tidak akan pernah bisa diberikan build rakitan mana pun.",
+        "Kelanjutannya kini bergantung pada dua pihak yang bergerak berlawanan. Komunitas akan terus mencoba, karena permintaan PC tidak akan surut selama Rockstar diam. Take-Two akan terus menekan, karena membiarkan distribusi berkas bocoran menggerus kendali mereka atas produk terbesar dekade ini. Di tengah tarik menarik itu, angka hampir 30 fps dari laporan CNBC akan dikenang sebagai penanda momen ketika penggemar, dibantu AI, untuk pertama kalinya benar benar mendahului penerbitnya. Apakah Rockstar menjawab dengan pengumuman PC resmi lebih cepat, atau tetap membiarkan pemain PC menunggu tanpa tanggal, itulah pertanyaan yang menentukan babak berikutnya.",
+        "Sumber: CNBC, laporan build PC tidak resmi GTA 6 hampir 30 fps (19 Desember 2026); Leonida Waypoint, CNBC Played a Bootleg GTA 6 PC Build at Nearly 30 FPS (19 Desember 2026); AllAboutGTA, Unofficial GTA 6 PC builds are running at nearly 30 FPS (20 Desember 2026); GlobeLetter, GTA VI Runs on PC Via Leaked Build and AI Coding Tools (19 Desember 2026)."
+      ],
+      "readMinutes": 7,
+      "_words": 1235,
+      "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/build-pc-tidak-resmi-gta-6-hampir-30-fps-take-two-takedown-github.jpg",
+      "alt": "Ilustrasi Build PC Tidak Resmi GTA 6 Jalan Hampir 30 FPS, Take-Two Balas dengan Takedown GitHub NusaTrance",
+      "source": "CNBC, laporan build PC tidak resmi GTA 6 hampir 30 fps (19 Desember 2026)",
+      "sourceUrl": "https://leonidawaypoint.com/news/gta-6-bootleg-pc-builds-analysts-cnbc",
+      "sources": [
+        {
+          "name": "CNBC via Leonida Waypoint, CNBC Played a Bootleg GTA 6 PC Build at Nearly 30 FPS (19 Desember 2026)",
+          "url": "https://leonidawaypoint.com/news/gta-6-bootleg-pc-builds-analysts-cnbc"
+        },
+        {
+          "name": "AllAboutGTA, Unofficial GTA 6 PC builds are running at nearly 30 FPS, CNBC reports (20 Desember 2026)",
+          "url": "https://allaboutgta.com/news/gta-6-bootleg-pc-builds-near-30fps-cnbc-take-two-takedowns"
+        },
+        {
+          "name": "GlobeLetter, GTA VI Runs on PC Via Leaked Build and AI Coding Tools (19 Desember 2026)",
+          "url": "https://globeletter.com/posts/gta-vi-unofficial-pc-build-ai/"
         }
       ]
     }

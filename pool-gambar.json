@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T00:02:00",
+  "generated": "2026-12-23T04:46:13",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11082,6 +11082,19 @@
         {
           "file": "img/pool/belajar-mendadak-semalam-sebelum-ujian-kenapa-tidak-berhasil.jpg",
           "source_slug": "belajar-mendadak-semalam-sebelum-ujian-kenapa-tidak-berhasil",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "gta 6 pc tidak resmi": {
+      "aliases": [
+        "gta 6 pc tidak resmi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/build-pc-tidak-resmi-gta-6-hampir-30-fps-take-two-takedown-github.jpg",
+          "source_slug": "build-pc-tidak-resmi-gta-6-hampir-30-fps-take-two-takedown-github",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
         }
