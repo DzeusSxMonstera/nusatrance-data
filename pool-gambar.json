@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:18:08",
+  "generated": "2026-12-23T12:44:34",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11132,6 +11132,19 @@
         {
           "file": "img/pool/setelah-dinyatakan-lulus-cpns-apa-yang-terjadi-berikutnya.jpg",
           "source_slug": "setelah-dinyatakan-lulus-cpns-apa-yang-terjadi-berikutnya",
+          "first_used": "2026-12-23",
+          "last_used": "2026-12-23"
+        }
+      ]
+    },
+    "gangguan xbox gta 6": {
+      "aliases": [
+        "gangguan xbox gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gangguan-xbox-22-desember-gta-6-gagal-dibuka-cara-main-offline.jpg",
+          "source_slug": "gangguan-xbox-22-desember-gta-6-gagal-dibuka-cara-main-offline",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
         }
