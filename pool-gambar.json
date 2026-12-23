@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:01:36",
+  "generated": "2026-12-23T20:43:59",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11158,6 +11158,19 @@
         {
           "file": "img/pool/pemberkasan-cpns-dokumen-yang-harus-disiapkan.jpg",
           "source_slug": "pemberkasan-cpns-dokumen-yang-harus-disiapkan",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
+        }
+      ]
+    },
+    "streaming gta 6 china": {
+      "aliases": [
+        "streaming gta 6 china"
+      ],
+      "images": [
+        {
+          "file": "img/pool/streaming-gta-6-dihapus-platform-china-12-desember-15-juta-kopi-terjual.jpg",
+          "source_slug": "streaming-gta-6-dihapus-platform-china-12-desember-15-juta-kopi-terjual",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
         }
