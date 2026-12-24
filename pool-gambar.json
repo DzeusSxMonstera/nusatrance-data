@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:02:46",
+  "generated": "2026-12-24T20:45:10",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11298,6 +11298,19 @@
         {
           "file": "img/pool/gaji-dan-tunjangan-cpns-cara-membacanya-dengan-benar.jpg",
           "source_slug": "gaji-dan-tunjangan-cpns-cara-membacanya-dengan-benar",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "VODKA GTA 6 PC ditutup": {
+      "aliases": [
+        "vodka gta 6 pc ditutup"
+      ],
+      "images": [
+        {
+          "file": "img/pool/port-pc-tidak-resmi-gta-6-vodka-ditutup-pengembangnya-dua-hari-setelah-takedown-take-two.jpg",
+          "source_slug": "port-pc-tidak-resmi-gta-6-vodka-ditutup-pengembangnya-dua-hari-setelah-takedown-take-two",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }

@@ -9326,6 +9326,55 @@
      "url": "https://djpb.kemenkeu.go.id/direktorat/ppkblu/images/Peraturan/PMK/2025/2025pmkeuangan023.pdf"
     }
    ]
+  },
+  {
+   "slug": "port-pc-tidak-resmi-gta-6-vodka-ditutup-pengembangnya-dua-hari-setelah-takedown-take-two",
+   "title": "Port PC Tidak Resmi GTA 6 VODKA Ditutup Pengembangnya, Dua Hari Setelah Takedown Take-Two",
+   "excerpt": "Jalan pintas paling ramai menuju Grand Theft Auto VI di PC resmi berakhir pada 24 Desember 2026 Pengembang VODKA, proyek tidak resmi yang membuat berkas versi Xbox Series dari GTA 6 bisa berjalan di Windows, mengumumkan proyeknya dihentikan.",
+   "category": "Hobi",
+   "author": "Redaksi NusaTrance",
+   "date": "2026-12-25",
+   "dateLabel": "25 Desember 2026",
+   "tags": [
+    "GTA 6",
+    "Grand Theft Auto VI",
+    "Rockstar Games",
+    "Take-Two",
+    "VODKA",
+    "PC"
+   ],
+   "body": [
+    "Jalan pintas paling ramai menuju Grand Theft Auto VI di PC resmi berakhir pada 24 Desember 2026. Pengembang VODKA, proyek tidak resmi yang membuat berkas versi Xbox Series dari GTA 6 bisa berjalan di Windows, mengumumkan proyeknya dihentikan. Pengumuman itu datang hanya dua hari setelah Take-Two Interactive, induk Rockstar Games, membuat GitHub menonaktifkan VODKA bersama jaringan 2.441 repositori turunannya. Bagi pemain PC yang selama ini menunggu versi resmi yang belum kunjung diumumkan Rockstar, kabar ini menutup satu bab pendek yang sejak awal memang berjalan di atas tanah yang rapuh.",
+    "Pernyataan penutupannya singkat dan tidak menyisakan ruang tafsir. SKUZA, nama yang dipakai pengembang VODKA, menulis di X bahwa VODKA telah dihentikan dan ia tidak akan lagi mengembangkan, merawat, atau mendistribusikan proyek tersebut. VideoCardz, KeenGamer, dan Leonida Waypoint sama sama mengutip kalimat yang sama dari unggahan 24 Desember 2026 itu. Sesudahnya akun X SKUZA dibuat privat. Yang tidak ada dalam pernyataan itu sama pentingnya dengan yang ada: SKUZA tidak menyebut alasan, tidak menyebut Take-Two, tidak menyebut takedown, dan tidak menunjuk penerus. Jadi hubungan sebab akibat antara takedown dan penutupan ini, seberapa pun masuk akalnya dari urutan waktu, tetap belum dinyatakan oleh orang yang paling berhak menyatakannya.",
+    "Penutupan itu bukan sekadar pengumuman di media sosial. Ketiga laporan mencatat titik distribusi VODKA ikut padam pada hari yang sama: situs proyek menampilkan halaman error, cermin distribusinya tidak bisa dijangkau, dan server komunitasnya luring. Leonida Waypoint, mengutip laporan TalkEsport yang membaca peristiwa ini saat berlangsung, menyebut situs dan repositori kode padam lebih dulu sebelum pernyataan SKUZA menyebar, dengan tangkapan layar pernyataannya beredar sesudahnya. Urutan itu menunjukkan penutupan yang disengaja dan menyeluruh, bukan proyek yang ditinggalkan pelan pelan. Ketika pengumuman, situs, cermin, dan ruang komunitas hilang dalam satu hari, pembacaan yang wajar adalah proyeknya memang diakhiri oleh pembuatnya sendiri.",
+    "Untuk memahami mengapa akhir ini terasa mendadak, urutan sepekan terakhirnya perlu dibaca utuh. Menurut garis waktu yang disusun KeenGamer, Take-Two lebih dulu menindak proyek sejenis bernama Project Leonida pada 24 November 2026 dengan cakupan 3.007 repositori, lalu menindak proyek larp, fondasi yang menjadi asal VODKA, pada 15 Desember 2026, tanpa mencantumkan VODKA saat itu. SKUZA masih mengunggah build uji versi 0.9.0 pada 21 Desember. Sehari kemudian, 22 Desember 2026, pemberitahuan takedown Take-Two yang diterbitkan GitHub menempatkan VODKA di urutan pertama dan menonaktifkan seluruh jaringan 2.441 repositori, termasuk halaman asli dan salinannya. VideoCardz menambahkan konteks yang lebih besar: keluhan keluhan sebelumnya sudah menyentuh hampir 14.000 repositori yang terkait proyek PC tidak resmi GTA 6. Artinya, VODKA bukan sasaran tunggal, melainkan nama terbesar dalam gelombang penindakan yang sudah berjalan sebulan.",
+    "Yang membuat dua hari terakhirnya menarik adalah VODKA ternyata tidak langsung berhenti setelah ditakedown. Pengembangan berlanjut di luar GitHub dan rilis baru masih tiba pada 23 Desember 2026, sehari sebelum penutupan. Di titik ini laporan laporan yang ada tidak sepenuhnya sepakat soal nomor versinya, dan ketidaksepakatan itu layak dicatat apa adanya. VideoCardz menyebut versi 0.9.1 yang membawa perbaikan texture streaming, refleksi, pengelolaan memori, dan stabilitas gameplay. KeenGamer dan Leonida Waypoint menyebut versi 0.9.2 sebagai rilis terakhir, dengan dukungan DualSense yang lebih luas, profil mod, dan pembatas frame rate yang dirombak. Perbedaan nomor ini tidak mengubah kesimpulan besarnya, tetapi menunjukkan betapa cepat dan tidak resminya ekosistem ini bergerak: bahkan media yang meliputnya pada hari yang sama bisa berbeda soal versi terakhir yang beredar.",
+    "Soal apa sebenarnya VODKA, ketiga sumber sepakat pada gambaran dasarnya. VODKA adalah lapisan kompatibilitas yang dibangun di atas proyek larp, memungkinkan build Xbox Series dari GTA 6 berjalan di Windows, lengkap dengan launcher khusus serta dukungan teknologi upscaling seperti DLSS, FSR, dan XeSS menurut VideoCardz. KeenGamer mencatat satu detail yang menjadi inti sengketa hukumnya: VODKA tidak membagikan berkas game dan meminta pengguna menyediakan berkasnya sendiri. Take-Two menilai pendekatan itu menyesatkan, karena menurut perusahaan berkas yang dimaksud adalah build konsol yang diperoleh dan dibagikan tanpa izin. Di sinilah ulasan kami melihat letak persoalan yang sebenarnya. Argumen \"kami tidak membagikan game-nya\" terdengar rapi di permukaan, tetapi bila alat itu hanya berguna bersama berkas yang tidak pernah dirilis untuk publik, penerbitnya akan selalu membaca alat dan berkasnya sebagai satu paket. Pemain boleh tidak menyukai kesimpulan itu, namun secara hukum dan praktis kesimpulan itulah yang menang pada 22 Desember.",
+    "Dampak langsungnya bagi pengguna terbagi dua. Instalasi yang sudah ada dilaporkan masih bisa berjalan, menurut VideoCardz dan laporan yang dikutip Leonida Waypoint, tetapi tanpa pembaruan, tanpa perawatan, dan tanpa jaminan apa pun dari SKUZA soal berapa lama itu bertahan. Sementara itu pemain yang belum memasang apa pun kini berada di posisi yang lebih berbahaya daripada sebelumnya. Leonida Waypoint mengingatkan bahwa SKUZA sendiri pada 20 Desember 2026 sudah memperingatkan situs VODKA palsu yang menyebarkan malware, dan sekarang situs aslinya pun hilang, sehingga tidak ada lagi halaman resmi untuk memeriksa unduhan mana yang asli. KeenGamer menyampaikan peringatan yang sama dengan bahasa yang lebih lugas: halaman unduhan baru yang memakai nama VODKA tidak berasal dari pengembangnya dan sebaiknya dihindari. Kekosongan yang ditinggalkan proyek asli adalah lahan subur bagi penipu, dan pola ini persis sama dengan yang sudah kami catat pada unduhan GTA 6 PC palsu bermuatan malware sebelumnya.",
+    "Latar belakang yang lebih besar tidak berubah sedikit pun oleh penutupan ini. GTA 6 meluncur pada 19 November 2026 hanya untuk PlayStation 5 dan Xbox Series X|S dengan harga edisi Standard 79,99 dolar AS, berlatar Vice City di negara bagian Leonida, dengan Lucia dan Jason sebagai tokoh utamanya. Sampai 25 Desember 2026 Rockstar belum mengumumkan versi PC, belum memberi tanggal, belum membuka halaman toko, dan belum merilis kebutuhan sistem. VODKA lahir justru karena kekosongan itu: permintaan pemain PC sangat besar, sementara pasokan resminya nol. Umur publik proyek ini pun singkat, sekitar 18 hari menurut penanggalan pelacak yang dikutip Leonida Waypoint, dari awal Desember sampai 24 Desember 2026. Delapan belas hari itu cukup untuk membuktikan dua hal sekaligus, yaitu betapa kuatnya keinginan bermain GTA 6 di PC dan betapa cepatnya keinginan itu berhadapan dengan penegakan hak cipta begitu menyentuh berkas yang tidak resmi.",
+    "Lalu apa kelanjutannya? Fork atau salinan turunan kode VODKA dilaporkan masih ada, dan Leonida Waypoint mencatat setidaknya satu fork merilis versi pertamanya sendiri pada 24 Desember 2026, tetapi tidak satu pun membawa nama atau restu SKUZA, dan tidak satu pun kebal dari gelombang takedown berikutnya. Take-Two sendiri, menurut dokumen yang dikutip KeenGamer, menyatakan penyelidikannya masih berjalan. Bagi pemain PC, kesimpulan paling aman tetap yang paling sederhana: setiap unduhan GTA 6 untuk PC yang beredar hari ini tidak resmi, versi yang sah hanya edisi konsolnya, dan kabar PC yang sesungguhnya kelak akan datang dari Rockstar melalui pengumuman resminya, bukan dari lapisan kompatibilitas mana pun. VODKA sudah membuktikan GTA 6 bisa dipaksa berjalan di Windows. Yang belum terbukti, dan belum diumumkan, adalah kapan Rockstar sendiri mengizinkannya.",
+    "Sumber: VideoCardz, VODKA, one of the largest unofficial GTA VI PC projects, discontinued following Take-Two takedown (24 Desember 2026); KeenGamer, GTA 6 PC Port VODKA Is Discontinued Two Days After Take-Two's Takedown (24 Desember 2026); Leonida Waypoint, VODKA Is Over: The GTA 6 PC Port's Developer Shut It Down on December 24, Two Days After Take-Two's Takedown (24 Desember 2026)."
+   ],
+   "readMinutes": 6,
+   "_words": 1158,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/port-pc-tidak-resmi-gta-6-vodka-ditutup-pengembangnya-dua-hari-setelah-takedown-take-two.jpg",
+   "alt": "Ilustrasi Port PC Tidak Resmi GTA 6 VODKA Ditutup Pengembangnya, Dua Hari Setelah Takedown Take-Two NusaTrance",
+   "source": "VideoCardz, VODKA, one of the largest unofficial GTA VI PC projects, discontinued following Take-Two takedown (24 Desember 2026)",
+   "sourceUrl": "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown",
+   "sources": [
+    {
+     "name": "VideoCardz, VODKA, one of the largest unofficial GTA VI PC projects, discontinued following Take-Two takedown (24 Desember 2026)",
+     "url": "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown"
+    },
+    {
+     "name": "KeenGamer, GTA 6 PC Port VODKA Is Discontinued Two Days After Take-Two's Takedown (24 Desember 2026)",
+     "url": "https://www.keengamer.com/articles/news/gta-6-pc-port-vodka-is-discontinued-two-days-after-take-twos-takedown/"
+    },
+    {
+     "name": "Leonida Waypoint, VODKA Is Over: The GTA 6 PC Port's Developer Shut It Down on December 24, Two Days After Take-Two's Takedown (24 Desember 2026)",
+     "url": "https://leonidawaypoint.com/news/gta-6-vodka-pc-port-shut-down-dec-24"
+    }
+   ]
   }
  ],
  "artikel": [
