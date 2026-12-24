@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T23:55:16",
+  "generated": "2026-12-24T00:02:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11227,6 +11227,19 @@
         {
           "file": "cara-memancing-bareng-anak-supaya-aman-dan-menyenangkan.jpg",
           "source_slug": "cara-memancing-bareng-anak-supaya-aman-dan-menyenangkan",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
+        }
+      ]
+    },
+    "penetapan-nip-cpns": {
+      "aliases": [
+        "penetapan-nip-cpns"
+      ],
+      "images": [
+        {
+          "file": "penetapan-nip-cpns-proses-dan-lama-waktunya.jpg",
+          "source_slug": "penetapan-nip-cpns-proses-dan-lama-waktunya",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
         }
