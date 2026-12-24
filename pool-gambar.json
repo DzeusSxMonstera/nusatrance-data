@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:02:28",
+  "generated": "2026-12-24T04:45:37",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11240,6 +11240,19 @@
         {
           "file": "penetapan-nip-cpns-proses-dan-lama-waktunya.jpg",
           "source_slug": "penetapan-nip-cpns-proses-dan-lama-waktunya",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
+        }
+      ]
+    },
+    "lucia travis scott video musik gta 6": {
+      "aliases": [
+        "lucia travis scott video musik gta 6"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/lucia-hidup-di-dunia-nyata-manni-perez-video-travis-scott-gta-6.jpg",
+          "source_slug": "lucia-hidup-di-dunia-nyata-manni-perez-video-travis-scott-gta-6",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
         }
