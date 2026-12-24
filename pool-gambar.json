@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T08:01:37",
+  "generated": "2026-12-24T10:11:49",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -330,6 +330,12 @@
           "source_slug": "ihsg-rebound-5191-jumat",
           "first_used": "2026-12-18",
           "last_used": "2026-12-18"
+        },
+        {
+          "file": "ihsg-tutup-5189-jelang-natal-rupiah-rp18425.jpg",
+          "source_slug": "ihsg-tutup-5189-jelang-natal-rupiah-rp18425",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
         }
       ]
     },
@@ -15241,6 +15247,46 @@
     "bmkg-ntt-awas-hujan-ekstrem-malam-natal": {
       "file": "bmkg-ntt-awas-hujan-ekstrem-malam-natal.jpg",
       "title": "Malam Natal NTT Status Awas Hujan Ekstrem, 11 Provinsi Siaga",
+      "first_used": "2026-12-24"
+    },
+    "kabin-pelita-air-ip213-berasap-putar-balik-juanda": {
+      "file": "kabin-pelita-air-ip213-berasap-putar-balik-juanda.jpg",
+      "title": "Kabin Pelita Air IP213 Berasap, Pesawat Putar Balik ke Juanda, Semua Selamat",
+      "first_used": "2026-12-24"
+    },
+    "rudy-masud-minta-pemeriksaan-alkes-ditunda-6-januari": {
+      "file": "rudy-masud-minta-pemeriksaan-alkes-ditunda-6-januari.jpg",
+      "title": "Gubernur Kaltim Rudy Mas'ud Minta Pemeriksaan Saksi Kasus Alkes Ditunda ke 6 Januari 2027",
+      "first_used": "2026-12-24"
+    },
+    "kpk-27-lhkpn-terindikasi-korupsi-harta-naik-rp37-miliar": {
+      "file": "kpk-27-lhkpn-terindikasi-korupsi-harta-naik-rp37-miliar.jpg",
+      "title": "KPK Koreksi: 27 LHKPN Terindikasi Korupsi, Satu Kepala Daerah Hartanya Naik Rp37 Miliar",
+      "first_used": "2026-12-24"
+    },
+    "benefit-vip-bts-jakarta-diprotes-poster-jas-hujan": {
+      "file": "benefit-vip-bts-jakarta-diprotes-poster-jas-hujan.jpg",
+      "title": "Benefit VIP BTS Jakarta Diprotes: Audi Marissa, Hesti, Ummi Quary Kritik Poster dan Jas Hujan",
+      "first_used": "2026-12-24"
+    },
+    "prabowo-izinkan-menteri-libur-dua-hari-wajib-dihubungi": {
+      "file": "prabowo-izinkan-menteri-libur-dua-hari-wajib-dihubungi.jpg",
+      "title": "Prabowo Izinkan Menteri Libur Akhir Tahun Dua Hari, Wajib Bisa Dihubungi",
+      "first_used": "2026-12-24"
+    },
+    "ihsg-tutup-5189-jelang-natal-rupiah-rp18425": {
+      "file": "ihsg-tutup-5189-jelang-natal-rupiah-rp18425.jpg",
+      "title": "IHSG Tutup Tipis Menguat 5.189 Jelang Libur Natal, Rupiah Kisaran Rp18.425",
+      "first_used": "2026-12-24"
+    },
+    "iuran-bpjs-kesehatan-tak-naik-perpres-117-2026": {
+      "file": "iuran-bpjs-kesehatan-tak-naik-perpres-117-2026.jpg",
+      "title": "Iuran BPJS Kesehatan Dipastikan Tak Naik Meski Perpres 117/2026 Berlaku",
+      "first_used": "2026-12-24"
+    },
+    "pascabanjir-binuang-polman-100-rumah-sawah-terendam": {
+      "file": "pascabanjir-binuang-polman-100-rumah-sawah-terendam.jpg",
+      "title": "Pascabanjir Binuang Polman: 100 Rumah, 2 Sekolah, 100 Hektare Sawah Terendam",
       "first_used": "2026-12-24"
     }
   }
