@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T21:44:55",
+  "generated": "2026-12-24T23:55:32",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11323,6 +11323,32 @@
         {
           "file": "img/pool/port-pc-tidak-resmi-gta-6-vodka-ditutup-pengembangnya-dua-hari-setelah-takedown-take-two.jpg",
           "source_slug": "port-pc-tidak-resmi-gta-6-vodka-ditutup-pengembangnya-dua-hari-setelah-takedown-take-two",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "ejaan di dipisah digabung": {
+      "aliases": [
+        "ejaan di dipisah digabung"
+      ],
+      "images": [
+        {
+          "file": "bedanya-di-yang-dipisah-dan-di-yang-digabung.jpg",
+          "source_slug": "bedanya-di-yang-dipisah-dan-di-yang-digabung",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "nasi pulen": {
+      "aliases": [
+        "nasi pulen"
+      ],
+      "images": [
+        {
+          "file": "cara-memasak-nasi-yang-pulen-dan-tidak-cepat-basi.jpg",
+          "source_slug": "cara-memasak-nasi-yang-pulen-dan-tidak-cepat-basi",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }
