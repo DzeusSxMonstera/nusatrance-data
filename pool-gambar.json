@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T04:45:37",
+  "generated": "2026-12-24T08:01:37",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11253,6 +11253,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/lucia-hidup-di-dunia-nyata-manni-perez-video-travis-scott-gta-6.jpg",
           "source_slug": "lucia-hidup-di-dunia-nyata-manni-perez-video-travis-scott-gta-6",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
+        }
+      ]
+    },
+    "masa percobaan cpns latsar": {
+      "aliases": [
+        "masa percobaan cpns latsar"
+      ],
+      "images": [
+        {
+          "file": "img/pool/masa-percobaan-cpns-hak-kewajiban-dan-penilaian.jpg",
+          "source_slug": "masa-percobaan-cpns-hak-kewajiban-dan-penilaian",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
         }
