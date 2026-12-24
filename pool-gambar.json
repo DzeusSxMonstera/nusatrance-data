@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T10:11:49",
+  "generated": "2026-12-24T14:22:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11272,6 +11272,19 @@
         {
           "file": "img/pool/masa-percobaan-cpns-hak-kewajiban-dan-penilaian.jpg",
           "source_slug": "masa-percobaan-cpns-hak-kewajiban-dan-penilaian",
+          "first_used": "2026-12-24",
+          "last_used": "2026-12-24"
+        }
+      ]
+    },
+    "ekspansi gta 6 niko bellic": {
+      "aliases": [
+        "ekspansi gta 6 niko bellic"
+      ],
+      "images": [
+        {
+          "file": "img/pool/rumor-ekspansi-gta-6-lima-bab-baru-niko-bellic-januari-2027-belum-dikonfirmasi-rockstar.jpg",
+          "source_slug": "rumor-ekspansi-gta-6-lima-bab-baru-niko-bellic-januari-2027-belum-dikonfirmasi-rockstar",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
         }
