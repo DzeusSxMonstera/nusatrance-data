@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:45:10",
+  "generated": "2026-12-24T21:44:55",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1631,6 +1631,12 @@
           "source_slug": "pulang-kampung-1-juta",
           "first_used": "2026-12-10",
           "last_used": "2026-12-10"
+        },
+        {
+          "file": "tiga-film-indonesia-berebut-penonton-natal.jpg",
+          "source_slug": "tiga-film-indonesia-berebut-penonton-natal",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -1808,6 +1814,12 @@
           "source_slug": "gempa-m51-selat-sunda-tanggamus",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        },
+        {
+          "file": "dua-gempa-m53-mentawai-talaud-malam-natal.jpg",
+          "source_slug": "dua-gempa-m53-mentawai-talaud-malam-natal",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -5371,7 +5383,7 @@
           "file": "kelurahan-siaga-tbc-metro-100-persen.jpg",
           "source_slug": "kelurahan-siaga-tbc-metro-100-persen",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-03"
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -15327,6 +15339,46 @@
       "file": "pascabanjir-binuang-polman-100-rumah-sawah-terendam.jpg",
       "title": "Pascabanjir Binuang Polman: 100 Rumah, 2 Sekolah, 100 Hektare Sawah Terendam",
       "first_used": "2026-12-24"
+    },
+    "kriminalitas-jakarta-naik-30-persen-104911-perkara": {
+      "file": "kriminalitas-jakarta-naik-30-persen-104911-perkara.jpg",
+      "title": "Kriminalitas Jakarta Melonjak 30 Persen: 104.911 Perkara, Penipuan 15.424 Kasus",
+      "first_used": "2026-12-25"
+    },
+    "persija-satu-menang-lagi-juara-paruh-musim": {
+      "file": "persija-satu-menang-lagi-juara-paruh-musim.jpg",
+      "title": "Boxing Day Penentuan: Persija Satu Kemenangan Lagi Kunci Juara Paruh Musim",
+      "first_used": "2026-12-25"
+    },
+    "dua-gempa-m53-mentawai-talaud-malam-natal": {
+      "file": "dua-gempa-m53-mentawai-talaud-malam-natal.jpg",
+      "title": "Dua Gempa M5,3 Guncang Mentawai dan Talaud Malam Natal, Tanpa Tsunami",
+      "first_used": "2026-12-25"
+    },
+    "borneo-fc-bantai-arema-4-0-segiri": {
+      "file": "borneo-fc-bantai-arema-4-0-segiri.jpg",
+      "title": "Borneo FC Bantai Arema 4-0, Debut Mauricio Souza Berakhir Pahit",
+      "first_used": "2026-12-25"
+    },
+    "prabowo-pesan-natal-satu-keluarga-besar": {
+      "file": "prabowo-pesan-natal-satu-keluarga-besar.jpg",
+      "title": "Prabowo di Malam Natal: Satu Bangsa, Satu Keluarga Besar Indonesia",
+      "first_used": "2026-12-25"
+    },
+    "rupiah-menguat-tipis-rp18430-jelang-natal": {
+      "file": "rupiah-menguat-tipis-rp18430-jelang-natal.jpg",
+      "title": "Rupiah Ditutup Menguat Tipis ke Rp18.430 Jelang Natal",
+      "first_used": "2026-12-25"
+    },
+    "waspada-fake-bts-sms-penipuan-nataru": {
+      "file": "waspada-fake-bts-sms-penipuan-nataru.jpg",
+      "title": "Waspada Fake BTS dan SMS Penipuan Nataru, Nomor Penipu Diputus 1x24 Jam",
+      "first_used": "2026-12-25"
+    },
+    "tiga-film-indonesia-berebut-penonton-natal": {
+      "file": "tiga-film-indonesia-berebut-penonton-natal.jpg",
+      "title": "Tiga Film Indonesia Berebut Penonton Natal: 5cm, Filosofi Teras, Datang Akan Pergi",
+      "first_used": "2026-12-25"
     }
   }
 }
