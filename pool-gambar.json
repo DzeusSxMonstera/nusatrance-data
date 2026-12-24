@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:22:05",
+  "generated": "2026-12-24T16:02:46",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11287,6 +11287,19 @@
           "source_slug": "rumor-ekspansi-gta-6-lima-bab-baru-niko-bellic-januari-2027-belum-dikonfirmasi-rockstar",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
+        }
+      ]
+    },
+    "gaji-tunjangan-cpns": {
+      "aliases": [
+        "gaji-tunjangan-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gaji-dan-tunjangan-cpns-cara-membacanya-dengan-benar.jpg",
+          "source_slug": "gaji-dan-tunjangan-cpns-cara-membacanya-dengan-benar",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     }
