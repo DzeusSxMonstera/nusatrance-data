@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:45:00",
+  "generated": "2026-12-25T21:28:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11606,6 +11606,19 @@
         {
           "file": "img/pool/take-two-daftarkan-merek-sixm-inggris-amerika-mod-multiplayer-gta-6.jpg",
           "source_slug": "take-two-daftarkan-merek-sixm-inggris-amerika-mod-multiplayer-gta-6",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "cuti-pns": {
+      "aliases": [
+        "cuti-pns"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/cuti-pns-tujuh-jenis-syarat-dan-cara-mengajukannya-dengan-benar.jpg",
+          "source_slug": "cuti-pns-tujuh-jenis-syarat-dan-cara-mengajukannya-dengan-benar",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
