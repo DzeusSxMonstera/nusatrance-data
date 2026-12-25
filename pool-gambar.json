@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T21:28:53",
+  "generated": "2026-12-25T21:49:34",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -669,6 +669,12 @@
           "source_slug": "army-sewa-gerbong-bts-gbk",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
+        },
+        {
+          "file": "bts-hari-pertama-gbk-gerbang-1100.jpg",
+          "source_slug": "bts-hari-pertama-gbk-gerbang-1100",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
         }
       ]
     },
@@ -1085,7 +1091,7 @@
           "file": "waduk-koto-panjang-banjir-pelalawan.jpg",
           "source_slug": "waduk-koto-panjang-banjir-pelalawan",
           "first_used": "2026-12-23",
-          "last_used": "2026-12-23"
+          "last_used": "2026-12-26"
         }
       ]
     },
@@ -1249,6 +1255,12 @@
           "source_slug": "bmkg-ntt-awas-hujan-ekstrem-malam-natal",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
+        },
+        {
+          "file": "bmkg-sumbar-awas-hujan-ekstrem-sabtu.jpg",
+          "source_slug": "bmkg-sumbar-awas-hujan-ekstrem-sabtu",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
         }
       ]
     },
@@ -5413,7 +5425,7 @@
           "file": "kelurahan-siaga-tbc-metro-100-persen.jpg",
           "source_slug": "kelurahan-siaga-tbc-metro-100-persen",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-25"
+          "last_used": "2026-12-26"
         }
       ]
     },
@@ -15715,6 +15727,46 @@
       "file": "perpres-117-jkn-iuran-bpjs-tak-naik.jpg",
       "title": "Perpres 117/2026 JKN Berlaku, Iuran BPJS Tidak Naik, Kelas Jadi KRIS",
       "first_used": "2026-12-25"
+    },
+    "bts-hari-pertama-gbk-gerbang-1100": {
+      "file": "bts-hari-pertama-gbk-gerbang-1100.jpg",
+      "title": "Hari Pertama Konser BTS di GBK, Gerbang Buka 11.00 WIB",
+      "first_used": "2026-12-26"
+    },
+    "boxing-day-super-league-lima-laga-sabtu": {
+      "file": "boxing-day-super-league-lima-laga-sabtu.jpg",
+      "title": "Boxing Day Super League Hari Ini, Lima Laga Penentu Puncak",
+      "first_used": "2026-12-26"
+    },
+    "bmkg-sumbar-awas-hujan-ekstrem-sabtu": {
+      "file": "bmkg-sumbar-awas-hujan-ekstrem-sabtu.jpg",
+      "title": "BMKG Tetapkan Sumbar Awas Hujan Ekstrem Sabtu Ini, 20 Wilayah Siaga",
+      "first_used": "2026-12-26"
+    },
+    "bocah-tewas-kubangan-proyek-pakis-malang": {
+      "file": "bocah-tewas-kubangan-proyek-pakis-malang.jpg",
+      "title": "Bocah Tewas Tenggelam di Kubangan Proyek 6 Meter di Pakis Malang",
+      "first_used": "2026-12-26"
+    },
+    "kpk-27-lhkpn-terindikasi-korupsi-kepala-daerah": {
+      "file": "kpk-27-lhkpn-terindikasi-korupsi-kepala-daerah.jpg",
+      "title": "KPK Selidiki 27 LHKPN Terindikasi Korupsi, Harta Kepala Daerah Naik Rp37 Miliar",
+      "first_used": "2026-12-26"
+    },
+    "tsunami-aceh-22-tahun-nelayan-dilarang-melaut": {
+      "file": "tsunami-aceh-22-tahun-nelayan-dilarang-melaut.jpg",
+      "title": "22 Tahun Tsunami Aceh Hari Ini, Nelayan Dilarang Melaut",
+      "first_used": "2026-12-26"
+    },
+    "kemenkes-103-suspek-mers-2026-tanpa-terkonfirmasi": {
+      "file": "kemenkes-103-suspek-mers-2026-tanpa-terkonfirmasi.jpg",
+      "title": "Kemenkes Catat 103 Suspek MERS Sepanjang 2026, Tak Ada Terkonfirmasi",
+      "first_used": "2026-12-26"
+    },
+    "perputaran-uang-nataru-rp1265-triliun": {
+      "file": "perputaran-uang-nataru-rp1265-triliun.jpg",
+      "title": "Perputaran Uang Nataru Diproyeksi Rp126,5 Triliun",
+      "first_used": "2026-12-26"
     }
   }
 }
