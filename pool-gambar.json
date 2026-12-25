@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T23:55:32",
+  "generated": "2026-12-25T00:01:44",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11349,6 +11349,19 @@
         {
           "file": "cara-memasak-nasi-yang-pulen-dan-tidak-cepat-basi.jpg",
           "source_slug": "cara-memasak-nasi-yang-pulen-dan-tidak-cepat-basi",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "karier-pns": {
+      "aliases": [
+        "karier-pns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/karier-setelah-menjadi-pns-kenaikan-pangkat-dan-pengembangan.jpg",
+          "source_slug": "karier-setelah-menjadi-pns-kenaikan-pangkat-dan-pengembangan",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }
