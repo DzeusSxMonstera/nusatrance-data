@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:44:45",
+  "generated": "2026-12-25T20:45:00",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11595,6 +11595,19 @@
           "source_slug": "dokter-gawat-darurat-minta-rockstar-hapus-kekerasan-rumah-sakit-gta-6",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "SixM merek Take-Two": {
+      "aliases": [
+        "sixm merek take-two"
+      ],
+      "images": [
+        {
+          "file": "img/pool/take-two-daftarkan-merek-sixm-inggris-amerika-mod-multiplayer-gta-6.jpg",
+          "source_slug": "take-two-daftarkan-merek-sixm-inggris-amerika-mod-multiplayer-gta-6",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
         }
       ]
     }
