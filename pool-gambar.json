@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T08:02:44",
+  "generated": "2026-12-25T10:06:45",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -336,6 +336,12 @@
           "source_slug": "ihsg-tutup-5189-jelang-natal-rupiah-rp18425",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
+        },
+        {
+          "file": "ihsg-5189-asing-net-sell-rp106-triliun.jpg",
+          "source_slug": "ihsg-5189-asing-net-sell-rp106-triliun",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -657,6 +663,12 @@
           "source_slug": "konser-sahwan-sampang-tetap-digelar",
           "first_used": "2026-12-23",
           "last_used": "2026-12-23"
+        },
+        {
+          "file": "army-sewa-gerbong-bts-gbk.jpg",
+          "source_slug": "army-sewa-gerbong-bts-gbk",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -1501,6 +1513,12 @@
           "source_slug": "bnpb-2758-bencana-8-banjir-baru",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
+        },
+        {
+          "file": "bnpb-banjir-longsor-lima-provinsi-natal.jpg",
+          "source_slug": "bnpb-banjir-longsor-lima-provinsi-natal",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -3223,6 +3241,12 @@
           "source_slug": "kpk-periksa-5-direktur-notaris-hgb",
           "first_used": "2026-12-02",
           "last_used": "2026-12-02"
+        },
+        {
+          "file": "img/pool/kpk-gadungan-tipu-asn-madiun.jpg",
+          "source_slug": "kpk-gadungan-tipu-asn-madiun",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -5275,6 +5299,12 @@
           "source_slug": "112-siswa-guru-landak-diduga-keracunan-mbg",
           "first_used": "2026-12-12",
           "last_used": "2026-12-12"
+        },
+        {
+          "file": "balita-tewas-bak-ipal-dapur-mbg-pamekasan.jpg",
+          "source_slug": "balita-tewas-bak-ipal-dapur-mbg-pamekasan",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -9882,6 +9912,12 @@
           "source_slug": "desa-sade-dibuka-kembali-museum-vr",
           "first_used": "2026-12-16",
           "last_used": "2026-12-16"
+        },
+        {
+          "file": "img/pool/desa-adat-sade-bangkit-rumah-adat.jpg",
+          "source_slug": "desa-adat-sade-bangkit-rumah-adat",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
         }
       ]
     },
@@ -11388,6 +11424,162 @@
         {
           "file": "disiplin-pns-pp-94-2021-hukuman-ringan-sampai-pemberhentian.jpg",
           "source_slug": "disiplin-pns-pp-94-2021-hukuman-ringan-sampai-pemberhentian",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Hambalang": {
+      "aliases": [
+        "hambalang"
+      ],
+      "images": [
+        {
+          "file": "img/pool/prabowo-rapat-ekonomi-hambalang-malam-natal.jpg",
+          "source_slug": "prabowo-rapat-ekonomi-hambalang-malam-natal",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Asus": {
+      "aliases": [
+        "asus"
+      ],
+      "images": [
+        {
+          "file": "img/pool/asus-adol-smart-ai-doll.jpg",
+          "source_slug": "asus-adol-smart-ai-doll",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "kecoak": {
+      "aliases": [
+        "kecoak"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kecoak-cyborg-undip-osaka-sar.jpg",
+          "source_slug": "kecoak-cyborg-undip-osaka-sar",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "koruptor": {
+      "aliases": [
+        "koruptor"
+      ],
+      "images": [
+        {
+          "file": "img/pool/denda-berlipat-koruptor-johanis-tanak.jpg",
+          "source_slug": "denda-berlipat-koruptor-johanis-tanak",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Sule": {
+      "aliases": [
+        "sule"
+      ],
+      "images": [
+        {
+          "file": "img/pool/meme-sule-freekitiew.jpg",
+          "source_slug": "meme-sule-freekitiew",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Jimin": {
+      "aliases": [
+        "jimin"
+      ],
+      "images": [
+        {
+          "file": "img/pool/jimin-like-crazy-15-miliar-stream.jpg",
+          "source_slug": "jimin-like-crazy-15-miliar-stream",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "guru": {
+      "aliases": [
+        "guru"
+      ],
+      "images": [
+        {
+          "file": "img/pool/perpres-guru-pppk-paruh-waktu.jpg",
+          "source_slug": "perpres-guru-pppk-paruh-waktu",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Aceh": {
+      "aliases": [
+        "aceh"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dana-otsus-aceh-diperpanjang-20-tahun.jpg",
+          "source_slug": "dana-otsus-aceh-diperpanjang-20-tahun",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "gamelan": {
+      "aliases": [
+        "gamelan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/kidung-natal-gamelan-mojowarno.jpg",
+          "source_slug": "kidung-natal-gamelan-mojowarno",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "energi": {
+      "aliases": [
+        "energi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/subsidi-energi-apbn-2027-rp261-triliun.jpg",
+          "source_slug": "subsidi-energi-apbn-2027-rp261-triliun",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Ibra": {
+      "aliases": [
+        "ibra"
+      ],
+      "images": [
+        {
+          "file": "img/pool/animasi-ibra-menembus-langit.jpg",
+          "source_slug": "animasi-ibra-menembus-langit",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "Moto": {
+      "aliases": [
+        "moto"
+      ],
+      "images": [
+        {
+          "file": "img/pool/bocoran-moto-ai-pin.jpg",
+          "source_slug": "bocoran-moto-ai-pin",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }
@@ -15443,6 +15635,46 @@
     "tiga-film-indonesia-berebut-penonton-natal": {
       "file": "tiga-film-indonesia-berebut-penonton-natal.jpg",
       "title": "Tiga Film Indonesia Berebut Penonton Natal: 5cm, Filosofi Teras, Datang Akan Pergi",
+      "first_used": "2026-12-25"
+    },
+    "suntik-mati-batam-dibantah-yusril-larang": {
+      "file": "suntik-mati-batam-dibantah-yusril-larang.jpg",
+      "title": "Polemik Suntik Mati Tiga Lansia Batam: Warga Bantah, Yusril Tegaskan Dilarang",
+      "first_used": "2026-12-25"
+    },
+    "remaja-17-tewas-air-keras-pagedangan": {
+      "file": "remaja-17-tewas-air-keras-pagedangan.jpg",
+      "title": "Remaja 17 Tahun Tewas Disiram Cairan Diduga Air Keras di Pagedangan",
+      "first_used": "2026-12-25"
+    },
+    "ihsg-5189-asing-net-sell-rp106-triliun": {
+      "file": "ihsg-5189-asing-net-sell-rp106-triliun.jpg",
+      "title": "Santa Claus Rally Gagal: Asing Net Sell Rp106,66 Triliun Sepanjang 2026",
+      "first_used": "2026-12-25"
+    },
+    "army-sewa-gerbong-bts-gbk": {
+      "file": "army-sewa-gerbong-bts-gbk.jpg",
+      "title": "ARMY Solo-Yogyakarta Sewa Satu Gerbong ke Jakarta Jelang BTS di GBK",
+      "first_used": "2026-12-25"
+    },
+    "bnpb-banjir-longsor-lima-provinsi-natal": {
+      "file": "bnpb-banjir-longsor-lima-provinsi-natal.jpg",
+      "title": "BNPB Catat Banjir-Longsor-Cuaca Ekstrem di Lima Provinsi Saat Natal",
+      "first_used": "2026-12-25"
+    },
+    "balita-tewas-bak-ipal-dapur-mbg-pamekasan": {
+      "file": "balita-tewas-bak-ipal-dapur-mbg-pamekasan.jpg",
+      "title": "Balita 3 Tahun Ditemukan Meninggal di Bak IPAL Dapur MBG Pamekasan",
+      "first_used": "2026-12-25"
+    },
+    "persebaya-sembilan-laga-tanpa-menang-zona-degradasi": {
+      "file": "persebaya-sembilan-laga-tanpa-menang-zona-degradasi.jpg",
+      "title": "Persebaya Sembilan Laga Tanpa Menang, Terbenam di Zona Degradasi",
+      "first_used": "2026-12-25"
+    },
+    "perpres-117-jkn-iuran-bpjs-tak-naik": {
+      "file": "perpres-117-jkn-iuran-bpjs-tak-naik.jpg",
+      "title": "Perpres 117/2026 JKN Berlaku, Iuran BPJS Tidak Naik, Kelas Jadi KRIS",
       "first_used": "2026-12-25"
     }
   }
