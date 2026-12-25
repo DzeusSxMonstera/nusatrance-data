@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:06:45",
+  "generated": "2026-12-25T12:44:45",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11580,6 +11580,19 @@
         {
           "file": "img/pool/bocoran-moto-ai-pin.jpg",
           "source_slug": "bocoran-moto-ai-pin",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "dokter rumah sakit gta 6": {
+      "aliases": [
+        "dokter rumah sakit gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/dokter-gawat-darurat-minta-rockstar-hapus-kekerasan-rumah-sakit-gta-6.jpg",
+          "source_slug": "dokter-gawat-darurat-minta-rockstar-hapus-kekerasan-rumah-sakit-gta-6",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }
