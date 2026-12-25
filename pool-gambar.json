@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T04:48:15",
+  "generated": "2026-12-25T08:02:44",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11375,6 +11375,19 @@
         {
           "file": "misteri-citizens-gta-6-kapsul-waktu-2143-bandara-vice-city-pintu-perunggu-dalton-island.jpg",
           "source_slug": "misteri-citizens-gta-6-kapsul-waktu-2143-bandara-vice-city-pintu-perunggu-dalton-island",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "disiplin-pns": {
+      "aliases": [
+        "disiplin-pns"
+      ],
+      "images": [
+        {
+          "file": "disiplin-pns-pp-94-2021-hukuman-ringan-sampai-pemberhentian.jpg",
+          "source_slug": "disiplin-pns-pp-94-2021-hukuman-ringan-sampai-pemberhentian",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }
