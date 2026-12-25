@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T00:01:44",
+  "generated": "2026-12-25T04:48:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11362,6 +11362,19 @@
         {
           "file": "img/pool/karier-setelah-menjadi-pns-kenaikan-pangkat-dan-pengembangan.jpg",
           "source_slug": "karier-setelah-menjadi-pns-kenaikan-pangkat-dan-pengembangan",
+          "first_used": "2026-12-25",
+          "last_used": "2026-12-25"
+        }
+      ]
+    },
+    "misteri citizens kapsul waktu dalton island": {
+      "aliases": [
+        "misteri citizens kapsul waktu dalton island"
+      ],
+      "images": [
+        {
+          "file": "misteri-citizens-gta-6-kapsul-waktu-2143-bandara-vice-city-pintu-perunggu-dalton-island.jpg",
+          "source_slug": "misteri-citizens-gta-6-kapsul-waktu-2143-bandara-vice-city-pintu-perunggu-dalton-island",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
         }
