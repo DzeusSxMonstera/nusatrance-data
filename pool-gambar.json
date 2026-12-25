@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T21:49:34",
+  "generated": "2026-12-25T23:56:01",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11631,6 +11631,32 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/cuti-pns-tujuh-jenis-syarat-dan-cara-mengajukannya-dengan-benar.jpg",
           "source_slug": "cuti-pns-tujuh-jenis-syarat-dan-cara-mengajukannya-dengan-benar",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "menulis cerpen pengalaman": {
+      "aliases": [
+        "menulis cerpen pengalaman"
+      ],
+      "images": [
+        {
+          "file": "cara-menulis-cerita-pendek-dari-pengalaman-sehari-hari.jpg",
+          "source_slug": "cara-menulis-cerita-pendek-dari-pengalaman-sehari-hari",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "goreng ikan renyah": {
+      "aliases": [
+        "goreng ikan renyah"
+      ],
+      "images": [
+        {
+          "file": "cara-menggoreng-ikan-supaya-renyah-dan-tidak-lengket.jpg",
+          "source_slug": "cara-menggoreng-ikan-supaya-renyah-dan-tidak-lengket",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
