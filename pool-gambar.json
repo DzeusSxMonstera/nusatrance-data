@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:56:01",
+  "generated": "2026-12-26T00:00:53",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11657,6 +11657,19 @@
         {
           "file": "cara-menggoreng-ikan-supaya-renyah-dan-tidak-lengket.jpg",
           "source_slug": "cara-menggoreng-ikan-supaya-renyah-dan-tidak-lengket",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "pensiun-pns": {
+      "aliases": [
+        "pensiun-pns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pensiun-pns-batas-usia-masa-kerja-dan-hak-yang-diterima.jpg",
+          "source_slug": "pensiun-pns-batas-usia-masa-kerja-dan-hak-yang-diterima",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
