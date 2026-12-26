@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T08:05:38",
+  "generated": "2026-12-26T10:26:19",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -675,6 +675,12 @@
           "source_slug": "bts-hari-pertama-gbk-gerbang-1100",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
+        },
+        {
+          "file": "istana-bantah-hoaks-prabowo-pidato-konser-bts.jpg",
+          "source_slug": "istana-bantah-hoaks-prabowo-pidato-konser-bts",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
         }
       ]
     },
@@ -1091,6 +1097,12 @@
           "file": "waduk-koto-panjang-banjir-pelalawan.jpg",
           "source_slug": "waduk-koto-panjang-banjir-pelalawan",
           "first_used": "2026-12-23",
+          "last_used": "2026-12-26"
+        },
+        {
+          "file": "longsor-pandan-view-mandeh-25-kendaraan.jpg",
+          "source_slug": "longsor-pandan-view-mandeh-25-kendaraan",
+          "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
       ]
@@ -2008,7 +2020,7 @@
           "file": "oppo-20261121.jpg",
           "source_slug": "oppo-find-x10-resmi-indonesia",
           "first_used": "2026-11-21",
-          "last_used": "2026-11-24"
+          "last_used": "2026-12-26"
         }
       ]
     },
@@ -15831,6 +15843,46 @@
     "perputaran-uang-nataru-rp1265-triliun": {
       "file": "perputaran-uang-nataru-rp1265-triliun.jpg",
       "title": "Perputaran Uang Nataru Diproyeksi Rp126,5 Triliun",
+      "first_used": "2026-12-26"
+    },
+    "istana-bantah-hoaks-prabowo-pidato-konser-bts": {
+      "file": "istana-bantah-hoaks-prabowo-pidato-konser-bts.jpg",
+      "title": "Istana Bantah Hoaks Prabowo Berpidato di Konser BTS GBK Malam Ini",
+      "first_used": "2026-12-26"
+    },
+    "dewa-united-bantai-java-united-5-0-denilson-hattrick": {
+      "file": "dewa-united-bantai-java-united-5-0-denilson-hattrick.jpg",
+      "title": "Dewa United Bantai Java United 5-0, Denilson Hattrick dan Dewa Lewati Persija Sementara",
+      "first_used": "2026-12-26"
+    },
+    "longsor-pandan-view-mandeh-25-kendaraan": {
+      "file": "longsor-pandan-view-mandeh-25-kendaraan.jpg",
+      "title": "Longsor Pandan View Mandeh, 25 Kendaraan Tertimbun dan 4 Mobil Dievakuasi Sabtu Ini",
+      "first_used": "2026-12-26"
+    },
+    "travel-safa-marwa-terbakar-sitinjau-laut": {
+      "file": "travel-safa-marwa-terbakar-sitinjau-laut.jpg",
+      "title": "Travel Terbakar di Sitinjau Laut, 9 Mahasiswa Kerinci Keluar Lewat Jendela",
+      "first_used": "2026-12-26"
+    },
+    "kpk-gadungan-tipu-asn-madiun": {
+      "file": "kpk-gadungan-tipu-asn-madiun.jpg",
+      "title": "KPK Gadungan Tipu 4 ASN Pemkot Madiun Rp40 Juta, Ditangkap di Solo",
+      "first_used": "2026-12-26"
+    },
+    "bali-united-hajar-persebaya-tiga-gol": {
+      "file": "bali-united-hajar-persebaya-tiga-gol.jpg",
+      "title": "Bali United Hajar Persebaya Tiga Gol, Bajul Ijo Kehilangan Jefferson Sejak Babak Pertama",
+      "first_used": "2026-12-26"
+    },
+    "kekayaan-50-taipan-indonesia-susut-forbes": {
+      "file": "kekayaan-50-taipan-indonesia-susut-forbes.jpg",
+      "title": "Kekayaan 50 Orang Terkaya Indonesia Susut Rp2.354 Triliun, Hartono Tetap Nomor Satu",
+      "first_used": "2026-12-26"
+    },
+    "laporan-ispa-1927-juta-2026": {
+      "file": "laporan-ispa-1927-juta-2026.jpg",
+      "title": "Laporan ISPA Tembus 19,27 Juta Sepanjang 2026, Terbanyak menurut SKDR Kemenkes",
       "first_used": "2026-12-26"
     }
   }
