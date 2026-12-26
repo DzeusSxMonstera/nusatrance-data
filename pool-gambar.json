@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T21:59:07",
+  "generated": "2026-12-26T23:56:45",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11771,6 +11771,32 @@
         {
           "file": "img/pool/jason-lucia-versi-tua-menyerang-pemain-gta-6-port-gellhorn-teori-kloning.jpg",
           "source_slug": "jason-lucia-versi-tua-menyerang-pemain-gta-6-port-gellhorn-teori-kloning",
+          "first_used": "2026-12-27",
+          "last_used": "2026-12-27"
+        }
+      ]
+    },
+    "menulis surat resmi": {
+      "aliases": [
+        "menulis surat resmi"
+      ],
+      "images": [
+        {
+          "file": "cara-menulis-surat-resmi-yang-jelas-dan-sopan.jpg",
+          "source_slug": "cara-menulis-surat-resmi-yang-jelas-dan-sopan",
+          "first_used": "2026-12-27",
+          "last_used": "2026-12-27"
+        }
+      ]
+    },
+    "sambal rumahan tahan lama": {
+      "aliases": [
+        "sambal rumahan tahan lama"
+      ],
+      "images": [
+        {
+          "file": "cara-membuat-sambal-rumahan-yang-tahan-lama.jpg",
+          "source_slug": "cara-membuat-sambal-rumahan-yang-tahan-lama",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
         }
