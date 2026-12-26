@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T00:00:53",
+  "generated": "2026-12-26T04:43:42",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11670,6 +11670,19 @@
         {
           "file": "img/pool/pensiun-pns-batas-usia-masa-kerja-dan-hak-yang-diterima.jpg",
           "source_slug": "pensiun-pns-batas-usia-masa-kerja-dan-hak-yang-diterima",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "Platypus": {
+      "aliases": [
+        "platypus"
+      ],
+      "images": [
+        {
+          "file": "platypus-iv-millport-gta-6-kode-290428-liberty-city.jpg",
+          "source_slug": "platypus-iv-millport-gta-6-kode-290428-liberty-city",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
