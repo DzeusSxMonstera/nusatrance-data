@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:43:42",
+  "generated": "2026-12-26T08:05:38",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11683,6 +11683,19 @@
         {
           "file": "platypus-iv-millport-gta-6-kode-290428-liberty-city.jpg",
           "source_slug": "platypus-iv-millport-gta-6-kode-290428-liberty-city",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "latsar cpns pelatihan dasar": {
+      "aliases": [
+        "latsar cpns pelatihan dasar"
+      ],
+      "images": [
+        {
+          "file": "img/pool/latsar-cpns-tahapan-aktualisasi-dan-syarat-lulus-menjadi-pns.jpg",
+          "source_slug": "latsar-cpns-tahapan-aktualisasi-dan-syarat-lulus-menjadi-pns",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
