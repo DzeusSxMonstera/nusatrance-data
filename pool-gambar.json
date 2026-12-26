@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:26:19",
+  "generated": "2026-12-26T12:43:28",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11708,6 +11708,19 @@
         {
           "file": "img/pool/latsar-cpns-tahapan-aktualisasi-dan-syarat-lulus-menjadi-pns.jpg",
           "source_slug": "latsar-cpns-tahapan-aktualisasi-dan-syarat-lulus-menjadi-pns",
+          "first_used": "2026-12-26",
+          "last_used": "2026-12-26"
+        }
+      ]
+    },
+    "update gta 6 patch palsu": {
+      "aliases": [
+        "update gta 6 patch palsu"
+      ],
+      "images": [
+        {
+          "file": "update-gta-6-1003002-beredar-26-desember-palsu-patch-resmi-terakhir-8-desember.jpg",
+          "source_slug": "update-gta-6-1003002-beredar-26-desember-palsu-patch-resmi-terakhir-8-desember",
           "first_used": "2026-12-26",
           "last_used": "2026-12-26"
         }
