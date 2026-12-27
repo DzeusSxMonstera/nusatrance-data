@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T22:00:33",
+  "generated": "2026-12-27T23:54:45",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11867,6 +11867,32 @@
         {
           "file": "img/pool/golongan-dan-pangkat-awal-cpns-ijazah-yang-dipakai-melamar-menentukan-titik-mulai.jpg",
           "source_slug": "golongan-dan-pangkat-awal-cpns-ijazah-yang-dipakai-melamar-menentukan-titik-mulai",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
+        }
+      ]
+    },
+    "merangkum bacaan panjang": {
+      "aliases": [
+        "merangkum bacaan panjang"
+      ],
+      "images": [
+        {
+          "file": "cara-merangkum-bacaan-panjang-menjadi-satu-paragraf.jpg",
+          "source_slug": "cara-merangkum-bacaan-panjang-menjadi-satu-paragraf",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
+        }
+      ]
+    },
+    "memasak sayur hijau renyah": {
+      "aliases": [
+        "memasak sayur hijau renyah"
+      ],
+      "images": [
+        {
+          "file": "cara-memasak-sayur-supaya-tetap-hijau-dan-renyah.jpg",
+          "source_slug": "cara-memasak-sayur-supaya-tetap-hijau-dan-renyah",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
         }
