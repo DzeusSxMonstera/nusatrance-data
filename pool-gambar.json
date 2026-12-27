@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T00:04:15",
+  "generated": "2026-12-27T08:02:26",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11810,6 +11810,19 @@
         {
           "file": "img/pool/berakhlak-tujuh-nilai-dasar-asn-yang-harus-dipahami-pelamar-cpns.jpg",
           "source_slug": "berakhlak-tujuh-nilai-dasar-asn-yang-harus-dipahami-pelamar-cpns",
+          "first_used": "2026-12-27",
+          "last_used": "2026-12-27"
+        }
+      ]
+    },
+    "optimalisasi-formasi-kosong-cpns": {
+      "aliases": [
+        "optimalisasi-formasi-kosong-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/optimalisasi-formasi-kosong-cpns-kalah-peringkat-masih-bisa-lolos.jpg",
+          "source_slug": "optimalisasi-formasi-kosong-cpns-kalah-peringkat-masih-bisa-lolos",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
         }
