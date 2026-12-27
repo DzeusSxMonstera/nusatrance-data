@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T12:44:27",
+  "generated": "2026-12-27T16:06:54",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11838,6 +11838,19 @@
           "source_slug": "opsi-reduce-vignetting-gta-6-ditemukan-tersembunyi-tepi-layar-gelap",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
+        }
+      ]
+    },
+    "golongan pangkat awal cpns ijazah": {
+      "aliases": [
+        "golongan pangkat awal cpns ijazah"
+      ],
+      "images": [
+        {
+          "file": "img/pool/golongan-dan-pangkat-awal-cpns-ijazah-yang-dipakai-melamar-menentukan-titik-mulai.jpg",
+          "source_slug": "golongan-dan-pangkat-awal-cpns-ijazah-yang-dipakai-melamar-menentukan-titik-mulai",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
         }
       ]
     }
