@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:06:54",
+  "generated": "2026-12-27T22:00:33",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -693,6 +693,12 @@
           "source_slug": "bts-hari-kedua-gbk-keluhan-air-minum",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
+        },
+        {
+          "file": "bts-hari-ketiga-gbk-18-bioskop.jpg",
+          "source_slug": "bts-hari-ketiga-gbk-18-bioskop",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -1116,6 +1122,12 @@
           "source_slug": "longsor-pandan-view-mandeh-25-kendaraan",
           "first_used": "2026-12-26",
           "last_used": "2026-12-27"
+        },
+        {
+          "file": "banjir-surabaya-selatan-kereta-terlambat.jpg",
+          "source_slug": "banjir-surabaya-selatan-kereta-terlambat",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -1421,6 +1433,12 @@
           "source_slug": "persib-ditahan-bhayangkara-0-0-var",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
+        },
+        {
+          "file": "persib-ditahan-psim-0-0-gbla.jpg",
+          "source_slug": "persib-ditahan-psim-0-0-gbla",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -2038,7 +2056,7 @@
           "file": "oppo-20261121.jpg",
           "source_slug": "oppo-find-x10-resmi-indonesia",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-27"
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -5461,7 +5479,7 @@
           "file": "kelurahan-siaga-tbc-metro-100-persen.jpg",
           "source_slug": "kelurahan-siaga-tbc-metro-100-persen",
           "first_used": "2026-12-03",
-          "last_used": "2026-12-27"
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -16105,6 +16123,46 @@
       "file": "boxing-day-man-city-liverpool.jpg",
       "title": "Boxing Day: Man City Menang 2-1, Liverpool Ditahan 1-1",
       "first_used": "2026-12-27"
+    },
+    "kartel-narkoba-air-itam-30-diamankan": {
+      "file": "kartel-narkoba-air-itam-30-diamankan.jpg",
+      "title": "Kapolri Bongkar Kartel Narkoba Air Itam: 30 Diamankan, 20 di Antaranya Warga Binaan Lapas",
+      "first_used": "2026-12-28"
+    },
+    "nama-mentan-pengganti-amran-diputuskan": {
+      "file": "nama-mentan-pengganti-amran-diputuskan.jpg",
+      "title": "Nama Menteri Pertanian Pengganti Amran Sudah Diputuskan Prabowo, Tinggal Tunggu Pengumuman",
+      "first_used": "2026-12-28"
+    },
+    "mikrotrans-tarif-integrasi-jakarta-10000": {
+      "file": "mikrotrans-tarif-integrasi-jakarta-10000.jpg",
+      "title": "Mikrotrans Tak Lagi Gratis, Tarif Integrasi Jakarta Maksimal Rp10.000 per 3 Jam Mulai 2 Januari 2027",
+      "first_used": "2026-12-28"
+    },
+    "bts-hari-ketiga-gbk-18-bioskop": {
+      "file": "bts-hari-ketiga-gbk-18-bioskop.jpg",
+      "title": "Hari Ketiga BTS di GBK Tayang Langsung di 18 Bioskop, Tiket Mulai Rp450 Ribu",
+      "first_used": "2026-12-28"
+    },
+    "persib-ditahan-psim-0-0-gbla": {
+      "file": "persib-ditahan-psim-0-0-gbla.jpg",
+      "title": "Persib Kembali Mandul di GBLA, Ditahan PSIM 0-0 di Laga Penutup 2026",
+      "first_used": "2026-12-28"
+    },
+    "dbd-sumsel-5024-kasus-34-meninggal": {
+      "file": "dbd-sumsel-5024-kasus-34-meninggal.jpg",
+      "title": "DBD Sumsel 5.024 Kasus, 34 Meninggal, Kematian Naik 13 Orang dalam Dua Pekan",
+      "first_used": "2026-12-28"
+    },
+    "banjir-surabaya-selatan-kereta-terlambat": {
+      "file": "banjir-surabaya-selatan-kereta-terlambat.jpg",
+      "title": "Hujan Dua Jam Tenggelamkan Surabaya Selatan, Empat Kereta Terlambat hingga 78 Menit",
+      "first_used": "2026-12-28"
+    },
+    "operasi-lilin-lima-hari-36-meninggal": {
+      "file": "operasi-lilin-lima-hari-36-meninggal.jpg",
+      "title": "Lima Hari Operasi Lilin: Kecelakaan Turun 12,77 Persen, 36 Orang Meninggal",
+      "first_used": "2026-12-28"
     }
   }
 }
