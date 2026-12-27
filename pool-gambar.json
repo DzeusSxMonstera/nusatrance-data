@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T10:07:31",
+  "generated": "2026-12-27T12:44:27",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11823,6 +11823,19 @@
         {
           "file": "img/pool/optimalisasi-formasi-kosong-cpns-kalah-peringkat-masih-bisa-lolos.jpg",
           "source_slug": "optimalisasi-formasi-kosong-cpns-kalah-peringkat-masih-bisa-lolos",
+          "first_used": "2026-12-27",
+          "last_used": "2026-12-27"
+        }
+      ]
+    },
+    "reduce vignetting gta 6 tepi layar gelap": {
+      "aliases": [
+        "reduce vignetting gta 6 tepi layar gelap"
+      ],
+      "images": [
+        {
+          "file": "img/pool/opsi-reduce-vignetting-gta-6-ditemukan-tersembunyi-tepi-layar-gelap.jpg",
+          "source_slug": "opsi-reduce-vignetting-gta-6-ditemukan-tersembunyi-tepi-layar-gelap",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
         }
