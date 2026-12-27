@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T23:56:45",
+  "generated": "2026-12-27T00:04:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11797,6 +11797,19 @@
         {
           "file": "cara-membuat-sambal-rumahan-yang-tahan-lama.jpg",
           "source_slug": "cara-membuat-sambal-rumahan-yang-tahan-lama",
+          "first_used": "2026-12-27",
+          "last_used": "2026-12-27"
+        }
+      ]
+    },
+    "berakhlak": {
+      "aliases": [
+        "berakhlak"
+      ],
+      "images": [
+        {
+          "file": "img/pool/berakhlak-tujuh-nilai-dasar-asn-yang-harus-dipahami-pelamar-cpns.jpg",
+          "source_slug": "berakhlak-tujuh-nilai-dasar-asn-yang-harus-dipahami-pelamar-cpns",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
         }
