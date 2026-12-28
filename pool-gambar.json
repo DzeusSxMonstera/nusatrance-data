@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T12:44:27",
+  "generated": "2026-12-28T16:02:30",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11952,6 +11952,19 @@
           "source_slug": "baru-satu-dari-lima-pemain-ps5-tamat-gta-6-bab-3-dinding-terbesar",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
+        }
+      ]
+    },
+    "netralitas-asn": {
+      "aliases": [
+        "netralitas-asn"
+      ],
+      "images": [
+        {
+          "file": "netralitas-asn-bagi-pelamar-cpns-boleh-memilih-tidak-boleh-berkampanye.jpg",
+          "source_slug": "netralitas-asn-bagi-pelamar-cpns-boleh-memilih-tidak-boleh-berkampanye",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
         }
       ]
     }
