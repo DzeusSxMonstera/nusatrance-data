@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T00:01:46",
+  "generated": "2026-12-28T00:44:32",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1126,6 +1126,12 @@
         {
           "file": "banjir-surabaya-selatan-kereta-terlambat.jpg",
           "source_slug": "banjir-surabaya-selatan-kereta-terlambat",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
+        },
+        {
+          "file": "prabowo-antisipasi-634-titik-banjir-nataru.jpg",
+          "source_slug": "prabowo-antisipasi-634-titik-banjir-nataru",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
         }
