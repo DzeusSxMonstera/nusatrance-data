@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:44:57",
+  "generated": "2026-12-28T23:14:39",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -705,6 +705,12 @@
           "source_slug": "empat-tersangka-penipuan-tiket-bts",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
+        },
+        {
+          "file": "bts-jakarta-pesta-ultah-v.jpg",
+          "source_slug": "bts-jakarta-pesta-ultah-v",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -1133,7 +1139,7 @@
           "file": "banjir-surabaya-selatan-kereta-terlambat.jpg",
           "source_slug": "banjir-surabaya-selatan-kereta-terlambat",
           "first_used": "2026-12-28",
-          "last_used": "2026-12-28"
+          "last_used": "2026-12-29"
         },
         {
           "file": "prabowo-antisipasi-634-titik-banjir-nataru.jpg",
@@ -1321,6 +1327,12 @@
           "source_slug": "bmkg-17-provinsi-siaga-hujan-lebat-minggu",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
+        },
+        {
+          "file": "bmkg-14-provinsi-siaga-hujan.jpg",
+          "source_slug": "bmkg-14-provinsi-siaga-hujan",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -2074,7 +2086,7 @@
           "file": "oppo-20261121.jpg",
           "source_slug": "oppo-find-x10-resmi-indonesia",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-28"
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -5483,7 +5495,7 @@
           "file": "semeru-erupsi-awan-panas-5-km.jpg",
           "source_slug": "semeru-erupsi-awan-panas-5-km",
           "first_used": "2026-12-27",
-          "last_used": "2026-12-28"
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -16312,6 +16324,46 @@
       "file": "denfest-ke-19-dibuka-catur-muka.jpg",
       "title": "Denfest ke-19 Dibuka Sore Ini di Catur Muka, 202 UMKM dan 300 Talenta Peed Aya",
       "first_used": "2026-12-28"
+    },
+    "krl-lrt-jabodebek-rp1-tahun-baru": {
+      "file": "krl-lrt-jabodebek-rp1-tahun-baru.jpg",
+      "title": "KRL dan LRT Jabodebek Cuma Rp1 pada 31 Desember-1 Januari, Kereta Terakhir 03.26 WIB",
+      "first_used": "2026-12-29"
+    },
+    "bts-jakarta-pesta-ultah-v": {
+      "file": "bts-jakarta-pesta-ultah-v.jpg",
+      "title": "Hari Ketiga Konser BTS Jakarta Jadi Pesta Ulang Tahun V, Live di 80 Negara",
+      "first_used": "2026-12-29"
+    },
+    "prabowo-tiba-senyap-ambon": {
+      "file": "prabowo-tiba-senyap-ambon.jpg",
+      "title": "Prabowo Tiba Senyap di Ambon Malam Hari, Hari Ini Lanjut ke Tual-Maluku Tenggara",
+      "first_used": "2026-12-29"
+    },
+    "dua-tersangka-korupsi-bandara-dewadaru": {
+      "file": "dua-tersangka-korupsi-bandara-dewadaru.jpg",
+      "title": "Dua Tersangka Korupsi Bandara Dewadaru Karimunjawa: Cair Rp18 Miliar, Progres Cuma 24,07 Persen",
+      "first_used": "2026-12-29"
+    },
+    "bpjs-tanpa-rujukan-berjenjang": {
+      "file": "bpjs-tanpa-rujukan-berjenjang.jpg",
+      "title": "Berobat BPJS Tanpa Rujukan Berjenjang Diuji di Empat Daerah Mulai 1 Januari 2027",
+      "first_used": "2026-12-29"
+    },
+    "bmkg-14-provinsi-siaga-hujan": {
+      "file": "bmkg-14-provinsi-siaga-hujan.jpg",
+      "title": "BMKG-BNPB: 14 Provinsi Siaga Hujan Lebat Hari Ini, 29 Desember 2026",
+      "first_used": "2026-12-29"
+    },
+    "borneo-arema-pekan-17-tuntas": {
+      "file": "borneo-arema-pekan-17-tuntas.jpg",
+      "title": "Borneo FC Tekuk Madura United 2-0, Arema Akhiri Empat Kekalahan, Pekan 17 Tuntas",
+      "first_used": "2026-12-29"
+    },
+    "maybank-singapura-serangan-siber": {
+      "file": "maybank-singapura-serangan-siber.jpg",
+      "title": "Maybank Singapura Kena Serangan Siber, 138 Nasabah Kehilangan Rp3,2 Miliar, Layanan Indonesia Aman",
+      "first_used": "2026-12-29"
     }
   }
 }
