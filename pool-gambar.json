@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T23:54:45",
+  "generated": "2026-12-28T00:01:46",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -11893,6 +11893,19 @@
         {
           "file": "cara-memasak-sayur-supaya-tetap-hijau-dan-renyah.jpg",
           "source_slug": "cara-memasak-sayur-supaya-tetap-hijau-dan-renyah",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
+        }
+      ]
+    },
+    "penempatan cpns pindah instansi lima tahun": {
+      "aliases": [
+        "penempatan cpns pindah instansi lima tahun"
+      ],
+      "images": [
+        {
+          "file": "img/pool/penempatan-cpns-dan-aturan-pindah-instansi-lima-tahun-sejak-diangkat.jpg",
+          "source_slug": "penempatan-cpns-dan-aturan-pindah-instansi-lima-tahun-sejak-diangkat",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
         }
