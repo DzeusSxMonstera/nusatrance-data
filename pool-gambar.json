@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T08:13:15",
+  "generated": "2026-12-28T10:15:38",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -699,6 +699,12 @@
           "source_slug": "bts-hari-ketiga-gbk-18-bioskop",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
+        },
+        {
+          "file": "empat-tersangka-penipuan-tiket-bts.jpg",
+          "source_slug": "empat-tersangka-penipuan-tiket-bts",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -1132,6 +1138,12 @@
         {
           "file": "prabowo-antisipasi-634-titik-banjir-nataru.jpg",
           "source_slug": "prabowo-antisipasi-634-titik-banjir-nataru",
+          "first_used": "2026-12-28",
+          "last_used": "2026-12-28"
+        },
+        {
+          "file": "banjir-rendam-tujuh-kabupaten-bnpb.jpg",
+          "source_slug": "banjir-rendam-tujuh-kabupaten-bnpb",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
         }
@@ -5471,7 +5483,7 @@
           "file": "semeru-erupsi-awan-panas-5-km.jpg",
           "source_slug": "semeru-erupsi-awan-panas-5-km",
           "first_used": "2026-12-27",
-          "last_used": "2026-12-27"
+          "last_used": "2026-12-28"
         }
       ]
     },
@@ -16220,6 +16232,46 @@
     "operasi-lilin-lima-hari-36-meninggal": {
       "file": "operasi-lilin-lima-hari-36-meninggal.jpg",
       "title": "Lima Hari Operasi Lilin: Kecelakaan Turun 12,77 Persen, 36 Orang Meninggal",
+      "first_used": "2026-12-28"
+    },
+    "rupiah-ditutup-terlemah-sepanjang-masa": {
+      "file": "rupiah-ditutup-terlemah-sepanjang-masa.jpg",
+      "title": "Rupiah Ditutup Terlemah Sepanjang Masa di Kisaran Rp18.450-Rp18.457 per Dolar AS",
+      "first_used": "2026-12-28"
+    },
+    "kpk-kaji-korporasi-travel-kuota-haji": {
+      "file": "kpk-kaji-korporasi-travel-kuota-haji.jpg",
+      "title": "KPK Kaji Jerat Korporasi Travel dalam Korupsi Kuota Haji Rp622,09 Miliar",
+      "first_used": "2026-12-28"
+    },
+    "empat-tersangka-penipuan-tiket-bts": {
+      "file": "empat-tersangka-penipuan-tiket-bts.jpg",
+      "title": "Empat Tersangka Penipuan Tiket Konser BTS Ditahan, 197 Korban Rugi Rp2,38 Miliar",
+      "first_used": "2026-12-28"
+    },
+    "prabowo-resmikan-rsup-jayapura": {
+      "file": "prabowo-resmikan-rsup-jayapura.jpg",
+      "title": "Prabowo Resmikan RSUP Jayapura, Target 95 Persen Penyakit Papua Tuntas di Daerah",
+      "first_used": "2026-12-28"
+    },
+    "banjir-rendam-tujuh-kabupaten-bnpb": {
+      "file": "banjir-rendam-tujuh-kabupaten-bnpb.jpg",
+      "title": "Banjir Rendam Tujuh Kabupaten, BNPB Minta Daerah Siaga Jelang Tahun Baru",
+      "first_used": "2026-12-28"
+    },
+    "crystal-palace-tahan-arsenal-1-1": {
+      "file": "crystal-palace-tahan-arsenal-1-1.jpg",
+      "title": "Crystal Palace Tahan Arsenal 1-1, Keunggulan Puncak Tinggal Empat Poin",
+      "first_used": "2026-12-28"
+    },
+    "pengguna-ai-generatif-indonesia-105-juta": {
+      "file": "pengguna-ai-generatif-indonesia-105-juta.jpg",
+      "title": "Pengguna AI Generatif Indonesia 105 Juta, Terbesar di Asia Tenggara",
+      "first_used": "2026-12-28"
+    },
+    "denfest-ke-19-dibuka-catur-muka": {
+      "file": "denfest-ke-19-dibuka-catur-muka.jpg",
+      "title": "Denfest ke-19 Dibuka Sore Ini di Catur Muka, 202 UMKM dan 300 Talenta Peed Aya",
       "first_used": "2026-12-28"
     }
   }
