@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:55:50",
+  "generated": "2026-12-29T00:02:48",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12014,6 +12014,19 @@
         {
           "file": "cara-memilih-bahan-segar-di-pasar-tradisional.jpg",
           "source_slug": "cara-memilih-bahan-segar-di-pasar-tradisional",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
+        }
+      ]
+    },
+    "pengembangan kompetensi pns 20 jam pelajaran": {
+      "aliases": [
+        "pengembangan kompetensi pns 20 jam pelajaran"
+      ],
+      "images": [
+        {
+          "file": "img/pool/pengembangan-kompetensi-pns-20-jam-pelajaran-setahun-hak-yang-harus-ditagih-dengan-rencana.jpg",
+          "source_slug": "pengembangan-kompetensi-pns-20-jam-pelajaran-setahun-hak-yang-harus-ditagih-dengan-rencana",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
         }
