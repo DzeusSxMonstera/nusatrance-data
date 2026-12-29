@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T10:05:00",
+  "generated": "2026-12-29T12:44:42",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12071,6 +12071,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/sumpah-dan-janji-pns-kalimat-yang-mengubah-cpns-menjadi-pns-dan-akibat-menolaknya.jpg",
           "source_slug": "sumpah-dan-janji-pns-kalimat-yang-mengubah-cpns-menjadi-pns-dan-akibat-menolaknya",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
+        }
+      ]
+    },
+    "bobby moynihan cal hampton selfie mocap": {
+      "aliases": [
+        "bobby moynihan cal hampton selfie mocap"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/bobby-moynihan-aktor-cal-hampton-diminta-rockstar-hapus-selfie-mocap-gta-6.jpg",
+          "source_slug": "bobby-moynihan-aktor-cal-hampton-diminta-rockstar-hapus-selfie-mocap-gta-6",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
         }
