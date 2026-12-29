@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T12:44:42",
+  "generated": "2026-12-29T16:02:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12086,6 +12086,19 @@
           "source_slug": "bobby-moynihan-aktor-cal-hampton-diminta-rockstar-hapus-selfie-mocap-gta-6",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
+        }
+      ]
+    },
+    "mengundurkan diri cpns": {
+      "aliases": [
+        "mengundurkan diri cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/mengundurkan-diri-setelah-lulus-cpns-sanksi-dua-tahun-anggaran-dan-satu-pengecualiannya.jpg",
+          "source_slug": "mengundurkan-diri-setelah-lulus-cpns-sanksi-dua-tahun-anggaran-dan-satu-pengecualiannya",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
         }
       ]
     }
