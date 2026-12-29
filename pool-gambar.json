@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:02:48",
+  "generated": "2026-12-29T04:43:48",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12027,6 +12027,19 @@
         {
           "file": "img/pool/pengembangan-kompetensi-pns-20-jam-pelajaran-setahun-hak-yang-harus-ditagih-dengan-rencana.jpg",
           "source_slug": "pengembangan-kompetensi-pns-20-jam-pelajaran-setahun-hak-yang-harus-ditagih-dengan-rencana",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
+        }
+      ]
+    },
+    "cribcrash": {
+      "aliases": [
+        "cribcrash"
+      ],
+      "images": [
+        {
+          "file": "img/pool/apartemen-cribcrash-leonida-berfurnitur-lengkap-tidak-bisa-disewa-gta-6.jpg",
+          "source_slug": "apartemen-cribcrash-leonida-berfurnitur-lengkap-tidak-bisa-disewa-gta-6",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
         }
