@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T04:43:48",
+  "generated": "2026-12-29T08:04:05",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12040,6 +12040,19 @@
         {
           "file": "img/pool/apartemen-cribcrash-leonida-berfurnitur-lengkap-tidak-bisa-disewa-gta-6.jpg",
           "source_slug": "apartemen-cribcrash-leonida-berfurnitur-lengkap-tidak-bisa-disewa-gta-6",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
+        }
+      ]
+    },
+    "sumpah-janji-pns": {
+      "aliases": [
+        "sumpah-janji-pns"
+      ],
+      "images": [
+        {
+          "file": "/home/hatch/workspace/nusatrance-data/img/pool/sumpah-dan-janji-pns-kalimat-yang-mengubah-cpns-menjadi-pns-dan-akibat-menolaknya.jpg",
+          "source_slug": "sumpah-dan-janji-pns-kalimat-yang-mengubah-cpns-menjadi-pns-dan-akibat-menolaknya",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
         }
