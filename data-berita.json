@@ -1,182 +1,194 @@
 {
  "edition": {
   "date": "Selasa, 29 Desember 2026",
-  "label": "Edisi Pagi"
+  "label": "Edisi Malam"
  },
  "ticker": [
-  "KRL dan LRT Jabodebek Cuma Rp1 pada 31 Desember-1 Januari, Kereta Terakhir 03.26 WIB",
-  "Hari Ketiga Konser BTS Jakarta Jadi Pesta Ulang Tahun V, Live di 80 Negara",
-  "Prabowo Tiba Senyap di Ambon Malam Hari, Hari Ini Lanjut ke Tual-Maluku Tenggara",
-  "Dua Tersangka Korupsi Bandara Dewadaru Karimunjawa: Cair Rp18 Miliar, Progres Cuma 24,07 Persen",
-  "Berobat BPJS Tanpa Rujukan Berjenjang Diuji di Empat Daerah Mulai 1 Januari 2027",
-  "BMKG-BNPB: 14 Provinsi Siaga Hujan Lebat Hari Ini, 29 Desember 2026",
-  "Borneo FC Tekuk Madura United 2-0, Arema Akhiri Empat Kekalahan, Pekan 17 Tuntas",
-  "Maybank Singapura Kena Serangan Siber, 138 Nasabah Kehilangan Rp3,2 Miliar, Layanan Indonesia Aman"
+  "IHSG Tutup Anjlok 1,03 Persen ke 5.120,60, Rupiah Sentuh Rekor Terlemah Rp18.487",
+  "Bareskrim Bongkar Penyelundupan Emas Ilegal Rp2,7 Triliun Bengkayang-Malaysia, Lima Tersangka",
+  "Mbappe Borong Tiga Gelar Globe Soccer Awards 2026, Ronaldo Terima Trofi 992 Kristal",
+  "KPR Kelas Menengah Bunga 6 Persen, Rumah hingga Rp1 Miliar DP 1 Persen Mulai 2027",
+  "Prabowo Resmikan Sekolah Rakyat Kampus Tual, Janjikan Armada Kapal Ikan Pertama RI",
+  "Banjir-Longsor Sumbar: 5 Meninggal, 71.681 Jiwa Terdampak di 15 Daerah",
+  "Danur Pimpin Film Indonesia Terlaris 2026 dengan 3,6 Juta Penonton",
+  "Internet Seluler Indonesia Tembus 132 Mbps Saat Nataru, Naik 42 Persen"
  ],
  "headlines": [
   {
-   "slug": "krl-lrt-jabodebek-rp1-tahun-baru",
+   "slug": "ihsg-anjlok-rupiah-rekor-terlemah",
    "cat": "Ekonomi",
-   "title": "KRL dan LRT Jabodebek Cuma Rp1 pada 31 Desember-1 Januari, Kereta Terakhir 03.26 WIB",
-   "excerpt": "Tarif khusus 31 Desember-1 Januari, kereta terakhir 03.26 WIB.",
+   "title": "IHSG Tutup Anjlok 1,03 Persen ke 5.120,60, Rupiah Sentuh Rekor Terlemah Rp18.487",
+   "excerpt": "IHSG tutup turun 1,03 persen, rupiah sentuh Rp18.487 per dolar.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/krl-lrt-jabodebek-rp1-tahun-baru.jpg",
-   "alt": "KRL dan LRT Jabodebek Cuma Rp1 pada 31 Desember-1 Januari, Kereta Terakhir 03.26 WIB",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-anjlok-rupiah-rekor-terlemah.jpg",
+   "alt": "IHSG Tutup Anjlok 1,03 Persen ke 5.120,60, Rupiah Sentuh Rekor Terlemah Rp18.487",
    "score": 9,
    "body": [
-    "Penumpang Commuter Line Jabodetabek dan LRT Jabodebek hanya membayar Rp1 per perjalanan pada Kamis, 31 Desember 2026, dan Jumat, 1 Januari 2027. Tarif khusus menyambut Tahun Baru itu diumumkan Direktur Utama PT KAI Bobby Rasyidin dalam keterangan resmi pada Senin, 28 Desember 2026. Kebijakan ini bukan berarti perjalanan gratis tanpa kartu, sebab penumpang tetap wajib melakukan tap in saat masuk dan tap out saat keluar stasiun.",
-    "KAI memperkirakan kedua layanan tersebut melayani total sekitar 2,5 juta pelanggan selama dua hari tarif khusus. Angka itu masih berupa proyeksi, bukan realisasi. Untuk mengantisipasi lonjakan pada malam pergantian tahun, KAI Commuter menyiapkan 28 perjalanan KRL tambahan mulai Kamis, 31 Desember, pukul 22.40 WIB. Kedatangan terakhir dijadwalkan pada Jumat, 1 Januari 2027, pukul 03.26 WIB di lintas Rangkasbitung, sehingga warga yang merayakan Tahun Baru tetap punya pilihan pulang dini hari.",
-    "Rincian perjalanan tambahan KRL tersebar di lima lintas. Lintas Bogor mendapat tujuh perjalanan dengan kedatangan terakhir pukul 02.34 WIB, Cikarang lima perjalanan hingga pukul 02.45 WIB, dan Rangkasbitung empat perjalanan hingga pukul 03.26 WIB. Lintas Tangerang mendapat empat perjalanan dengan kedatangan terakhir pukul 02.16 WIB, sedangkan Tanjung Priok mendapat delapan perjalanan hingga pukul 00.57 WIB. Penambahan ini diarahkan untuk mengurai kepadatan setelah perayaan tengah malam.",
-    "LRT Jabodebek juga memperpanjang jam operasi pada 26, 27, 29, dan 31 Desember. Pada malam Tahun Baru, kereta terakhir relasi Dukuh Atas BSI menuju Jatimulya berangkat pukul 01.13 WIB dan tiba pukul 02.01 WIB. Kereta terakhir menuju Harjamukti berangkat pukul 01.16 WIB dan tiba pukul 02.02 WIB. Manajer Humas LRT Jabodebek Radhitya Mardika menyebut ada 452 perjalanan pada 31 Desember, lalu 270 perjalanan jadwal reguler akhir pekan pada 1 Januari dengan tarif tetap Rp1.",
-    "Skala layanan kedua moda itu besar. KRL melayani 85 stasiun dengan sekitar 1,3 juta penumpang per hari, sedangkan LRT Jabodebek melayani 18 stasiun dengan sekitar 150 ribu penumpang per hari. LRT Jabodebek yang dikelola KAI perlu dibedakan dari LRT Jakarta milik Pemerintah Provinsi DKI Jakarta, yang baru membuka Stasiun Matraman dan Proklamasi pada Senin, 28 Desember. Pemerintah Provinsi DKI juga menetapkan tarif Rp1 untuk Transjakarta, MRT Jakarta, dan LRT Jakarta pada 31 Desember sampai 1 Januari.",
-    "Sumber: Periskop.id, BeritaNet."
+    "Indeks Harga Saham Gabungan (IHSG) ditutup anjlok pada perdagangan Selasa, 29 Desember 2026, di level 5.120,60. Indeks acuan Bursa Efek Indonesia itu turun 53,26 poin atau 1,03 persen dari penutupan Senin di 5.173,86, menurut laporan KabarBursa. Tekanan sempat terasa lebih dalam pada sesi pertama, ketika IHSG ditutup di 5.090,45 atau melemah 1,61 persen, dengan level terendah intraday 5.076 dan tertinggi 5.183. Indeks LQ45 juga melemah 1,47 persen ke level 536 pada sesi pertama.",
+    "Pelemahan pasar saham berjalan seiring tekanan pada nilai tukar rupiah. Rupiah spot sempat menyentuh kisaran Rp18.487 hingga Rp18.488 per dolar Amerika Serikat pada perdagangan intraday, level yang disebut sebagai rekor terlemah sepanjang sejarah. Pada penutupan, rupiah berada di sekitar Rp18.464 per dolar AS, melemah tujuh poin atau 0,04 persen dari Rp18.457. Data Refinitiv mencatat penutupan berbeda di Rp18.455, sehingga angka penutupan perlu dibaca menurut penyedia data dan jam pencatatannya.",
+    "Pemicu domestik yang paling banyak disebut analis dan pemberitaan adalah Peraturan Menteri Keuangan Nomor 95 Tahun 2026 tentang penerimaan negara bukan pajak dari hak negara lainnya di sektor energi dan sumber daya mineral. Aturan yang diterbitkan Kementerian Keuangan pada Senin malam itu menargetkan negara memperoleh minimal 60 persen dari total manfaat ekonomi tambang. Dalam penghitungannya, biaya penambangan dibatasi maksimal 50 persen dari pendapatan usaha, ketentuan yang dinilai menekan prospek emiten tambang.",
+    "Dampak aturan tersebut terlihat cepat pada saham energi dan bahan baku. Hingga pukul 09.48 WIB, saham INDY turun 6,79 persen, ADMR melemah 6,34 persen, dan PTBA turun 5,21 persen, menurut data Bareksa. Indeks sektor energi tercatat turun 2,8 persen, sedangkan indeks bahan baku dasar melemah 3,6 persen berdasarkan laporan Reuters. Dari sisi eksternal, indeks dolar AS menguat ke kisaran 106,43 hingga 106,454 dan imbal hasil surat utang pemerintah Amerika Serikat berada di 5,068 persen, sementara imbal hasil surat berharga negara tenor 10 tahun berada di sekitar 8,11 hingga 8,13 persen.",
+    "Pelemahan di Jakarta terasa berbeda dari sejumlah bursa Asia yang justru menguat pada hari yang sama, termasuk Kospi yang naik 1,9 persen ke 5.238,4 menurut KabarBursa. Karena itu, tekanan pada IHSG dan rupiah dinilai cenderung berasal dari faktor lokal, terutama respons pasar terhadap aturan baru sektor tambang. Sepanjang tahun ini, IHSG dilaporkan turun hampir 41 persen dibanding awal tahun dan mengarah pada penurunan tahunan terburuk sejak 2008. Bursa Efek Indonesia tinggal menyisakan satu sesi perdagangan tahun ini pada Rabu, 30 Desember 2026, karena 31 Desember merupakan hari libur bursa, sehingga arah pasar pada sesi terakhir akan menentukan penutup tahun yang berat bagi investor."
    ],
-   "source": "Periskop.id",
-   "sourceUrl": "https://periskop.id/transportasi/20261228/tarif-rp1-krl-lrt-malam-tahun-baru-2027"
+   "source": "KabarBursa",
+   "sourceUrl": "https://www.kabarbursa.com/market-hari-ini/ihsg-anjlok-103-persen-rupiah-cetak-rekor-terlemah"
   },
   {
-   "slug": "bts-jakarta-pesta-ultah-v",
-   "cat": "Entertainment",
-   "title": "Hari Ketiga Konser BTS Jakarta Jadi Pesta Ulang Tahun V, Live di 80 Negara",
-   "excerpt": "Hari ketiga di GBK, live di bioskop 80 negara.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bts-jakarta-pesta-ultah-v.jpg",
-   "alt": "Hari Ketiga Konser BTS Jakarta Jadi Pesta Ulang Tahun V, Live di 80 Negara",
-   "score": 9,
-   "body": [
-    "Hari ketiga konser BTS di Jakarta pada Selasa, 29 Desember 2026, berubah menjadi pesta ulang tahun bagi Kim Taehyung alias V. Konser BTS World Tour bertajuk ARIRANG di Stadion Utama Gelora Bung Karno digelar pada 26, 27, dan 29 Desember 2026. V berulang tahun ke-31 pada 30 Desember 2026, tepat sehari setelah konser terakhir di Jakarta, sehingga penggemar yang menamakan diri ARMY menyiapkan perayaan khusus di dalam dan sekitar stadion.",
-    "ARMY mengajak pemegang tiket VIP ikut proyek ulang tahun dengan tiga properti, yaitu mahkota, banner V disertai stiker senter ungu, dan handbanner. Properti itu diambil di setiap plaza sebelum pertunjukan dimulai. Dekorasi lain yang disiapkan meliputi taman mini terinspirasi album solo Layover, layar LED, dan bus khusus bernuansa V. Rangkaian kejutan tersebut membuat konser penutup terasa berbeda dari dua hari sebelumnya, karena fokus perayaan mengarah pada momen personal salah satu anggota BTS.",
-    "Jangkauan konser penutup ini melampaui penonton di GBK. Menteri Pariwisata Widiyanti Putri Wardhana menyampaikan pertunjukan 29 Desember disiarkan langsung di bioskop lebih dari 80 negara dan wilayah, dengan sekitar 2.800 layar. Siaran itu memberi kesempatan kepada penggemar di luar Jakarta untuk menonton pada waktu yang sama, sekaligus memperluas eksposur Indonesia sebagai tuan rumah rangkaian konser berskala besar pada akhir tahun.",
-    "Proyeksi resmi menyebut total 180.000 penonton selama tiga hari konser, dengan lebih dari 30.700 pengunjung asing. Belanja wisata yang terkait diperkirakan sekitar Rp158,3 miliar atau setara 8,68 juta dolar AS. Angka tersebut menunjukkan dampak konser tidak berhenti pada penjualan tiket, melainkan merembet ke penginapan, transportasi, kuliner, dan belanja selama pengunjung berada di Jakarta. Karena itu, konser hari ketiga dipandang sebagai puncak rangkaian, baik dari sisi penonton maupun perhatian publik.",
-    "Penggemar di Indonesia yang tidak kebagian tiket stadion dapat mengikuti live viewing bioskop pada Selasa, 29 Desember, pukul 18.45 WIB atau 19.45 WITA. Durasi tayangan mencapai 3 jam 15 menit, dengan harga tiket dasar Rp450.000 sampai Rp600.000 di CGV dan Cinepolis. Di luar stadion, instalasi ARMY Bomb raksasa setinggi hampir 8 meter telah diresmikan pada 25 Desember di Plaza SCBD, seberang GBK Gate 7, menjadi titik foto dan penanda euforia konser.",
-    "Sumber: Tribunnews, ANTARA."
-   ],
-   "source": "Tribunnews",
-   "sourceUrl": "https://id-gr.obnews.co/Index/flowNewsDetail/id/19177836.html?val=fb0b057ef9a0421e0d27b865694da0f5"
-  },
-  {
-   "slug": "prabowo-tiba-senyap-ambon",
-   "cat": "Politik",
-   "title": "Prabowo Tiba Senyap di Ambon Malam Hari, Hari Ini Lanjut ke Tual-Maluku Tenggara",
-   "excerpt": "Bermalam usai Jayapura, hari ini lanjut ke Tual.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-tiba-senyap-ambon.jpg",
-   "alt": "Prabowo Tiba Senyap di Ambon Malam Hari, Hari Ini Lanjut ke Tual-Maluku Tenggara",
-   "score": 8,
-   "body": [
-    "Presiden Prabowo Subianto tiba di Kota Ambon, Maluku, pada Senin malam, 28 Desember 2026, setelah kunjungan kerja di Jayapura, Papua. Siang harinya di Jayapura, Presiden meresmikan RSUP Jayapura. Jam kedatangan di Ambon dilaporkan berbeda antarmedia lokal, sekitar pukul 20.30 WIT menurut sebagian laporan dan sekitar pukul 21.00 WIT saat tiba di hotel menurut laporan lain, sehingga waktu yang aman disebut sekitar pukul 20.30 sampai 21.00 WIT.",
-    "Kendaraan berpelat RI 1 terlihat di lobi Swiss-Belhotel Ambon di Jalan Benteng Kapaha, Kecamatan Sirimau. Puluhan personel gabungan TNI dan Polri berjaga di sekitar lokasi. Pantauan pada pukul 23.15 WIT menunjukkan aparat berada di sejumlah titik Jalan Benteng Kapaha. Kedatangan Presiden berlangsung tanpa penyambutan terbuka dan tanpa publikasi agenda yang luas, berbeda dari kunjungan kerja yang biasanya diumumkan rinci sejak awal kepada publik dan media setempat.",
-    "Hingga Senin malam, Istana dan pemerintah daerah belum menyampaikan keterangan resmi mengenai rangkaian kegiatan Presiden di Ambon. Ketiadaan penjelasan itu membuat tujuan bermalam di Ambon belum dapat dipastikan dari sumber resmi. Yang sudah diketahui, Ambon menjadi persinggahan sebelum Presiden melanjutkan perjalanan pada Selasa, 29 Desember 2026, ke Kota Tual dan Kabupaten Maluku Tenggara di Kepulauan Kei, wilayah yang persiapannya sudah dikoordinasikan pemerintah kabupaten sejak Senin.",
-    "NetMaluku menyebut, berdasarkan sumbernya, Presiden dijadwalkan meninjau salah satu Sekolah Rakyat di Tual. Agenda resmi kunjungan itu belum diumumkan, sehingga rincian lokasi dan waktu masih menunggu konfirmasi. Di Maluku Tenggara, Bupati Muhamad Thaher Hanubun memimpin Apel Akbar ASN di Lapangan Upacara Kantor Bupati di Langgur pada Senin, 28 Desember. Apel tersebut mengoordinasikan persiapan lintas perangkat daerah, pembenahan lingkungan, ketertiban, dan kesiapan pelayanan publik menyambut kunjungan Selasa.",
-    "TajukMaluku mencatat kunjungan ini sebagai kunjungan pertama Prabowo ke Maluku setelah tiga tahun memimpin. Sebelumnya, rencana kunjungan ke Desa Lermatang, Kepulauan Tanimbar, untuk peletakan batu pertama proyek strategis nasional LNG Abadi Blok Masela pada pertengahan 2026 dibatalkan. Karena itu, kedatangan senyap di Ambon dan agenda lanjutan ke Tual serta Maluku Tenggara menjadi perhatian warga, sambil menunggu keterangan resmi Istana mengenai maksud dan rangkaian lengkap kunjungan tersebut.",
-    "Sumber: TrendingMaluku, NetMaluku."
-   ],
-   "source": "TrendingMaluku",
-   "sourceUrl": "https://trendingmaluku.com/2026/12/28/prabowo-bermalam-di-ambon-besok-bertolak-ke-maluku-tenggara/"
-  },
-  {
-   "slug": "dua-tersangka-korupsi-bandara-dewadaru",
+   "slug": "penyelundupan-emas-ilegal-bengkayang",
    "cat": "Hukum",
-   "title": "Dua Tersangka Korupsi Bandara Dewadaru Karimunjawa: Cair Rp18 Miliar, Progres Cuma 24,07 Persen",
-   "excerpt": "Cair Rp18 miliar, progres fisik cuma 24,07 persen.",
+   "title": "Bareskrim Bongkar Penyelundupan Emas Ilegal Rp2,7 Triliun Bengkayang-Malaysia, Lima Tersangka",
+   "excerpt": "Sindikat Bengkayang-Malaysia beroperasi sejak akhir 2020.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dua-tersangka-korupsi-bandara-dewadaru.jpg",
-   "alt": "Dua Tersangka Korupsi Bandara Dewadaru Karimunjawa: Cair Rp18 Miliar, Progres Cuma 24,07 Persen",
-   "score": 8,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/penyelundupan-emas-ilegal-bengkayang.jpg",
+   "alt": "Bareskrim Bongkar Penyelundupan Emas Ilegal Rp2,7 Triliun Bengkayang-Malaysia, Lima Tersangka",
+   "score": 9,
    "body": [
-    "Kejaksaan Negeri Jepara menetapkan dua tersangka dugaan korupsi pembangunan dan pengembangan Bandara Dewadaru Tahap II Volume 1 di Kepulauan Karimunjawa, Kabupaten Jepara, Jawa Tengah. Penetapan itu diumumkan Kepala Kejari Jepara Agung Bagus Kade Kusimantara pada Senin, 28 Desember 2026. Keduanya berstatus tersangka dan masih dalam tahap penyidikan, sehingga dugaan yang disangkakan belum merupakan putusan pengadilan dan tetap harus dibuktikan dalam proses hukum berikutnya.",
-    "Tersangka pertama berinisial AG, perempuan, yang menjabat Pejabat Pembuat Komitmen atau PPK proyek. Tersangka kedua berinisial A, pria, Direktur Utama PT TMN, perusahaan pemenang tender. Nilai proyek tercatat Rp22,68 miliar. Menurut kejaksaan, pembayaran yang sudah dicairkan mencapai sekitar Rp18 miliar atau 80 persen dari nilai kontrak. Namun, progres fisik pekerjaan menurut ahli konstruksi hanya 24,07 persen, jauh di bawah porsi pembayaran yang telah keluar.",
-    "Selisih antara uang yang cair dan pekerjaan yang terwujud menjadi inti perkara. Kerugian keuangan negara dihitung Rp11.312.882.592 berdasarkan Laporan Hasil Perhitungan Kerugian Keuangan Negara Inspektorat Provinsi Jawa Tengah Nomor 700/2816/IRBANSUS/2026 tertanggal 15 Desember 2026. Angka itu menjadi dasar penyidik menilai proyek bandara di kepulauan tersebut tidak berjalan sebanding dengan dana yang dibayarkan, padahal pengembangan fasilitasnya dimaksudkan untuk apron, taxiway, dan runway.",
-    "Dugaan peran kedua tersangka juga diuraikan penyidik. AG diduga memberi kemudahan pencairan dengan mengabaikan tanggung jawabnya sebagai PPK. Sementara itu, A diduga mengalihkan pekerjaan kepada pihak lain tanpa mengikuti ketentuan pengadaan barang dan jasa pemerintah. Dugaan tersebut masih perlu diuji melalui pemeriksaan lanjutan dan persidangan. Kejaksaan menyatakan masih mendalami kemungkinan keterlibatan pihak lain, sehingga jumlah tersangka dapat berkembang mengikuti temuan penyidikan.",
-    "Keduanya ditahan di Rumah Tahanan Kelas IIB Jepara selama 20 hari, terhitung 28 Desember 2026 sampai 16 Januari 2027. Penyidikan dilakukan berdasarkan Surat Perintah Penyidikan PRIN-03/M.3.32/Fd.2/12/2026. Keduanya disangkakan Pasal 603 KUHP juncto Pasal 18 Undang-Undang Tipikor juncto Pasal 20 huruf c Undang-Undang Nomor 1 Tahun 2023 tentang KUHP, dengan ancaman pidana 2 sampai 20 tahun atau seumur hidup serta denda Rp10 juta sampai Rp1 miliar apabila terbukti bersalah di pengadilan nanti.",
-    "Sumber: NewDay.id, BankPedia.id."
+    "Direktorat Tindak Pidana Tertentu Bareskrim Polri mengungkap jaringan penyelundupan emas ilegal dari Kabupaten Bengkayang, Kalimantan Barat, ke Malaysia dengan nilai transaksi yang ditaksir mencapai sekitar Rp2,7 triliun. Pengungkapan itu dipaparkan dalam konferensi pers di Gedung Bareskrim Polri, Jakarta, Selasa, 29 Desember 2026, oleh Direktur Tindak Pidana Tertentu Brigadir Jenderal Polisi Bismo Teguh Prakoso. Kasus ini berkaitan dengan dugaan pertambangan tanpa izin dan penyalahgunaan bahan bakar minyak bersubsidi.",
+    "Menurut penyidik, jaringan tersebut diduga telah beroperasi sejak akhir 2020. Pengiriman emas ke Malaysia dilakukan dua hingga empat kali setiap bulan, dengan volume masing masing sekitar lima kilogram. Pola pengiriman yang berulang selama bertahun tahun membuat akumulasi nilai transaksinya membesar hingga ditaksir sekitar Rp2,7 triliun. Pengungkapan perkara ini berawal dari laporan masyarakat mengenai terduga pengendali jaringan berinisial LS, yang kemudian dikembangkan penyidik hingga memetakan peran pihak lain dalam klaster Bengkayang.",
+    "Lima orang ditetapkan sebagai tersangka dalam klaster tersebut. LS diduga menjadi pengendali jaringan sekaligus pemodal alat berat. Tersangka berinisial M diduga berperan sebagai penambang lapangan dan penyetor hasil, sedangkan tersangka lain berinisial M diduga menjadi sopir atau kurir yang membawa emas melintasi perbatasan serta menerima uang hasil penjualan. Tersangka berinisial N diduga menyediakan logistik, peralatan tambang, dan BBM bersubsidi untuk ekskavator. Peran tersangka kelima belum dirinci dalam sumber yang tersedia, sedangkan laporan video menyebut empat orang telah ditangkap dan satu orang masih masuk daftar pencarian orang. Status kelimanya adalah tersangka dan dugaan tersebut belum merupakan vonis pengadilan.",
+    "Dalam konferensi pers yang sama, Bareskrim juga mengungkap dua perkara pertambangan tanpa izin lain. Perkara pertama adalah dugaan pemurnian emas ilegal yang menampung hasil pertambangan tanpa izin di Kota Palangka Raya, Kalimantan Tengah. Perkara kedua adalah dugaan penambangan pasir dan batu tanpa izin yang dinilai merusak lingkungan di Kabupaten Banyuwangi, Jawa Timur. Rangkaian pengungkapan ini menunjukkan penyidikan tidak hanya menyasar jalur penyelundupan lintas negara, tetapi juga mata rantai penampungan, pengolahan, dan pengangkutan hasil tambang ilegal di dalam negeri.",
+    "Para tersangka dijerat ketentuan Undang Undang Mineral dan Batubara mengenai penampungan, pengolahan, pengangkutan, dan penjualan mineral tanpa izin, serta ketentuan mengenai penyalahgunaan pengangkutan dan niaga BBM bersubsidi. Ancaman hukuman yang disebut dalam pemberitaan adalah penjara paling lama lima tahun dan denda puluhan miliar rupiah. Penindakan perdagangan emas ilegal di Bengkayang sebelumnya sempat memicu pembakaran Markas Kepolisian Resor Bengkayang pada 3 Desember 2026, yang menjadi latar ketegangan di wilayah tersebut. Kelanjutan perkara ini akan bergantung pada pengembangan penyidikan, penangkapan tersangka yang masih dicari, dan pembuktian peran masing masing tersangka di pengadilan."
    ],
-   "source": "NewDay.id",
-   "sourceUrl": "https://www.newday.id/post/proyek-bandara-dewadaru-mangkrak-dua-orang-jadi-tersangka-korupsi-rp11-31-miliar"
+   "source": "One.news",
+   "sourceUrl": "https://one.news/id/nasional/172582/bareskrim-polri-bongkar-penyelundupan-emas-ilegal-rp27-triliun-dari-bengkayang-ke-malaysia"
   },
   {
-   "slug": "bpjs-tanpa-rujukan-berjenjang",
-   "cat": "Kesehatan",
-   "title": "Berobat BPJS Tanpa Rujukan Berjenjang Diuji di Empat Daerah Mulai 1 Januari 2027",
-   "excerpt": "Diuji di empat daerah mulai 1 Januari 2027.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bpjs-tanpa-rujukan-berjenjang.jpg",
-   "alt": "Berobat BPJS Tanpa Rujukan Berjenjang Diuji di Empat Daerah Mulai 1 Januari 2027",
-   "score": 8,
-   "body": [
-    "Berobat dengan BPJS Kesehatan tanpa rujukan berjenjang mulai diuji di empat daerah pada 1 Januari 2027. Uji coba itu mencakup Rujukan Berbasis Kemampuan Pelayanan atau RBKP, Kelas Rawat Inap Standar atau KRIS, dan sistem pembayaran iDRG yang terintegrasi. Peluncurannya diumumkan dalam acara kick-off di Bandung pada Senin, 28 Desember 2026, sebagai laboratorium reformasi Jaminan Kesehatan Nasional sebelum kebijakan diterapkan lebih luas secara nasional.",
-    "Program ini digagas Kementerian Kesehatan bersama BPJS Kesehatan dan Dewan Jaminan Sosial Nasional. Nama yang terlibat dalam pengumuman antara lain Sekretaris Jenderal Kemenkes Kunta Wibawa Dasa Nugraha dan Direktur Jaminan Pelayanan Kesehatan BPJS Abdi Kurniawan. Empat daerah uji coba adalah Bandung, Makassar, Tulungagung, dan Muara Enim. Daerah tersebut dipilih berdasarkan kesiapan teknologi informasi dan ketersediaan layanan, dengan Bandung mewakili kota besar di Jawa.",
-    "Sebanyak 653 fasilitas kesehatan terlibat dalam uji coba, terdiri atas 533 fasilitas kesehatan tingkat pertama, 23 klinik utama, dan 97 rumah sakit. Masa uji berlangsung maksimal 12 bulan sebelum penerapan nasional. Melalui RBKP, pasien yang membutuhkan operasi dapat langsung dirujuk ke rumah sakit yang memiliki layanan operasi, tanpa harus melewati tahapan berjenjang dari Puskesmas ke rumah sakit tipe D, C, B, lalu A. Targetnya memangkas waktu tunggu, yang disebut hingga sekitar dua minggu.",
-    "Payung hukum kebijakan ini adalah Peraturan Presiden Nomor 117 Tahun 2026. KRIS diterapkan 12 bulan sejak Perpres berlaku, yaitu pada Desember 2027. Standar KRIS memuat 12 kriteria, antara lain maksimal empat tempat tidur dalam satu ruangan, oksigen konsentrator, ventilasi atau pendingin ruangan, serta kamar mandi di dalam ruangan. Ketentuan itu dimaksudkan menyamakan standar ruang rawat inap peserta, bukan lagi membedakan layanan berdasarkan kelas semata.",
-    "Perubahan lain menyentuh cara pembayaran rumah sakit. Sistem iDRG menggantikan INA-CBGs yang telah dipakai selama 12 tahun. Pembayaran dihitung berdasarkan diagnosis dan kompleksitas kasus, bukan kelas atau tipe rumah sakit. Bagi peserta, dampak yang diharapkan adalah rujukan lebih cepat menuju fasilitas yang benar-benar mampu menangani penyakitnya. Hasil uji coba di empat daerah selama maksimal 12 bulan akan menjadi bahan penilaian sebelum skema ini diperluas ke seluruh Indonesia.",
-    "Sumber: IndexBekasi, AcehVoice."
-   ],
-   "source": "IndexBekasi",
-   "sourceUrl": "https://indexbekasi.com/2026/12/mulai-januari-2027-pemerintah-uji-coba-rbkp-kris-dan-idrg-di-653-faskes-di-empat-daerah/"
-  },
-  {
-   "slug": "bmkg-14-provinsi-siaga-hujan",
-   "cat": "Bencana",
-   "title": "BMKG-BNPB: 14 Provinsi Siaga Hujan Lebat Hari Ini, 29 Desember 2026",
-   "excerpt": "Sumut, Riau, NTB naik Siaga hari ini.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-14-provinsi-siaga-hujan.jpg",
-   "alt": "BMKG-BNPB: 14 Provinsi Siaga Hujan Lebat Hari Ini, 29 Desember 2026",
-   "score": 8,
-   "body": [
-    "Sebanyak 14 provinsi berstatus Siaga hujan lebat pada Selasa, 29 Desember 2026, menurut peringatan dini curah hujan BMKG. Selain itu, 21 provinsi berstatus Waspada hujan sedang dan tidak ada wilayah berstatus Awas. Peringatan ini menjadi perkembangan baru dari hari sebelumnya, ketika jumlah provinsi Siaga tercatat 13. Sumatera Utara, Riau, dan Nusa Tenggara Barat naik ke status Siaga, sedangkan Jawa Barat dan Jawa Timur turun ke status Waspada.",
-    "Provinsi yang berstatus Siaga adalah Aceh, Sumatera Utara, Riau, Kepulauan Riau, Kepulauan Bangka Belitung, dan Bengkulu. Daftar berikutnya mencakup Jawa Tengah, Bali, Nusa Tenggara Barat, Kalimantan Tengah, Kalimantan Selatan, Sulawesi Barat, Papua Barat Daya, dan Papua Pegunungan. Catatan daftar BNPB menyebut Papua Barat, bukan Papua Barat Daya, sehingga penyebutan wilayah itu perlu dibaca apa adanya sesuai sumber masing-masing ketika warga memeriksa peringatan untuk daerahnya.",
-    "Status Waspada hujan sedang antara lain berlaku di DKI Jakarta, Jawa Barat, Daerah Istimewa Yogyakarta, dan Jawa Timur. Wilayah lain yang masuk kelompok ini termasuk Sumatera Barat, Jambi, Sumatera Selatan, dan Lampung. Pelaksana Tugas Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB Berton Panjaitan pada Senin, 28 Desember, mengingatkan risiko genangan, banjir, petir, dan tanah longsor, terutama karena masyarakat sedang melakukan perjalanan libur Natal dan Tahun Baru.",
-    "Latar cuaca menunjukkan musim hujan sudah meluas. Sebanyak 429 Zona Musim atau 61,4 persen wilayah telah masuk musim hujan hingga Desember 2026. Monsun Asia menjadi faktor dominan, Indian Ocean Dipole berada pada kondisi netral, dan El Nino sangat kuat diperkirakan bertahan hingga awal 2027. Kawasan wisata yang rawan awan hujan topografi antara lain Puncak Bogor, Lembang, Dieng, dan Bromo, serta pesisir Pangandaran, selatan Yogyakarta, Bali, Lombok, dan Labuan Bajo.",
-    "Ancaman tidak hanya datang dari hujan di darat. Gelombang setinggi 2,5 sampai 4 meter berpeluang terjadi di Laut Natuna Utara, utara Selat Karimata, serta Pasifik utara Maluku hingga Papua Barat Daya. Kombinasi hujan lebat, risiko longsor, dan gelombang tinggi membuat perjalanan darat maupun laut pada masa libur akhir tahun perlu direncanakan lebih hati-hati. Warga di 14 provinsi Siaga diminta memantau pembaruan BMKG dan BNPB sebelum beraktivitas atau bepergian jauh.",
-    "Sumber: Flores Pos, Portal Events."
-   ],
-   "source": "Flores Pos",
-   "sourceUrl": "https://www.florespos.co.id/peringatan-hujan-lebat-29-desember-2026"
-  },
-  {
-   "slug": "borneo-arema-pekan-17-tuntas",
+   "slug": "mbappe-ronaldo-globe-soccer-awards",
    "cat": "Olahraga",
-   "title": "Borneo FC Tekuk Madura United 2-0, Arema Akhiri Empat Kekalahan, Pekan 17 Tuntas",
-   "excerpt": "Pekan 17 tuntas, Dewa juara paruh musim.",
+   "title": "Mbappe Borong Tiga Gelar Globe Soccer Awards 2026, Ronaldo Terima Trofi 992 Kristal",
+   "excerpt": "Globe Soccer Awards Dubai, Ronaldo delapan gol ke 1.000.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/borneo-arema-pekan-17-tuntas.jpg",
-   "alt": "Borneo FC Tekuk Madura United 2-0, Arema Akhiri Empat Kekalahan, Pekan 17 Tuntas",
-   "score": 8,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mbappe-ronaldo-globe-soccer-awards.jpg",
+   "alt": "Mbappe Borong Tiga Gelar Globe Soccer Awards 2026, Ronaldo Terima Trofi 992 Kristal",
+   "score": 9,
    "body": [
-    "Borneo FC menutup pekan ke-17 Super League dengan kemenangan meyakinkan 2-0 atas Madura United di Stadion Segiri, Samarinda, Senin 28 Desember 2026 malam pukul 19.00 WIB. Dua gol tuan rumah lahir pada babak pertama melalui Juan Felipe Villa pada menit ke-10 dan Rodrigo Varanda pada menit ke-33. Keduanya berasal dari umpan matang Hugo Samir, yang menjadi motor serangan Borneo sejak awal pertandingan. Sebagian laporan menulis gol pertama terjadi pada menit ke-11, tetapi urutan pencetak gol dan skor akhir tercatat sama.",
-    "Kemenangan itu mengangkat Borneo FC ke peringkat ketujuh klasemen dengan koleksi 26 poin dari 16 pertandingan. Madura United sebaliknya harus turun ke peringkat kedelapan dengan 25 poin dari 17 laga. Hasil di Samarinda menjadi penutup rangkaian pertandingan pekan ke-17 yang digelar pada hari yang sama, sekaligus memastikan tidak ada lagi pertandingan tersisa sebelum kompetisi memasuki masa jeda paruh musim. Laga berikutnya baru akan dimainkan pada Januari 2027.",
-    "Pada sore harinya, Arema FC juga meraih hasil penting dengan mengalahkan Persita Tangerang 1-0 di Stadion Kanjuruhan. Pertandingan yang dimulai pukul 15.30 WIB itu ditentukan oleh gol tunggal Raianderson Careca pada menit ke-66. Gol tersebut merupakan gol ke-12 Careca sepanjang musim ini. Lebih dari sekadar angka pribadi, gol itu mengakhiri empat kekalahan beruntun yang sebelumnya dialami Arema dan memberi napas baru bagi tim sebelum jeda kompetisi.",
-    "Arema kini berada di peringkat ke-12 dengan 21 poin. Persita, meski kalah, tetap bertahan di peringkat ketiga dengan 32 poin. Di papan atas, Dewa United memimpin klasemen dengan 37 poin dan berstatus juara paruh musim. Persija Jakarta menguntit di belakangnya dengan 36 poin. Susunan tersebut menunjukkan persaingan gelar masih terbuka lebar ketika kompetisi dilanjutkan tahun depan, sementara tim-tim papan tengah seperti Borneo dan Madura United masih berpeluang memperbaiki posisi.",
-    "Jeda paruh musim memberi kesempatan bagi setiap tim mengevaluasi perjalanan separuh musim pertama, memulihkan pemain, dan menyiapkan strategi untuk putaran berikutnya. Bagi Borneo, kemenangan atas Madura United menjadi modal berharga karena diraih atas pesaing langsung di papan tengah. Bagi Arema, kemenangan tipis atas tim peringkat ketiga menjadi bukti bahwa rentetan hasil buruk bisa diputus. Sebaliknya, Madura United dan Persita harus memanfaatkan jeda untuk membenahi kekurangan agar tidak tertinggal saat Super League kembali bergulir pada Januari 2027.",
-    "Sumber: Skor.id, Nasional.news."
+    "Kylian Mbappe memborong tiga gelar pada Globe Soccer Awards edisi ke-17 yang digelar di Atlantis The Palm, Dubai, Uni Emirat Arab, Senin malam, 28 Desember 2026. Penyerang Real Madrid itu dinobatkan sebagai Pemain Terbaik Dunia 2026, Penyerang Terbaik Dunia, dan pencetak gol terbanyak LaLiga musim 2025/2026. Malam penghargaan tersebut membagikan lebih dari 20 penghargaan kepada pemain, pelatih, dan klub dari berbagai kompetisi dunia, lalu ramai diberitakan pada Selasa, 29 Desember 2026.",
+    "Untuk gelar pemain terbaik, Mbappe mengalahkan Jude Bellingham, Erling Haaland, Harry Kane, dan Khvicha Kvaratskhelia. Pada kategori penyerang terbaik, ia unggul atas Haaland, Kane, Raphinha, Vinicius Junior, dan Lamine Yamal. Momen yang paling menyita perhatian terjadi ketika trofi pemain terbaik diserahkan langsung oleh Cristiano Ronaldo, sosok yang disebut sebagai idola Mbappe sejak kecil. Pertemuan dua generasi penyerang itu menjadi simbol peralihan sorotan dari bintang yang telah lama mendominasi sepak bola dunia kepada penerusnya.",
+    "Ronaldo sendiri menerima penghargaan khusus The Greatest dan menjadi penerima pertama trofi tersebut. Penghargaan itu diserahkan oleh Laszlo Boloni, pelatih yang memberinya debut tim utama saat masih membela Sporting CP. Trofi The Greatest dihiasi 992 kristal, jumlah yang disesuaikan dengan total gol resmi sepanjang karier Ronaldo. Delapan kristal sisanya dijanjikan akan diberikan apabila penyerang Al-Nassr berusia 41 tahun itu mencapai 1.000 gol, target yang kini tinggal berjarak delapan gol lagi.",
+    "Gol ke-992 Ronaldo dicetak ketika Al-Nassr menang 3-1 atas Al-Ahli pada final Piala Super Arab Saudi, 23 Desember 2026. Dari panggung penghargaan di Dubai, Ronaldo menyebut kondisi bebas cedera sebagai kunci untuk mengejar 1.000 gol. Ia juga menyerukan perdamaian dunia dalam pidatonya. Pernyataan itu menegaskan ambisi pribadinya belum padam, meski usianya telah memasuki 41 tahun dan perjalanan menuju rekor empat digit gol masih membutuhkan konsistensi mencetak gol pada pertandingan resmi berikutnya.",
+    "Sejumlah nama lain turut meraih penghargaan pada malam yang sama. Lamine Yamal dinobatkan sebagai pemain terbaik LaLiga 2025/2026, Alexia Putellas menjadi pemain putri terbaik, dan Paris Saint-Germain terpilih sebagai klub pria terbaik. Luis Enrique meraih gelar pelatih terbaik, Achraf Hakimi menjadi bek terbaik, Vitinha gelandang terbaik, sedangkan Arda Guler menerima Maradona Award untuk gol terbaik. Dengan tiga gelar Mbappe dan trofi khusus Ronaldo, Globe Soccer Awards 2026 menempatkan dua nama terbesar sepak bola modern dalam satu panggung, sekaligus membuka kelanjutan cerita menuju pencapaian 1.000 gol Ronaldo."
    ],
-   "source": "Skor.id",
-   "sourceUrl": "https://skor.id/posts/799915/arema-fc-buka-jalan-untuk-persib-masuk-tiga-besar-borneo-fc-menang-lagi"
+   "source": "Validnews",
+   "sourceUrl": "https://validnews.id/kultura/2026/12/29/ronaldo-terima-helar-the-greatest-di-globe-soccer-awards-2026-130800451"
   },
   {
-   "slug": "maybank-singapura-serangan-siber",
-   "cat": "Teknologi",
-   "title": "Maybank Singapura Kena Serangan Siber, 138 Nasabah Kehilangan Rp3,2 Miliar, Layanan Indonesia Aman",
-   "excerpt": "138 nasabah kehilangan Rp3,2 miliar, RI aman.",
+   "slug": "kpr-kelas-menengah-bunga-6-persen",
+   "cat": "Ekonomi",
+   "title": "KPR Kelas Menengah Bunga 6 Persen, Rumah hingga Rp1 Miliar DP 1 Persen Mulai 2027",
+   "excerpt": "Rumah hingga Rp1 miliar, DP mulai 1 persen, mulai 2027.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/maybank-singapura-serangan-siber.jpg",
-   "alt": "Maybank Singapura Kena Serangan Siber, 138 Nasabah Kehilangan Rp3,2 Miliar, Layanan Indonesia Aman",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kpr-kelas-menengah-bunga-6-persen.jpg",
+   "alt": "KPR Kelas Menengah Bunga 6 Persen, Rumah hingga Rp1 Miliar DP 1 Persen Mulai 2027",
+   "score": 9,
+   "body": [
+    "Pemerintah menyiapkan kredit pemilikan rumah bersubsidi bagi masyarakat berpenghasilan tanggung atau kelas menengah mulai Januari 2027. Program itu diumumkan Menteri Koordinator Bidang Perekonomian Airlangga Hartarto seusai rapat dengan Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait di Kantor Kementerian Koordinator Bidang Perekonomian, Jakarta Pusat, Selasa, 29 Desember 2026. Skema ini ditujukan bagi kelompok yang selama ini dinilai belum terjangkau subsidi masyarakat berpenghasilan rendah, tetapi masih kesulitan membeli rumah dengan bunga komersial.",
+    "Syarat penghasilan bersih ditetapkan maksimal Rp20 juta per bulan untuk pemohon lajang dan Rp25 juta per bulan untuk gabungan suami istri. Program terbuka bagi aparatur sipil negara, anggota TNI dan Polri, serta pekerja swasta berpenghasilan tetap. Pelaku usaha mikro, kecil, dan menengah serta wiraswasta yang penghasilannya tidak tetap juga diperbolehkan mengikuti program. Airlangga menegaskan, kelompok berpenghasilan tetap maupun tidak tetap sama sama dapat mengakses skema tersebut sepanjang memenuhi ketentuan yang sedang difinalisasi pemerintah.",
+    "Harga rumah yang dapat dibeli maksimal Rp1 miliar, sedangkan batas pembangunan atau renovasi ditetapkan Rp500 juta. Uang muka minimal hanya 1 persen, sehingga rumah seharga Rp1 miliar dapat dibeli dengan uang muka mulai Rp10 juta. Bunga ditetapkan tetap 6 persen per tahun untuk rumah tapak dan 7 persen untuk rumah susun selama 15 tahun, dengan tenor maksimal 30 tahun. Ketentuan itu berbeda dari KPR masyarakat berpenghasilan rendah yang bunganya 5 persen dengan tenor hingga 40 tahun.",
+    "Pembiayaan program menggunakan skema Fasilitas Likuiditas Pembiayaan Perumahan, dengan porsi pemerintah 70 persen dan perbankan atau PT Sarana Multigriya Finansial sebesar 30 persen. Kebutuhan pendanaan pada 2027 diperkirakan mencapai Rp15,4 triliun, sementara pemerintah juga menanggung pajak pertambahan nilai sebesar 100 persen. Penyaluran antara lain dilakukan melalui Bank Tabungan Negara. Target tahap awal ditetapkan 50.000 debitur, dan pemerintah akan melihat tingkat serapannya sebelum menentukan pengembangan berikutnya.",
+    "Meski diumumkan mulai Januari 2027, program ini belum dapat diajukan masyarakat pada saat pengumuman disampaikan. Regulasi berbentuk Instruksi Presiden masih dalam tahap finalisasi dan ditargetkan rampung dalam lima hari atas permintaan Menteri Perumahan dan Kawasan Permukiman. Karena itu, calon penerima perlu menunggu terbitnya Instruksi Presiden serta kesiapan perbankan penyalur. Apabila berjalan sesuai target, skema bunga tetap dan uang muka ringan ini berpeluang membuka akses rumah pertama bagi kelas menengah, tetapi keberhasilannya akan ditentukan oleh kejelasan syarat, ketersediaan rumah, dan kecepatan penyaluran pada tahap awal."
+   ],
+   "source": "Investor.id",
+   "sourceUrl": "https://investor.id/business/467562/kpr-subsidi-kelas-menengah-rumah-hingga-rp-1-miliar-dp-mulai-1"
+  },
+  {
+   "slug": "prabowo-sekolah-rakyat-tual",
+   "cat": "Politik",
+   "title": "Prabowo Resmikan Sekolah Rakyat Kampus Tual, Janjikan Armada Kapal Ikan Pertama RI",
+   "excerpt": "347 siswa, janji armada kapal ikan pertama Indonesia.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-sekolah-rakyat-tual.jpg",
+   "alt": "Prabowo Resmikan Sekolah Rakyat Kampus Tual, Janjikan Armada Kapal Ikan Pertama RI",
    "score": 8,
    "body": [
-    "Maybank Singapura dilanda insiden keamanan siber yang berdampak pada layanan Maybank2u SG Web Banking dan membuat sekitar 1.160 nasabah terdampak. Dari jumlah tersebut, 138 nasabah mengalami transfer dana tanpa izin dengan nilai total S$227.000 atau sekitar Rp3,2 miliar. Bank berjanji akan mengganti dana yang ditransfer secara tidak sah akibat insiden tersebut. Hingga kini, penyebab teknis serangan belum diungkap, apakah berasal dari celah sistem, kata sandi yang dicuri, atau modus penipuan.",
-    "Aktivitas mencurigakan pertama kali terdeteksi pada Kamis 24 Desember 2026. Sejak Jumat 25 Desember 2026, akses web Maybank2u SG ditangguhkan atau dibatasi untuk menahan dampak lanjutan. Pengumuman publik di Singapura disampaikan pada Minggu 27 Desember 2026. Penyelidikan dilakukan bersama Otoritas Moneter Singapura atau MAS, Cyber Security Agency Singapura, dan kepolisian setempat. Rangkaian langkah itu menunjukkan insiden ditangani sebagai persoalan keamanan perbankan yang serius.",
-    "Di Indonesia, Maybank Indonesia memastikan layanan digitalnya tetap aman dan berjalan normal. Kepala Corporate Communications Maybank Indonesia, Bayu Irawan, pada Senin 28 Desember 2026 menjelaskan insiden di Singapura tidak berdampak pada sistem dan layanan digital Maybank Indonesia. Alasannya, infrastruktur teknologi informasi kedua entitas dikelola secara tersendiri. Pernyataan tersebut disampaikan untuk menenangkan nasabah di tanah air yang khawatir serangan serupa menjalar ke layanan mereka.",
-    "Meski demikian, Maybank Indonesia tetap mengambil langkah pencegahan. Layanan M2U ID Web dinonaktifkan sementara sejak 25 Desember 2026 pukul 17.00 WIB. Bank juga menyesuaikan limit transaksi M2E dan M2U. Selain itu, akses M2E untuk layanan Cash dan Trade dibatasi pada pukul 00.00 sampai 06.00 WIB selama periode 25 Desember 2026 hingga 6 Januari 2027. Kebijakan sementara itu disebut sebagai langkah preventif, bukan karena sistem Indonesia ikut disusupi.",
-    "Kasus ini menjadi pengingat bahwa layanan perbankan digital lintas negara tetap menghadapi risiko serangan siber, terutama pada masa libur panjang ketika pengawasan harus ekstra ketat. Nasabah diimbau tetap waspada terhadap aktivitas tidak dikenal pada rekening dan segera melapor bila menemukan transaksi mencurigakan. Sementara itu, hasil penyelidikan di Singapura akan menentukan bagaimana celah keamanan terjadi dan langkah perbaikan apa yang wajib dilakukan agar insiden serupa tidak terulang. Di Indonesia, pemulihan penuh layanan yang dibatasi sementara akan mengikuti evaluasi keamanan bank.",
-    "Sumber: Telset.id, Fortune Indonesia."
+    "Presiden Prabowo Subianto meresmikan Sekolah Rakyat Kampus Tual di Kota Tual, Maluku, Selasa, 29 Desember 2026. Peresmian dilakukan melalui penandatanganan prasasti pada siang hingga sore hari. Dalam sambutannya, Prabowo menyatakan, dengan mengucap Bismillahirrahmanirrahim, pada siang hari ini, Selasa 29 Desember 2026, dengan rahmat Tuhan Yang Maha Besar, saya Prabowo Subianto, Presiden Republik Indonesia, dengan ini saya resmikan Sekolah Rakyat Kampus Tual. Peresmian ini menjadi perkembangan baru dari kunjungan Presiden ke kawasan timur Indonesia.",
+    "Kampus Tual menampung 347 siswa yang didukung 39 guru dan 127 tenaga kependidikan. Sekolah Rakyat merupakan program pendidikan yang menyasar anak dari keluarga miskin dan miskin ekstrem agar memperoleh akses belajar yang lebih layak. Secara nasional, Kementerian Sosial mencatat pada Oktober 2026 terdapat 93 titik Sekolah Rakyat yang beroperasi dan 89 titik rintisan. Pemerintah menargetkan 100 titik sepanjang 2026, menambah 100 titik pada 2027, dan menghadirkan minimal satu gedung permanen di setiap kabupaten dan kota.",
+    "Kepada para siswa, Prabowo berpesan agar belajar sungguh sungguh dan tidak menyerah dalam meraih cita cita. Ia juga meminta siswa menghormati guru, menyayangi orang tua, mencintai Tanah Air, serta memahami makna Bhinneka Tunggal Ika. Suasana peresmian berlangsung akrab ketika Prabowo mengajak para siswa menyanyikan lagu Sio Mamae bersama Menteri Energi dan Sumber Daya Mineral Bahlil Lahadalia dan Gubernur Maluku Hendrik Lewerissa. Sejumlah pejabat lain yang hadir antara lain Menteri Sosial Saifullah Yusuf, Menteri Sekretaris Negara Prasetyo Hadi, Panglima TNI Jenderal Agus Subiyanto, Kapolri Jenderal Suyudi Ario Seto, dan Sekretaris Kabinet Letkol Teddy Indra Wijaya.",
+    "Sebelum meresmikan sekolah, Prabowo meninjau dan meresmikan Kampung Nelayan Merah Putih di Ohoi Labetawi, Kecamatan Pulau Dullah Utara, Kota Tual. Di hadapan para nelayan, ia mengumumkan rencana pembentukan armada kapal ikan nasional. Menurut Prabowo, dalam beberapa bulan Indonesia akan memiliki armada kapal ikan pertama dalam sejarah Republik Indonesia. Kapal berkapasitas 5 ton, 20 ton, hingga 30 ton direncanakan dibagikan kepada desa desa nelayan dan pengelolaannya dilakukan melalui koperasi nelayan setempat.",
+    "Kunjungan ke Tual memperlihatkan dua agenda yang berjalan beriringan, yaitu perluasan akses pendidikan bagi anak keluarga kurang mampu dan penguatan ekonomi masyarakat pesisir. Sekolah Rakyat Kampus Tual diharapkan menjadi tempat siswa Maluku membangun masa depan tanpa terhalang keterbatasan ekonomi keluarga. Sementara itu, rencana armada kapal ikan dan Kampung Nelayan Merah Putih diarahkan untuk meningkatkan kapasitas nelayan dalam menangkap, mengelola, dan memasarkan hasil laut. Kelanjutan kedua program tersebut akan terlihat dari konsistensi pendampingan, ketersediaan sarana, dan manfaat nyata yang diterima siswa serta nelayan di Tual."
    ],
-   "source": "Telset.id",
-   "sourceUrl": "https://telset.id/news/fintech/maybank-singapura-kena-serangan-siber-layanan-di-ri-tak-terdampak"
+   "source": "Garuda.tv",
+   "sourceUrl": "https://garuda.tv/resmikan-sekolah-rakyat-kampus-tual-presiden-prabowo/"
+  },
+  {
+   "slug": "banjir-longsor-sumbar-71-ribu-jiwa",
+   "cat": "Bencana",
+   "title": "Banjir-Longsor Sumbar: 5 Meninggal, 71.681 Jiwa Terdampak di 15 Daerah",
+   "excerpt": "Lima meninggal, 15 daerah terdampak, tujuh tanggap darurat.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-longsor-sumbar-71-ribu-jiwa.jpg",
+   "alt": "Banjir-Longsor Sumbar: 5 Meninggal, 71.681 Jiwa Terdampak di 15 Daerah",
+   "score": 8,
+   "body": [
+    "Banjir dan tanah longsor yang melanda Sumatera Barat sejak 17 Desember 2026 berdampak pada 71.681 jiwa di 15 kabupaten dan kota. Data Badan Penanggulangan Bencana Daerah Sumatera Barat hingga Senin, 28 Desember 2026, pukul 08.00 WIB mencatat 31.084 kepala keluarga terdampak di 87 kecamatan, 243 nagari, dan 21 kelurahan. Rekap tersebut disampaikan Sekretaris BPBD Sumatera Barat Ilham Wahab dan diberitakan pada Selasa, 29 Desember 2026, ketika sejumlah daerah masih berstatus tanggap darurat.",
+    "Bencana ini menewaskan lima orang dan menyebabkan tujuh orang luka luka. Korban meninggal terdiri atas satu orang yang hanyut di Pesisir Selatan, dua orang di Lima Puluh Kota, satu orang di Sijunjung, dan satu orang di Kabupaten Solok. Sebanyak 390 kepala keluarga atau 1.763 jiwa mengungsi, sedangkan 477 jiwa dilaporkan telah dievakuasi. Kerusakan permukiman juga luas, dengan 15.308 rumah terendam, satu rumah hanyut, dan 202 rumah rusak, termasuk 55 rumah yang dilaporkan rusak berat.",
+    "Tujuh daerah menetapkan status tanggap darurat, yaitu Agam, Dharmasraya, Lima Puluh Kota, Padang Pariaman, Pasaman Barat, Pesisir Selatan, dan Sijunjung. Namun, daftar daerah tanggap darurat berbeda dalam sebagian pemberitaan, karena satu laporan menyebut Kota Padang menggantikan Padang Pariaman, sehingga daftar resmi tetap perlu dicermati. Lima Puluh Kota disebut sebagai salah satu wilayah dengan dampak terparah. Longsor di daerah itu memutus akses jalan antarnagari dan membuat distribusi bantuan kepada warga terdampak menjadi terlambat.",
+    "Dampak besar juga dirasakan di Kabupaten Solok. Banjir pada Minggu, 27 Desember 2026, sekitar pukul 17.00 WIB melanda tiga nagari di Kecamatan Bukit Sundi, Kubung, dan Lembang Jaya. Peristiwa itu berdampak pada 97 kepala keluarga, dengan 40 kepala keluarga masih mengungsi dan 96 rumah terdampak, satu di antaranya rusak berat. Di Lima Puluh Kota, Bupati Safni memaparkan sekitar 26 ribu jiwa terdampak, 1.750 jiwa mengungsi, dan 2.608 rumah terdampak, dengan kerugian sementara Rp171,92 miliar berdasarkan laporan evaluasi 26 Desember 2026.",
+    "Untuk menekan risiko banjir dan longsor susulan, Badan Nasional Penanggulangan Bencana melaksanakan operasi modifikasi cuaca dari Bandara Internasional Minangkabau sejak 26 Desember 2026. Status siaga darurat provinsi berlaku sejak 16 November 2026 hingga 18 Januari 2027 berdasarkan keputusan gubernur. Pemerintah provinsi memberikan pendampingan kepada daerah tanggap darurat, sementara pendataan dampak masih terus berjalan dan angka korban maupun kerusakan dapat berubah. Kelanjutan penanganan akan bergantung pada cuaca, pemulihan akses jalan dan jembatan, serta kecepatan bantuan menjangkau warga yang masih mengungsi."
+   ],
+   "source": "BeritaNet",
+   "sourceUrl": "https://berita-net.com/2026/12/29/banjir-longsor-di-sumatera-barat-tewaskan-lima-warga/"
+  },
+  {
+   "slug": "danur-film-terlaris-2026",
+   "cat": "Entertainment",
+   "title": "Danur Pimpin Film Indonesia Terlaris 2026 dengan 3,6 Juta Penonton",
+   "excerpt": "3,6 juta penonton, Pulang Kampung tembus 10 besar.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/danur-film-terlaris-2026.jpg",
+   "alt": "Danur Pimpin Film Indonesia Terlaris 2026 dengan 3,6 Juta Penonton",
+   "score": 8,
+   "body": [
+    "Film horor Danur: The Last Chapter menutup tahun 2026 di posisi puncak daftar film Indonesia terlaris. Data platform pemantau box office Cinepoint hingga akhir Desember 2026, yang diberitakan ANTARA pada Selasa, 29 Desember 2026, mencatat film itu telah mengumpulkan 3.619.565 penonton. Angka tersebut menempatkannya di atas sejumlah judul lain yang juga menembus tiga juta penonton sepanjang tahun ini.",
+    "Di peringkat kedua ada 3726 MDPL dengan 3.487.867 penonton, disusul Ghost in the Cell sebanyak 3.376.865 penonton di posisi ketiga. Peringkat keempat ditempati Jangan Buang Ibu dengan 3.356.577 penonton, sedangkan Tunggu Aku Sukses Nanti berada di posisi kelima dengan 3.008.239 penonton. Lima besar ini menunjukkan persaingan ketat di papan atas, dengan selisih antara peringkat pertama dan kelima hanya sekitar enam ratus ribu penonton.",
+    "Posisi berikutnya diisi Alas Roban dengan 2.432.967 penonton dan Sekawan Limo 2: Gunung Klawih dengan 2.125.006 penonton. Di peringkat kedelapan ada Ayah, Ini Arahnya ke Mana, Ya? yang meraih 1.667.159 penonton, diikuti Tumbal Proyek sebanyak 1.655.590 penonton. Peringkat kesepuluh ditempati Pulang Kampung dengan 1.607.518 penonton, angka yang membuatnya masuk kelompok sepuluh film Indonesia terlaris tahun ini.",
+    "Pulang Kampung menjadi salah satu sorotan dalam daftar tersebut karena mengusung drama musikal berlatar tradisi Batak mandok hata. Film produksi Imajinari karya penulis dan sutradara Bene Dion Rajagukguk itu dirilis serentak pada 26 November 2026 dengan klasifikasi semua umur. Memasuki libur Natal dan Tahun Baru, film tersebut disebut masih tayang di 118 layar dengan 413 jadwal pertunjukan harian, sehingga jumlah penontonnya masih berpeluang bertambah.",
+    "Catatan pergerakan angka juga terlihat dari data Popbela yang mencatat penonton Pulang Kampung sebanyak 1.592.210 per 28 Desember 2026, sebelum naik menjadi 1.607.518 pada data berikutnya. Kenaikan dalam waktu singkat itu sejalan dengan keterangan bahwa beberapa judul dalam daftar masih tayang per 28 Desember 2026. Karena itu, urutan peringkat akhir tahun masih dapat berubah mengikuti penambahan penonton pada hari-hari terakhir Desember.",
+    "Sebagai konteks, capaian tahun ini masih berada di bawah rekor penonton film Indonesia sepanjang masa menurut filmindonesia.or.id per 29 Desember 2026. Rekor itu dipegang Agak Laen: Menyala Pantiku! dengan 11.000.866 penonton, disusul Jumbo sebanyak 10.218.708 penonton dan KKN di Desa Penari sebanyak 10.061.033 penonton. Dengan demikian, Danur memimpin perolehan tahun 2026, sementara daftar rekor sepanjang masa tetap dikuasai tiga judul tersebut."
+   ],
+   "source": "Validnews",
+   "sourceUrl": "https://validnews.id/kultura/2026/12/29/film-musikal-batak-tembus-16-juta-penonton-masuk-10-terlaris-2026-110400430"
+  },
+  {
+   "slug": "internet-seluler-132-mbps-nataru",
+   "cat": "Teknologi",
+   "title": "Internet Seluler Indonesia Tembus 132 Mbps Saat Nataru, Naik 42 Persen",
+   "excerpt": "Naik 42 persen dari Natal lalu, kata Komdigi.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/internet-seluler-132-mbps-nataru.jpg",
+   "alt": "Internet Seluler Indonesia Tembus 132 Mbps Saat Nataru, Naik 42 Persen",
+   "score": 8,
+   "body": [
+    "Rata-rata kecepatan internet seluler nasional tercatat mencapai 132 Mbps selama periode Natal 2026 dan Tahun Baru 2027. Kementerian Komunikasi dan Digital atau Komdigi menyebut angka itu naik sekitar 42 persen, atau bertambah 39 Mbps, dibandingkan periode Natal 2025 yang berada di kisaran 93 Mbps. Kenaikan tersebut disampaikan sebagai hasil pemantauan layanan selama masa libur akhir tahun.",
+    "Menteri Komunikasi dan Digital Meutya Hafid menyampaikan data itu di Kantor Komdigi, Jakarta Pusat, pada Senin, 28 Desember 2026. Ia mengatakan, jika pada Natal tahun 2025 kecepatannya sekitar 93 Mbps, tahun ini mencapai 132 Mbps untuk rata-rata nasional. Pernyataan itu disampaikan ketika Posko Nataru memasuki hari ke-11 beroperasi, setelah pemantauan berkala dilakukan sejak sebelum posko resmi beroperasi pada 18 Desember 2026.",
+    "Selain kecepatan, Komdigi mencatat lebih dari 7.000 aduan masyarakat telah tertangani selama periode pemantauan. Layanan secara umum dinilai stabil, meskipun lonjakan trafik dan gangguan terpantau pada 23 hingga 24 Desember 2026, bertepatan dengan meningkatnya mobilitas dan aktivitas komunikasi masyarakat menjelang Natal. Aduan yang masuk menjadi bagian dari bahan pemantauan posko selama libur panjang.",
+    "Pemantauan Komdigi tidak hanya menyasar jaringan seluler yang dipakai masyarakat. Kementerian juga menjaga keamanan spektrum frekuensi radio untuk sektor strategis seperti penerbangan, maritim, serta pertahanan dan keamanan. Kelancaran platform digital selama periode yang sama terpantau berada di kisaran 80 hingga 90 persen, menurut keterangan yang disampaikan dalam pemantauan Nataru tersebut.",
+    "Meski begitu, angka 132 Mbps perlu dibaca sesuai konteksnya. Catatan Telko.id menyebutkan angka tersebut merupakan hasil pemantauan Komdigi selama periode Nataru, bukan rata-rata kecepatan sepanjang tahun dan bukan pula peringkat independen antaroperator. Dengan kata lain, data ini menggambarkan kondisi jaringan pada masa libur akhir tahun yang dipantau khusus oleh pemerintah, bukan gambaran permanen kualitas internet di semua wilayah dan waktu.",
+    "Pemantauan layanan komunikasi selama libur Natal dan Tahun Baru akan berlanjut hingga Posko Nataru berakhir pada 6 Januari 2027. Selama masa itu, Komdigi tetap mengawasi trafik, gangguan, dan aduan masyarakat, terutama pada puncak pergerakan pergantian tahun dan arus balik. Hasil akhir pemantauan akan menentukan apakah rata-rata kecepatan dan kestabilan layanan dapat dipertahankan sampai posko ditutup."
+   ],
+   "source": "Telko.id",
+   "sourceUrl": "https://telko.id/trend-technology/internet-indonesia-tembus-132-mbps-saat-nataru/"
   }
  ],
  "categories": {
   "Politik": [
+   {
+    "slug": "prabowo-sekolah-rakyat-tual",
+    "title": "Prabowo Resmikan Sekolah Rakyat Kampus Tual, Janjikan Armada Kapal Ikan Pertama RI",
+    "summary": "347 siswa, janji armada kapal ikan pertama Indonesia.",
+    "source": "Garuda.tv",
+    "sourceUrl": "https://garuda.tv/resmikan-sekolah-rakyat-kampus-tual-presiden-prabowo/",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Presiden Prabowo Subianto meresmikan Sekolah Rakyat Kampus Tual di Kota Tual, Maluku, Selasa, 29 Desember 2026. Peresmian dilakukan melalui penandatanganan prasasti pada siang hingga sore hari. Dalam sambutannya, Prabowo menyatakan, dengan mengucap Bismillahirrahmanirrahim, pada siang hari ini, Selasa 29 Desember 2026, dengan rahmat Tuhan Yang Maha Besar, saya Prabowo Subianto, Presiden Republik Indonesia, dengan ini saya resmikan Sekolah Rakyat Kampus Tual. Peresmian ini menjadi perkembangan baru dari kunjungan Presiden ke kawasan timur Indonesia.",
+     "Kampus Tual menampung 347 siswa yang didukung 39 guru dan 127 tenaga kependidikan. Sekolah Rakyat merupakan program pendidikan yang menyasar anak dari keluarga miskin dan miskin ekstrem agar memperoleh akses belajar yang lebih layak. Secara nasional, Kementerian Sosial mencatat pada Oktober 2026 terdapat 93 titik Sekolah Rakyat yang beroperasi dan 89 titik rintisan. Pemerintah menargetkan 100 titik sepanjang 2026, menambah 100 titik pada 2027, dan menghadirkan minimal satu gedung permanen di setiap kabupaten dan kota.",
+     "Kepada para siswa, Prabowo berpesan agar belajar sungguh sungguh dan tidak menyerah dalam meraih cita cita. Ia juga meminta siswa menghormati guru, menyayangi orang tua, mencintai Tanah Air, serta memahami makna Bhinneka Tunggal Ika. Suasana peresmian berlangsung akrab ketika Prabowo mengajak para siswa menyanyikan lagu Sio Mamae bersama Menteri Energi dan Sumber Daya Mineral Bahlil Lahadalia dan Gubernur Maluku Hendrik Lewerissa. Sejumlah pejabat lain yang hadir antara lain Menteri Sosial Saifullah Yusuf, Menteri Sekretaris Negara Prasetyo Hadi, Panglima TNI Jenderal Agus Subiyanto, Kapolri Jenderal Suyudi Ario Seto, dan Sekretaris Kabinet Letkol Teddy Indra Wijaya.",
+     "Sebelum meresmikan sekolah, Prabowo meninjau dan meresmikan Kampung Nelayan Merah Putih di Ohoi Labetawi, Kecamatan Pulau Dullah Utara, Kota Tual. Di hadapan para nelayan, ia mengumumkan rencana pembentukan armada kapal ikan nasional. Menurut Prabowo, dalam beberapa bulan Indonesia akan memiliki armada kapal ikan pertama dalam sejarah Republik Indonesia. Kapal berkapasitas 5 ton, 20 ton, hingga 30 ton direncanakan dibagikan kepada desa desa nelayan dan pengelolaannya dilakukan melalui koperasi nelayan setempat.",
+     "Kunjungan ke Tual memperlihatkan dua agenda yang berjalan beriringan, yaitu perluasan akses pendidikan bagi anak keluarga kurang mampu dan penguatan ekonomi masyarakat pesisir. Sekolah Rakyat Kampus Tual diharapkan menjadi tempat siswa Maluku membangun masa depan tanpa terhalang keterbatasan ekonomi keluarga. Sementara itu, rencana armada kapal ikan dan Kampung Nelayan Merah Putih diarahkan untuk meningkatkan kapasitas nelayan dalam menangkap, mengelola, dan memasarkan hasil laut. Kelanjutan kedua program tersebut akan terlihat dari konsistensi pendampingan, ketersediaan sarana, dan manfaat nyata yang diterima siswa serta nelayan di Tual."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-sekolah-rakyat-tual.jpg"
+   },
    {
     "slug": "prabowo-tiba-senyap-ambon",
     "title": "Prabowo Tiba Senyap di Ambon Malam Hari, Hari Ini Lanjut ke Tual-Maluku Tenggara",
@@ -305,27 +317,45 @@
      "Instruksi kesiapsiagaan ini berfokus pada keselamatan perjalanan dan antisipasi bencana, berbeda dari agenda evaluasi pemerintah lainnya pada masa libur Natal. Ujian sesungguhnya bagi kesiapan tersebut diperkirakan datang pada puncak arus balik, termasuk 27 Desember 2026 dan 3 Januari 2027, ketika volume kendaraan kembali meningkat. Dengan titik-titik rawan yang sudah dipetakan dan posko yang disiagakan, pemerintah berharap gangguan cuaca tidak berubah menjadi kecelakaan atau kemacetan panjang, sementara masyarakat tetap diminta memeriksa kondisi jalur sebelum memulai perjalanan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-antisipasi-634-titik-banjir-nataru.jpg"
-   },
-   {
-    "slug": "prabowo-rapat-ekonomi-hambalang-malam-natal",
-    "title": "Prabowo Rapat Ekonomi Hambalang Malam Natal, Target Tumbuh 6 Persen",
-    "summary": "Belanja APBN 2027 Rp4.106,26 triliun.",
-    "source": "SBCNews",
-    "sourceUrl": "https://sbcnews.id/prabowo-gelar-rapat-di-hambalang-saat-malam-natal-bahas-ekonomi-dan-program-pemerintah-2027/",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Presiden Prabowo Subianto menggelar rapat ekonomi di kediaman pribadinya, Padepokan Garuda Yaksa, Hambalang, Kabupaten Bogor, pada Kamis, 24 Desember 2026, sejak siang hingga malam menjelang Natal. Rapat itu merupakan pertemuan kedua dalam empat hari di lokasi yang sama untuk membahas perkembangan ekonomi nasional dan persiapan program pemerintah tahun 2027. Kendaraan pejabat dilaporkan meninggalkan lokasi pada malam hari, dengan jam bubar yang dilaporkan sedikit berbeda antarmedia.",
-     "Sejumlah menteri dan pejabat hadir dalam rapat tersebut, antara lain Menteri Koordinator Bidang Perekonomian Airlangga Hartarto, Menteri Koordinator Bidang Pangan Zulkifli Hasan, Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono, serta Menteri Koordinator Bidang Hilirisasi dan Transisi Energi Bahlil Lahadalia. Menteri Sekretaris Negara Prasetyo Hadi dan Sekretaris Kabinet Teddy Indra Wijaya juga disebut hadir, bersama pejabat pertahanan dan keamanan menurut sebagian laporan.",
-     "Menurut Sekretariat Kabinet, agenda rapat meliputi perkembangan ekonomi nasional, evaluasi persiapan dan rencana kerja pemerintah 2027, kepastian program strategis berjalan, penjagaan momentum pertumbuhan, dan peningkatan kesejahteraan masyarakat. Rapat ini melanjutkan pertemuan ekonomi Senin, 21 Desember 2026, di Hambalang yang mendengarkan laporan Airlangga, Menteri Keuangan Suahasil Nazara, Gubernur Bank Indonesia Destry Damayanti, dan Ketua OJK Friderica Widyasari Dewi. Saat itu Prabowo mengarahkan kebijakan ekonomi 2027 disusun matang, terukur, dan terkoordinasi antarlembaga.",
-     "Target Anggaran Pendapatan dan Belanja Negara 2027 yang telah disepakati pemerintah dan DPR menjadi latar pembahasan. Target tersebut meliputi pertumbuhan ekonomi 6 persen, inflasi 2,5 persen, belanja negara Rp4.106,26 triliun, dan defisit 2,4 persen dari produk domestik bruto. Angka angka itu adalah target APBN 2027, bukan keputusan baru yang diumumkan dari rapat malam Natal. Hingga laporan yang ditelaah diterbitkan, belum ada pengumuman kebijakan baru atau keputusan rinci dari pertemuan tersebut.",
-     "Dampak rapat ini lebih bersifat koordinasi menjelang pelaksanaan anggaran dan program mulai Januari 2027. Pemerintah perlu memastikan belanja sebesar Rp4.106,26 triliun diterjemahkan menjadi program yang berjalan tepat waktu, sementara target pertumbuhan 6 persen dan inflasi 2,5 persen menjadi ukuran kinerja ekonomi tahun depan. Kelanjutannya akan terlihat pada eksekusi program strategis, koordinasi antarlembaga, dan apakah momentum pertumbuhan dapat dijaga tanpa mengabaikan kepentingan masyarakat sebagai prioritas."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-rapat-ekonomi-hambalang-malam-natal.jpg"
    }
   ],
   "Ekonomi": [
+   {
+    "slug": "kpr-kelas-menengah-bunga-6-persen",
+    "title": "KPR Kelas Menengah Bunga 6 Persen, Rumah hingga Rp1 Miliar DP 1 Persen Mulai 2027",
+    "summary": "Rumah hingga Rp1 miliar, DP mulai 1 persen, mulai 2027.",
+    "source": "Investor.id",
+    "sourceUrl": "https://investor.id/business/467562/kpr-subsidi-kelas-menengah-rumah-hingga-rp-1-miliar-dp-mulai-1",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Pemerintah menyiapkan kredit pemilikan rumah bersubsidi bagi masyarakat berpenghasilan tanggung atau kelas menengah mulai Januari 2027. Program itu diumumkan Menteri Koordinator Bidang Perekonomian Airlangga Hartarto seusai rapat dengan Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait di Kantor Kementerian Koordinator Bidang Perekonomian, Jakarta Pusat, Selasa, 29 Desember 2026. Skema ini ditujukan bagi kelompok yang selama ini dinilai belum terjangkau subsidi masyarakat berpenghasilan rendah, tetapi masih kesulitan membeli rumah dengan bunga komersial.",
+     "Syarat penghasilan bersih ditetapkan maksimal Rp20 juta per bulan untuk pemohon lajang dan Rp25 juta per bulan untuk gabungan suami istri. Program terbuka bagi aparatur sipil negara, anggota TNI dan Polri, serta pekerja swasta berpenghasilan tetap. Pelaku usaha mikro, kecil, dan menengah serta wiraswasta yang penghasilannya tidak tetap juga diperbolehkan mengikuti program. Airlangga menegaskan, kelompok berpenghasilan tetap maupun tidak tetap sama sama dapat mengakses skema tersebut sepanjang memenuhi ketentuan yang sedang difinalisasi pemerintah.",
+     "Harga rumah yang dapat dibeli maksimal Rp1 miliar, sedangkan batas pembangunan atau renovasi ditetapkan Rp500 juta. Uang muka minimal hanya 1 persen, sehingga rumah seharga Rp1 miliar dapat dibeli dengan uang muka mulai Rp10 juta. Bunga ditetapkan tetap 6 persen per tahun untuk rumah tapak dan 7 persen untuk rumah susun selama 15 tahun, dengan tenor maksimal 30 tahun. Ketentuan itu berbeda dari KPR masyarakat berpenghasilan rendah yang bunganya 5 persen dengan tenor hingga 40 tahun.",
+     "Pembiayaan program menggunakan skema Fasilitas Likuiditas Pembiayaan Perumahan, dengan porsi pemerintah 70 persen dan perbankan atau PT Sarana Multigriya Finansial sebesar 30 persen. Kebutuhan pendanaan pada 2027 diperkirakan mencapai Rp15,4 triliun, sementara pemerintah juga menanggung pajak pertambahan nilai sebesar 100 persen. Penyaluran antara lain dilakukan melalui Bank Tabungan Negara. Target tahap awal ditetapkan 50.000 debitur, dan pemerintah akan melihat tingkat serapannya sebelum menentukan pengembangan berikutnya.",
+     "Meski diumumkan mulai Januari 2027, program ini belum dapat diajukan masyarakat pada saat pengumuman disampaikan. Regulasi berbentuk Instruksi Presiden masih dalam tahap finalisasi dan ditargetkan rampung dalam lima hari atas permintaan Menteri Perumahan dan Kawasan Permukiman. Karena itu, calon penerima perlu menunggu terbitnya Instruksi Presiden serta kesiapan perbankan penyalur. Apabila berjalan sesuai target, skema bunga tetap dan uang muka ringan ini berpeluang membuka akses rumah pertama bagi kelas menengah, tetapi keberhasilannya akan ditentukan oleh kejelasan syarat, ketersediaan rumah, dan kecepatan penyaluran pada tahap awal."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kpr-kelas-menengah-bunga-6-persen.jpg"
+   },
+   {
+    "slug": "ihsg-anjlok-rupiah-rekor-terlemah",
+    "title": "IHSG Tutup Anjlok 1,03 Persen ke 5.120,60, Rupiah Sentuh Rekor Terlemah Rp18.487",
+    "summary": "IHSG tutup turun 1,03 persen, rupiah sentuh Rp18.487 per dolar.",
+    "source": "KabarBursa",
+    "sourceUrl": "https://www.kabarbursa.com/market-hari-ini/ihsg-anjlok-103-persen-rupiah-cetak-rekor-terlemah",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Indeks Harga Saham Gabungan (IHSG) ditutup anjlok pada perdagangan Selasa, 29 Desember 2026, di level 5.120,60. Indeks acuan Bursa Efek Indonesia itu turun 53,26 poin atau 1,03 persen dari penutupan Senin di 5.173,86, menurut laporan KabarBursa. Tekanan sempat terasa lebih dalam pada sesi pertama, ketika IHSG ditutup di 5.090,45 atau melemah 1,61 persen, dengan level terendah intraday 5.076 dan tertinggi 5.183. Indeks LQ45 juga melemah 1,47 persen ke level 536 pada sesi pertama.",
+     "Pelemahan pasar saham berjalan seiring tekanan pada nilai tukar rupiah. Rupiah spot sempat menyentuh kisaran Rp18.487 hingga Rp18.488 per dolar Amerika Serikat pada perdagangan intraday, level yang disebut sebagai rekor terlemah sepanjang sejarah. Pada penutupan, rupiah berada di sekitar Rp18.464 per dolar AS, melemah tujuh poin atau 0,04 persen dari Rp18.457. Data Refinitiv mencatat penutupan berbeda di Rp18.455, sehingga angka penutupan perlu dibaca menurut penyedia data dan jam pencatatannya.",
+     "Pemicu domestik yang paling banyak disebut analis dan pemberitaan adalah Peraturan Menteri Keuangan Nomor 95 Tahun 2026 tentang penerimaan negara bukan pajak dari hak negara lainnya di sektor energi dan sumber daya mineral. Aturan yang diterbitkan Kementerian Keuangan pada Senin malam itu menargetkan negara memperoleh minimal 60 persen dari total manfaat ekonomi tambang. Dalam penghitungannya, biaya penambangan dibatasi maksimal 50 persen dari pendapatan usaha, ketentuan yang dinilai menekan prospek emiten tambang.",
+     "Dampak aturan tersebut terlihat cepat pada saham energi dan bahan baku. Hingga pukul 09.48 WIB, saham INDY turun 6,79 persen, ADMR melemah 6,34 persen, dan PTBA turun 5,21 persen, menurut data Bareksa. Indeks sektor energi tercatat turun 2,8 persen, sedangkan indeks bahan baku dasar melemah 3,6 persen berdasarkan laporan Reuters. Dari sisi eksternal, indeks dolar AS menguat ke kisaran 106,43 hingga 106,454 dan imbal hasil surat utang pemerintah Amerika Serikat berada di 5,068 persen, sementara imbal hasil surat berharga negara tenor 10 tahun berada di sekitar 8,11 hingga 8,13 persen.",
+     "Pelemahan di Jakarta terasa berbeda dari sejumlah bursa Asia yang justru menguat pada hari yang sama, termasuk Kospi yang naik 1,9 persen ke 5.238,4 menurut KabarBursa. Karena itu, tekanan pada IHSG dan rupiah dinilai cenderung berasal dari faktor lokal, terutama respons pasar terhadap aturan baru sektor tambang. Sepanjang tahun ini, IHSG dilaporkan turun hampir 41 persen dibanding awal tahun dan mengarah pada penurunan tahunan terburuk sejak 2008. Bursa Efek Indonesia tinggal menyisakan satu sesi perdagangan tahun ini pada Rabu, 30 Desember 2026, karena 31 Desember merupakan hari libur bursa, sehingga arah pasar pada sesi terakhir akan menentukan penutup tahun yang berat bagi investor."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-anjlok-rupiah-rekor-terlemah.jpg"
+   },
    {
     "slug": "krl-lrt-jabodebek-rp1-tahun-baru",
     "title": "KRL dan LRT Jabodebek Cuma Rp1 pada 31 Desember-1 Januari, Kereta Terakhir 03.26 WIB",
@@ -436,45 +466,27 @@
      "Penyusutan ini tidak berarti uang tunai para taipan hilang sebesar nilai tersebut, karena yang berubah terutama adalah estimasi nilai aset dan saham yang mereka miliki. Daftar Forbes menjadi potret tekanan pasar modal Indonesia sepanjang 2026 terhadap kekayaan berbasis saham. Nilai pada daftar berikutnya akan sangat bergantung pada pemulihan indeks saham, rupiah, dan harga saham utama mereka pada 2027. Data tersebut berasal dari daftar Forbes yang dirilis 10 Desember 2026 dan dilaporkan ulang sejumlah media pada akhir Desember."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kekayaan-50-taipan-indonesia-susut-forbes.jpg"
-   },
-   {
-    "slug": "perputaran-uang-nataru-rp1265-triliun",
-    "title": "Perputaran Uang Nataru Diproyeksi Rp126,5 Triliun",
-    "summary": "Mobilitas 127,78 juta orang, belanja lebih selektif.",
-    "source": "Investor.id",
-    "sourceUrl": "https://investor.id/macroeconomy/467224/cuaca-ekstrem-bayangi-potensi-perputaran-uang-nataru-rp-1265-triliun",
-    "time": "26 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Perputaran uang selama libur Natal 2026 dan Tahun Baru 2027 diproyeksikan mencapai Rp126,5 triliun. Perkiraan itu disampaikan Wakil Ketua Umum Kamar Dagang dan Industri Indonesia Bidang Otonomi Daerah Sarman Simanjorang pada Jumat, 25 Desember 2026. Angka tersebut merupakan proyeksi berdasarkan perhitungan Kadin, bukan realisasi belanja yang sudah terjadi, sehingga hasil akhirnya masih bergantung pada mobilitas dan pengeluaran masyarakat selama masa libur berlangsung.",
-     "Dasar perhitungan proyeksi itu adalah survei Badan Kebijakan Transportasi Kementerian Perhubungan yang memperkirakan mobilitas masyarakat mencapai 127,78 juta orang, atau sekitar 44,49 persen penduduk Indonesia. Jumlah tersebut setara dengan kira-kira 31,945 juta keluarga dengan asumsi rata-rata empat orang dalam satu keluarga. Dengan basis pergerakan sebesar itu, belanja perjalanan, konsumsi di destinasi, dan kebutuhan perayaan akhir tahun diperkirakan menggerakkan uang dalam jumlah besar di berbagai daerah.",
-     "Sarman menilai realisasi proyeksi tersebut bisa tertahan sejumlah faktor. Cuaca ekstrem dan musim hujan membawa risiko banjir, longsor, dan kemacetan yang dapat membuat warga menunda perjalanan serta lebih berhati-hati berbelanja di destinasi wisata. Jarak libur Nataru yang berdekatan dengan Lebaran 2027 juga dinilai membuat sebagian keluarga menahan pengeluaran. Selain itu, daya beli yang belum sepenuhnya pulih membuat masyarakat lebih selektif dalam membelanjakan uangnya, sehingga tidak semua rencana perjalanan berujung pada belanja besar.",
-     "Sektor yang diperkirakan diuntungkan dari pergerakan libur ini meliputi makanan dan minuman, parcel dan pernak-pernik Natal, fesyen, pusat perbelanjaan, hotel, dan restoran. Transportasi darat, laut, dan udara, pengelola jalan tol, serta SPBU juga diperkirakan ikut menikmati kenaikan permintaan. Di tingkat lokal, UMKM destinasi wisata, pedagang oleh-oleh, dan penjaja kuliner tradisional disebut berpotensi menerima limpahan belanja wisatawan. Pemerintah turut menyiapkan stimulus tarif transportasi Nataru senilai Rp883,4 miliar, antara lain diskon tiket kereta api dan kapal Pelni sebesar 30 persen, penyeberangan ASDP 21 persen, serta tiket pesawat 11 sampai 12 persen.",
-     "Konteks daya beli yang melatarbelakangi kehati-hatian konsumen antara lain inflasi November 2026 sebesar 3,01 persen secara tahunan dengan komponen pangan naik 4,52 persen, menurut laporan Samuel Sekuritas yang dikutip media, serta Indeks Keyakinan Konsumen November 2026 di level 119,7. Apabila mobilitas dan belanja berjalan sesuai proyeksi, konsumsi akhir tahun dapat menopang pertumbuhan pada kuartal penutup. Sebaliknya, bila cuaca memburuk, omzet wisata dan transportasi bisa berada di bawah kapasitas. Angka final perputaran uang baru dapat diketahui setelah realisasi mobilitas dan belanja sesudah libur terdata."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perputaran-uang-nataru-rp1265-triliun.jpg"
-   },
-   {
-    "slug": "ihsg-5189-asing-net-sell-rp106-triliun",
-    "title": "Santa Claus Rally Gagal: Asing Net Sell Rp106,66 Triliun Sepanjang 2026",
-    "summary": "IHSG 5.189, Santa Claus Rally gagal datang.",
-    "source": "Menasional",
-    "sourceUrl": "https://menasional.com/ihsg-santa-claus-rally-2026-ihsg-lesu-santa-claus-rally-2026-bursa/",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Indeks Harga Saham Gabungan atau IHSG menutup pekan singkat menjelang Natal di level 5.189,21, sementara investor asing tercatat melakukan jual bersih atau net sell sebesar Rp106,66 triliun sepanjang 2026. Bursa Efek Indonesia libur pada 24 Desember karena cuti bersama dan 25 Desember karena Natal, sehingga perdagangan terakhir berlangsung Rabu, 23 Desember 2026. Pada hari itu IHSG naik tipis 0,05 persen atau 2,76 poin dari 5.186,45, setelah sempat menyentuh 5.241,21 pada perdagangan intraday.",
-     "Secara mingguan, IHSG pada periode 21 sampai 23 Desember turun 0,04 persen dari posisi 5.191,50 pada Jumat, 18 Desember. Kapitalisasi pasar tercatat Rp8.639 triliun, turun 0,05 persen dari Rp8.643 triliun berdasarkan data BEI yang dipublikasikan pada 24 Desember. Nilai transaksi Rabu sekitar Rp6,81 triliun, sedangkan rata rata harian selama tiga hari perdagangan adalah Rp7,63 triliun. Frekuensi transaksi rata rata turun 14,94 persen menjadi sekitar 897 ribu kali per hari, menunjukkan aktivitas pasar menyusut menjelang akhir tahun.",
-     "Angka jual bersih asing perlu dibaca menurut cakupannya. Nilai Rp106,66 triliun adalah akumulasi semua pasar, meliputi pasar reguler, negosiasi, dan tunai, sejak 2 Januari sampai 23 Desember 2026 berdasarkan data Stockbit yang dikutip Investor.id. Khusus pasar reguler, jual bersih asing mencapai Rp133,1 triliun, yang berarti di luar pasar reguler asing justru mencatat beli bersih sekitar Rp26,5 triliun. Pada 23 Desember sendiri asing mencatat beli bersih tipis Rp31,16 miliar, tetapi sepanjang Desember hingga tanggal itu jual bersihnya sekitar Rp5,98 triliun.",
-     "Saham yang paling banyak dijual asing di pasar reguler antara lain BBCA sebesar Rp32,5 triliun, BMRI Rp18,9 triliun, dan BBRI Rp17,1 triliun. IHSG sepanjang Desember turun 3,80 persen, dan sepanjang 2026 disebut turun hampir 40 persen menurut sejumlah laporan. Harapan Santa Claus Rally, yaitu penguatan musiman pada akhir Desember dan awal Januari yang secara historis sering terjadi, tahun ini dinilai gagal atau sangat terbatas. Tekanan datang dari rupiah di kisaran Rp18.400-an, imbal hasil obligasi pemerintah tenor 10 tahun sekitar 8 persen, serta kajian MSCI mengenai status pasar Indonesia.",
-     "MSCI disebut mengkaji penurunan status Indonesia dari emerging market menjadi standalone, dengan masukan hingga 30 April 2027 dan keputusan final paling lambat 30 Juni 2027 menurut laporan yang beredar. BEI juga memperpanjang batas auto rejection bawah ekuitas hingga 30 Juni 2027. Bursa dibuka lagi Senin, 28 Desember, dan hanya memiliki tiga hari perdagangan sampai Rabu, 30 Desember, sebagai hari perdagangan terakhir 2026. Arah IHSG pada sisa tahun akan ditentukan arus dana asing, nilai tukar, dan sentimen tata kelola pasar."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-5189-asing-net-sell-rp106-triliun.jpg"
    }
   ],
   "Hukum": [
+   {
+    "slug": "penyelundupan-emas-ilegal-bengkayang",
+    "title": "Bareskrim Bongkar Penyelundupan Emas Ilegal Rp2,7 Triliun Bengkayang-Malaysia, Lima Tersangka",
+    "summary": "Sindikat Bengkayang-Malaysia beroperasi sejak akhir 2020.",
+    "source": "One.news",
+    "sourceUrl": "https://one.news/id/nasional/172582/bareskrim-polri-bongkar-penyelundupan-emas-ilegal-rp27-triliun-dari-bengkayang-ke-malaysia",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Direktorat Tindak Pidana Tertentu Bareskrim Polri mengungkap jaringan penyelundupan emas ilegal dari Kabupaten Bengkayang, Kalimantan Barat, ke Malaysia dengan nilai transaksi yang ditaksir mencapai sekitar Rp2,7 triliun. Pengungkapan itu dipaparkan dalam konferensi pers di Gedung Bareskrim Polri, Jakarta, Selasa, 29 Desember 2026, oleh Direktur Tindak Pidana Tertentu Brigadir Jenderal Polisi Bismo Teguh Prakoso. Kasus ini berkaitan dengan dugaan pertambangan tanpa izin dan penyalahgunaan bahan bakar minyak bersubsidi.",
+     "Menurut penyidik, jaringan tersebut diduga telah beroperasi sejak akhir 2020. Pengiriman emas ke Malaysia dilakukan dua hingga empat kali setiap bulan, dengan volume masing masing sekitar lima kilogram. Pola pengiriman yang berulang selama bertahun tahun membuat akumulasi nilai transaksinya membesar hingga ditaksir sekitar Rp2,7 triliun. Pengungkapan perkara ini berawal dari laporan masyarakat mengenai terduga pengendali jaringan berinisial LS, yang kemudian dikembangkan penyidik hingga memetakan peran pihak lain dalam klaster Bengkayang.",
+     "Lima orang ditetapkan sebagai tersangka dalam klaster tersebut. LS diduga menjadi pengendali jaringan sekaligus pemodal alat berat. Tersangka berinisial M diduga berperan sebagai penambang lapangan dan penyetor hasil, sedangkan tersangka lain berinisial M diduga menjadi sopir atau kurir yang membawa emas melintasi perbatasan serta menerima uang hasil penjualan. Tersangka berinisial N diduga menyediakan logistik, peralatan tambang, dan BBM bersubsidi untuk ekskavator. Peran tersangka kelima belum dirinci dalam sumber yang tersedia, sedangkan laporan video menyebut empat orang telah ditangkap dan satu orang masih masuk daftar pencarian orang. Status kelimanya adalah tersangka dan dugaan tersebut belum merupakan vonis pengadilan.",
+     "Dalam konferensi pers yang sama, Bareskrim juga mengungkap dua perkara pertambangan tanpa izin lain. Perkara pertama adalah dugaan pemurnian emas ilegal yang menampung hasil pertambangan tanpa izin di Kota Palangka Raya, Kalimantan Tengah. Perkara kedua adalah dugaan penambangan pasir dan batu tanpa izin yang dinilai merusak lingkungan di Kabupaten Banyuwangi, Jawa Timur. Rangkaian pengungkapan ini menunjukkan penyidikan tidak hanya menyasar jalur penyelundupan lintas negara, tetapi juga mata rantai penampungan, pengolahan, dan pengangkutan hasil tambang ilegal di dalam negeri.",
+     "Para tersangka dijerat ketentuan Undang Undang Mineral dan Batubara mengenai penampungan, pengolahan, pengangkutan, dan penjualan mineral tanpa izin, serta ketentuan mengenai penyalahgunaan pengangkutan dan niaga BBM bersubsidi. Ancaman hukuman yang disebut dalam pemberitaan adalah penjara paling lama lima tahun dan denda puluhan miliar rupiah. Penindakan perdagangan emas ilegal di Bengkayang sebelumnya sempat memicu pembakaran Markas Kepolisian Resor Bengkayang pada 3 Desember 2026, yang menjadi latar ketegangan di wilayah tersebut. Kelanjutan perkara ini akan bergantung pada pengembangan penyidikan, penangkapan tersangka yang masih dicari, dan pembuktian peran masing masing tersangka di pengadilan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/penyelundupan-emas-ilegal-bengkayang.jpg"
+   },
    {
     "slug": "dua-tersangka-korupsi-bandara-dewadaru",
     "title": "Dua Tersangka Korupsi Bandara Dewadaru Karimunjawa: Cair Rp18 Miliar, Progres Cuma 24,07 Persen",
@@ -605,27 +617,28 @@
      "Sumber: SumutOnline, Koran Bogor."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tes-urine-soetta-5-positif.jpg"
-   },
-   {
-    "slug": "kapolresta-jambi-nonaktif-propam-sabu",
-    "title": "Kapolresta Jambi Nonaktif Diperiksa Propam, 18 Personel Terseret Dugaan Tukar Sabu 49,7 Gram",
-    "summary": "18 personel terseret dugaan tukar sabu 49,7 gram.",
-    "source": "Tribratanews Polri",
-    "sourceUrl": "https://tribratanews.polri.go.id/article/propam-polri-periksa-kapolresta-jambi-nonaktif-terkait-dugaan-penukaran-barang-bukti-narkotika",
-    "time": "27 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Jakarta - Divisi Profesi dan Pengamanan (Propam) Polri memeriksa intensif Kapolresta Jambi nonaktif Kombes Pol Ananto Herlambang di Mabes Polri, Sabtu, 26 Desember 2026. Pemeriksaan itu terkait dugaan lemahnya pengawasan dalam kasus penukaran barang bukti sabu oleh oknum personel. Kepala Biro Penerangan Masyarakat Divisi Humas Polri Brigjen Pol Trunoyudo Wisnu Andiko membenarkan pemeriksaan masih berlangsung dan berkaitan dengan tanggung jawab kepemimpinan, pengawasan, dan pengendalian Ananto selaku pimpinan kesatuan wilayah.",
-     "Dengan masuknya Ananto, total 18 personel diperiksa Propam dalam perkara ini. Sebanyak 17 personel Satuan Reserse Narkoba Polresta Jambi lebih dulu diberangkatkan ke Jakarta pada Senin, 21 Desember 2026, termasuk Kepala Satuan Reserse Narkoba Kompol Denny Eko Saputra, wakilnya, kepala urusan pembinaan operasi, penyidik, dan tim operasional. Perkara bermula dari temuan Tim Pengamanan Internal Bidang Propam Polda Jambi atas dugaan ketidaksesuaian barang bukti sabu seberat 49,7 gram hasil sitaan Satresnarkoba. Kepala Bidang Humas Polda Jambi Kombes Pol Erlan Munaji mengonfirmasi 17 anggota itu dibawa ke Mabes Polri untuk diperiksa Divisi Propam.",
-     "Wujud bahan yang diduga dipakai mengganti sabu masih diperselisihkan. Portal resmi Tribratanews Polri menyebut barang bukti diduga ditukar dengan gula batu, sedangkan informasi awal dari kepolisian daerah menyebut tawas, dan sebagian pemberitaan memuat kedua versi tersebut. Erlan Munaji menyatakan belum memastikan kebenaran dugaan penukaran dengan gula batu. Hasil uji laboratorium forensik, kronologi penukaran, dan peran rinci tiap personel juga belum diumumkan. Karena itu seluruh personel yang diperiksa berstatus diperiksa, bukan tersangka, dan penonaktifan Ananto tidak dapat dibaca sebagai bukti pelanggaran.",
-     "Kapolda Jambi Irjen Pol Widodo menonaktifkan Ananto pada Kamis, 24 Desember 2026, dan menunjuk AKBP Slamet Widodo sebagai pelaksana harian Kapolresta Jambi karena situasi libur Natal dan tahun baru membutuhkan pimpinan. Polda Jambi juga menggelar tes urine terhadap 107 personel bidang narkoba pada Rabu, 23 Desember 2026, terdiri atas 76 personel Direktorat Reserse Narkoba Polda Jambi dan 31 personel Satresnarkoba Polresta Jambi. Polri menegaskan tidak ada impunitas bagi anggota yang terbukti melanggar. Hasil pemeriksaan Propam akan menentukan apakah perkara dilimpahkan ke penyidik pidana atau berhenti pada sidang Komisi Kode Etik Polri, sebab sampai Sabtu malam Polri baru mengumumkan pemeriksaan disiplin dan kode etik. Sebagai konteks, Pasal 140 ayat (2) Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika mengancam penyidik Polri yang tidak menjalankan ketentuan pengelolaan barang bukti dengan penjara 1 sampai 10 tahun dan denda Rp100 juta sampai Rp1 miliar.",
-     "Sumber: Tribratanews Polri, Strategi News."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kapolresta-jambi-nonaktif-propam-sabu.jpg"
    }
   ],
   "Entertainment": [
+   {
+    "slug": "danur-film-terlaris-2026",
+    "title": "Danur Pimpin Film Indonesia Terlaris 2026 dengan 3,6 Juta Penonton",
+    "summary": "3,6 juta penonton, Pulang Kampung tembus 10 besar.",
+    "source": "Validnews",
+    "sourceUrl": "https://validnews.id/kultura/2026/12/29/film-musikal-batak-tembus-16-juta-penonton-masuk-10-terlaris-2026-110400430",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Film horor Danur: The Last Chapter menutup tahun 2026 di posisi puncak daftar film Indonesia terlaris. Data platform pemantau box office Cinepoint hingga akhir Desember 2026, yang diberitakan ANTARA pada Selasa, 29 Desember 2026, mencatat film itu telah mengumpulkan 3.619.565 penonton. Angka tersebut menempatkannya di atas sejumlah judul lain yang juga menembus tiga juta penonton sepanjang tahun ini.",
+     "Di peringkat kedua ada 3726 MDPL dengan 3.487.867 penonton, disusul Ghost in the Cell sebanyak 3.376.865 penonton di posisi ketiga. Peringkat keempat ditempati Jangan Buang Ibu dengan 3.356.577 penonton, sedangkan Tunggu Aku Sukses Nanti berada di posisi kelima dengan 3.008.239 penonton. Lima besar ini menunjukkan persaingan ketat di papan atas, dengan selisih antara peringkat pertama dan kelima hanya sekitar enam ratus ribu penonton.",
+     "Posisi berikutnya diisi Alas Roban dengan 2.432.967 penonton dan Sekawan Limo 2: Gunung Klawih dengan 2.125.006 penonton. Di peringkat kedelapan ada Ayah, Ini Arahnya ke Mana, Ya? yang meraih 1.667.159 penonton, diikuti Tumbal Proyek sebanyak 1.655.590 penonton. Peringkat kesepuluh ditempati Pulang Kampung dengan 1.607.518 penonton, angka yang membuatnya masuk kelompok sepuluh film Indonesia terlaris tahun ini.",
+     "Pulang Kampung menjadi salah satu sorotan dalam daftar tersebut karena mengusung drama musikal berlatar tradisi Batak mandok hata. Film produksi Imajinari karya penulis dan sutradara Bene Dion Rajagukguk itu dirilis serentak pada 26 November 2026 dengan klasifikasi semua umur. Memasuki libur Natal dan Tahun Baru, film tersebut disebut masih tayang di 118 layar dengan 413 jadwal pertunjukan harian, sehingga jumlah penontonnya masih berpeluang bertambah.",
+     "Catatan pergerakan angka juga terlihat dari data Popbela yang mencatat penonton Pulang Kampung sebanyak 1.592.210 per 28 Desember 2026, sebelum naik menjadi 1.607.518 pada data berikutnya. Kenaikan dalam waktu singkat itu sejalan dengan keterangan bahwa beberapa judul dalam daftar masih tayang per 28 Desember 2026. Karena itu, urutan peringkat akhir tahun masih dapat berubah mengikuti penambahan penonton pada hari-hari terakhir Desember.",
+     "Sebagai konteks, capaian tahun ini masih berada di bawah rekor penonton film Indonesia sepanjang masa menurut filmindonesia.or.id per 29 Desember 2026. Rekor itu dipegang Agak Laen: Menyala Pantiku! dengan 11.000.866 penonton, disusul Jumbo sebanyak 10.218.708 penonton dan KKN di Desa Penari sebanyak 10.061.033 penonton. Dengan demikian, Danur memimpin perolehan tahun 2026, sementara daftar rekor sepanjang masa tetap dikuasai tiga judul tersebut."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/danur-film-terlaris-2026.jpg"
+   },
    {
     "slug": "bts-jakarta-pesta-ultah-v",
     "title": "Hari Ketiga Konser BTS Jakarta Jadi Pesta Ulang Tahun V, Live di 80 Negara",
@@ -754,27 +767,28 @@
      "Persaingan film Indonesia pada musim liburan belum berhenti di tiga judul tersebut. Film komedi horor Beneran Horor dijadwalkan menyusul tayang pada 31 Desember 2026, menjelang malam Tahun Baru. Hingga berita ini disusun, belum ada angka penonton hari pertama yang dirilis untuk ketiga film yang tayang pada 24 Desember, sehingga belum dapat disimpulkan judul mana yang paling diminati publik. Yang jelas, libur Natal dan Tahun Baru menjadi panggung penting bagi film Indonesia untuk membuktikan daya tariknya di hadapan penonton yang memiliki banyak pilihan hiburan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tiga-film-indonesia-berebut-penonton-natal.jpg"
-   },
-   {
-    "slug": "benefit-vip-bts-jakarta-diprotes-poster-jas-hujan",
-    "title": "Benefit VIP BTS Jakarta Diprotes: Audi Marissa, Hesti, Ummi Quary Kritik Poster dan Jas Hujan",
-    "summary": "Benefit VIP BTS Jakarta diprotes artis.",
-    "source": "Perspektif24",
-    "sourceUrl": "https://perspektif24.com/2026/12/24/audi-marissa-ngamuk-soal-benefit-vip-konser-bts-jakarta/",
-    "time": "24 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Protes terhadap benefit paket VIP konser BTS di Jakarta menguat pada Kamis, 24 Desember 2026, dua hari sebelum konser digelar di Stadion Utama Gelora Bung Karno pada 26, 27, dan 29 Desember 2026. Sejumlah penggemar dan figur publik menilai isi paket VIP di Indonesia tidak sebanding dengan harga dan dengan benefit yang, menurut unggahan penggemar dan artis, diterima penonton di pemberhentian konser lain. Keluhan yang paling sering muncul adalah tidak adanya kamera, serta poster dan jas hujan warna-warni yang dinilai terlalu tipis.",
-     "Aktris Audi Marissa menyampaikan keluhannya melalui Threads pada Kamis, 24 Desember 2026. Ia menyatakan akan membawa jas hujan sendiri ke konser, sebuah pernyataan yang kemudian menyebar luas di media sosial dan dikutip sejumlah media hiburan. Hesti Purwadinata juga ikut mengkritik dengan membandingkan suvenir konser di Singapura, dan menilai mug akan lebih berguna daripada benefit yang diumumkan untuk Jakarta. Kritik serupa sebelumnya disampaikan Yunita Siregar pada 22 Desember 2026.",
-     "Ummi Quary menyampaikan keberatannya melalui Instagram Story dan meminta promotor, yang ia tandai sebagai @ime_indonesia, mempertimbangkan kembali isi benefit sebelum konser dimulai. Permintaan itu menunjukkan protes penggemar tidak berhenti pada keluhan di media sosial, melainkan diarahkan langsung kepada penyelenggara agar ada perbaikan atau penjelasan resmi. Hingga laporan ini disusun dari sumber riset yang tersedia, belum ada keterangan promotor yang tercatat menjawab satu per satu keluhan soal kamera, poster, dan jas hujan tersebut.",
-     "Di sisi lain, Pemerintah Provinsi DKI Jakarta menyiapkan penyambutan skala kota untuk konser tersebut. Gubernur Pramono Anung disebut menyiapkan 12 ikon dan fasilitas dengan lampu ungu secara bertahap pada 10 Desember 2026 sampai 3 Januari 2027. Pemerintah daerah juga memantau cuaca dan menyiapkan kemungkinan operasi modifikasi cuaca bila diperlukan. Persiapan kota yang besar itu membuat sorotan terhadap detail benefit VIP terasa makin kontras di mata sebagian penggemar yang sudah membeli tiket kategori tertinggi.",
-     "Dampak protes ini terasa pada kepercayaan penggemar terhadap penyelenggara konser internasional di Indonesia, terutama soal kesetaraan benefit antarnegara. Penggemar berharap ada kejelasan apakah paket VIP akan ditambah, diganti, atau tetap seperti pengumuman awal. Kelanjutannya akan ditentukan oleh respons promotor dalam waktu dekat, sebelum konser pertama pada 26 Desember 2026. Bila tidak ada perubahan, sebagian penonton diperkirakan tetap membawa perlengkapan sendiri, termasuk jas hujan, seperti yang dinyatakan Audi Marissa."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/benefit-vip-bts-jakarta-diprotes-poster-jas-hujan.jpg"
    }
   ],
   "Teknologi": [
+   {
+    "slug": "internet-seluler-132-mbps-nataru",
+    "title": "Internet Seluler Indonesia Tembus 132 Mbps Saat Nataru, Naik 42 Persen",
+    "summary": "Naik 42 persen dari Natal lalu, kata Komdigi.",
+    "source": "Telko.id",
+    "sourceUrl": "https://telko.id/trend-technology/internet-indonesia-tembus-132-mbps-saat-nataru/",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Rata-rata kecepatan internet seluler nasional tercatat mencapai 132 Mbps selama periode Natal 2026 dan Tahun Baru 2027. Kementerian Komunikasi dan Digital atau Komdigi menyebut angka itu naik sekitar 42 persen, atau bertambah 39 Mbps, dibandingkan periode Natal 2025 yang berada di kisaran 93 Mbps. Kenaikan tersebut disampaikan sebagai hasil pemantauan layanan selama masa libur akhir tahun.",
+     "Menteri Komunikasi dan Digital Meutya Hafid menyampaikan data itu di Kantor Komdigi, Jakarta Pusat, pada Senin, 28 Desember 2026. Ia mengatakan, jika pada Natal tahun 2025 kecepatannya sekitar 93 Mbps, tahun ini mencapai 132 Mbps untuk rata-rata nasional. Pernyataan itu disampaikan ketika Posko Nataru memasuki hari ke-11 beroperasi, setelah pemantauan berkala dilakukan sejak sebelum posko resmi beroperasi pada 18 Desember 2026.",
+     "Selain kecepatan, Komdigi mencatat lebih dari 7.000 aduan masyarakat telah tertangani selama periode pemantauan. Layanan secara umum dinilai stabil, meskipun lonjakan trafik dan gangguan terpantau pada 23 hingga 24 Desember 2026, bertepatan dengan meningkatnya mobilitas dan aktivitas komunikasi masyarakat menjelang Natal. Aduan yang masuk menjadi bagian dari bahan pemantauan posko selama libur panjang.",
+     "Pemantauan Komdigi tidak hanya menyasar jaringan seluler yang dipakai masyarakat. Kementerian juga menjaga keamanan spektrum frekuensi radio untuk sektor strategis seperti penerbangan, maritim, serta pertahanan dan keamanan. Kelancaran platform digital selama periode yang sama terpantau berada di kisaran 80 hingga 90 persen, menurut keterangan yang disampaikan dalam pemantauan Nataru tersebut.",
+     "Meski begitu, angka 132 Mbps perlu dibaca sesuai konteksnya. Catatan Telko.id menyebutkan angka tersebut merupakan hasil pemantauan Komdigi selama periode Nataru, bukan rata-rata kecepatan sepanjang tahun dan bukan pula peringkat independen antaroperator. Dengan kata lain, data ini menggambarkan kondisi jaringan pada masa libur akhir tahun yang dipantau khusus oleh pemerintah, bukan gambaran permanen kualitas internet di semua wilayah dan waktu.",
+     "Pemantauan layanan komunikasi selama libur Natal dan Tahun Baru akan berlanjut hingga Posko Nataru berakhir pada 6 Januari 2027. Selama masa itu, Komdigi tetap mengawasi trafik, gangguan, dan aduan masyarakat, terutama pada puncak pergerakan pergantian tahun dan arus balik. Hasil akhir pemantauan akan menentukan apakah rata-rata kecepatan dan kestabilan layanan dapat dipertahankan sampai posko ditutup."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/internet-seluler-132-mbps-nataru.jpg"
+   },
    {
     "slug": "maybank-singapura-serangan-siber",
     "title": "Maybank Singapura Kena Serangan Siber, 138 Nasabah Kehilangan Rp3,2 Miliar, Layanan Indonesia Aman",
@@ -903,27 +917,27 @@
      "Bagi publik, pesan praktis dari imbauan ini adalah meningkatkan kewaspadaan saat menerima undangan, promosi, atau berkas aplikasi dari sumber yang tidak jelas selama libur Nataru. Mengunduh APK dari tautan sembarangan dan mengeklik tautan mencurigakan dapat membuka celah pencurian data pribadi maupun pengambilalihan akun. Dengan kesiapsiagaan penyelenggara dan kehati-hatian pengguna, pemerintah berharap layanan digital tetap aman dan masyarakat dapat menikmati libur akhir tahun tanpa menjadi korban kejahatan siber."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemkomdigi-bssn-siaga-serangan-siber-nataru.jpg"
-   },
-   {
-    "slug": "asus-adol-smart-ai-doll",
-    "title": "Boneka AI Asus Bisa Menyapa, Dijual 499 Yuan di China",
-    "summary": "Radar penyapa, belum ada rencana Indonesia.",
-    "source": "Gizmochina",
-    "sourceUrl": "https://www.gizmochina.com/2026/12/22/asus-adol-ai-plush-robot-launched-specs-price/",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Asus memasarkan Adol Smart AI Doll, boneka plush meja yang dapat menyapa orang yang mendekat, melalui JD.com di China dengan harga 499 yuan. Media Indonesia mengonversinya menjadi sekitar Rp1,3 juta, sedangkan media teknologi menyebut sekitar 74 dolar AS, dan perbedaan konversi rupiah antarmedia membuat angka rupiah sebaiknya dibaca sebagai kisaran. Produk ditujukan untuk pengguna berusia 16 tahun ke atas. Hingga laporan pada 22 hingga 25 Desember 2026, belum ada pengumuman rilis di luar China dan belum ada rencana Indonesia yang diumumkan, sehingga boneka ini belum dapat disebut akan masuk pasar Indonesia.",
-     "Adol Smart AI Doll berbentuk boneka plush berukuran 143 kali 136 kali 140 milimeter dengan bobot 230 gram, berbahan plush, silikon, dan plastik. Radar di dalamnya mendeteksi kehadiran orang yang mendekat, lalu boneka menyapa otomatis tanpa kata bangun atau tombol. Perangkat juga dapat bergetar dan bersuara, serta memiliki lampu RGB pada mata dan antena. Fitur menyapa duluan itu membedakannya dari boneka elektronik biasa yang menunggu disentuh atau diajak bicara, tetapi kemampuan percakapannya bergantung pada layanan kecerdasan buatan berbasis cloud.",
-     "Menurut laporan Gizmochina, BeritaJejaring, dan UberGizmo, otak cloud perangkat memakai dua model. Model bahasa besar Alibaba Cloud memahami ucapan dan menyusun jawaban, sedangkan AI suara MiniMax mengubah jawaban menjadi audio. Konektivitas yang disebut sebagian sumber meliputi WiFi 2,4 GHz, seluler 4G Cat.1, dan Bluetooth 5.2. Baterai tanamnya berkapasitas 3.200 mAh dengan klaim delapan jam pemakaian aktif dan 48 jam siaga, serta pengisian magnetik. Angka daya tahan itu adalah klaim produk dalam laporan media, bukan hasil pengujian independen yang dirinci dalam riset ini.",
-     "Harga 499 yuan sudah termasuk langganan layanan AI satu tahun untuk percakapan tanpa batas, yang normalnya berharga 199 yuan per tahun atau sekitar 30 dolar AS. Artinya, biaya kepemilikan tidak berhenti pada harga beli. Sesudah tahun pertama, pengguna yang ingin mempertahankan layanan harus membayar langganan tahunan setara sekitar 40 persen harga beli awal. Struktur biaya itu penting bagi calon pembeli karena fungsi utama boneka, yakni percakapan AI, bergantung pada layanan cloud dan langganan, bukan hanya perangkat keras di meja.",
-     "Dampak produk semacam ini adalah bergesernya asisten AI dari layar ponsel ke benda plush yang terasa lebih personal, tetapi juga menimbulkan pertanyaan biaya langganan dan ketergantungan layanan. Analisis media menyebut layanan AI yang berbasis di China membuat adaptasi ke pasar lain tidak sederhana, termasuk soal bahasa dan ekosistem layanan. Kelanjutannya bergantung pada keputusan Asus apakah memperluas penjualan ke negara lain dan menyesuaikan layanannya. Untuk pembaca Indonesia, fakta yang aman saat ini sederhana, Adol Smart AI Doll dijual di China seharga 499 yuan dan belum ada rencana Indonesia yang diumumkan."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/asus-adol-smart-ai-doll.jpg"
    }
   ],
   "Olahraga": [
+   {
+    "slug": "mbappe-ronaldo-globe-soccer-awards",
+    "title": "Mbappe Borong Tiga Gelar Globe Soccer Awards 2026, Ronaldo Terima Trofi 992 Kristal",
+    "summary": "Globe Soccer Awards Dubai, Ronaldo delapan gol ke 1.000.",
+    "source": "Validnews",
+    "sourceUrl": "https://validnews.id/kultura/2026/12/29/ronaldo-terima-helar-the-greatest-di-globe-soccer-awards-2026-130800451",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Kylian Mbappe memborong tiga gelar pada Globe Soccer Awards edisi ke-17 yang digelar di Atlantis The Palm, Dubai, Uni Emirat Arab, Senin malam, 28 Desember 2026. Penyerang Real Madrid itu dinobatkan sebagai Pemain Terbaik Dunia 2026, Penyerang Terbaik Dunia, dan pencetak gol terbanyak LaLiga musim 2025/2026. Malam penghargaan tersebut membagikan lebih dari 20 penghargaan kepada pemain, pelatih, dan klub dari berbagai kompetisi dunia, lalu ramai diberitakan pada Selasa, 29 Desember 2026.",
+     "Untuk gelar pemain terbaik, Mbappe mengalahkan Jude Bellingham, Erling Haaland, Harry Kane, dan Khvicha Kvaratskhelia. Pada kategori penyerang terbaik, ia unggul atas Haaland, Kane, Raphinha, Vinicius Junior, dan Lamine Yamal. Momen yang paling menyita perhatian terjadi ketika trofi pemain terbaik diserahkan langsung oleh Cristiano Ronaldo, sosok yang disebut sebagai idola Mbappe sejak kecil. Pertemuan dua generasi penyerang itu menjadi simbol peralihan sorotan dari bintang yang telah lama mendominasi sepak bola dunia kepada penerusnya.",
+     "Ronaldo sendiri menerima penghargaan khusus The Greatest dan menjadi penerima pertama trofi tersebut. Penghargaan itu diserahkan oleh Laszlo Boloni, pelatih yang memberinya debut tim utama saat masih membela Sporting CP. Trofi The Greatest dihiasi 992 kristal, jumlah yang disesuaikan dengan total gol resmi sepanjang karier Ronaldo. Delapan kristal sisanya dijanjikan akan diberikan apabila penyerang Al-Nassr berusia 41 tahun itu mencapai 1.000 gol, target yang kini tinggal berjarak delapan gol lagi.",
+     "Gol ke-992 Ronaldo dicetak ketika Al-Nassr menang 3-1 atas Al-Ahli pada final Piala Super Arab Saudi, 23 Desember 2026. Dari panggung penghargaan di Dubai, Ronaldo menyebut kondisi bebas cedera sebagai kunci untuk mengejar 1.000 gol. Ia juga menyerukan perdamaian dunia dalam pidatonya. Pernyataan itu menegaskan ambisi pribadinya belum padam, meski usianya telah memasuki 41 tahun dan perjalanan menuju rekor empat digit gol masih membutuhkan konsistensi mencetak gol pada pertandingan resmi berikutnya.",
+     "Sejumlah nama lain turut meraih penghargaan pada malam yang sama. Lamine Yamal dinobatkan sebagai pemain terbaik LaLiga 2025/2026, Alexia Putellas menjadi pemain putri terbaik, dan Paris Saint-Germain terpilih sebagai klub pria terbaik. Luis Enrique meraih gelar pelatih terbaik, Achraf Hakimi menjadi bek terbaik, Vitinha gelandang terbaik, sedangkan Arda Guler menerima Maradona Award untuk gol terbaik. Dengan tiga gelar Mbappe dan trofi khusus Ronaldo, Globe Soccer Awards 2026 menempatkan dua nama terbesar sepak bola modern dalam satu panggung, sekaligus membuka kelanjutan cerita menuju pencapaian 1.000 gol Ronaldo."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/mbappe-ronaldo-globe-soccer-awards.jpg"
+   },
    {
     "slug": "borneo-arema-pekan-17-tuntas",
     "title": "Borneo FC Tekuk Madura United 2-0, Arema Akhiri Empat Kekalahan, Pekan 17 Tuntas",
@@ -1052,27 +1066,28 @@
      "Meski sudah memimpin klasemen sementara, Dewa United belum bisa memastikan gelar juara paruh musim. Persija yang baru bermain malam ini pukul 19.00 WIB dalam laga tandang melawan PSS masih berpeluang merebut kembali posisi puncak, dan rangkaian pertandingan pekan ini masih berjalan sampai 28 Desember. Bagi Java United, kekalahan telak di kandang menjadi pukulan berat yang harus segera dievaluasi Fabio Lefundes, terutama soal ketahanan lini belakang menghadapi tekanan lawan. Dewa United sebaliknya pulang dari Semarang dengan modal kepercayaan diri besar untuk menutup putaran pertama."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dewa-united-bantai-java-united-5-0-denilson-hattrick.jpg"
-   },
-   {
-    "slug": "borneo-fc-bantai-arema-4-0-segiri",
-    "title": "Borneo FC Bantai Arema 4-0, Debut Mauricio Souza Berakhir Pahit",
-    "summary": "Varanda dua gol, debut Souza berakhir pahit.",
-    "source": "ABC News",
-    "sourceUrl": "https://www.abcnews.co.id/borneo-fc-hancurkan-arema-fc",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Borneo FC menutup laga kandang dengan kemenangan telak 4-0 atas Arema FC pada pekan ke-16 Super League 2026/2027 di Stadion Segiri, Samarinda, Kamis, 24 Desember 2026. Pertandingan yang dimulai pukul 15.30 WIB itu berjalan tanpa gol pada babak pertama. Kebuntuan baru pecah setelah turun minum, ketika tuan rumah mencetak empat gol dalam rentang kurang dari setengah jam. Hasil ini menjadi debut pahit bagi Mauricio Souza, yang menjalani laga resmi pertamanya sebagai pelatih Arema FC.",
-     "Rodrigo Varanda membuka keunggulan Borneo FC pada menit ke-60. Gol tersebut sempat dianulir karena dugaan offside, tetapi wasit Muhammad Tri Santoso akhirnya mengesahkannya setelah melakukan pemeriksaan VAR. Keputusan itu mengubah jalannya pertandingan. Enam menit berselang, Marcos Astina menggandakan keunggulan tuan rumah menjadi 2-0 pada menit ke-66. Arema yang berusaha mengejar ketertinggalan justru kembali kebobolan ketika Varanda mencetak gol keduanya pada menit ke-73, membuat Borneo FC unggul tiga gol dan semakin mengendalikan permainan.",
-     "Gol penutup dicetak Hugo Samir pada menit ke-88 menurut data liga, meski sebagian laporan menuliskan menit ke-87. Perbedaan satu menit itu tidak mengubah substansi hasil akhir, yakni kemenangan empat gol tanpa balas untuk Borneo FC. Asgal Habib juga tampil menonjol dengan dua assist yang membantu terciptanya gol tuan rumah. Ledakan empat gol di babak kedua menunjukkan perubahan tempo Borneo FC setelah jeda, berbeda jauh dengan babak pertama yang berakhir 0-0 dan relatif seimbang dari sisi skor.",
-     "Bagi Arema FC, kekalahan ini menjadi awal yang berat bagi era Mauricio Souza. Tim tamu mampu menahan tuan rumah sepanjang babak pertama, tetapi runtuh setelah gol pembuka yang disahkan VAR. Tiga gol berikutnya lahir dalam waktu berdekatan, menandakan Arema kesulitan merespons tekanan dan menjaga organisasi pertahanan. Debut pelatih baru memang tidak selalu menentukan arah musim, namun kekalahan 0-4 memberi pekerjaan rumah besar, terutama dalam hal konsentrasi setelah kebobolan dan efektivitas menyerang ketika tertinggal.",
-     "Kemenangan ini mengangkat Borneo FC ke peringkat kedelapan klasemen dengan 23 poin dari 15 pertandingan. Arema FC tertahan di peringkat ke-13 dengan 18 poin dari 16 laga. Selisih jumlah pertandingan membuat posisi kedua tim masih dapat berubah pada pekan berikutnya, tetapi tiga poin di Segiri memberi Borneo FC modal penting untuk mendekati papan atas. Sebaliknya, Arema harus segera berbenah agar debut Mauricio Souza tidak berlanjut menjadi rangkaian hasil buruk pada pertandingan-pertandingan berikutnya."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/borneo-fc-bantai-arema-4-0-segiri.jpg"
    }
   ],
   "Kesehatan": [
+   {
+    "slug": "pos-kesehatan-tahun-baru",
+    "title": "Kemenkes Siagakan 2.120 Pos Kesehatan dan IGD Jelang Malam Pergantian Tahun",
+    "summary": "Pos aktif hingga 6 Januari 2027, ambulans PSC 119 siaga 24 jam.",
+    "source": "Ketapang Informasi",
+    "sourceUrl": "https://ketapanginformasi.id/2026/12/29/igd-pergantian-tahun-kemenkes-ambulans-119/",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Kementerian Kesehatan menyiagakan 2.120 pos kesehatan di jalur perjalanan menjelang malam pergantian tahun. Pos-pos tersebut aktif sejak 18 Desember 2026 hingga 6 Januari 2027 untuk melayani masyarakat selama libur Natal 2026 dan Tahun Baru 2027. Dari jumlah itu, 86 pos berada di bandara dan 225 pos di pelabuhan, sedangkan sisanya antara lain tersebar di terminal dan tempat peristirahatan di sepanjang jalur perjalanan.",
+     "Kesiapsiagaan itu didukung jaringan fasilitas kesehatan yang lebih besar. Kemenkes menyebut dukungan berasal dari 3.327 rumah sakit, 10.354 puskesmas, 376 Public Safety Center atau PSC 119, 51 Balai Kekarantinaan Kesehatan, dan 11 Pusat Krisis Kesehatan Regional. Dasar kesiapsiagaan tersebut adalah Surat Edaran Menteri Kesehatan Nomor HK.02.01/MENKES/1473/2026 yang ditetapkan pada 4 Desember 2026 dan diumumkan Kemenkes pada 22 Desember 2026.",
+     "Direktur Tata Kelola Pelayanan Kesehatan Primer Kemenkes dr. Elvieda Sariwati menjelaskan pos kesehatan melayani pemeriksaan dasar seperti tekanan darah dan gula darah. Pos juga menyediakan obat kegawatdaruratan, tempat tidur pemeriksaan, serta akses ambulans rujukan bagi warga yang membutuhkan penanganan lanjutan. Layanan dasar itu disiapkan agar keluhan kesehatan selama perjalanan dapat ditangani lebih cepat sebelum dirujuk ke rumah sakit.",
+     "Dari sisi sumber daya manusia, Kemenkes menyiapkan 39.657 Tenaga Cadangan Kesehatan individu, 349 tim Tenaga Cadangan Kesehatan, 636 tenaga Emergency Medical Team, dan 8.562 petugas nonkesehatan. Instalasi gawat darurat rumah sakit vertikal, RSUD, dan puskesmas rawat inap di jalur strategis juga disiagakan dengan dokter spesialis on-call. Sistem rujukan gawat darurat terpadu Sisrute beroperasi 24 jam untuk mengarahkan pasien kritis ke rumah sakit yang memiliki ruang intensif kosong.",
+     "Selama masa Nataru, Kemenkes mengantisipasi delapan gangguan kesehatan, yakni ISPA, flu, diare, keracunan makanan, hipertensi, kelelahan, demam berdarah dengue, dan leptospirosis. Untuk keadaan darurat, warga dapat menghubungi PSC 119 yang beroperasi 24 jam dan terhubung dengan 376 PSC kabupaten dan kota serta 512 ambulans gawat darurat. Kanal lain yang disediakan adalah Halo Kemenkes 1500-567 dan chatbot WhatsApp 0811-1050-0567.",
+     "Upaya pencegahan juga menyasar pengemudi angkutan umum. Sebanyak 31.165 pengemudi bus telah menjalani pemeriksaan kesehatan di 128 terminal di 28 provinsi sebelum bertugas. Perlu dicatat, angka 2.120 pos merupakan data kesiapan yang diumumkan sebelum Natal, bukan jumlah pasien yang sudah dilayani, dan jadwal pos tertentu dapat berbeda sehingga masyarakat disarankan memeriksa keterangan dinas kesehatan setempat."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pos-kesehatan-tahun-baru.jpg"
+   },
    {
     "slug": "bpjs-tanpa-rujukan-berjenjang",
     "title": "Berobat BPJS Tanpa Rujukan Berjenjang Diuji di Empat Daerah Mulai 1 Januari 2027",
@@ -1202,27 +1217,28 @@
      "Koordinasi lintas sektor dan pemerintah daerah dilakukan untuk deteksi dini, pelaporan, komunikasi risiko, dan respons apabila ditemukan suspek baru. Kemenkes juga berkoordinasi dengan Kementerian Haji dan Umrah untuk memantau kesehatan jemaah selama 14 hari setelah kepulangan ke Tanah Air. Kabar bahwa belum ada kasus terkonfirmasi menjadi sinyal baik, tetapi kewaspadaan tidak dicabut. Kelanjutannya, publik menunggu pembaruan data pada minggu berikutnya serta hasil pemantauan jemaah yang baru pulang, yang akan menentukan apakah status nol terkonfirmasi tetap bertahan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kemenkes-103-suspek-mers-2026-tanpa-terkonfirmasi.jpg"
-   },
-   {
-    "slug": "perpres-117-jkn-iuran-bpjs-tak-naik",
-    "title": "Perpres 117/2026 JKN Berlaku, Iuran BPJS Tidak Naik, Kelas Jadi KRIS",
-    "summary": "Kelas 1-3 berubah jadi KRIS A sampai C.",
-    "source": "Investor.id",
-    "sourceUrl": "https://investor.id/finance/467039/tok-iuran-bpjs-kesehatan-tidak-naik",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Pemerintah menerbitkan Peraturan Presiden Nomor 117 Tahun 2026 tentang Jaminan Kesehatan yang berlaku sejak 1 Desember 2026, dan BPJS Kesehatan menegaskan iuran peserta Jaminan Kesehatan Nasional tidak naik. Kepala Humas BPJS Kesehatan Rizzky Anugerah menyampaikan penegasan itu pada Rabu 23 Desember 2026, lalu diberitakan ulang pada 24 hingga 25 Desember. Yang sudah berlaku adalah peraturan presidennya, sedangkan standar kelas rawat inap baru diterapkan bertahap.",
-     "Dalam aturan baru, kelas rawat inap 1, 2, dan 3 disesuaikan menjadi Kelas Rawat Inap Standar atau KRIS A, B, dan C. Iuran peserta mandiri dan Bukan Pekerja tetap, yakni KRIS A yang merupakan bekas kelas 1 sebesar Rp150.000 per orang per bulan, KRIS B bekas kelas 2 sebesar Rp100.000, dan KRIS C bekas kelas 3 sebesar Rp42.000 dengan peserta membayar Rp35.000 serta bantuan pemerintah Rp7.000. Peserta Pekerja Penerima Upah tetap membayar 5 persen gaji atau upah, terdiri dari 4 persen pemberi kerja dan 1 persen pekerja, sedangkan Penerima Bantuan Iuran ditanggung pemerintah. Iuran dibayar paling lambat tanggal 10 tiap bulan.",
-     "Perpres juga mengatur tunggakan ketika peserta berpindah segmen kepesertaan. Pasal 24 disebut menegaskan pindah segmen tidak menghapus tunggakan, sehingga kewajiban lama wajib dilunasi atau diikuti pembayaran bertahap paling lama 12 bulan sejak perubahan status, dengan cicilan maksimal 36 bulan. Selama tunggakan belum selesai, manfaat disebut terbatas pada fasilitas kesehatan tingkat pertama dan rawat jalan fasilitas kesehatan rujukan tingkat lanjutan. Setelah lunas, menurut Rizzky, manfaat penuh kembali tanpa masa tunggu atau denda pelayanan. Bayi yang didaftarkan paling lambat 28 hari sejak lahir dapat langsung memperoleh manfaat sesuai hak setelah iuran dipenuhi, tanpa masa tunggu.",
-     "Manfaat jaminan kesehatan dalam aturan itu mencakup upaya promotif, preventif, kuratif, rehabilitatif, dan paliatif, termasuk diagnostik, kefarmasian, alat kesehatan, dan bahan medis habis pakai. Telekesehatan atau telemedisin dan rehabilitasi medis dasar di fasilitas kesehatan tingkat pertama juga disebut diperkuat. Namun tiga perubahan besar, yaitu KRIS, pembayaran iDRG, dan Rujukan Berbasis Kompetensi Pelayanan, baru dijadwalkan efektif pada Desember 2027 setelah uji coba dan evaluasi. Ketentuan teknis KRIS masih akan menyusul melalui Peraturan Menteri, sehingga KRIS A sampai C belum boleh ditulis sudah berlaku penuh sekarang.",
-     "Dampak kebijakan ini bagi peserta adalah kepastian nominal iuran untuk sementara, tetapi peserta bertunggakan yang berpindah segmen tetap memikul kewajiban lama. Fasilitas kesehatan punya waktu sampai Desember 2027 menyiapkan standar ruang, pembayaran, dan rujukan. Kelanjutan yang perlu dipantau adalah terbitnya aturan teknis KRIS, hasil uji coba iDRG dan rujukan, serta kesiapan fasilitas di daerah. BPJS menegaskan tidak ada kenaikan iuran dalam Perpres 117 Tahun 2026, dan penegasan itu menjadi pegangan peserta sampai ada kebijakan resmi berikutnya."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/perpres-117-jkn-iuran-bpjs-tak-naik.jpg"
    }
   ],
   "Budaya": [
+   {
+    "slug": "hajat-ternate-776",
+    "title": "Ternate Rayakan Hari Jadi ke-776, Festival Kuliner Gratis di Kedaton",
+    "summary": "Tuala Lipa wajib bagi ASN tiap Rabu.",
+    "source": "TopikBerita",
+    "sourceUrl": "https://topikberita.id/2026/12/29/hajat-ke-776-tauhid-ajak-warga-ternate-menjaga-warisan-sejarah-rempah/",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Kota Ternate memperingati Hari Jadi Ternate atau HAJAT ke-776 pada Selasa, 29 Desember 2026, di halaman depan Kedaton Kesultanan Ternate. Peringatan tahun ini mengusung tema Berakar pada Sejarah Rempah, Bergerak Menuju Masa Depan. Tema tersebut menegaskan upaya kota itu menjaga identitas sejarahnya sebagai daerah rempah sambil mendorong pembangunan ke depan.",
+     "Upacara inti dimulai pukul 08.30 WIT dan diawali prosesi adat Cakalele oleh perwakilan empat kampung awal, yaitu Soa Toboleu, Soa Tomahutu, Soa Tubo, dan Soa Tabanga. Rangkaian acara dilanjutkan dengan pembacaan sejarah singkat Ternate serta sambutan Sultan Ternate Hidayatullah Sjah dan Wali Kota M. Tauhid Soleman. Hadir pula Wakil Wali Kota Nasri Abubakar dan Sekretaris Daerah Rizal Marsaoly.",
+     "Dalam sambutannya, Tauhid Soleman menegaskan Ternate harus maju tanpa kehilangan identitas budaya. Warisan cengkih dan pala yang melekat pada sejarah kota dinilai dapat menjadi peluang bagi pariwisata, usaha mikro, kecil, dan menengah, industri kreatif, serta ekonomi digital. Dengan demikian, peringatan hari jadi tidak hanya diarahkan sebagai seremoni, tetapi juga sebagai momentum menggerakkan potensi ekonomi berbasis budaya.",
+     "Salah satu perubahan pada peringatan tahun ini adalah digantinya tradisi tumpeng buah dengan festival atau pesta kuliner gratis di Jalan Djabir Sjah. Sekitar 30 tenda UMKM dan paguyuban disiapkan, termasuk tiga tenda khusus untuk 31 paguyuban Forum Pembauran Kebangsaan. Seluruh organisasi perangkat daerah juga ikut menyediakan hidangan, sehingga warga dapat menikmati kuliner yang disajikan secara gratis di kawasan Kedaton.",
+     "Panitia yang diketuai Fandi Mahmud juga mencanangkan kewajiban pakaian adat Tuala Lipa bagi aparatur sipil negara Pemerintah Kota Ternate setiap hari Rabu. Agenda lain dalam peringatan HAJAT ke-776 meliputi penyerahan simbolis kartu BPJS Ketenagakerjaan kepada warga rentan dan program bantuan sosial. Rangkaian itu memperluas makna perayaan dari upacara adat menjadi kegiatan pelayanan dan perlindungan sosial bagi masyarakat.",
+     "Momentum festival kuliner juga dimanfaatkan untuk mendorong perlindungan produk lokal. Kepala Kantor Wilayah Kementerian Hukum Maluku Utara Topan Sopuan mengajak pelaku UMKM melindungi kekayaan intelektual produk kuliner tradisional. Ajakan tersebut sejalan dengan tema peringatan tahun ini, yakni menjadikan warisan rempah dan budaya Ternate sebagai pijakan menuju masa depan, termasuk melalui penguatan produk kuliner dan ekonomi kreatif daerah."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/hajat-ternate-776.jpg"
+   },
    {
     "slug": "festival-siak-bermadah-ditutup",
     "title": "Festival Siak Bermadah 2026 Ditutup Senin Malam, Seniman Legendaris Melayu Tampil",
@@ -1352,27 +1368,28 @@
      "Kementerian Kebudayaan turut menggelar pemutaran film dokumenter Syekh Yusuf Al-Makassari: In the Blessing of Ceylon berdurasi sekitar 30 menit serta gelar wicara di Indonesia Cultural Centre, Kolombo. Menjelang 75 tahun hubungan diplomatik Indonesia dan Sri Lanka pada 2027, Fadli Zon mengundang Sunil Senevi dan Umaria Sinhawansa, penyanyi Sri Lanka keturunan Indonesia, untuk berkunjung ke Indonesia. Kelanjutan agenda ini adalah penyusunan berkas nominasi bersama tradisi sarung serta tindak lanjut pembangunan patung dan kerja sama museum, yang menunjukkan diplomasi budaya bertumpu pada warisan bersama yang hidup dalam keseharian masyarakat."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sarung-indonesia-sri-lanka-unesco.jpg"
-   },
-   {
-    "slug": "desa-adat-sade-bangkit-rumah-adat",
-    "title": "Desa Adat Sade Bangkit: 67 dari 75 Rumah Adat Berdiri Lagi",
-    "summary": "Wisata dibuka 15 Desember, sisa 2 rumah.",
-    "source": "Raya Times",
-    "sourceUrl": "https://rayatimes.id/nusantara/wajah-baru-desa-adat-sade-usai-revitalisasi-akibat-kebakaran-seperti-apa",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "Desa Adat Sade di Desa Rembitan, Kecamatan Pujut, Kabupaten Lombok Tengah, Nusa Tenggara Barat, bangkit kembali setelah kebakaran besar pada Sabtu 22 Agustus 2026 sekitar pukul 22.14 WITA. Kawasan wisata budaya masyarakat Sasak itu resmi dibuka kembali melalui soft launching pada 15 Desember 2026. Hingga pertengahan Desember, 67 dari 75 rumah adat telah selesai dibangun kembali dan delapan rumah masih dalam penyelesaian, menurut Ketua Satuan Tugas Lalu Moh. Faozal. Progres fisik disebut melampaui 80 persen dan ditargetkan rampung pada akhir Desember 2026.",
-     "Kebakaran Agustus berdampak pada sekitar 167 bangunan, meliputi rumah tinggal, toko kerajinan atau art shop, lumbung, dan fasilitas desa. Laporan awal Dinas Pemadam Kebakaran Lombok Tengah menyebut sekitar 120 kepala keluarga atau 320 jiwa terdampak. Rincian bangunan hangus versi Kilas NTB mencakup 75 rumah adat, delapan berugak, enam sekenam, satu masjid, dua toilet, dan 69 art shop. Rekonstruksi dimulai 3 September 2026 melalui prosesi adat Nyemulaq atau Tanjek Teken, dengan pendampingan teknis Universitas Gadjah Mada dan Universitas Mataram. Pada awal Oktober, baru 40 dari 75 rumah adat terbangun beratap.",
-     "Pembukaan kembali pada 15 Desember dilakukan Gubernur Nusa Tenggara Barat Lalu Muhamad Iqbal bersama Wakil Gubernur Indah Dhamayanti Putri dan Wakil Menteri Perumahan dan Kawasan Permukiman Fahri Hamzah. Iqbal mengatakan yang hilang tidak akan pernah kembali, tetapi spiritnya dikembalikan pada hari itu. Komisi X DPR kemudian berkunjung pada Sabtu 19 Desember, dan Wakil Ketua MY Esti Wijayati serta Lalu Hadrian Irfani menekankan identitas Sasak tidak boleh hilang dalam revitalisasi. Status terbaru Sade adalah kawasan yang sudah dibuka sambil penyelesaian rumah tersisa dikejar.",
-     "Hitungan bantuan Kementerian Kebudayaan diperselisihkan antar-sumber resmi dan tidak dipaksakan menjadi satu angka. Sumber DPR menyebut bantuan pembangunan kembali delapan rumah adat dan 11 lumbung padi, sedangkan keterangan kunjungan Komisi X menyebut sembilan rumah dibantu dan dua rumah tersisa ditargetkan tuntas akhir Desember. Perbedaan delapan berbanding sembilan itu dicatat apa adanya dengan atribusi masing-masing. Dukungan lain yang tercatat meliputi bantuan Kementerian Pariwisata Rp817,5 juta menurut Kilas NTB dan 40 alat tenun menurut Raya Times, peralatan benang dari Bank Indonesia, area UMKM dari BRI, serta 40 unit rumah khusus untuk warga terdampak.",
-     "Wajah baru Sade dilengkapi Museum Adat Sade dengan dukungan PT Amerta Indah Otsuka, yang menyimpan artefak dan memorabilia sisa kebakaran serta gambaran virtual reality Sade sebelum kebakaran. Mitigasi diperkuat lebih dari 100 alat pemadam api ringan, jalur evakuasi, rencana pelapis tahan api, penataan listrik standar PLN, dan pelatihan kebakaran bagi warga. Kendala yang masih dihadapi adalah ketersediaan alang-alang untuk atap rumah adat. Revitalisasi akan diuji oleh keterlibatan tokoh adat, keberlanjutan usaha tenun, dan fungsi mitigasi."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/desa-adat-sade-bangkit-rumah-adat.jpg"
    }
   ],
   "Sains": [
+   {
+    "slug": "brin-gelombang-pantai-selatan",
+    "title": "BRIN Petakan 10 Pantai Selatan Jawa Rawan Gelombang 2,5-3 Meter 30-31 Desember",
+    "summary": "Jeda antargelombang 15-17 detik, laut tampak tenang sesaat.",
+    "source": "Kilas Rakyat",
+    "sourceUrl": "https://www.kilasrakyat.com/gelombang-tinggi-pantai-selatan-jawa",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Badan Riset dan Inovasi Nasional atau BRIN memetakan sepuluh pantai di selatan Jawa dengan kewaspadaan tertinggi terhadap gelombang besar menjelang pergantian tahun. Ocean Climate Research Group pada Pusat Riset Iklim dan Atmosfer BRIN, yang diketuai Prof. Dr-Ing Widodo Setiyo Pranowo, memprakirakan gelombang alun panjang dari Samudra Hindia memuncak pada 30 hingga 31 Desember 2026. Saat pecah di tepi pantai, tinggi gelombang diperkirakan dapat mencapai 2,5 hingga 3 meter, dengan masa paling rawan dimulai dini hari 30 Desember 2026.",
+     "Sepuluh pantai yang masuk kewaspadaan tertinggi adalah Sawarna di Banten, Karangpapak di Garut, Pangandaran, Widarapayung di Cilacap, dan Parangtritis di Bantul. Berikutnya Drini di Gunungkidul, Klayar di Pacitan, Wonogoro di Malang, Papuma di Jember, serta Pulau Merah di Banyuwangi. Kajian BRIN secara keseluruhan mencakup 20 pantai wisata dari Padang hingga Ende untuk periode 24 Desember 2026 sampai 3 Januari 2027.",
+     "Prakiraan itu disusun memakai model gelombang global Copernicus Marine, layanan kelautan Uni Eropa, dengan data yang diunduh pada 25 Desember 2026 lalu diolah dan dianalisis pada 25 hingga 26 Desember 2026. Sekitar sembilan dari sepuluh bagian energi gelombang di selatan Jawa selama liburan diprakirakan berasal dari gelombang alun Samudra Hindia. Artinya, gelombang yang datang bukan semata-mata dipicu angin lokal di sekitar pantai, melainkan kiriman energi dari laut lepas.",
+     "Bahaya gelombang alun juga terletak pada jeda antargelombangnya. Pada 30 hingga 31 Desember, jeda antara dua puncak gelombang diprakirakan mencapai 15 hingga 17 detik, sehingga permukaan laut dapat terlihat tenang sebelum gelombang berikutnya datang. Kondisi sesaat yang tampak aman itu justru berbahaya bagi perenang karena gelombang besar berikutnya dapat tiba setelah jeda yang lebih panjang dari biasanya.",
+     "BRIN memberi contoh bahwa gelombang setinggi 1 meter di lepas pantai dengan jeda 14 detik dapat berkembang menjadi sekitar 1,8 meter saat pecah di tepi pantai. Selain sepuluh pantai utama, Pantai Mandiri Sejati di Lampung, Batu Belig dan Kuta di Bali, serta Semeti di Lombok juga disebut masuk kelas Bahaya hampir sepanjang libur menurut salah satu laporan. Wisatawan di pantai-pantai tersebut diminta lebih berhati-hati selama masa liburan akhir tahun.",
+     "Meski demikian, kajian ini memiliki keterbatasan yang perlu dipahami publik. Model yang dipakai beresolusi sekitar 9 kilometer sehingga palung, karang, dan teluk kecil tidak terpetakan, tingkat bahaya merupakan estimasi teoretis, dan prakiraan dihitung hampir sepekan sebelumnya sehingga waktu serta tinggi gelombang masih bisa bergeser. Widodo menegaskan kajian tersebut adalah hasil kajian ilmiah, bukan peringatan resmi, sehingga wisatawan tetap diimbau memeriksa peringatan gelombang BMKG serta mengikuti arahan penjaga pantai dan bendera larangan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-gelombang-pantai-selatan.jpg"
+   },
    {
     "slug": "el-nino-melemah-la-nina-2027",
     "title": "BMKG: El Nino Sangat Kuat Melemah, 2027 Berpeluang Beralih ke La Nina dan Lebih Basah",
@@ -1502,27 +1519,27 @@
      "Konteks Sumatera Barat menjadi perhatian karena provinsi itu baru melewati banjir dan longsor pada akhir November 2026, sehingga tanah yang jenuh air dapat membuat hujan deras lebih cepat berubah menjadi genangan, banjir bandang, atau longsor. Warga bantaran sungai dan kaki bukit diminta menyiapkan jalur evakuasi sejak Jumat malam. Peringatan ini bukan berarti seluruh wilayah pasti banjir, dan status dapat berubah mengikuti perkembangan bibit siklon, sehingga warga diminta memantau pembaruan resmi BMKG, terutama di tengah mobilitas libur Natal dan Tahun Baru."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-sumbar-awas-hujan-ekstrem-sabtu.jpg"
-   },
-   {
-    "slug": "kecoak-cyborg-undip-osaka-sar",
-    "title": "Kecoak Cyborg Undip-Osaka untuk SAR, Sampul Jurnal Device",
-    "summary": "Akurasi klasifikasi medan 92 persen, prototipe lab.",
-    "source": "Undip",
-    "sourceUrl": "https://dirinovki.undip.ac.id/inovasi-cyborg-insect-undip-dari-riset-internasional-menuju-hilirisasi-teknologi-kebencanaan/",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Peneliti Fakultas Teknik Universitas Diponegoro mengembangkan serangga hibrida robotik atau cyborg insect untuk membantu pencarian dan penyelamatan di celah reruntuhan sempit yang berisiko runtuh susulan. Prototipe itu memadukan gerak alami kecoak Madagaskar berukuran enam sampai tujuh sentimeter dengan mikroelektronik berbasis kecerdasan buatan. Peneliti Undip Mochammad Ariyanto berkolaborasi dengan Profesor Keisuke Morishima dari The University of Osaka, Jepang, berawal dari studi doktoral Ariyanto. Makalah mereka menjadi sampul jurnal Device volume 4 edisi 11 pada 20 November 2026, dan Undip memaparkannya kembali pada Desember 2026.",
-     "Kecoak membawa backpack mini berisi sistem kendali, sensor, dan kamera. Pengenalan medan berbasis AI secara real-time membedakan permukaan datar, tanjakan, turunan, dan lubang agar serangga dapat menavigasi lintasan rintangan menyerupai reruntuhan. Menurut Undip yang dikutip CampusNet, akurasi klasifikasi medan mencapai 92 persen pada evaluasi offline. Angka itu tegas bukan tingkat keberhasilan menemukan korban, bukan pula bukti perangkat sudah siap dipakai dalam operasi penyelamatan sungguhan. Penegasan ini penting agar capaian laboratorium tidak dibaca publik sebagai keberhasilan misi di lapangan.",
-     "Kendali gerak dilakukan dengan dua metode. Metode invasif memakai elektroda pada antena kanan dan kiri untuk memberi stimulasi agar serangga menjauhi arah tertentu. Metode noninvasif memakai cahaya LED ultraviolet yang membuat serangga menghindar ke arah berlawanan. Sensor kamera RGB dan termal disiapkan untuk area gelap atau reruntuhan, sedangkan pengembangan berikutnya mencakup integrasi sensor termal, suara, dan kamera mikro dengan memperhatikan etika hewan. Keunggulan biohibrida yang disebut peneliti adalah metabolisme serangga menopang gerak dan kemampuan memanjat permukaan tidak rata, dengan kebutuhan daya lebih kecil dibanding robot mekanik atau quadrotor kecil.",
-     "Status teknologi ini masih pembuktian konsep di laboratorium dan lintasan rintangan, bukan perangkat operasional. Undip menyebut uji lapangan dan kebutuhan operasional masih menjadi agenda, sementara penjajakan awal dilakukan dengan BNPB dan Basarnas. Direktorat Inovasi dan Kerja Sama Undip mendampingi hilirisasi, perlindungan kekayaan intelektual, serta kolaborasi mahasiswa lintas jenjang dan industri. Ariyanto berharap riset itu berkembang menjadi perangkat operasional yang andal dan mendukung kemandirian teknologi kebencanaan, tetapi harapan tersebut masih harus dibuktikan melalui pengujian lapangan yang aman dan terukur.",
-     "Dampak potensialnya adalah membantu fase kritis pascabencana dengan memasuki celah yang berbahaya bagi personel pencarian dan penyelamatan, sekaligus mengurangi risiko runtuhan susulan bagi manusia. Namun Undip sendiri menegaskan manfaat operasional masih memerlukan pembuktian lapangan, termasuk keandalan kendali, daya tahan, kualitas data sensor, dan etika penggunaan hewan. Kelanjutan riset akan menentukan apakah kecoak cyborg berhenti sebagai sampul jurnal dan prototipe laboratorium, atau benar-benar menjadi alat bantu yang dapat diandalkan BNPB dan Basarnas. Untuk saat ini, sebutan yang tepat adalah prototipe lab, bukan penyelamat korban yang sudah terbukti."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kecoak-cyborg-undip-osaka-sar.jpg"
    }
   ],
   "Bencana": [
+   {
+    "slug": "banjir-longsor-sumbar-71-ribu-jiwa",
+    "title": "Banjir-Longsor Sumbar: 5 Meninggal, 71.681 Jiwa Terdampak di 15 Daerah",
+    "summary": "Lima meninggal, 15 daerah terdampak, tujuh tanggap darurat.",
+    "source": "BeritaNet",
+    "sourceUrl": "https://berita-net.com/2026/12/29/banjir-longsor-di-sumatera-barat-tewaskan-lima-warga/",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Banjir dan tanah longsor yang melanda Sumatera Barat sejak 17 Desember 2026 berdampak pada 71.681 jiwa di 15 kabupaten dan kota. Data Badan Penanggulangan Bencana Daerah Sumatera Barat hingga Senin, 28 Desember 2026, pukul 08.00 WIB mencatat 31.084 kepala keluarga terdampak di 87 kecamatan, 243 nagari, dan 21 kelurahan. Rekap tersebut disampaikan Sekretaris BPBD Sumatera Barat Ilham Wahab dan diberitakan pada Selasa, 29 Desember 2026, ketika sejumlah daerah masih berstatus tanggap darurat.",
+     "Bencana ini menewaskan lima orang dan menyebabkan tujuh orang luka luka. Korban meninggal terdiri atas satu orang yang hanyut di Pesisir Selatan, dua orang di Lima Puluh Kota, satu orang di Sijunjung, dan satu orang di Kabupaten Solok. Sebanyak 390 kepala keluarga atau 1.763 jiwa mengungsi, sedangkan 477 jiwa dilaporkan telah dievakuasi. Kerusakan permukiman juga luas, dengan 15.308 rumah terendam, satu rumah hanyut, dan 202 rumah rusak, termasuk 55 rumah yang dilaporkan rusak berat.",
+     "Tujuh daerah menetapkan status tanggap darurat, yaitu Agam, Dharmasraya, Lima Puluh Kota, Padang Pariaman, Pasaman Barat, Pesisir Selatan, dan Sijunjung. Namun, daftar daerah tanggap darurat berbeda dalam sebagian pemberitaan, karena satu laporan menyebut Kota Padang menggantikan Padang Pariaman, sehingga daftar resmi tetap perlu dicermati. Lima Puluh Kota disebut sebagai salah satu wilayah dengan dampak terparah. Longsor di daerah itu memutus akses jalan antarnagari dan membuat distribusi bantuan kepada warga terdampak menjadi terlambat.",
+     "Dampak besar juga dirasakan di Kabupaten Solok. Banjir pada Minggu, 27 Desember 2026, sekitar pukul 17.00 WIB melanda tiga nagari di Kecamatan Bukit Sundi, Kubung, dan Lembang Jaya. Peristiwa itu berdampak pada 97 kepala keluarga, dengan 40 kepala keluarga masih mengungsi dan 96 rumah terdampak, satu di antaranya rusak berat. Di Lima Puluh Kota, Bupati Safni memaparkan sekitar 26 ribu jiwa terdampak, 1.750 jiwa mengungsi, dan 2.608 rumah terdampak, dengan kerugian sementara Rp171,92 miliar berdasarkan laporan evaluasi 26 Desember 2026.",
+     "Untuk menekan risiko banjir dan longsor susulan, Badan Nasional Penanggulangan Bencana melaksanakan operasi modifikasi cuaca dari Bandara Internasional Minangkabau sejak 26 Desember 2026. Status siaga darurat provinsi berlaku sejak 16 November 2026 hingga 18 Januari 2027 berdasarkan keputusan gubernur. Pemerintah provinsi memberikan pendampingan kepada daerah tanggap darurat, sementara pendataan dampak masih terus berjalan dan angka korban maupun kerusakan dapat berubah. Kelanjutan penanganan akan bergantung pada cuaca, pemulihan akses jalan dan jembatan, serta kecepatan bantuan menjangkau warga yang masih mengungsi."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-longsor-sumbar-71-ribu-jiwa.jpg"
+   },
    {
     "slug": "bmkg-14-provinsi-siaga-hujan",
     "title": "BMKG-BNPB: 14 Provinsi Siaga Hujan Lebat Hari Ini, 29 Desember 2026",
@@ -1652,27 +1669,28 @@
      "Gempa dan tsunami terjadi pada Minggu, 26 Desember 2004, pukul 07.58 WIB, dengan magnitudo 9,1 sampai 9,3 di dasar Samudra Hindia lepas pantai barat Aceh. Korban di Aceh tercatat sekitar 167 ribu orang meninggal dan hilang, bagian terbesar dari total lebih dari 230 ribu korban tsunami Samudra Hindia. Duka tersebut membuka jalan bagi Nota Kesepahaman Helsinki pada 15 Agustus 2005. Peringatan tahun ini menjadi momentum mitigasi, terlebih Aceh masih dalam pemulihan banjir dan longsor akhir 2025, sehingga tema pemulihan dikaitkan dengan mitigasi bencana berkelanjutan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tsunami-aceh-22-tahun-nelayan-dilarang-melaut.jpg"
-   },
-   {
-    "slug": "bnpb-banjir-longsor-lima-provinsi-natal",
-    "title": "BNPB Catat Banjir-Longsor-Cuaca Ekstrem di Lima Provinsi Saat Natal",
-    "summary": "80 rumah terendam Padangsidimpuan saat Natal.",
-    "source": "Jakarta365",
-    "sourceUrl": "https://jakarta365.net/nasional/4783157/bnpb-catat-banjir-hingga-longsor-di-5-provinsi-saat-libur-natal-2026",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Badan Nasional Penanggulangan Bencana mencatat rangkaian banjir, tanah longsor, cuaca ekstrem, pergerakan tanah, dan abrasi di lima provinsi selama libur Natal. Menurut keterangan tertulis Pelaksana Tugas Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB Berton SP Panjaitan pada Jumat 25 Desember 2026, laporan mencakup Sumatera Utara, Jambi, Jawa Barat, Jawa Tengah, dan Maluku Utara. Periode laporan berlangsung Kamis 24 Desember pukul 07.00 WIB hingga Jumat 25 Desember pukul 07.00 WIB.",
-     "Di Sumatera Utara, hujan disertai angin kencang melanda Desa Hutajulu, Kecamatan Parmonangan, Kabupaten Tapanuli Utara, dan merusak ringan satu rumah milik satu keluarga. Provinsi itu masih berstatus Transisi Darurat ke Pemulihan Bencana 2026. Di Padangsidimpuan, luapan Sungai Aek Haloban, Aek Ancimun, dan Aek Salambue merendam sekitar 80 rumah dan berdampak pada sekitar 80 kepala keluarga di Desa Manegen, Goti, dan Manunggang Julu. Akses jalan lintas Trans-Sumatera ikut tergenang, tetapi banjir dilaporkan mulai surut pada pemantauan Kamis.",
-     "Di Kabupaten Batang Hari, Jambi, muka air Sungai Batang Hari di Muara Bulian naik 20 sentimeter dalam 15 jam, dari 248 sentimeter menjadi 268 sentimeter pada Kamis pagi. Genangan dilaporkan di 10 desa dan kelurahan pada Kecamatan Muara Tembesi dan Batin XXIV. Sementara itu di Kabupaten Kuningan, Jawa Barat, longsor terjadi di lima desa pada Kecamatan Cilebak dan Selajambe. BNPB mencatat 22 kepala keluarga atau 52 jiwa terdampak, 497 kepala keluarga atau 1.233 jiwa terancam, dan 10 kepala keluarga atau 21 jiwa dari Desa Bungurberes mengungsi ke rumah kerabat.",
-     "Jawa Tengah menghadapi dua kejadian berbeda. Di Kabupaten Tegal, hujan lebat Rabu 23 Desember sejak pukul 16.00 WIB memicu genangan mulai pukul 17.30 WIB di Desa Kalisapu, Slawi, dan Harjosari Kidul, Adiwerna, merendam sekitar 23 rumah, berdampak pada 23 kepala keluarga, serta merusak atau berdampak pada satu jembatan. Di Wonosobo, pergerakan tanah di Desa Medono berdampak pada 13 kepala keluarga atau 44 jiwa, merusak 13 rumah, empat ruko, empat ruas jalan, dan lahan sekitar 1,5 hektare. Bantuan tercatat 400 kilogram beras, 12 paket sembako, dan perlengkapan tidur, sedangkan tim reaksi cepat melakukan asesmen.",
-     "Di Desa Patlean, Kecamatan Maba Utara, Halmahera Timur, Maluku Utara, abrasi pantai pada Kamis berdampak pada 10 kepala keluarga dan 10 rumah. Talut penahan ombak sepanjang 100 meter dilaporkan rusak berat, ketinggian air laut rata-rata 150 sentimeter, dan gelombang masih tinggi. Risiko libur Natal dan Tahun Baru datang dari hujan, sungai meluap, lereng bergerak, dan gelombang pesisir. BNPB mengimbau masyarakat mewaspadai cuaca ekstrem, banjir, longsor, dan gelombang tinggi selama masa libur, sementara pendataan kerugian di tiap daerah masih berlanjut dan angka yang diumumkan merupakan pendataan sementara."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bnpb-banjir-longsor-lima-provinsi-natal.jpg"
    }
   ],
   "Peristiwa": [
+   {
+    "slug": "gudang-kimia-cikande-terbakar",
+    "title": "Gudang Kimia Nitroselulosa PT ICI Cikande Terbakar Dini Hari, Karyawan Selamat",
+    "summary": "Penyebab dan kerugian masih didata.",
+    "source": "DulurInfo",
+    "sourceUrl": "https://www.dulurinfo.site/2026/12/kebakaran-gudang-pt-ici-cikande-serang.html",
+    "time": "29 Dec 2026",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Kebakaran melanda gudang penyimpanan bahan kimia jenis nitroselulosa milik PT Inti Celluloseutama Indonesia atau PT ICI di Kabupaten Serang, Banten, pada Selasa, 29 Desember 2026 dini hari. Peristiwa itu terjadi sekitar pukul 04.10 WIB di Jalan Raya Cikande-Rangkasbitung Km 0,5, Desa Asem, Kecamatan Cikande. Saat api muncul, aktivitas produksi di perusahaan tersebut masih berlangsung.",
+     "Kapolsek Cikande Kompol Rudika Harto Kanajiri menjelaskan tanda kebakaran muncul di area gudang kimia perusahaan. Polsek Cikande bersama Dinas Pemadam Kebakaran Kabupaten Serang kemudian menangani kebakaran tersebut agar api tidak menjalar ke bangunan pabrik lain. Camat Cikande juga ikut memantau penanganan di lokasi, mengingat gudang yang terbakar berada di kawasan pabrik dan menyimpan bahan kimia.",
+     "Di tengah kejadian pada dini hari itu, keselamatan pekerja menjadi perhatian utama. Herwan dari bagian umum PT ICI memastikan seluruh karyawan selamat. Laporan awal kepolisian juga menyebutkan tidak ada korban jiwa maupun korban luka dalam kebakaran gudang kimia tersebut. Kepastian itu menjadi kabar penting karena api muncul ketika kegiatan produksi masih berjalan dan karyawan berada di lingkungan perusahaan.",
+     "Hingga laporan awal disampaikan, penyebab pasti kebakaran belum diumumkan. Kepolisian masih melakukan penyelidikan untuk memastikan dari mana api berasal dan bagaimana kebakaran di area gudang penyimpanan nitroselulosa itu bermula. Karena itu, dugaan mengenai sumber api belum dapat disimpulkan sebelum hasil pemeriksaan petugas di lapangan selesai dilakukan dan keterangan resmi disampaikan.",
+     "Total kerugian materiil akibat kebakaran juga belum diumumkan dan masih dalam pendataan. Pendataan itu mencakup dampak kebakaran terhadap gudang serta isi penyimpanan bahan kimia di dalamnya. Selama proses tersebut belum rampung, nilai kerugian perusahaan belum dapat dipastikan, begitu pula rincian kerusakan bangunan dan material yang terdampak api pada Selasa dini hari.",
+     "Penanganan kebakaran difokuskan pada upaya mencegah api meluas ke bangunan pabrik lain di sekitar gudang. Polsek Cikande dan Damkar Kabupaten Serang berada di lokasi untuk mengendalikan kebakaran, sementara Camat Cikande memantau perkembangan penanganan. Kelanjutan peristiwa ini bergantung pada hasil penyelidikan penyebab kebakaran dan pendataan kerugian yang masih dilakukan, yang akan menentukan keterangan resmi berikutnya dari kepolisian maupun perusahaan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gudang-kimia-cikande-terbakar.jpg"
+   },
    {
     "slug": "kebakaran-karet-tengsin-40-kk",
     "title": "Kebakaran Karet Tengsin: 40 KK 240 Jiwa Terdampak, 30 Damkar Dikerahkan",
@@ -1802,24 +1820,6 @@
      "Kronologi pasti bagaimana kedua anak sampai di kubangan masih dalam asesmen. Keterangan saksi menurut polisi menyebut kedua anak bermain di pinggir kubangan. Sorotan BPBD mengenai tidak adanya pembatas adalah fakta yang terverifikasi, tetapi kelalaian pengelola belum dapat ditulis sebagai kesimpulan hukum. Peristiwa ini kembali menyoroti keamanan galian proyek di sekitar permukiman pada masa libur sekolah. Hasil pemeriksaan polisi atas lokasi dan pengelola belum diumumkan."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bocah-tewas-kubangan-proyek-pakis-malang.jpg"
-   },
-   {
-    "slug": "balita-tewas-bak-ipal-dapur-mbg-pamekasan",
-    "title": "Balita 3 Tahun Ditemukan Meninggal di Bak IPAL Dapur MBG Pamekasan",
-    "summary": "Keluarga terima musibah, tolak autopsi.",
-    "source": "NoticeNews",
-    "sourceUrl": "https://noticenews.id/balita-3-tahun-di-palengaan-pamekasan-ditemukan-meninggal-di-bak-kontrol-ipal-dapur-mbg/",
-    "time": "25 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Seorang balita berusia tiga tahun ditemukan meninggal dunia di bak kontrol instalasi pengolahan air limbah dapur program Makan Bergizi Gratis di Desa Rek Kerrek, Kecamatan Palengaan, Kabupaten Pamekasan, Jawa Timur, pada Kamis 24 Desember 2026. Korban berinisial MHA adalah warga Kecamatan Palengaan. Kepolisian menyatakan pendataan awal menunjukkan korban diduga tenggelam sendiri di bak penampungan limbah tersebut. Peristiwa ini kemudian dilaporkan luas pada 24 hingga 25 Desember dan menjadi perhatian karena terjadi di fasilitas dapur program publik yang berada di lingkungan permukiman.",
-     "Menurut kronologi awal yang disampaikan polisi, sekitar pukul 12.00 WIB korban pamit kepada ibunya untuk bermain bersama temannya yang berinisial H dan berusia empat tahun. Sekitar pukul 13.30 WIB, H pulang dan memberi tahu orang tuanya bahwa korban berada di bak penampungan limbah. Informasi itulah yang mengantar warga dan petugas ke lokasi. Polisi belum mengumumkan rincian lain mengenai bagaimana korban bisa masuk ke area bak, sehingga urutan kejadian di antara waktu pamit dan waktu ditemukan tidak boleh diisi dengan dugaan yang belum terverifikasi.",
-     "Kepala Seksi Hubungan Masyarakat Polres Pamekasan Ipda Yoni Evan Pratama menyampaikan dugaan awal tersebut kepada media. Polsek Palengaan bersama Satuan Reserse Kriminal dan Unit Identifikasi Polres Pamekasan melakukan olah tempat kejadian perkara serta mengumpulkan keterangan saksi. Langkah itu merupakan pendataan kepolisian atas peristiwa yang menimpa anak di bawah umur, dan keterangan saksi menjadi bagian penting untuk memastikan kronologi sebelum keluarga mengambil keputusan mengenai proses selanjutnya. Hingga laporan ini disusun dari riset yang tersedia, polisi tidak mengumumkan penetapan tersangka dalam perkara tersebut.",
-     "Keluarga korban menerima peristiwa itu sebagai musibah kecelakaan sendiri. Menurut polisi, keluarga menolak visum luar dan autopsi serta menandatangani surat pernyataan tidak menuntut proses hukum. Sikap keluarga itu perlu dihormati dalam pemberitaan, termasuk dengan tidak menyalahkan orang tua, pengelola dapur, atau pihak lain tanpa bukti dan penetapan resmi. Satu judul media menyebut dugaan kelalaian pengamanan, tetapi riset mencatat framing tersebut bukan penetapan tersangka oleh polisi. Karena itu, dugaan kelalaian tidak dapat ditulis sebagai fakta yang sudah terbukti.",
-     "Dampak langsung peristiwa ini adalah sorotan terhadap keamanan fasilitas dapur Makan Bergizi Gratis dan area berisiko di sekitarnya. Polisi mengimbau orang tua meningkatkan pengawasan ketika anak bermain di luar rumah, serta meminta pengelola fasilitas umum dan usaha memastikan bak limbah atau instalasi pengolahan air limbah tertutup dan memiliki pengamanan memadai. Imbauan tersebut bersifat pencegahan agar kejadian serupa tidak terulang, bukan vonis atas penyebab kematian MHA. Kelanjutannya bergantung pada tindak lanjut pengamanan fasilitas oleh pengelola dan pengawasan lingkungan, sementara tidak ada proses hukum atas permintaan keluarga menurut keterangan polisi."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/balita-tewas-bak-ipal-dapur-mbg-pamekasan.jpg"
    }
   ]
  },

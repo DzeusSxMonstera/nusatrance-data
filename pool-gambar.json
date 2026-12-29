@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T08:04:05",
+  "generated": "2026-12-29T10:05:00",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -348,6 +348,12 @@
           "source_slug": "ihsg-rontok-3999-persen-2026",
           "first_used": "2026-12-27",
           "last_used": "2026-12-27"
+        },
+        {
+          "file": "ihsg-anjlok-rupiah-rekor-terlemah.jpg",
+          "source_slug": "ihsg-anjlok-rupiah-rekor-terlemah",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -1152,6 +1158,12 @@
           "source_slug": "banjir-rendam-tujuh-kabupaten-bnpb",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
+        },
+        {
+          "file": "banjir-longsor-sumbar-71-ribu-jiwa.jpg",
+          "source_slug": "banjir-longsor-sumbar-71-ribu-jiwa",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -1732,7 +1744,7 @@
           "file": "danur-film-terlaris-2026.jpg",
           "source_slug": "danur-film-terlaris-2026",
           "first_used": "2026-12-07",
-          "last_used": "2026-12-07"
+          "last_used": "2026-12-29"
         },
         {
           "file": "pulang-kampung-1-juta.jpg",
@@ -2257,6 +2269,12 @@
           "source_slug": "emas-74-kg-sidang-febrie-adriansyah",
           "first_used": "2026-12-22",
           "last_used": "2026-12-22"
+        },
+        {
+          "file": "penyelundupan-emas-ilegal-bengkayang.jpg",
+          "source_slug": "penyelundupan-emas-ilegal-bengkayang",
+          "first_used": "2026-12-29",
+          "last_used": "2026-12-29"
         }
       ]
     },
@@ -16428,6 +16446,46 @@
     "maybank-singapura-serangan-siber": {
       "file": "maybank-singapura-serangan-siber.jpg",
       "title": "Maybank Singapura Kena Serangan Siber, 138 Nasabah Kehilangan Rp3,2 Miliar, Layanan Indonesia Aman",
+      "first_used": "2026-12-29"
+    },
+    "ihsg-anjlok-rupiah-rekor-terlemah": {
+      "file": "ihsg-anjlok-rupiah-rekor-terlemah.jpg",
+      "title": "IHSG Tutup Anjlok 1,03 Persen ke 5.120,60, Rupiah Sentuh Rekor Terlemah Rp18.487",
+      "first_used": "2026-12-29"
+    },
+    "penyelundupan-emas-ilegal-bengkayang": {
+      "file": "penyelundupan-emas-ilegal-bengkayang.jpg",
+      "title": "Bareskrim Bongkar Penyelundupan Emas Ilegal Rp2,7 Triliun Bengkayang-Malaysia, Lima Tersangka",
+      "first_used": "2026-12-29"
+    },
+    "mbappe-ronaldo-globe-soccer-awards": {
+      "file": "mbappe-ronaldo-globe-soccer-awards.jpg",
+      "title": "Mbappe Borong Tiga Gelar Globe Soccer Awards 2026, Ronaldo Terima Trofi 992 Kristal",
+      "first_used": "2026-12-29"
+    },
+    "kpr-kelas-menengah-bunga-6-persen": {
+      "file": "kpr-kelas-menengah-bunga-6-persen.jpg",
+      "title": "KPR Kelas Menengah Bunga 6 Persen, Rumah hingga Rp1 Miliar DP 1 Persen Mulai 2027",
+      "first_used": "2026-12-29"
+    },
+    "prabowo-sekolah-rakyat-tual": {
+      "file": "prabowo-sekolah-rakyat-tual.jpg",
+      "title": "Prabowo Resmikan Sekolah Rakyat Kampus Tual, Janjikan Armada Kapal Ikan Pertama RI",
+      "first_used": "2026-12-29"
+    },
+    "banjir-longsor-sumbar-71-ribu-jiwa": {
+      "file": "banjir-longsor-sumbar-71-ribu-jiwa.jpg",
+      "title": "Banjir-Longsor Sumbar: 5 Meninggal, 71.681 Jiwa Terdampak di 15 Daerah",
+      "first_used": "2026-12-29"
+    },
+    "danur-film-terlaris-2026": {
+      "file": "danur-film-terlaris-2026.jpg",
+      "title": "Danur Pimpin Film Indonesia Terlaris 2026 dengan 3,6 Juta Penonton",
+      "first_used": "2026-12-29"
+    },
+    "internet-seluler-132-mbps-nataru": {
+      "file": "internet-seluler-132-mbps-nataru.jpg",
+      "title": "Internet Seluler Indonesia Tembus 132 Mbps Saat Nataru, Naik 42 Persen",
       "first_used": "2026-12-29"
     }
   }
