@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:46:52",
+  "generated": "2026-12-29T23:54:32",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12128,6 +12128,32 @@
         {
           "file": "dinding-top-targets-ambrosia-kantor-penipuan-telepon-tersembunyi-gta-6.jpg",
           "source_slug": "dinding-top-targets-ambrosia-kantor-penipuan-telepon-tersembunyi-gta-6",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
+        }
+      ]
+    },
+    "surat diri sendiri masa depan": {
+      "aliases": [
+        "surat diri sendiri masa depan"
+      ],
+      "images": [
+        {
+          "file": "cara-menulis-surat-untuk-diri-sendiri-di-masa-depan.jpg",
+          "source_slug": "cara-menulis-surat-untuk-diri-sendiri-di-masa-depan",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
+        }
+      ]
+    },
+    "menyimpan bumbu dapur awet wangi": {
+      "aliases": [
+        "menyimpan bumbu dapur awet wangi"
+      ],
+      "images": [
+        {
+          "file": "cara-menyimpan-bumbu-dapur-supaya-awet-dan-wangi.jpg",
+          "source_slug": "cara-menyimpan-bumbu-dapur-supaya-awet-dan-wangi",
           "first_used": "2026-12-30",
           "last_used": "2026-12-30"
         }
