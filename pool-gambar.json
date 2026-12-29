@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T16:02:05",
+  "generated": "2026-12-29T20:44:20",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12097,6 +12097,19 @@
         {
           "file": "img/pool/mengundurkan-diri-setelah-lulus-cpns-sanksi-dua-tahun-anggaran-dan-satu-pengecualiannya.jpg",
           "source_slug": "mengundurkan-diri-setelah-lulus-cpns-sanksi-dua-tahun-anggaran-dan-satu-pengecualiannya",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
+        }
+      ]
+    },
+    "GTA 6 Ambrosia": {
+      "aliases": [
+        "gta 6 ambrosia"
+      ],
+      "images": [
+        {
+          "file": "dinding-top-targets-ambrosia-kantor-penipuan-telepon-tersembunyi-gta-6.jpg",
+          "source_slug": "dinding-top-targets-ambrosia-kantor-penipuan-telepon-tersembunyi-gta-6",
           "first_used": "2026-12-30",
           "last_used": "2026-12-30"
         }
