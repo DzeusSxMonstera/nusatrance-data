@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:44:20",
+  "generated": "2026-12-29T21:46:52",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -717,6 +717,12 @@
           "source_slug": "bts-jakarta-pesta-ultah-v",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
+        },
+        {
+          "file": "bts-ditutup-gbk-80-negara.jpg",
+          "source_slug": "bts-ditutup-gbk-80-negara",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
         }
       ]
     },
@@ -1345,6 +1351,12 @@
           "source_slug": "bmkg-14-provinsi-siaga-hujan",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
+        },
+        {
+          "file": "maluku-awas-hujan-ekstrem.jpg",
+          "source_slug": "maluku-awas-hujan-ekstrem",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
         }
       ]
     },
@@ -2098,7 +2110,7 @@
           "file": "oppo-20261121.jpg",
           "source_slug": "oppo-find-x10-resmi-indonesia",
           "first_used": "2026-11-21",
-          "last_used": "2026-12-29"
+          "last_used": "2026-12-30"
         }
       ]
     },
@@ -2402,6 +2414,12 @@
           "source_slug": "kunstkring-gedung-kosong-saat-kebakaran",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "kebakaran-karet-tengsin-75-bangunan.jpg",
+          "source_slug": "kebakaran-karet-tengsin-75-bangunan",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
         }
       ]
     },
@@ -5513,7 +5531,7 @@
           "file": "semeru-erupsi-awan-panas-5-km.jpg",
           "source_slug": "semeru-erupsi-awan-panas-5-km",
           "first_used": "2026-12-27",
-          "last_used": "2026-12-29"
+          "last_used": "2026-12-30"
         }
       ]
     },
@@ -16526,6 +16544,46 @@
       "file": "internet-seluler-132-mbps-nataru.jpg",
       "title": "Internet Seluler Indonesia Tembus 132 Mbps Saat Nataru, Naik 42 Persen",
       "first_used": "2026-12-29"
+    },
+    "bts-ditutup-gbk-80-negara": {
+      "file": "bts-ditutup-gbk-80-negara.jpg",
+      "title": "Konser BTS Ditutup di GBK, Disiarkan Langsung ke 80 Negara",
+      "first_used": "2026-12-30"
+    },
+    "harta-pejabat-naik-37-miliar-kpk": {
+      "file": "harta-pejabat-naik-37-miliar-kpk.jpg",
+      "title": "Harta Pejabat Naik Rp37 Miliar, KPK Dalami 27 LHKPN dan Bantah Ada Menko",
+      "first_used": "2026-12-30"
+    },
+    "cabai-rawit-108-ribu-beras-naik": {
+      "file": "cabai-rawit-108-ribu-beras-naik.jpg",
+      "title": "Cabai Rawit Tembus Rp108 Ribu per Kg, Beras Ikut Naik Jelang Tahun Baru",
+      "first_used": "2026-12-30"
+    },
+    "ransomware-dukcapil-25-daerah": {
+      "file": "ransomware-dukcapil-25-daerah.jpg",
+      "title": "Ransomware Dukcapil: 489 dari 514 Daerah Pulih, 25 Masih Pemulihan",
+      "first_used": "2026-12-30"
+    },
+    "prabowo-komunikasi-pemerintah-kurang": {
+      "file": "prabowo-komunikasi-pemerintah-kurang.jpg",
+      "title": "Prabowo Akui Komunikasi Pemerintah Kurang karena Sibuk Bekerja",
+      "first_used": "2026-12-30"
+    },
+    "maluku-awas-hujan-ekstrem": {
+      "file": "maluku-awas-hujan-ekstrem.jpg",
+      "title": "BMKG: Maluku Awas Hujan Ekstrem Hari Ini, 17 Wilayah Siaga",
+      "first_used": "2026-12-30"
+    },
+    "gigitan-ular-135-ribu": {
+      "file": "gigitan-ular-135-ribu.jpg",
+      "title": "Gigitan Ular Diperkirakan 135 Ribu Setahun, yang Tercatat Cuma 10 Ribu",
+      "first_used": "2026-12-30"
+    },
+    "kebakaran-karet-tengsin-75-bangunan": {
+      "file": "kebakaran-karet-tengsin-75-bangunan.jpg",
+      "title": "Kebakaran Karet Tengsin Hanguskan 75 Bangunan, 350 Warga Mengungsi",
+      "first_used": "2026-12-30"
     }
   }
 }
