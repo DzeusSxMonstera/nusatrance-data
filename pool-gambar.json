@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:47:07",
+  "generated": "2026-12-30T21:45:33",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -354,6 +354,12 @@
           "source_slug": "ihsg-anjlok-rupiah-rekor-terlemah",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
+        },
+        {
+          "file": "ihsg-tutup-2026-anjlok-40-persen.jpg",
+          "source_slug": "ihsg-tutup-2026-anjlok-40-persen",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -812,6 +818,12 @@
           "source_slug": "dota2-indonesia-juara-dunia-wec-2026",
           "first_used": "2026-12-20",
           "last_used": "2026-12-20"
+        },
+        {
+          "file": "timnas-tc-bali-25-pemain.jpg",
+          "source_slug": "timnas-tc-bali-25-pemain",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -1356,7 +1368,7 @@
           "file": "maluku-awas-hujan-ekstrem.jpg",
           "source_slug": "maluku-awas-hujan-ekstrem",
           "first_used": "2026-12-30",
-          "last_used": "2026-12-30"
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -2426,6 +2438,12 @@
           "source_slug": "kebakaran-karet-tengsin-75-bangunan",
           "first_used": "2026-12-30",
           "last_used": "2026-12-30"
+        },
+        {
+          "file": "kebakaran-pasar-beas-cianjur-santunan.jpg",
+          "source_slug": "kebakaran-pasar-beas-cianjur-santunan",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -5543,7 +5561,7 @@
           "file": "semeru-erupsi-awan-panas-5-km.jpg",
           "source_slug": "semeru-erupsi-awan-panas-5-km",
           "first_used": "2026-12-27",
-          "last_used": "2026-12-30"
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -16727,6 +16745,46 @@
       "file": "ginting-rian-pamit-pelatnas-pbsi.jpg",
       "title": "Ginting dan Rian Ardianto Resmi Pamit Pelatnas PBSI",
       "first_used": "2026-12-30"
+    },
+    "kbri-havana-siaga-1-41-wni-aman": {
+      "file": "kbri-havana-siaga-1-41-wni-aman.jpg",
+      "title": "KBRI Havana Siaga 1, 41 WNI Aman Usai Serangan AS ke Kuba, 2 Minta Dipulangkan",
+      "first_used": "2026-12-31"
+    },
+    "ihsg-tutup-2026-anjlok-40-persen": {
+      "file": "ihsg-tutup-2026-anjlok-40-persen.jpg",
+      "title": "IHSG Tutup 2026 di 5.151,49, Anjlok 40,4 Persen Sepanjang Tahun",
+      "first_used": "2026-12-31"
+    },
+    "awas-hujan-ekstrem-malam-tahun-baru": {
+      "file": "awas-hujan-ekstrem-malam-tahun-baru.jpg",
+      "title": "Malam Tahun Baru: Aceh, Jawa Timur, Maluku Status Awas Hujan Ekstrem",
+      "first_used": "2026-12-31"
+    },
+    "live-viewing-bts-bioskop-924-miliar": {
+      "file": "live-viewing-bts-bioskop-924-miliar.jpg",
+      "title": "Live Viewing BTS di Bioskop Raup Estimasi Rp9,24 Miliar, 20.320 Tiket Terjual",
+      "first_used": "2026-12-31"
+    },
+    "timnas-tc-bali-25-pemain": {
+      "file": "timnas-tc-bali-25-pemain.jpg",
+      "title": "Timnas Indonesia TC di Bali Awal Januari 2027, Herdman Siapkan 25 Pemain",
+      "first_used": "2026-12-31"
+    },
+    "super-flu-h3n2-188-kasus": {
+      "file": "super-flu-h3n2-188-kasus.jpg",
+      "title": "Super Flu H3N2 Subklade K 188 Kasus di 20 Provinsi, Dominan H1N1",
+      "first_used": "2026-12-31"
+    },
+    "kebakaran-pasar-beas-cianjur-santunan": {
+      "file": "kebakaran-pasar-beas-cianjur-santunan.jpg",
+      "title": "53 Bangunan Hangus di Pasar Beas Cianjur, Santunan Rp10 Juta per KK",
+      "first_used": "2026-12-31"
+    },
+    "346-tersangka-tambang-ilegal": {
+      "file": "346-tersangka-tambang-ilegal.jpg",
+      "title": "Polri Tetapkan 346 Tersangka Tambang Ilegal, 177 Ekskavator Disita",
+      "first_used": "2026-12-31"
     }
   }
 }
