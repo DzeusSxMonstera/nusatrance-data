@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T08:04:12",
+  "generated": "2026-12-30T10:02:06",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1952,6 +1952,12 @@
           "source_slug": "dua-gempa-m53-mentawai-talaud-malam-natal",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
+        },
+        {
+          "file": "gempa-situbondo-terasa-denpasar.jpg",
+          "source_slug": "gempa-situbondo-terasa-denpasar",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
         }
       ]
     },
@@ -16648,6 +16654,46 @@
     "kebakaran-karet-tengsin-75-bangunan": {
       "file": "kebakaran-karet-tengsin-75-bangunan.jpg",
       "title": "Kebakaran Karet Tengsin Hanguskan 75 Bangunan, 350 Warga Mengungsi",
+      "first_used": "2026-12-30"
+    },
+    "rupiah-18501-terlemah-sepanjang-masa": {
+      "file": "rupiah-18501-terlemah-sepanjang-masa.jpg",
+      "title": "Rupiah Sentuh Rp18.501 per Dolar AS, Terlemah Sepanjang Masa",
+      "first_used": "2026-12-30"
+    },
+    "21-tersangka-pasar-modal-dssa-minna-padi": {
+      "file": "21-tersangka-pasar-modal-dssa-minna-padi.jpg",
+      "title": "Bareskrim Umumkan 21 Tersangka Pasar Modal, Manipulasi DSSA Rp10,6 Triliun",
+      "first_used": "2026-12-30"
+    },
+    "pertalite-12000-belum-diputuskan": {
+      "file": "pertalite-12000-belum-diputuskan.jpg",
+      "title": "Pertalite Rp12.000 Belum Diputuskan, Dibahas Setelah Tahun Baru",
+      "first_used": "2026-12-30"
+    },
+    "penipuan-tiket-bts-266-korban": {
+      "file": "penipuan-tiket-bts-266-korban.jpg",
+      "title": "Korban Penipuan Tiket BTS Naik Jadi 266 Orang, Kerugian Rp3,7 Miliar",
+      "first_used": "2026-12-30"
+    },
+    "kmp-rishel-kandas-lampung-selatan": {
+      "file": "kmp-rishel-kandas-lampung-selatan.jpg",
+      "title": "KMP Rishel Kandas di Lampung Selatan, 327 Orang Selamat",
+      "first_used": "2026-12-30"
+    },
+    "kempang-terbalik-sungai-kuantan": {
+      "file": "kempang-terbalik-sungai-kuantan.jpg",
+      "title": "Kempang Terbalik di Sungai Kuantan, 12 Selamat dan 9 Masih Dicari",
+      "first_used": "2026-12-30"
+    },
+    "gempa-situbondo-terasa-denpasar": {
+      "file": "gempa-situbondo-terasa-denpasar.jpg",
+      "title": "Gempa Magnitudo 4,7 Guncang Laut Situbondo, Terasa hingga Denpasar",
+      "first_used": "2026-12-30"
+    },
+    "ginting-rian-pamit-pelatnas-pbsi": {
+      "file": "ginting-rian-pamit-pelatnas-pbsi.jpg",
+      "title": "Ginting dan Rian Ardianto Resmi Pamit Pelatnas PBSI",
       "first_used": "2026-12-30"
     }
   }
