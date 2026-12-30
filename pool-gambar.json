@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T10:02:06",
+  "generated": "2026-12-30T15:13:08",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12199,6 +12199,19 @@
         {
           "file": "/home/hatch/workspace/nusatrance-data/img/pool/nilai-skd-sama-persis-siapa-yang-lolos-ke-skb-urutan-tkp-tiu-twk.jpg",
           "source_slug": "nilai-skd-sama-persis-siapa-yang-lolos-ke-skb-urutan-tkp-tiu-twk",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
+        }
+      ]
+    },
+    "bus kota vice city trimet": {
+      "aliases": [
+        "bus kota vice city trimet"
+      ],
+      "images": [
+        {
+          "file": "img/pool/stiker-trimet-asli-bus-whiffler-gta-6-nomor-telepon-portland.jpg",
+          "source_slug": "stiker-trimet-asli-bus-whiffler-gta-6-nomor-telepon-portland",
           "first_used": "2026-12-30",
           "last_used": "2026-12-30"
         }
