@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:54:32",
+  "generated": "2026-12-30T00:02:43",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12154,6 +12154,19 @@
         {
           "file": "cara-menyimpan-bumbu-dapur-supaya-awet-dan-wangi.jpg",
           "source_slug": "cara-menyimpan-bumbu-dapur-supaya-awet-dan-wangi",
+          "first_used": "2026-12-30",
+          "last_used": "2026-12-30"
+        }
+      ]
+    },
+    "belajar kelompok CPNS": {
+      "aliases": [
+        "belajar kelompok cpns"
+      ],
+      "images": [
+        {
+          "file": "belajar-kelompok-untuk-cpns-kapan-membantu-kapan-mengganggu.jpg",
+          "source_slug": "belajar-kelompok-untuk-cpns-kapan-membantu-kapan-mengganggu",
           "first_used": "2026-12-30",
           "last_used": "2026-12-30"
         }
