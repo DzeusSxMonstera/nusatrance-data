@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:45:33",
+  "generated": "2026-12-30T23:54:56",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12249,6 +12249,32 @@
         {
           "file": "img/pool/batas-usia-cpns-18-sampai-35-tahun-enam-jabatan-boleh-sampai-40-tahun.jpg",
           "source_slug": "batas-usia-cpns-18-sampai-35-tahun-enam-jabatan-boleh-sampai-40-tahun",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
+        }
+      ]
+    },
+    "membaca puisi makna terasa": {
+      "aliases": [
+        "membaca puisi makna terasa"
+      ],
+      "images": [
+        {
+          "file": "cara-membaca-puisi-supaya-maknanya-terasa.jpg",
+          "source_slug": "cara-membaca-puisi-supaya-maknanya-terasa",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
+        }
+      ]
+    },
+    "kaldu ayam rumahan dari nol": {
+      "aliases": [
+        "kaldu ayam rumahan dari nol"
+      ],
+      "images": [
+        {
+          "file": "cara-membuat-kaldu-ayam-rumahan-dari-nol.jpg",
+          "source_slug": "cara-membuat-kaldu-ayam-rumahan-dari-nol",
           "first_used": "2026-12-31",
           "last_used": "2026-12-31"
         }
