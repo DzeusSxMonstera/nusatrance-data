@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:54:56",
+  "generated": "2026-12-31T00:05:34",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12275,6 +12275,19 @@
         {
           "file": "cara-membuat-kaldu-ayam-rumahan-dari-nol.jpg",
           "source_slug": "cara-membuat-kaldu-ayam-rumahan-dari-nol",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
+        }
+      ]
+    },
+    "cum-laude-cpns": {
+      "aliases": [
+        "cum-laude-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/formasi-cum-laude-cpns-predikat-dengan-pujian-saja-tidak-cukup-akreditasi-saat-lulus-ikut-menentukan.jpg",
+          "source_slug": "formasi-cum-laude-cpns-predikat-dengan-pujian-saja-tidak-cukup-akreditasi-saat-lulus-ikut-menentukan",
           "first_used": "2026-12-31",
           "last_used": "2026-12-31"
         }
