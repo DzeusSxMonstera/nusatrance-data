@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:41:03",
+  "generated": "2026-12-31T23:54:50",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12389,6 +12389,32 @@
         {
           "file": "img/pool/kalender-gta-6-2027-new-york-januari-take-two-februari-bafta-april-online-pc-tanpa-tanggal.jpg",
           "source_slug": "kalender-gta-6-2027-new-york-januari-take-two-februari-bafta-april-online-pc-tanpa-tanggal",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
+        }
+      ]
+    },
+    "memahami persen contoh sehari hari": {
+      "aliases": [
+        "memahami persen contoh sehari hari"
+      ],
+      "images": [
+        {
+          "file": "memahami-persen-lewat-contoh-sehari-hari.jpg",
+          "source_slug": "memahami-persen-lewat-contoh-sehari-hari",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
+        }
+      ]
+    },
+    "merebus telur matang sempurna mudah dikupas": {
+      "aliases": [
+        "merebus telur matang sempurna mudah dikupas"
+      ],
+      "images": [
+        {
+          "file": "cara-merebus-telur-supaya-matang-sempurna-dan-mudah-dikupas.jpg",
+          "source_slug": "cara-merebus-telur-supaya-matang-sempurna-dan-mudah-dikupas",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
         }
