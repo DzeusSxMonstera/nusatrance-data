@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T21:45:33",
- "total": 1147,
+ "generated": "2026-12-31T10:02:35",
+ "total": 1159,
  "days": [
   {
    "date": "2026-12-31",
@@ -206,6 +206,235 @@
         "Bagi warga Solo dan pengunjung dari luar kota, malam tahun baru ini menawarkan pilihan hiburan budaya di sepanjang koridor utama kota. Wayang orang, reog, barongsai, dan tari tradisi memberi warna lokal yang berbeda dari perayaan yang hanya berpusat pada musik dan kembang api. Kelanjutan yang perlu ditunggu adalah daftar resmi final titik panggung, pengaturan lalu lintas rinci, dan laporan pelaksanaan pada malam acara. Sampai ada pembaruan resmi, pegangan yang tersedia adalah penutupan Slamet Riyadi dan Jenderal Sudirman pukul 21.00 sampai 00.30 WIB, kembang api di Balai Kota dan Balekambang, serta catatan perbedaan 14 dan 13 titik panggung."
        ],
        "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/solo-14-panggung-tahun-baru.jpg"
+      }
+     ]
+    },
+    {
+     "label": "Malam",
+     "items": [
+      {
+       "slug": "gempa-trenggalek-m64-13-rumah-rusak",
+       "title": "Gempa Magnitudo 6,4 Guncang Tenggara Trenggalek, 13 Rumah Rusak",
+       "summary": "13 rumah rusak, terasa hingga Bali-Lombok.",
+       "category": "Bencana",
+       "source": "BMKG",
+       "sourceUrl": "https://www.bmkg.go.id/siaran-pers/english-gempa-bumi-tektonik-m68-di-selatan-jawa-trenggalek-jawa-timur-tidak-berpotensi-tsunami",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Gempa bumi tektonik bermagnitudo 6,4 mengguncang wilayah tenggara Trenggalek, Jawa Timur, pada Kamis, 31 Desember 2026, pukul 09.16.57 WIB. Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG memutakhirkan parameter gempa tersebut dari laporan awal bermagnitudo 6,8 dengan kedalaman 10 kilometer menjadi magnitudo 6,4 dengan kedalaman 71 kilometer. Episenter hasil pemutakhiran berada pada koordinat 9,74 derajat Lintang Selatan dan 111,73 derajat Bujur Timur, atau di laut sekitar 183 kilometer tenggara Trenggalek. BMKG menyebut gempa ini tergolong gempa menengah intraslab dengan mekanisme thrust fault, dan menegaskan gempa tersebut tidak berpotensi tsunami.",
+        "Guncangan dirasakan cukup luas di Jawa Timur, Jawa Tengah, Daerah Istimewa Yogyakarta, Bali, Nusa Tenggara Barat, hingga Nusa Tenggara Timur. Intensitas IV MMI dilaporkan di Trenggalek, Tulungagung, Malang, Madiun, Jember, Pacitan, dan Nganjuk. Sementara itu, intensitas III MMI dirasakan di Denpasar, Kuta, Badung, Gianyar, Karangasem, Waingapu, Bantul, Sleman, Mataram, dan Lombok Barat. Badan Nasional Penanggulangan Bencana atau BNPB mencatat guncangan kuat berlangsung sekitar lima sampai delapan detik di Trenggalek. Hingga pukul 09.35 WIB, BMKG belum mencatat adanya gempa susulan.",
+        "Dampak kerusakan mulai terdata tidak lama setelah gempa. Badan Penanggulangan Bencana Daerah Jawa Timur hingga pukul 10.25 WIB mencatat 13 rumah rusak, terdiri atas 12 rumah rusak ringan dan satu rumah rusak sedang, serta enam fasilitas umum terdampak. Kerusakan tersebar di Ponorogo, Tulungagung, Trenggalek, Lumajang, dan Blitar, dengan jumlah terbanyak di Ponorogo sebanyak delapan rumah rusak ringan. BNPB hingga pukul 10.07 WIB juga melaporkan genting dan plafon Kantor Desa Cakul di Dongko serta Balai Desa Gading di Tugu rontok, dan plafon Kapanewon Tepus di Gunungkidul ambruk.",
+        "Data BPBD Trenggalek hingga pukul 11.00 WIB mencatat 11 bangunan rusak di wilayah Dongko, Tugu, Kampak, dan Watulimo. Perbedaan angka antarinstansi menunjukkan pendataan di lapangan masih berjalan dan dapat berubah mengikuti laporan terbaru dari daerah terdampak. Hingga laporan BNPB dan BPBD tersebut disampaikan, belum ada laporan korban jiwa akibat gempa ini. Masyarakat di wilayah yang merasakan guncangan diminta tetap tenang, memeriksa kondisi bangunan tempat tinggal, dan mengikuti informasi resmi BMKG serta pemerintah daerah, terutama bila muncul gempa susulan atau ditemukan kerusakan yang membahayakan keselamatan."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-trenggalek-m64-13-rumah-rusak.jpg"
+      },
+      {
+       "slug": "korupsi-mbg-1052-triliun-penuntutan",
+       "title": "Korupsi MBG Rp10,52 Triliun Masuk Penuntutan, Eks Kepala BGN Segera Disidang",
+       "summary": "6 tersangka segera disidang awal Januari 2027.",
+       "category": "Hukum",
+       "source": "NusaVoice",
+       "sourceUrl": "https://nusavoice.com/korupsi-mbg-rp1052-triliun/",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Perkara dugaan korupsi tata kelola Program Makan Bergizi Gratis atau MBG memasuki tahap penuntutan. Kejaksaan Agung menyampaikan berkas enam tersangka dalam klaster tata kelola MBG telah rampung dan akan dilimpahkan ke Pengadilan Tindak Pidana Korupsi Jakarta pada awal Januari 2027. Kepala Pusat Penerangan Hukum Kejaksaan Agung, Anang Supriatna, menyampaikan perkembangan tersebut pada 29 Desember 2026. Pelimpahan tidak dilakukan segera karena jadwal persidangan di Pengadilan Tipikor Jakarta disebut padat. Dengan tahap ini, mantan Kepala Badan Gizi Nasional atau BGN Dadan Hindayana dan para tersangka lain disebut segera menghadapi persidangan, meski status mereka tetap tersangka dan belum divonis bersalah.",
+        "Enam tersangka dalam klaster tersebut adalah mantan Kepala BGN Dadan Hindayana, mantan Wakil Kepala BGN Sony Sonjaya dan Lodewyk Pusung, serta Lalu Muhammad Iwan, Glory Harimas Sihombing, dan Asep Yusuf Somantri. Berkas para tersangka disebut telah diserahkan kepada penuntut sejak 29 September 2026. Kejaksaan Agung menyebut kerugian negara dalam perkara ini sekitar Rp10,52 triliun berdasarkan penghitungan Badan Pengawasan Keuangan dan Pembangunan atau BPKP. Angka tersebut merupakan perhitungan penyidik dan BPKP yang masih akan diuji dalam persidangan, sehingga publik perlu menunggu pembuktian di pengadilan sebelum menarik kesimpulan akhir mengenai besaran kerugian dan tanggung jawab masing-masing tersangka.",
+        "Sejumlah pengadaan menjadi sorotan dalam penyidikan. Angka kerugian disebut termasuk dugaan korupsi pengadaan motor listrik sebesar Rp863,85 miliar. Item lain yang disorot antara lain 21.801 unit motor listrik senilai sekitar Rp1 triliun, 32.000 pasang sepatu, serta 5.400 unit televisi 75 inci. Rincian tersebut menunjukkan penyidikan tidak hanya menyasar keputusan kebijakan, tetapi juga pengadaan barang pendukung program. Kejaksaan Agung menegaskan perkara ini berkaitan dengan era kepemimpinan BGN sebelumnya, bukan kepemimpinan BGN saat ini. Penegasan itu penting agar program yang sedang berjalan tidak disamakan begitu saja dengan dugaan penyimpangan pada periode sebelumnya.",
+        "Perkembangan perkara MBG menjadi perhatian publik karena program ini menyangkut layanan gizi berskala nasional dan penggunaan anggaran negara yang sangat besar. Pelimpahan berkas ke pengadilan akan membuka ruang pembuktian terbuka mengenai alur pengadaan, pihak yang diduga menerima keuntungan, serta dasar penghitungan kerugian negara. Para tersangka berhak membela diri dan menyampaikan keterangan di persidangan. Hingga putusan pengadilan berkekuatan hukum tetap, asas praduga tak bersalah tetap berlaku. Masyarakat kini menunggu jadwal sidang perdana di Pengadilan Tipikor Jakarta pada awal Januari 2027 serta dakwaan resmi penuntut umum yang akan menguraikan peran masing-masing tersangka."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/korupsi-mbg-1052-triliun-penuntutan.jpg"
+      },
+      {
+       "slug": "subsidi-energi-850-900-triliun",
+       "title": "Subsidi Energi 2026 Bengkak ke Rp850-900 Triliun, Harga BBM Bersubsidi Dikaji",
+       "summary": "Hampir dua kali pagu, harga BBM dikaji.",
+       "category": "Ekonomi",
+       "source": "Investor.id",
+       "sourceUrl": "https://investor.id/business/467701/soal-harga-bbm-bersubsidi-bahlil-tunggu-tidak-lama-lagi-akan-diumumkan",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Realisasi subsidi dan kompensasi energi sepanjang 2026 diperkirakan membengkak jauh melampaui pagu Anggaran Pendapatan dan Belanja Negara. Menteri Energi dan Sumber Daya Mineral Bahlil Lahadalia menyampaikan di Kantor Kementerian ESDM pada Rabu, 30 Desember 2026, bahwa realisasi subsidi dan kompensasi energi 2026 telah berada di atas Rp800 triliun. Perkiraan akhir tahun disebut berada pada kisaran Rp850 triliun sampai Rp900 triliun. Angka tersebut hampir dua kali pagu APBN 2026 yang berada pada kisaran Rp450 triliun sampai Rp470 triliun. Bahlil menyebut pengumuman mengenai kajian harga bahan bakar minyak bersubsidi akan disampaikan tidak lama lagi.",
+        "Menurut Bahlil, pembengkakan beban subsidi dan kompensasi energi dipicu ketegangan geopolitik di Timur Tengah sejak akhir Februari 2026 yang mengerek harga minyak dunia. Kenaikan harga minyak global membuat selisih antara harga keekonomian energi dan harga jual yang ditanggung negara semakin lebar, sehingga kebutuhan subsidi dan kompensasi ikut membesar. Dalam kondisi seperti itu, pemerintah menghadapi pilihan sulit antara menjaga harga energi tetap terjangkau bagi masyarakat dan menahan tekanan terhadap keuangan negara. Angka final realisasi 2026 masih dihitung, sehingga kisaran Rp850 triliun sampai Rp900 triliun merupakan proyeksi yang disampaikan Bahlil, bukan angka tutup buku yang sudah final.",
+        "Kementerian ESDM kini mengkaji harga BBM bersubsidi untuk 2027 dengan menimbang daya beli masyarakat dan ketahanan fiskal. Kajian tersebut belum menghasilkan kepastian apakah harga BBM bersubsidi akan berubah pada Januari 2027. Pemerintah belum mengumumkan keputusan resmi mengenai besaran penyesuaian, waktu penerapan, maupun jenis BBM yang terdampak. Karena itu, masyarakat diminta tidak menyimpulkan adanya kenaikan harga tertentu sebelum pengumuman resmi disampaikan. Pernyataan Bahlil bahwa pengumuman akan dilakukan tidak lama lagi membuat pelaku usaha dan rumah tangga menunggu kepastian, sebab perubahan harga BBM bersubsidi dapat memengaruhi biaya transportasi dan harga kebutuhan pokok.",
+        "Besarnya beban subsidi energi menunjukkan tekanan eksternal terhadap APBN masih kuat memasuki 2027. Pemerintah perlu menjelaskan dasar perhitungan subsidi dan kompensasi, langkah efisiensi yang disiapkan, serta perlindungan bagi kelompok masyarakat yang paling rentan apabila penyesuaian harga dilakukan. Di sisi lain, menahan harga tanpa perhitungan fiskal yang cukup juga berisiko memperlebar defisit dan mengurangi ruang belanja untuk layanan publik lain. Keputusan mengenai BBM bersubsidi karena itu bukan sekadar soal harga di pompa bensin, melainkan soal keseimbangan antara daya beli, inflasi, dan keberlanjutan keuangan negara pada tahun mendatang."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/subsidi-energi-850-900-triliun.jpg"
+      },
+      {
+       "slug": "wali-tengah-malam-bundaran-hi",
+       "title": "Wali Tampil Tepat Tengah Malam, Denny Caknan Panaskan Bundaran HI",
+       "summary": "Denny Caknan panaskan Bundaran HI 23.02 WIB.",
+       "category": "Entertainment",
+       "source": "VoiceMagz",
+       "sourceUrl": "https://www.voicemagz.com/wali-band-tampil-tepat-tengah-malam-denny-caknan-panaskan-panggung-tahun-baru-2027-di-bundaran-hi/",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Panggung pesta rakyat malam pergantian tahun di Bundaran Hotel Indonesia, Jakarta, disiapkan dengan rangkaian penampilan musisi hingga melewati tengah malam. Acara gratis yang digelar Pemerintah Provinsi DKI Jakarta pada Kamis, 31 Desember 2026, itu menempatkan grup band Wali sebagai penampil tepat pada momen pergantian tahun. Berdasarkan rundown yang beredar, Wali dijadwalkan tampil pukul 00.00 sampai 00.48 WIB. Sebelumnya, Denny Caknan dijadwalkan memanaskan panggung pukul 23.02 sampai 23.38 WIB, lalu hitung mundur menuju 2027 dilakukan pukul 23.55 WIB. Rangkaian ini menjadikan Bundaran HI salah satu pusat perayaan Tahun Baru 2027 di ibu kota.",
+        "Penampilan malam hari diawali sejumlah pengisi acara sejak sore. Rundown dimulai pukul 15.40 WIB dengan penampilan Skarbu, Seroja Band, dan Halfband. Pada malam hari, Wika Salim dijadwalkan tampil pukul 21.55 sampai 22.40 WIB. Setelah itu, doa bersama lintas agama digelar pukul 22.50 WIB sebelum panggung kembali diisi hiburan menuju hitung mundur. Penampil lain yang tercantum dalam rangkaian acara antara lain INDAHKUS, Pasming Based, Moluccan Soul, Club Dangdut Racun, Heritage Band, Rara Sudirman, dan Bella Queen. Acara dipandu antara lain oleh Okky Lukman dan Indra Bekti sebagai pembawa acara.",
+        "Bagi warga yang tidak datang langsung ke Bundaran HI, sebagian rangkaian acara dapat disaksikan melalui siaran langsung televisi. Trans TV dijadwalkan menyiarkan acara pukul 23.00 sampai 00.30 WIB, mencakup penampilan Denny Caknan, hitung mundur, dan awal penampilan Wali. Jadwal tersebut membuat momen pergantian tahun di Bundaran HI dapat diikuti dari rumah tanpa harus berada di tengah kerumunan. Meski begitu, warga yang berencana datang tetap perlu memperhatikan rekayasa lalu lintas dan kepadatan di sekitar kawasan Sudirman dan Thamrin, karena Bundaran HI menjadi titik kumpul utama perayaan malam tahun baru di Jakarta.",
+        "Susunan acara yang memadukan hiburan, doa bersama lintas agama, dan hitung mundur menunjukkan perayaan tahun baru di Bundaran HI dirancang sebagai pesta rakyat terbuka. Kehadiran musisi dari berbagai genre, mulai dangdut, pop, hingga band, memberi pilihan hiburan bagi warga dengan selera berbeda. Wali yang tampil tepat tengah malam menjadi penanda utama pergantian tahun, sementara Denny Caknan mengisi jam terakhir 2026. Dengan rundown yang padat sejak sore hingga dini hari, Bundaran HI kembali menjadi panggung bersama warga Jakarta untuk menutup 2026 dan menyambut 2027."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wali-tengah-malam-bundaran-hi.jpg"
+      },
+      {
+       "slug": "sajam-gbla-pssi-waswas-fifa",
+       "title": "Oknum Bobotoh Bawa Sajam dan Miras ke GBLA, PSSI Khawatir Sanksi FIFA",
+       "summary": "Oknum Bobotoh bawa sajam dan miras.",
+       "category": "Olahraga",
+       "source": "RCTI+",
+       "sourceUrl": "https://www.rctiplus.com/news/detail/olahraga/5548513/oknum-bobotoh-bawa-sajam-dan-miras-ke-gbla--timnas-indonesia-bisa-kena-dampak",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Persatuan Sepak Bola Seluruh Indonesia atau PSSI menyampaikan keprihatinan setelah ditemukan senjata tajam dan minuman keras yang diduga dibawa oknum suporter ke Stadion Gelora Bandung Lautan Api atau GBLA. Temuan itu terjadi saat pertandingan Persib melawan PSIM Yogyakarta yang berakhir imbang tanpa gol pada Minggu, 27 Desember 2026. Sekretaris Jenderal PSSI Yunus Nusi menyampaikan penyesalan tersebut di Jakarta pada Rabu, 30 Desember 2026, sebagaimana dilaporkan RCTI Plus dan Football5Star. PSSI menegaskan persoalan ini menyangkut oknum suporter, bukan seluruh Bobotoh, sehingga penilaian terhadap kejadian tersebut perlu membedakan tindakan perorangan dari kelompok suporter secara keseluruhan.",
+        "Menurut Yunus Nusi, Ketua Umum PSSI Erick Thohir juga memberikan perhatian terhadap temuan senjata tajam dan minuman keras di stadion. Perhatian itu muncul karena insiden di arena pertandingan tidak hanya berkaitan dengan ketertiban pada satu laga, tetapi juga dapat berlanjut menjadi proses disiplin. PSSI saat ini menunggu sidang Komite Disiplin yang dijadwalkan berlangsung pada Kamis, 31 Desember 2026. Hingga pernyataan Yunus disampaikan, belum ada keputusan Komite Disiplin mengenai sanksi, dan belum ada pula keputusan dari FIFA terkait peristiwa tersebut.",
+        "Kekhawatiran terbesar PSSI, menurut Yunus, bukan semata kemungkinan sanksi terhadap Persib sebagai tuan rumah pertandingan. PSSI menilai dampak yang lebih luas juga perlu diantisipasi, termasuk kemungkinan larangan atau banned dari FIFA yang dapat mengganggu Timnas Indonesia di level internasional. Kekhawatiran itu disampaikan sebagai risiko yang sedang diwaspadai federasi, bukan sebagai keputusan yang sudah dijatuhkan. Karena itu, hasil sidang Komite Disiplin menjadi tahap penting untuk mengetahui penilaian resmi dan langkah lanjutan setelah temuan di GBLA.",
+        "Peristiwa ini menempatkan keamanan stadion kembali menjadi sorotan menjelang pergantian tahun. Senjata tajam dan minuman keras merupakan benda yang tidak seharusnya berada di area pertandingan karena dapat membahayakan penonton, pemain, ofisial, dan petugas. Namun, laporan yang tersedia belum merinci jumlah barang yang ditemukan, identitas oknum yang membawanya, maupun tindak lanjut terhadap orang yang bersangkutan. Rincian tersebut belum dapat disimpulkan sebelum ada keterangan resmi lebih lanjut dari pihak berwenang atau hasil proses disiplin yang diumumkan.",
+        "PSSI berharap proses yang berjalan dapat memberikan kepastian tanpa menimbulkan dampak yang merugikan sepak bola Indonesia secara lebih luas. Untuk sementara, publik menunggu sidang Komite Disiplin pada 31 Desember 2026 dan keterangan resmi berikutnya. Selama belum ada putusan, dugaan mengenai bentuk sanksi terhadap Persib maupun kemungkinan sanksi FIFA masih sebatas kekhawatiran yang disampaikan PSSI. Federasi menekankan bahwa yang menjadi perhatian adalah ulah oknum, sementara keputusan akhir tetap bergantung pada mekanisme disiplin yang berlaku."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sajam-gbla-pssi-waswas-fifa.jpg"
+      },
+      {
+       "slug": "kilang-lpg-cilamaya-terbakar",
+       "title": "Kilang LPG Cilamaya Karawang Terbakar, Pertamina Tegaskan Bukan Asetnya",
+       "summary": "Padam 12.56 WIB, tak ada korban jiwa.",
+       "category": "Peristiwa",
+       "source": "Radar Karawang",
+       "sourceUrl": "https://radarkarawang.id/kilang-lpg-cilamaya-karawang-terbakar-suara-ledakan-terdengar/",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Kebakaran terjadi di kilang atau plant LPG Cilamaya, Karawang, pada Kamis, 31 Desember 2026, sekitar pukul 11.15 WIB. Api dan asap hitam pekat dilaporkan membumbung dari instalasi pipa di fasilitas tersebut pada siang hari. Sejumlah warga juga melaporkan suara ledakan yang terdengar hingga kawasan Muara, menurut laporan Radar Karawang. Peristiwa itu sempat menarik perhatian masyarakat sekitar karena asap terlihat jelas, sementara penyebab pasti kebakaran belum diumumkan secara resmi oleh pihak berwenang hingga laporan awal diterbitkan.",
+        "Api dilaporkan berhasil dipadamkan sekitar pukul 12.56 WIB, menurut Newsare. Dalam penanganan kebakaran, tiga unit mobil pemadam kebakaran dikerahkan ke lokasi. Polisi memastikan tidak ada korban jiwa dalam peristiwa tersebut. Keterangan awal polisi menyebut kebakaran diduga berkaitan dengan kebocoran pipa penampung, tetapi dugaan itu masih bersifat awal dan belum menjadi kesimpulan resmi mengenai penyebab kebakaran. Nilai kerugian materiil juga belum diumumkan, sehingga besarnya kerusakan pada instalasi belum dapat dipastikan dari laporan yang tersedia.",
+        "Pertamina Patra Niaga menegaskan fasilitas yang terbakar bukan aset perusahaan dan bukan wilayah operasional Pertamina Subholding Downstream. Penegasan itu disampaikan VP Corporate Communication Pertamina Patra Niaga, Kitty Andhora, sebagaimana dilaporkan Transjabar. Pertamina juga menyatakan pasokan LPG tetap normal dan terjaga setelah kejadian di Cilamaya. Dengan demikian, menurut keterangan perusahaan, kebakaran pada fasilitas tersebut tidak mengganggu pasokan LPG yang menjadi tanggung jawab Pertamina, meskipun penyebab dan dampak kerusakan di lokasi masih menunggu penjelasan resmi.",
+        "Fasilitas LPG Cilamaya diketahui beroperasi sejak Oktober 2026. Latar peresmian fasilitas itu mencatat nilai investasi sekitar 36,93 juta dolar Amerika Serikat dengan kapasitas sekitar 160 ton per hari. Usia operasional yang masih tergolong baru membuat kebakaran ini menjadi perhatian, terutama karena api muncul pada instalasi pipa dan disertai laporan suara ledakan dari warga. Meski begitu, laporan awal belum menjelaskan bagian pipa yang diduga bocor, urutan kejadian sebelum api membesar, maupun hasil pemeriksaan teknis di lokasi.",
+        "Hingga kini, kepastian mengenai penyebab kebakaran masih menunggu hasil penyelidikan dan keterangan resmi lanjutan. Dugaan kebocoran pipa penampung yang disampaikan polisi perlu dibedakan dari kesimpulan akhir, karena pemeriksaan di lapangan dapat mengubah penilaian awal. Hal yang sudah dipastikan dari laporan awal adalah tidak ada korban jiwa, api padam sekitar pukul 12.56 WIB, dan Pertamina menyatakan pasokan LPG tetap normal. Perkembangan berikutnya akan menentukan apakah ada temuan keselamatan, tanggung jawab pengelola, serta langkah perbaikan pada fasilitas tersebut."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kilang-lpg-cilamaya-terbakar.jpg"
+      },
+      {
+       "slug": "dukcapil-pulih-514-daerah-ransomware",
+       "title": "Layanan Dukcapil Pulih di 514 Daerah Usai Ransomware, Forensik Masih Jalan",
+       "summary": "Usai ransomware, forensik BSSN masih jalan.",
+       "category": "Teknologi",
+       "source": "ABC News ID",
+       "sourceUrl": "https://www.abcnews.co.id/dukcapil-pulihkan-489-daerah-ransomware",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Layanan administrasi kependudukan dan pencatatan sipil atau Dukcapil dilaporkan pulih di 514 kabupaten dan kota setelah serangan ransomware yang terdeteksi pada Kamis malam, 24 Desember 2026. Serangan itu menyasar server lama Dinas Dukcapil kabupaten dan kota serta server pendukung pusat data. Pemulihan dilakukan bertahap selama beberapa hari, dari sebagian daerah pada akhir Desember hingga seluruh daerah dinyatakan kembali beroperasi. Direktorat Jenderal Dukcapil menyatakan pemulihan juga mencakup 38 provinsi, menurut keterangan Dirjen Dukcapil Teguh Setyabudi.",
+        "Tahap pemulihan tercatat bergerak cepat pada 28 hingga 30 Desember 2026. Pada 28 Desember sore, layanan telah pulih di 349 dari 514 daerah. Jumlah itu meningkat menjadi 489 daerah atau 95,14 persen pada 29 Desember pukul 16.00 WIB. Keesokan harinya, 30 Desember pukul 16.15 WIB, pemulihan mencapai 512 daerah atau 99,61 persen, dengan dua daerah yang masih tersisa yaitu Mamberamo Raya dan Yalimo. Pada 30 Desember pukul 18.18 WIB, seluruh 514 daerah dan 38 provinsi dinyatakan pulih.",
+        "Pada hari pemulihan tuntas itu, lebih dari 6.700 KTP elektronik dilaporkan dicetak. Angka tersebut menunjukkan layanan pencetakan dokumen kependudukan kembali berjalan setelah gangguan akibat serangan siber. Penanganan insiden dilakukan bersama Badan Siber dan Sandi Negara atau BSSN, dan jalur penyebaran serangan disebut telah diblokir. Langkah pemblokiran itu menjadi bagian penting dari pemulihan agar gangguan tidak meluas ke sistem lain, sementara pemeriksaan lanjutan terhadap jejak serangan masih dilakukan oleh tim terkait.",
+        "Soal keamanan data, analisis awal terhadap log belum menemukan indikasi kebocoran data kependudukan. Keterangan tersebut perlu dipahami sebagai hasil analisis awal, bukan jaminan final bahwa tidak ada data yang terdampak. Forensik digital masih berlanjut untuk memastikan ruang lingkup serangan dan kemungkinan dampaknya. Hingga laporan diterbitkan, pelaku serangan, jenis ransomware yang digunakan, serta ada atau tidaknya permintaan tebusan belum diumumkan kepada publik. Karena itu, kesimpulan mengenai motif dan pihak di balik serangan masih menunggu hasil pemeriksaan resmi.",
+        "Bagi warga yang membutuhkan layanan atau ingin memastikan kondisi layanan di daerahnya, Dukcapil mengarahkan masyarakat untuk menghubungi Halo Dukcapil 168. Pemulihan di seluruh daerah menjadi kabar penting setelah layanan sempat terganggu sejak serangan terdeteksi pada 24 Desember 2026. Meski layanan dinyatakan kembali beroperasi, proses forensik yang masih berjalan berarti pemantauan keamanan belum selesai. Hasil akhir pemeriksaan akan menentukan penilaian lengkap mengenai dampak serangan, termasuk kepastian soal data kependudukan yang selama ini menjadi perhatian utama masyarakat."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dukcapil-pulih-514-daerah-ransomware.jpg"
+      },
+      {
+       "slug": "minna-padi-aset-440-miliar-disita",
+       "title": "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita",
+       "summary": "3 petinggi tersangka dugaan insider trading.",
+       "category": "Hukum",
+       "source": "FloresPos",
+       "sourceUrl": "https://www.florespos.co.id/bareskrim-tersangka-minna-padi",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Badan Reserse Kriminal atau Bareskrim bersama Otoritas Jasa Keuangan atau OJK mengumumkan penetapan tiga petinggi PT Minna Padi Aset Manajemen atau MPAM sebagai tersangka pada Rabu, 30 Desember 2026. Ketiganya adalah Direktur Utama berinisial D, pemegang saham Edy Suwarno, dan Komisaris Eveline Listijosuputro. Penetapan tersangka itu berkaitan dengan dugaan praktik perdagangan orang dalam atau insider trading pada saham berkode PADI dan ANDI, serta dugaan penipuan melalui penawaran produk reksa dana. Seluruh tuduhan tersebut masih berupa dugaan penyidik dan para tersangka belum divonis pengadilan.",
+        "Dalam dugaan modus pertama, penyidik menilai 10 produk reksa dana diduga dijadikan lawan transaksi untuk kepentingan pribadi para tersangka pada saham PADI dan ANDI. Skema itu, menurut penyidik, berkaitan dengan transaksi saham yang diduga tidak dilakukan semata untuk kepentingan investor produk reksa dana. Rincian mengenai setiap transaksi dan peran masing masing tersangka masih menjadi bagian dari penyidikan. Karena proses hukum masih berjalan, dugaan tersebut belum dapat dianggap sebagai fakta yang telah terbukti sebelum diuji melalui persidangan dan putusan pengadilan yang berkekuatan hukum.",
+        "Modus kedua yang diungkap penyidik adalah penawaran imbal hasil tetap sebesar 11 sampai 12 persen dengan tenor enam sampai 12 bulan. Penempatan dana yang ditawarkan disebut minimal Rp500 juta. Sedikitnya 33 nasabah disebut terlibat dalam penawaran tersebut menurut salah satu sumber laporan. Janji imbal hasil tetap itu kini menjadi bagian dari dugaan penipuan yang diselidiki Bareskrim dan OJK. Jumlah nasabah dan nilai dana yang terkait masih dapat berkembang mengikuti pendalaman penyidikan, sehingga angka yang beredar perlu dibaca sebagai temuan sementara dari proses yang belum selesai.",
+        "Dalam penyidikan, aparat menyita aset dengan total nilai Rp440,51 miliar. Aset yang disita terdiri atas saham dan efek senilai Rp379.510.312.260 berdasarkan valuasi pada 4 November 2026, ditambah uang sekitar Rp61 miliar. Penyitaan itu dilakukan untuk mengamankan aset yang diduga berkaitan dengan perkara, sambil menunggu proses hukum berikutnya. Nilai aset sitaan dapat berubah mengikuti valuasi pasar, terutama untuk saham dan efek, sehingga angka tersebut melekat pada tanggal penilaian yang disampaikan penyidik dalam pengumuman resmi pada akhir Desember 2026.",
+        "Ketiga tersangka disebut telah ditahan sejak 16 November 2026. Namun, Eveline Listijosuputro dibantarkan pada 18 Desember 2026 karena alasan kesehatan jantung. Para tersangka terancam hukuman maksimal 10 tahun penjara dan denda Rp15 miliar berdasarkan Undang Undang Pasar Modal, menurut keterangan penyidik. Ancaman hukuman itu merupakan ketentuan maksimal yang disangkakan, bukan vonis. Kelanjutan perkara akan bergantung pada hasil penyidikan, pelimpahan berkas, dan pembuktian di pengadilan, sementara hak para tersangka untuk membela diri tetap berlaku dalam proses hukum."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/minna-padi-aset-440-miliar-disita.jpg"
+      },
+      {
+       "slug": "tarif-rp1-tahun-baru-jakarta",
+       "title": "Tarif Rp1 KRL, LRT, MRT, Transjakarta Malam Tahun Baru sampai Dini Hari",
+       "summary": "KRL 2.196 perjalanan, terakhir tiba 03.26 WIB.",
+       "category": "Politik",
+       "source": "TerasJakarta",
+       "sourceUrl": "https://www.terasjakarta.id/transportasi-jakarta-tarif-rp1",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Jakarta menyambut pergantian tahun dengan tarif khusus Rp1 untuk sejumlah moda transportasi publik. Kebijakan itu berlaku pada Kamis, 31 Desember 2026, dan Jumat, 1 Januari 2027. Moda yang masuk dalam program tersebut adalah KRL Commuter Line Jabodetabek, LRT Jabodebek, LRT Jakarta, MRT Jakarta, dan Transjakarta. Tarif khusus ini memberi kesempatan kepada warga untuk bepergian pada malam tahun baru dan hari pertama 2027 dengan biaya yang sangat ringan, sekaligus mendorong penggunaan transportasi umum pada saat pusat kota dipadati perayaan.",
+        "Untuk KRL Commuter Line Jabodetabek, operator menyiapkan total 2.196 perjalanan selama dua hari. Rinciannya, sebanyak 1.113 perjalanan dijadwalkan pada 31 Desember 2026 dan 1.083 perjalanan pada 1 Januari 2027. Pada malam pergantian tahun juga disiapkan 30 perjalanan tambahan yang mulai beroperasi pukul 22.40 WIB. Perjalanan tambahan tersebut membuat layanan KRL dapat menjangkau penumpang hingga dini hari, dengan kereta terakhir diperkirakan tiba sekitar pukul 03.26 WIB. Penambahan jadwal ini penting karena kebutuhan perjalanan warga biasanya meningkat setelah acara perayaan selesai.",
+        "Layanan LRT Jabodebek juga disiapkan dalam jumlah besar selama dua hari tarif khusus. Total perjalanan yang direncanakan mencapai 722 perjalanan, terdiri atas 452 perjalanan dan 270 perjalanan pada masing-masing hari pelaksanaan. Sementara itu, Transjakarta, MRT Jakarta, dan LRT Jakarta beroperasi hingga pukul 02.00 WIB pada malam tahun baru. Keterangan mengenai perpanjangan jam layanan tersebut disampaikan Kepala Dinas Perhubungan DKI Jakarta, Budi Awaluddin, pada Kamis, 31 Desember 2026. Dengan jam operasi yang lebih panjang, warga yang mengikuti perayaan tidak harus pulang tepat pada tengah malam.",
+        "Meski tarifnya hanya Rp1, penumpang tetap wajib melakukan tap in dan tap out menggunakan kartu elektronik atau aplikasi yang berlaku. Ketentuan itu tetap diterapkan agar perjalanan tercatat dan penumpang dapat keluar dari stasiun atau halte sesuai prosedur. Warga juga perlu memperhatikan pengaturan lalu lintas di sekitar lokasi perayaan. Dinas Perhubungan DKI Jakarta menutup 30 titik jalan secara situasional mulai pukul 17.00 WIB pada 31 Desember 2026 hingga pukul 01.00 WIB pada 1 Januari 2027. Pengalihan awal dilakukan pukul 15.00 sampai 17.00 WIB di Jalan Sudirman sisi timur, pada segmen Bundaran HI sampai Pamekasan. Selain itu, disiapkan 22 lokasi parkir di koridor Harmoni sampai Semanggi.",
+        "Perayaan malam tahun baru di Jakarta tersebar di sejumlah lokasi, antara lain Bundaran HI, Monas, Kota Tua atau Taman Fatahillah, Jakarta International Velodrome, dan Pulau Untung Jawa, dengan jam kegiatan yang berbeda-beda. Pada 1 Januari 2027, kebijakan ganjil-genap juga ditiadakan. Kombinasi tarif Rp1, penambahan perjalanan KRL, perpanjangan jam layanan Transjakarta, MRT, dan LRT Jakarta, serta peniadaan ganjil-genap diharapkan memberi pilihan mobilitas yang lebih leluasa bagi warga selama pergantian tahun."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/tarif-rp1-tahun-baru-jakarta.jpg"
+      },
+      {
+       "slug": "skrining-jkn-hari-terakhir-2026",
+       "title": "Hari Terakhir Skrining Riwayat Kesehatan JKN 2026 untuk Peserta 15 Tahun ke Atas",
+       "summary": "Bukan berarti kepesertaan otomatis nonaktif bila belum isi.",
+       "category": "Kesehatan",
+       "source": "SamudraFakta",
+       "sourceUrl": "https://samudrafakta.com/dua-tenggat-skrining-jkn-jatuh-hari-ini-apa-bedanya/",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Kamis, 31 Desember 2026, menjadi hari terakhir pengisian Skrining Riwayat Kesehatan JKN untuk tahun 2026. Peserta Jaminan Kesehatan Nasional berusia 15 tahun ke atas diminta mengisi skrining tersebut pada hari ini. Imbauan itu disampaikan bersamaan dengan permintaan agar peserta memeriksa status kepesertaan dan menyelesaikan tunggakan sebelum memasuki tahun 2027. Kepala Humas BPJS Kesehatan, Rizzky Anugerah, mengingatkan peserta untuk memastikan statusnya tetap aktif dan menuntaskan kewajiban iuran yang masih tertunggak.",
+        "Skrining Riwayat Kesehatan merupakan upaya deteksi dini terhadap risiko sejumlah penyakit tidak menular. Melalui pengisian riwayat kesehatan, peserta dapat mengetahui potensi risiko diabetes melitus, hipertensi, penyakit jantung, dan stroke. Informasi awal tersebut berguna agar peserta lebih waspada terhadap kondisi kesehatannya dan dapat menindaklanjuti hasilnya melalui fasilitas kesehatan. Skrining ini ditujukan bagi peserta berusia 15 tahun ke atas, sehingga kelompok usia remaja akhir hingga orang dewasa termasuk dalam sasaran pengisian pada batas akhir tahun 2026.",
+        "Pengisian skrining dapat dilakukan melalui beberapa kanal. Peserta dapat menggunakan aplikasi Mobile JKN, layanan PANDAWA melalui WhatsApp di nomor 0811-8-165-165, atau menghubungi Care Center 165. Selain kanal digital dan telepon, peserta juga dapat datang ke fasilitas kesehatan tingkat pertama atau FKTP tempatnya terdaftar. Pilihan kanal tersebut memberi keleluasaan bagi peserta, baik yang terbiasa menggunakan aplikasi maupun yang lebih nyaman dibantu petugas di fasilitas kesehatan. Peserta juga dianjurkan mengecek status aktif kepesertaannya sebelum tahun berganti.",
+        "Batas akhir 31 Desember 2026 berkaitan dengan Pasal 133 Peraturan Presiden Nomor 117 Tahun 2026. Peraturan tersebut terbit dan berlaku sejak 1 Desember 2026. Dalam ketentuan peralihannya, tanggal 31 Desember 2026 ditetapkan sebagai batas akhir penjaminan penapisan atau skrining. Karena itu, peserta yang belum mengisi Skrining Riwayat Kesehatan 2026 diminta menyelesaikannya pada hari terakhir ini agar tidak melewati tenggat yang telah ditetapkan dalam ketentuan tersebut.",
+        "Perlu dipahami, ketentuan dalam Pasal 133 Perpres 117 Tahun 2026 tidak menyebut kepesertaan JKN otomatis menjadi nonaktif pada 1 Januari 2027 hanya karena peserta belum mengisi kuesioner skrining. Batas yang diatur adalah batas akhir penjaminan penapisan atau skrining dalam ketentuan peralihan. Meski demikian, peserta tetap diminta memeriksa status aktif dan menyelesaikan tunggakan sebelum 2027. Dengan mengisi skrining, mengecek status, dan melunasi tunggakan bila ada, peserta dapat memasuki tahun baru dengan kepesertaan yang lebih tertib dan pemahaman awal mengenai risiko kesehatannya."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/skrining-jkn-hari-terakhir-2026.jpg"
+      },
+      {
+       "slug": "lagoifest-bintan-sabang-merauke",
+       "title": "LagoiFest Bintan: Pagelaran Sabang Merauke Perdana di Malam Tahun Baru",
+       "summary": "Festival 31 Desember sampai 3 Januari di Lagoi Bay.",
+       "category": "Budaya",
+       "source": "Pemprov Kepri",
+       "sourceUrl": "https://kepriprov.go.id/berita/pemprov-kepri/lagoifest-2026-hadirkan-pagelaran-sabang-merauke-semarakkan-libur-akhir-tahun-di-bintan",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "LagoiFest 2026 digelar selama empat hari di kawasan Lagoi Bay atau Plaza Lagoi, Bintan Resorts, Kabupaten Bintan, Kepulauan Riau. Festival ini berlangsung mulai Kamis, 31 Desember 2026, hingga 3 Januari 2027. Kehadirannya menjadi pilihan kegiatan bagi warga dan wisatawan yang menghabiskan libur akhir tahun di Bintan. Rangkaian acara memadukan seni budaya, musik, bazar kuliner dan fesyen, produk kreatif UMKM lokal Kepulauan Riau, serta sejumlah aktivitas permainan untuk pengunjung.",
+        "Malam puncak LagoiFest jatuh pada 31 Desember 2026, bertepatan dengan malam pergantian tahun. Pada malam tersebut, pengunjung disuguhi Pagelaran Sabang Merauke yang didukung iForte. Penampilan itu menjadi penampilan perdana Pagelaran Sabang Merauke di kawasan Bintan Resorts. Selain pagelaran budaya tersebut, malam puncak juga dimeriahkan Lomba Sihir dan Feel Koplo. Perpaduan pagelaran budaya dan musik populer membuat acara malam tahun baru di Lagoi Bay tidak hanya berpusat pada hiburan, tetapi juga menampilkan kekayaan seni pertunjukan Indonesia.",
+        "Selama empat hari penyelenggaraan, LagoiFest menghadirkan rangkaian seni budaya dan musik yang dapat dinikmati pengunjung dari berbagai usia. Di area festival juga terdapat bazar kuliner dan fesyen serta produk kreatif dari UMKM lokal Kepulauan Riau. Kehadiran pelaku usaha lokal memberi ruang bagi produk daerah untuk dikenal pengunjung yang datang selama libur akhir tahun. Dengan begitu, festival tidak hanya menjadi panggung hiburan, tetapi juga etalase bagi kuliner, fesyen, dan karya kreatif masyarakat Kepulauan Riau.",
+        "Selain panggung pertunjukan dan bazar, pengunjung dapat mengikuti aktivitas Mini Golf, Slingshot Challenge, dan Ring Toss. Aktivitas tersebut menambah pilihan hiburan bagi keluarga maupun rombongan wisatawan yang datang ke Plaza Lagoi. Untuk malam tahun baru, tiket dijual mulai Rp130.000 bagi pemegang KTP Kepulauan Riau dan Rp200.000 untuk tiket reguler, menurut situs Bintan Resorts. Perbedaan harga itu memberi keringanan bagi warga setempat yang ingin mengikuti malam puncak festival di kawasan wisata Bintan.",
+        "LagoiFest 2026 berlangsung dari 31 Desember 2026 sampai 3 Januari 2027, sehingga kemeriahannya tidak berhenti pada malam pergantian tahun. Pagelaran Sabang Merauke yang tampil perdana di Bintan Resorts menjadi daya tarik utama malam puncak, dilengkapi penampilan Lomba Sihir dan Feel Koplo. Rangkaian seni budaya, musik, bazar UMKM lokal, kuliner, fesyen, dan permainan menjadikan festival ini salah satu agenda akhir tahun di Bintan, Kepulauan Riau."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/lagoifest-bintan-sabang-merauke.jpg"
+      },
+      {
+       "slug": "ombak-selatan-jawa-brin-10-pantai",
+       "title": "Ombak Pantai Selatan Jawa Memuncak, BRIN Petakan 10 Pantai Kewaspadaan",
+       "summary": "Kajian ilmiah, bukan peringatan resmi, pantau BMKG.",
+       "category": "Sains",
+       "source": "Media90",
+       "sourceUrl": "https://media90.id/travel/waspada-gelombang-tinggi-10-pantai-di-selatan-jawa-perlu-perhatian-saat-libur-ta/",
+       "time": "31 Dec 2026",
+       "editionDate": "2026-12-31",
+       "editionLabel": "Malam",
+       "body": [
+        "Gelombang di pantai selatan Jawa diperkirakan memuncak pada 30 sampai 31 Desember 2026, bertepatan dengan masa libur akhir tahun. Kajian Ocean Climate Research Group pada Pusat Riset Iklim dan Atmosfer Badan Riset dan Inovasi Nasional atau BRIN memetakan 10 pantai dengan tingkat kewaspadaan tertinggi. Perlu ditegaskan, hasil pemetaan tersebut merupakan kajian ilmiah dan bukan peringatan resmi. Karena itu, masyarakat tetap perlu memantau informasi resmi dari BMKG untuk mengetahui perkembangan kondisi cuaca dan gelombang terbaru.",
+        "Kajian tersebut disusun oleh Peneliti Ahli Utama BRIN, Widodo Setiyo Pranowo, bersama kelompok risetnya. Penelitian mencakup 20 pantai wisata dari Padang hingga Ende untuk periode 24 Desember 2026 sampai 3 Januari 2027. Data yang digunakan berasal dari Copernicus Marine, diunduh pada 25 Desember 2026, lalu diolah pada 25 sampai 26 Desember 2026. Model yang dipakai memiliki resolusi sekitar 9 kilometer. Dari kajian itu, gelombang alun atau swell dari Samudra Hindia disebut dapat pecah dengan tinggi sekitar 2,5 sampai 3 meter di pantai selatan Jawa.",
+        "Sepuluh pantai yang masuk peta kewaspadaan tertinggi adalah Pantai Sawarna di Banten, Karangpapak di Garut, Pangandaran, Widarapayung di Cilacap, dan Parangtritis di Bantul. Daftar berikutnya adalah Pantai Drini di Gunungkidul, Klayar di Pacitan, Wonogoro di Malang, Papuma di Jember, serta Pulau Merah di Banyuwangi. Pantai-pantai tersebut merupakan destinasi wisata yang ramai dikunjungi pada masa liburan, sehingga hasil kajian ini relevan sebagai bahan kewaspadaan bagi pengunjung yang beraktivitas di tepi laut.",
+        "Menurut kajian BRIN, sekitar 90 persen energi gelombang berasal dari swell atau gelombang alun Samudra Hindia. Puncak gelombang diperkirakan terjadi pada 30 sampai 31 Desember 2026. Jeda antarpuncak gelombang dapat mencapai 15 sampai 17 detik. Jeda yang panjang itu membuat laut dapat tampak tenang untuk sesaat, padahal gelombang besar berikutnya masih dapat datang dan pecah di tepi pantai. Kondisi tampak tenang tersebut dinilai menipu karena pengunjung bisa mengira laut sudah aman, sementara energi gelombang dari Samudra Hindia masih bekerja menuju pantai.",
+        "Kajian itu juga memberi gambaran bahwa gelombang setinggi 1 meter di lepas pantai dengan jeda 14 detik dapat pecah menjadi sekitar 1,8 meter di tepi pantai. Angka tersebut menunjukkan tinggi gelombang dapat bertambah ketika mencapai perairan dangkal. Namun, hasil kajian BRIN tetap merupakan estimasi ilmiah. Waktu kedatangan dan tinggi gelombang dapat berubah mengikuti perkembangan kondisi laut dan atmosfer. Oleh sebab itu, kajian ini tidak menggantikan peringatan resmi, dan masyarakat yang berlibur di pantai selatan Jawa diimbau terus memantau informasi BMKG serta berhati-hati saat berada dekat bibir pantai."
+       ],
+       "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ombak-selatan-jawa-brin-10-pantai.jpg"
       }
      ]
     }

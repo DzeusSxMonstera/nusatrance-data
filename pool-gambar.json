@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T08:03:35",
+  "generated": "2026-12-31T10:02:26",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -1970,6 +1970,12 @@
           "source_slug": "gempa-situbondo-terasa-denpasar",
           "first_used": "2026-12-30",
           "last_used": "2026-12-30"
+        },
+        {
+          "file": "gempa-trenggalek-m64-13-rumah-rusak.jpg",
+          "source_slug": "gempa-trenggalek-m64-13-rumah-rusak",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -5461,6 +5467,12 @@
           "source_slug": "balita-tewas-bak-ipal-dapur-mbg-pamekasan",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
+        },
+        {
+          "file": "korupsi-mbg-1052-triliun-penuntutan.jpg",
+          "source_slug": "korupsi-mbg-1052-triliun-penuntutan",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
         }
       ]
     },
@@ -16849,6 +16861,46 @@
     "346-tersangka-tambang-ilegal": {
       "file": "346-tersangka-tambang-ilegal.jpg",
       "title": "Polri Tetapkan 346 Tersangka Tambang Ilegal, 177 Ekskavator Disita",
+      "first_used": "2026-12-31"
+    },
+    "gempa-trenggalek-m64-13-rumah-rusak": {
+      "file": "gempa-trenggalek-m64-13-rumah-rusak.jpg",
+      "title": "Gempa Magnitudo 6,4 Guncang Tenggara Trenggalek, 13 Rumah Rusak",
+      "first_used": "2026-12-31"
+    },
+    "korupsi-mbg-1052-triliun-penuntutan": {
+      "file": "korupsi-mbg-1052-triliun-penuntutan.jpg",
+      "title": "Korupsi MBG Rp10,52 Triliun Masuk Penuntutan, Eks Kepala BGN Segera Disidang",
+      "first_used": "2026-12-31"
+    },
+    "subsidi-energi-850-900-triliun": {
+      "file": "subsidi-energi-850-900-triliun.jpg",
+      "title": "Subsidi Energi 2026 Bengkak ke Rp850-900 Triliun, Harga BBM Bersubsidi Dikaji",
+      "first_used": "2026-12-31"
+    },
+    "wali-tengah-malam-bundaran-hi": {
+      "file": "wali-tengah-malam-bundaran-hi.jpg",
+      "title": "Wali Tampil Tepat Tengah Malam, Denny Caknan Panaskan Bundaran HI",
+      "first_used": "2026-12-31"
+    },
+    "sajam-gbla-pssi-waswas-fifa": {
+      "file": "sajam-gbla-pssi-waswas-fifa.jpg",
+      "title": "Oknum Bobotoh Bawa Sajam dan Miras ke GBLA, PSSI Khawatir Sanksi FIFA",
+      "first_used": "2026-12-31"
+    },
+    "kilang-lpg-cilamaya-terbakar": {
+      "file": "kilang-lpg-cilamaya-terbakar.jpg",
+      "title": "Kilang LPG Cilamaya Karawang Terbakar, Pertamina Tegaskan Bukan Asetnya",
+      "first_used": "2026-12-31"
+    },
+    "dukcapil-pulih-514-daerah-ransomware": {
+      "file": "dukcapil-pulih-514-daerah-ransomware.jpg",
+      "title": "Layanan Dukcapil Pulih di 514 Daerah Usai Ransomware, Forensik Masih Jalan",
+      "first_used": "2026-12-31"
+    },
+    "minna-padi-aset-440-miliar-disita": {
+      "file": "minna-padi-aset-440-miliar-disita.jpg",
+      "title": "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita",
       "first_used": "2026-12-31"
     }
   }
