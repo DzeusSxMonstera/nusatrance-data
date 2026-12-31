@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T00:05:34",
+  "generated": "2026-12-31T04:44:32",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12288,6 +12288,19 @@
         {
           "file": "img/pool/formasi-cum-laude-cpns-predikat-dengan-pujian-saja-tidak-cukup-akreditasi-saat-lulus-ikut-menentukan.jpg",
           "source_slug": "formasi-cum-laude-cpns-predikat-dengan-pujian-saja-tidak-cukup-akreditasi-saat-lulus-ikut-menentukan",
+          "first_used": "2026-12-31",
+          "last_used": "2026-12-31"
+        }
+      ]
+    },
+    "gta-6-penjualan-natal": {
+      "aliases": [
+        "gta-6-penjualan-natal"
+      ],
+      "images": [
+        {
+          "file": "img/pool/gta-6-tutup-2026-estimasi-654-juta-kopi-57-miliar-dolar-alinea.jpg",
+          "source_slug": "gta-6-tutup-2026-estimasi-654-juta-kopi-57-miliar-dolar-alinea",
           "first_used": "2026-12-31",
           "last_used": "2026-12-31"
         }
