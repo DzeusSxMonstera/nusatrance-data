@@ -1,170 +1,237 @@
 {
  "edition": {
-  "date": "Kamis, 31 Desember 2026",
-  "label": "Edisi Malam"
+  "date": "Jumat, 1 Januari 2027",
+  "label": "Edisi Pagi"
  },
  "ticker": [
-  "Gempa Magnitudo 6,4 Guncang Tenggara Trenggalek, 13 Rumah Rusak",
-  "Korupsi MBG Rp10,52 Triliun Masuk Penuntutan, Eks Kepala BGN Segera Disidang",
-  "Subsidi Energi 2026 Bengkak ke Rp850-900 Triliun, Harga BBM Bersubsidi Dikaji",
-  "Wali Tampil Tepat Tengah Malam, Denny Caknan Panaskan Bundaran HI",
-  "Oknum Bobotoh Bawa Sajam dan Miras ke GBLA, PSSI Khawatir Sanksi FIFA",
-  "Kilang LPG Cilamaya Karawang Terbakar, Pertamina Tegaskan Bukan Asetnya",
-  "Layanan Dukcapil Pulih di 514 Daerah Usai Ransomware, Forensik Masih Jalan",
-  "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita"
+  "Banjir Bandang Parigi Moutong, 1 Meninggal dan 9 Hilang, Desa Pebounang Terisolir",
+  "Delapan Terdakwa Korupsi Ekspor CPO Modus POME Divonis 5-12 Tahun",
+  "UMP 2027 Mulai Berlaku 1 Januari, Jakarta Rp6.136.941",
+  "BNPB Peringatkan Hujan Ekstrem Status Awas di Lima Daerah Maluku pada 1 Januari",
+  "Arsenal Juara Paruh Musim, Unggul Enam Poin atas Manchester City",
+  "Prabowo Pesan Sambut 2027 dengan Optimisme, Pantau Tahun Baru Tanpa Hadir di Bundaran HI",
+  "Harga BBM 1 Januari 2027 Belum Berubah, Pertalite Tetap Rp10.000",
+  "Cek Kesehatan Gratis Tembus 132,4 Juta Peserta, Lampaui Target 130 Juta",
+  "Jumanji: Open World Geser Avengers: Doomsday di Box Office Indonesia",
+  "WhatsApp Akan Berhenti di iPhone Ber-iOS Rentan Mulai Januari 2027"
  ],
  "headlines": [
   {
-   "slug": "gempa-trenggalek-m64-13-rumah-rusak",
+   "slug": "banjir-bandang-parigi-moutong-1-tewas-9-hilang",
    "cat": "Bencana",
-   "title": "Gempa Magnitudo 6,4 Guncang Tenggara Trenggalek, 13 Rumah Rusak",
-   "excerpt": "13 rumah rusak, terasa hingga Bali-Lombok.",
+   "title": "Banjir Bandang Parigi Moutong, 1 Meninggal dan 9 Hilang, Desa Pebounang Terisolir",
+   "excerpt": "Delapan jembatan putus, Desa Pebounang terisolir.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/gempa-trenggalek-m64-13-rumah-rusak.jpg",
-   "alt": "Gempa Magnitudo 6,4 Guncang Tenggara Trenggalek, 13 Rumah Rusak",
-   "score": 9,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-bandang-parigi-moutong-1-tewas-9-hilang.jpg",
+   "alt": "Banjir Bandang Parigi Moutong, 1 Meninggal dan 9 Hilang, Desa Pebounang Terisolir",
+   "score": 10,
    "body": [
-    "Gempa bumi tektonik bermagnitudo 6,4 mengguncang wilayah tenggara Trenggalek, Jawa Timur, pada Kamis, 31 Desember 2026, pukul 09.16.57 WIB. Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG memutakhirkan parameter gempa tersebut dari laporan awal bermagnitudo 6,8 dengan kedalaman 10 kilometer menjadi magnitudo 6,4 dengan kedalaman 71 kilometer. Episenter hasil pemutakhiran berada pada koordinat 9,74 derajat Lintang Selatan dan 111,73 derajat Bujur Timur, atau di laut sekitar 183 kilometer tenggara Trenggalek. BMKG menyebut gempa ini tergolong gempa menengah intraslab dengan mekanisme thrust fault, dan menegaskan gempa tersebut tidak berpotensi tsunami.",
-    "Guncangan dirasakan cukup luas di Jawa Timur, Jawa Tengah, Daerah Istimewa Yogyakarta, Bali, Nusa Tenggara Barat, hingga Nusa Tenggara Timur. Intensitas IV MMI dilaporkan di Trenggalek, Tulungagung, Malang, Madiun, Jember, Pacitan, dan Nganjuk. Sementara itu, intensitas III MMI dirasakan di Denpasar, Kuta, Badung, Gianyar, Karangasem, Waingapu, Bantul, Sleman, Mataram, dan Lombok Barat. Badan Nasional Penanggulangan Bencana atau BNPB mencatat guncangan kuat berlangsung sekitar lima sampai delapan detik di Trenggalek. Hingga pukul 09.35 WIB, BMKG belum mencatat adanya gempa susulan.",
-    "Dampak kerusakan mulai terdata tidak lama setelah gempa. Badan Penanggulangan Bencana Daerah Jawa Timur hingga pukul 10.25 WIB mencatat 13 rumah rusak, terdiri atas 12 rumah rusak ringan dan satu rumah rusak sedang, serta enam fasilitas umum terdampak. Kerusakan tersebar di Ponorogo, Tulungagung, Trenggalek, Lumajang, dan Blitar, dengan jumlah terbanyak di Ponorogo sebanyak delapan rumah rusak ringan. BNPB hingga pukul 10.07 WIB juga melaporkan genting dan plafon Kantor Desa Cakul di Dongko serta Balai Desa Gading di Tugu rontok, dan plafon Kapanewon Tepus di Gunungkidul ambruk.",
-    "Data BPBD Trenggalek hingga pukul 11.00 WIB mencatat 11 bangunan rusak di wilayah Dongko, Tugu, Kampak, dan Watulimo. Perbedaan angka antarinstansi menunjukkan pendataan di lapangan masih berjalan dan dapat berubah mengikuti laporan terbaru dari daerah terdampak. Hingga laporan BNPB dan BPBD tersebut disampaikan, belum ada laporan korban jiwa akibat gempa ini. Masyarakat di wilayah yang merasakan guncangan diminta tetap tenang, memeriksa kondisi bangunan tempat tinggal, dan mengikuti informasi resmi BMKG serta pemerintah daerah, terutama bila muncul gempa susulan atau ditemukan kerusakan yang membahayakan keselamatan."
+    "Duka menyelimuti penghujung tahun di Kabupaten Parigi Moutong, Sulawesi Tengah. Banjir bandang menerjang Desa Pebounang dan Desa Bobalo di Kecamatan Palasa pada Kamis, 31 Desember 2026, sekitar pukul 14.20 WITA, setelah hujan deras mengguyur kawasan itu. Laporan Pusat Pengendalian Operasi Badan Penanggulangan Bencana Daerah, atau Pusdalops BPBD, diterima pada pukul 15.21 WITA, dan situasi terus berkembang hingga petang hari ketika air belum juga menunjukkan tanda surut.",
+    "Data sementara yang dihimpun BPBD mencatat satu warga meninggal dunia dan sembilan orang lainnya masih dinyatakan hilang. Di Desa Pebounang, dua rumah dilaporkan hanyut terbawa arus, sedangkan di Desa Bobalo sebanyak enam kepala keluarga terdampak banjir. Kerusakan infrastruktur juga tergolong berat. Delapan jembatan dilaporkan putus, terdiri atas enam jembatan di Pebounang dan dua jembatan di Bobalo, sehingga akses keluar masuk desa terganggu dan sebagian wilayah sulit dijangkau dari luar.",
+    "Akibat putusnya jembatan dan tingginya genangan, Desa Pebounang hingga petang masih terisolir. Kondisi itu menyulitkan upaya penyaluran bantuan sekaligus pencarian korban yang hilang, karena jalur darat yang biasa dilalui warga dan petugas tidak lagi dapat dilewati dengan aman. Banjir yang belum surut juga membuat petugas harus berhitung cermat sebelum bergerak, mengingat arus sungai yang deras dapat membahayakan keselamatan tim di lapangan maupun warga yang masih bertahan di sekitar lokasi terdampak.",
+    "Tim Reaksi Cepat BPBD bersama aparat desa, TNI, dan Polri dilaporkan fokus pada pencarian dan evakuasi korban. Prioritas utama petugas adalah menemukan sembilan warga yang hilang serta memastikan warga terdampak berada di tempat yang aman. Pendataan kerusakan rumah dan infrastruktur juga berjalan seiring penanganan darurat, sebab angka korban dan kerugian yang beredar saat ini masih bersifat sementara dan dapat berubah mengikuti hasil pencarian serta laporan terbaru dari lapangan.",
+    "Peristiwa di Palasa menjadi pengingat bahwa hujan deras di kawasan sungai dapat berubah menjadi ancaman serius dalam waktu singkat, terutama ketika debit air naik dan jembatan penghubung tidak mampu menahan terjangan arus. Warga di sekitar bantaran sungai diimbau tetap waspada terhadap kemungkinan banjir susulan, menjauhi arus deras, dan segera melapor kepada aparat desa atau petugas BPBD apabila melihat tanda bahaya, agar evakuasi dapat dilakukan lebih cepat dan korban tambahan dapat dihindari.",
+    "Kelanjutan penanganan akan sangat bergantung pada surutnya air dan terbukanya kembali akses ke Pebounang. Selama jembatan masih putus, distribusi logistik dan mobilisasi alat berat berpotensi terhambat. Pemerintah daerah dan tim gabungan diharapkan terus memperbarui data korban secara terbuka, sementara keluarga sembilan warga yang hilang menunggu kabar dengan cemas di tengah suasana tahun baru yang seharusnya menjadi momen berkumpul bersama keluarga."
    ],
-   "source": "BMKG",
-   "sourceUrl": "https://www.bmkg.go.id/siaran-pers/english-gempa-bumi-tektonik-m68-di-selatan-jawa-trenggalek-jawa-timur-tidak-berpotensi-tsunami"
+   "source": "Pemkab Parigi Moutong",
+   "sourceUrl": "https://www.parigimoutongkab.go.id/duka-di-penghujung-tahun-banjir-bandang-terjang-kecamatan-palasa-satu-warga-meninggal-dan-sembilan-hilang/"
   },
   {
-   "slug": "korupsi-mbg-1052-triliun-penuntutan",
+   "slug": "vonis-korupsi-cpo-pome-5-12-tahun",
    "cat": "Hukum",
-   "title": "Korupsi MBG Rp10,52 Triliun Masuk Penuntutan, Eks Kepala BGN Segera Disidang",
-   "excerpt": "6 tersangka segera disidang awal Januari 2027.",
+   "title": "Delapan Terdakwa Korupsi Ekspor CPO Modus POME Divonis 5-12 Tahun",
+   "excerpt": "Kerugian negara Rp7,37 triliun, modus limbah POME.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/korupsi-mbg-1052-triliun-penuntutan.jpg",
-   "alt": "Korupsi MBG Rp10,52 Triliun Masuk Penuntutan, Eks Kepala BGN Segera Disidang",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/vonis-korupsi-cpo-pome-5-12-tahun.jpg",
+   "alt": "Delapan Terdakwa Korupsi Ekspor CPO Modus POME Divonis 5-12 Tahun",
    "score": 9,
    "body": [
-    "Perkara dugaan korupsi tata kelola Program Makan Bergizi Gratis atau MBG memasuki tahap penuntutan. Kejaksaan Agung menyampaikan berkas enam tersangka dalam klaster tata kelola MBG telah rampung dan akan dilimpahkan ke Pengadilan Tindak Pidana Korupsi Jakarta pada awal Januari 2027. Kepala Pusat Penerangan Hukum Kejaksaan Agung, Anang Supriatna, menyampaikan perkembangan tersebut pada 29 Desember 2026. Pelimpahan tidak dilakukan segera karena jadwal persidangan di Pengadilan Tipikor Jakarta disebut padat. Dengan tahap ini, mantan Kepala Badan Gizi Nasional atau BGN Dadan Hindayana dan para tersangka lain disebut segera menghadapi persidangan, meski status mereka tetap tersangka dan belum divonis bersalah.",
-    "Enam tersangka dalam klaster tersebut adalah mantan Kepala BGN Dadan Hindayana, mantan Wakil Kepala BGN Sony Sonjaya dan Lodewyk Pusung, serta Lalu Muhammad Iwan, Glory Harimas Sihombing, dan Asep Yusuf Somantri. Berkas para tersangka disebut telah diserahkan kepada penuntut sejak 29 September 2026. Kejaksaan Agung menyebut kerugian negara dalam perkara ini sekitar Rp10,52 triliun berdasarkan penghitungan Badan Pengawasan Keuangan dan Pembangunan atau BPKP. Angka tersebut merupakan perhitungan penyidik dan BPKP yang masih akan diuji dalam persidangan, sehingga publik perlu menunggu pembuktian di pengadilan sebelum menarik kesimpulan akhir mengenai besaran kerugian dan tanggung jawab masing-masing tersangka.",
-    "Sejumlah pengadaan menjadi sorotan dalam penyidikan. Angka kerugian disebut termasuk dugaan korupsi pengadaan motor listrik sebesar Rp863,85 miliar. Item lain yang disorot antara lain 21.801 unit motor listrik senilai sekitar Rp1 triliun, 32.000 pasang sepatu, serta 5.400 unit televisi 75 inci. Rincian tersebut menunjukkan penyidikan tidak hanya menyasar keputusan kebijakan, tetapi juga pengadaan barang pendukung program. Kejaksaan Agung menegaskan perkara ini berkaitan dengan era kepemimpinan BGN sebelumnya, bukan kepemimpinan BGN saat ini. Penegasan itu penting agar program yang sedang berjalan tidak disamakan begitu saja dengan dugaan penyimpangan pada periode sebelumnya.",
-    "Perkembangan perkara MBG menjadi perhatian publik karena program ini menyangkut layanan gizi berskala nasional dan penggunaan anggaran negara yang sangat besar. Pelimpahan berkas ke pengadilan akan membuka ruang pembuktian terbuka mengenai alur pengadaan, pihak yang diduga menerima keuntungan, serta dasar penghitungan kerugian negara. Para tersangka berhak membela diri dan menyampaikan keterangan di persidangan. Hingga putusan pengadilan berkekuatan hukum tetap, asas praduga tak bersalah tetap berlaku. Masyarakat kini menunggu jadwal sidang perdana di Pengadilan Tipikor Jakarta pada awal Januari 2027 serta dakwaan resmi penuntut umum yang akan menguraikan peran masing-masing tersangka."
+    "Pengadilan Tindak Pidana Korupsi pada Pengadilan Negeri Jakarta Pusat menjatuhkan vonis terhadap delapan terdakwa swasta dalam perkara korupsi ekspor minyak kelapa sawit mentah, atau CPO, bermodus limbah cair kelapa sawit yang dikenal sebagai POME. Putusan dibacakan pada Kamis, 31 Desember 2026, untuk perbuatan yang terjadi dalam periode 2022 hingga 2024. Majelis hakim menjatuhkan hukuman penjara yang bervariasi, mulai dari lima tahun hingga dua belas tahun, kepada para terdakwa.",
+    "Hakim Ketua Fajar Kusuma Aji menyatakan para terdakwa terbukti melakukan korupsi secara bersama-sama. Dalam pertimbangannya, majelis menyebut kerugian negara dalam perkara ini mencapai Rp7,37 triliun, angka yang menunjukkan besarnya dampak penyimpangan dalam tata niaga ekspor komoditas sawit. Modus POME menjadi inti perkara karena limbah cair kelapa sawit diduga dijadikan celah dalam proses ekspor, padahal komoditas yang diperdagangkan seharusnya mengikuti ketentuan ekspor CPO yang berlaku.",
+    "Vonis terberat, masing-masing dua belas tahun penjara, dijatuhkan kepada Tony dari PT Tanimas Edible Oil dan Randy Tjahyadi Maliwarna dari PT Trimitra Agro Jaya. Terdakwa lain menerima hukuman yang lebih ringan secara berjenjang. Van Ricardo divonis sembilan tahun, Erwin delapan tahun, Edy Susanto dan Yusrin Husin masing-masing tujuh tahun, sedangkan Felix dan Robin masing-masing lima tahun penjara. Selain pidana badan, setiap terdakwa juga dijatuhi denda Rp500 juta dengan ketentuan subsider 140 hari apabila denda tidak dibayar.",
+    "Putusan majelis tersebut lebih ringan dibandingkan tuntutan jaksa penuntut umum yang sebelumnya meminta hukuman antara dua belas hingga empat belas tahun penjara. Perbedaan antara tuntutan dan vonis merupakan hal yang lazim dalam proses peradilan, karena majelis hakim menilai fakta persidangan, peran masing-masing terdakwa, serta hal yang memberatkan dan meringankan sebelum menjatuhkan putusan. Meski demikian, besaran kerugian negara yang disebut majelis tetap menjadi catatan penting dalam perkara ini.",
+    "Menurut laporan yang beredar, para pihak memiliki waktu tujuh hari untuk menentukan sikap, termasuk mengajukan banding apabila tidak menerima putusan. Selama masa itu, putusan belum berkekuatan hukum tetap, sehingga status hukum para terdakwa masih dapat berubah mengikuti upaya hukum yang ditempuh. Praduga tak bersalah tetap perlu dihormati sampai ada putusan yang berkekuatan hukum tetap, dan publik berhak mengikuti perkembangan perkara ini melalui proses peradilan yang terbuka.",
+    "Kasus CPO bermodus POME menyoroti pentingnya pengawasan ketat terhadap ekspor komoditas strategis Indonesia. Sawit merupakan salah satu penopang devisa negara, sehingga celah dalam perizinan dan kepabeanan dapat menimbulkan kerugian besar bagi penerimaan negara. Ke depan, penguatan verifikasi dokumen ekspor, pengawasan lintas instansi, dan penegakan hukum yang konsisten dinilai penting agar praktik serupa tidak terulang dan kepercayaan terhadap tata kelola perdagangan sawit dapat dipulihkan."
    ],
-   "source": "NusaVoice",
-   "sourceUrl": "https://nusavoice.com/korupsi-mbg-rp1052-triliun/"
+   "source": "PalangkaPost (ANTARA)",
+   "sourceUrl": "https://palangkapost.com/berita/10004255-delapan-terdakwa-kasus-korupsi-cpo-pome-divonis-hingga-12-tahun-penjara"
   },
   {
-   "slug": "subsidi-energi-850-900-triliun",
+   "slug": "ump-2027-berlaku-jakarta-rp6136941",
    "cat": "Ekonomi",
-   "title": "Subsidi Energi 2026 Bengkak ke Rp850-900 Triliun, Harga BBM Bersubsidi Dikaji",
-   "excerpt": "Hampir dua kali pagu, harga BBM dikaji.",
+   "title": "UMP 2027 Mulai Berlaku 1 Januari, Jakarta Rp6.136.941",
+   "excerpt": "38 provinsi menetapkan, NTT terendah Rp2,60 juta.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/subsidi-energi-850-900-triliun.jpg",
-   "alt": "Subsidi Energi 2026 Bengkak ke Rp850-900 Triliun, Harga BBM Bersubsidi Dikaji",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ump-2027-berlaku-jakarta-rp6136941.jpg",
+   "alt": "UMP 2027 Mulai Berlaku 1 Januari, Jakarta Rp6.136.941",
    "score": 9,
    "body": [
-    "Realisasi subsidi dan kompensasi energi sepanjang 2026 diperkirakan membengkak jauh melampaui pagu Anggaran Pendapatan dan Belanja Negara. Menteri Energi dan Sumber Daya Mineral Bahlil Lahadalia menyampaikan di Kantor Kementerian ESDM pada Rabu, 30 Desember 2026, bahwa realisasi subsidi dan kompensasi energi 2026 telah berada di atas Rp800 triliun. Perkiraan akhir tahun disebut berada pada kisaran Rp850 triliun sampai Rp900 triliun. Angka tersebut hampir dua kali pagu APBN 2026 yang berada pada kisaran Rp450 triliun sampai Rp470 triliun. Bahlil menyebut pengumuman mengenai kajian harga bahan bakar minyak bersubsidi akan disampaikan tidak lama lagi.",
-    "Menurut Bahlil, pembengkakan beban subsidi dan kompensasi energi dipicu ketegangan geopolitik di Timur Tengah sejak akhir Februari 2026 yang mengerek harga minyak dunia. Kenaikan harga minyak global membuat selisih antara harga keekonomian energi dan harga jual yang ditanggung negara semakin lebar, sehingga kebutuhan subsidi dan kompensasi ikut membesar. Dalam kondisi seperti itu, pemerintah menghadapi pilihan sulit antara menjaga harga energi tetap terjangkau bagi masyarakat dan menahan tekanan terhadap keuangan negara. Angka final realisasi 2026 masih dihitung, sehingga kisaran Rp850 triliun sampai Rp900 triliun merupakan proyeksi yang disampaikan Bahlil, bukan angka tutup buku yang sudah final.",
-    "Kementerian ESDM kini mengkaji harga BBM bersubsidi untuk 2027 dengan menimbang daya beli masyarakat dan ketahanan fiskal. Kajian tersebut belum menghasilkan kepastian apakah harga BBM bersubsidi akan berubah pada Januari 2027. Pemerintah belum mengumumkan keputusan resmi mengenai besaran penyesuaian, waktu penerapan, maupun jenis BBM yang terdampak. Karena itu, masyarakat diminta tidak menyimpulkan adanya kenaikan harga tertentu sebelum pengumuman resmi disampaikan. Pernyataan Bahlil bahwa pengumuman akan dilakukan tidak lama lagi membuat pelaku usaha dan rumah tangga menunggu kepastian, sebab perubahan harga BBM bersubsidi dapat memengaruhi biaya transportasi dan harga kebutuhan pokok.",
-    "Besarnya beban subsidi energi menunjukkan tekanan eksternal terhadap APBN masih kuat memasuki 2027. Pemerintah perlu menjelaskan dasar perhitungan subsidi dan kompensasi, langkah efisiensi yang disiapkan, serta perlindungan bagi kelompok masyarakat yang paling rentan apabila penyesuaian harga dilakukan. Di sisi lain, menahan harga tanpa perhitungan fiskal yang cukup juga berisiko memperlebar defisit dan mengurangi ruang belanja untuk layanan publik lain. Keputusan mengenai BBM bersubsidi karena itu bukan sekadar soal harga di pompa bensin, melainkan soal keseimbangan antara daya beli, inflasi, dan keberlanjutan keuangan negara pada tahun mendatang."
+    "Upah minimum provinsi serta upah minimum kabupaten dan kota tahun 2027 resmi mulai berlaku pada Jumat, 1 Januari 2027. Dengan berlakunya ketentuan baru ini, pekerja dan pengusaha di seluruh Indonesia memasuki tahun baru dengan acuan upah minimum yang telah ditetapkan pemerintah daerah masing-masing. Di DKI Jakarta, upah minimum provinsi atau UMP ditetapkan sebesar Rp6.136.941 per bulan, menjadikannya salah satu yang tertinggi di Indonesia.",
+    "Ketetapan UMP Jakarta tertuang dalam Keputusan Gubernur Nomor 1270 Tahun 2026. Nilai tersebut naik Rp407.065 atau sekitar 7,1 persen dibandingkan UMP tahun 2026 yang sebesar Rp5.729.876. Kenaikan ini berlaku bagi pekerja dengan masa kerja kurang dari satu tahun, sesuai ketentuan pengupahan yang menjadi dasar penetapan upah minimum. Bagi pekerja dengan masa kerja lebih lama, struktur dan skala upah perusahaan menjadi acuan yang perlu diperhatikan bersama.",
+    "Rekap yang dikutip sejumlah media menyebut sebanyak 38 provinsi sudah menetapkan UMP 2027. Di antara provinsi tersebut, Nusa Tenggara Timur tercatat memiliki UMP terendah sebesar Rp2.602.441 per bulan. Perbedaan nilai antarprovinsi mencerminkan beragamnya kondisi ekonomi, biaya hidup, dan kemampuan daerah dalam menetapkan upah minimum. Menariknya, upah minimum kota di Kota Bekasi mencapai Rp6.480.058, melampaui UMP Jakarta, sehingga pekerja perlu mencermati acuan yang berlaku di daerah tempatnya bekerja, bukan semata daerah tempat tinggal.",
+    "Berlakunya UMP dan UMK baru berdampak langsung pada slip gaji Januari 2027, terutama bagi pekerja yang selama ini menerima upah setara upah minimum. Pekerja diimbau mencocokkan slip gaji Januari dengan UMP atau UMK daerah tempat bekerja untuk memastikan perusahaan telah menerapkan ketentuan terbaru. Apabila ditemukan selisih yang tidak sesuai, pekerja dapat menanyakan klarifikasi kepada bagian sumber daya manusia perusahaan atau berkonsultasi dengan dinas ketenagakerjaan setempat.",
+    "Bagi dunia usaha, kenaikan upah minimum berarti penyesuaian biaya tenaga kerja yang perlu dihitung sejak awal tahun. Perusahaan yang padat karya umumnya paling merasakan dampaknya, sehingga perencanaan anggaran dan produktivitas menjadi kunci agar kenaikan upah dapat berjalan seiring keberlanjutan usaha. Di sisi lain, kenaikan upah minimum diharapkan menjaga daya beli pekerja di tengah kebutuhan hidup yang terus bergerak, sekaligus memberi kepastian hukum bagi kedua belah pihak.",
+    "Memasuki 2027, kepatuhan terhadap upah minimum akan menjadi salah satu indikator penting hubungan industrial yang sehat. Pemerintah daerah, pengawas ketenagakerjaan, serikat pekerja, dan pengusaha memiliki peran bersama memastikan ketentuan ini diterapkan secara benar. Pekerja yang memahami haknya dan pengusaha yang tertib administrasi akan membuat penerapan UMP 2027 berjalan lebih lancar, tanpa menimbulkan sengketa yang sebenarnya dapat dicegah sejak awal."
    ],
-   "source": "Investor.id",
-   "sourceUrl": "https://investor.id/business/467701/soal-harga-bbm-bersubsidi-bahlil-tunggu-tidak-lama-lagi-akan-diumumkan"
+   "source": "Periskop",
+   "sourceUrl": "https://periskop.id/ketenagakerjaan/20261228/gaji-bersih-umr-jakarta-2027"
   },
   {
-   "slug": "wali-tengah-malam-bundaran-hi",
-   "cat": "Entertainment",
-   "title": "Wali Tampil Tepat Tengah Malam, Denny Caknan Panaskan Bundaran HI",
-   "excerpt": "Denny Caknan panaskan Bundaran HI 23.02 WIB.",
+   "slug": "awas-hujan-ekstrem-maluku-1-januari",
+   "cat": "Bencana",
+   "title": "BNPB Peringatkan Hujan Ekstrem Status Awas di Lima Daerah Maluku pada 1 Januari",
+   "excerpt": "16 provinsi Siaga, bibit siklon 97S dan 98S terpantau.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/wali-tengah-malam-bundaran-hi.jpg",
-   "alt": "Wali Tampil Tepat Tengah Malam, Denny Caknan Panaskan Bundaran HI",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/awas-hujan-ekstrem-maluku-1-januari.jpg",
+   "alt": "BNPB Peringatkan Hujan Ekstrem Status Awas di Lima Daerah Maluku pada 1 Januari",
    "score": 9,
    "body": [
-    "Panggung pesta rakyat malam pergantian tahun di Bundaran Hotel Indonesia, Jakarta, disiapkan dengan rangkaian penampilan musisi hingga melewati tengah malam. Acara gratis yang digelar Pemerintah Provinsi DKI Jakarta pada Kamis, 31 Desember 2026, itu menempatkan grup band Wali sebagai penampil tepat pada momen pergantian tahun. Berdasarkan rundown yang beredar, Wali dijadwalkan tampil pukul 00.00 sampai 00.48 WIB. Sebelumnya, Denny Caknan dijadwalkan memanaskan panggung pukul 23.02 sampai 23.38 WIB, lalu hitung mundur menuju 2027 dilakukan pukul 23.55 WIB. Rangkaian ini menjadikan Bundaran HI salah satu pusat perayaan Tahun Baru 2027 di ibu kota.",
-    "Penampilan malam hari diawali sejumlah pengisi acara sejak sore. Rundown dimulai pukul 15.40 WIB dengan penampilan Skarbu, Seroja Band, dan Halfband. Pada malam hari, Wika Salim dijadwalkan tampil pukul 21.55 sampai 22.40 WIB. Setelah itu, doa bersama lintas agama digelar pukul 22.50 WIB sebelum panggung kembali diisi hiburan menuju hitung mundur. Penampil lain yang tercantum dalam rangkaian acara antara lain INDAHKUS, Pasming Based, Moluccan Soul, Club Dangdut Racun, Heritage Band, Rara Sudirman, dan Bella Queen. Acara dipandu antara lain oleh Okky Lukman dan Indra Bekti sebagai pembawa acara.",
-    "Bagi warga yang tidak datang langsung ke Bundaran HI, sebagian rangkaian acara dapat disaksikan melalui siaran langsung televisi. Trans TV dijadwalkan menyiarkan acara pukul 23.00 sampai 00.30 WIB, mencakup penampilan Denny Caknan, hitung mundur, dan awal penampilan Wali. Jadwal tersebut membuat momen pergantian tahun di Bundaran HI dapat diikuti dari rumah tanpa harus berada di tengah kerumunan. Meski begitu, warga yang berencana datang tetap perlu memperhatikan rekayasa lalu lintas dan kepadatan di sekitar kawasan Sudirman dan Thamrin, karena Bundaran HI menjadi titik kumpul utama perayaan malam tahun baru di Jakarta.",
-    "Susunan acara yang memadukan hiburan, doa bersama lintas agama, dan hitung mundur menunjukkan perayaan tahun baru di Bundaran HI dirancang sebagai pesta rakyat terbuka. Kehadiran musisi dari berbagai genre, mulai dangdut, pop, hingga band, memberi pilihan hiburan bagi warga dengan selera berbeda. Wali yang tampil tepat tengah malam menjadi penanda utama pergantian tahun, sementara Denny Caknan mengisi jam terakhir 2026. Dengan rundown yang padat sejak sore hingga dini hari, Bundaran HI kembali menjadi panggung bersama warga Jakarta untuk menutup 2026 dan menyambut 2027."
+    "Badan Nasional Penanggulangan Bencana atau BNPB mengingatkan masyarakat untuk mewaspadai potensi hujan sangat lebat hingga ekstrem pada Jumat, 1 Januari 2027. Peringatan berstatus Awas dikeluarkan untuk lima wilayah di Provinsi Maluku, yakni Kepulauan Aru, Kepulauan Tanimbar, Maluku Barat Daya, Maluku Tenggara, dan Kota Tual. Status Awas merupakan tingkatan tertinggi dalam peringatan dini cuaca, sehingga warga di wilayah tersebut diminta meningkatkan kewaspadaan sejak pagi hari.",
+    "Selain Maluku, status Siaga hujan lebat hingga sangat lebat juga mencakup 16 provinsi. Di antaranya Aceh, Sumatera Utara, Riau, Jawa Barat, Jawa Tengah, Bali, Kalimantan Selatan, dan Sulawesi Selatan. Wilayah berstatus Siaga tetap berpotensi mengalami genangan, banjir, sambaran petir, serta tanah longsor, terutama di kawasan yang selama ini dikenal rawan. Perbedaan jumlah provinsi Siaga dapat muncul antarlembaga, sehingga masyarakat disarankan mengikuti pembaruan resmi dari BNPB dan BMKG di daerah masing-masing.",
+    "Pelaksana Tugas Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB, Berton Panjaitan, menyebut bibit siklon tropis 97S di Laut Arafura berpotensi memicu angin kencang serta gelombang setinggi 1 hingga 2,5 meter di Laut Arafura dan Laut Timor. Kondisi laut seperti itu berisiko bagi pelayaran, nelayan, dan aktivitas masyarakat pesisir. Sementara itu, Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG juga memantau bibit siklon 98S di Samudra Hindia, selatan Pulau Jawa, yang turut memengaruhi pola cuaca di sekitarnya.",
+    "Kombinasi hujan ekstrem, angin kencang, dan gelombang tinggi menuntut kesiapsiagaan berlapis. Di darat, ancaman utama berupa banjir, genangan yang melumpuhkan lalu lintas, pohon tumbang, dan longsor di lereng yang jenuh air. Di laut, gelombang tinggi dapat membahayakan perahu nelayan dan kapal kecil, sedangkan di pesisir, air pasang yang bertemu hujan deras berpotensi memperparah genangan. Karena itu, aktivitas di sungai, pantai, dan lereng rawan sebaiknya dibatasi selama peringatan berlaku.",
+    "Masyarakat diimbau memantau informasi cuaca resmi, menyiapkan tas siaga berisi dokumen penting dan kebutuhan dasar, serta mengetahui jalur evakuasi terdekat. Warga yang tinggal di bantaran sungai dan kawasan rendah perlu bersiap mengungsi lebih awal apabila air mulai naik, tanpa menunggu keadaan memburuk. Pengendara juga diminta berhati-hati terhadap jalan licin dan jarak pandang yang menurun saat hujan lebat, serta menghindari berteduh di bawah pohon atau papan reklame ketika angin kencang dan petir terjadi.",
+    "Peringatan di hari pertama 2027 ini menjadi pengingat bahwa musim hujan masih berlangsung dan dinamika atmosfer di sekitar Indonesia tetap aktif. Pemerintah daerah di wilayah Awas dan Siaga diharapkan menyiagakan personel serta peralatan penanganan darurat, sementara masyarakat menjaga keselamatan diri dan keluarga sebagai prioritas. Pembaruan status cuaca berikutnya dari BNPB dan BMKG akan menentukan apakah kewaspadaan perlu ditingkatkan atau dapat dilonggarkan dalam beberapa hari ke depan."
    ],
-   "source": "VoiceMagz",
-   "sourceUrl": "https://www.voicemagz.com/wali-band-tampil-tepat-tengah-malam-denny-caknan-panaskan-panggung-tahun-baru-2027-di-bundaran-hi/"
+   "source": "Pojok (ANTARA)",
+   "sourceUrl": "https://pojok.co.id/berita/utamakan-keselamatan-bnpb-waspada-potensi-hujan-ekstrem-1-januari"
   },
   {
-   "slug": "sajam-gbla-pssi-waswas-fifa",
+   "slug": "arsenal-juara-paruh-musim-unggul-6-poin",
    "cat": "Olahraga",
-   "title": "Oknum Bobotoh Bawa Sajam dan Miras ke GBLA, PSSI Khawatir Sanksi FIFA",
-   "excerpt": "Oknum Bobotoh bawa sajam dan miras.",
+   "title": "Arsenal Juara Paruh Musim, Unggul Enam Poin atas Manchester City",
+   "excerpt": "Comeback 2-1 atas Fulham, City ditahan Everton 0-0.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/sajam-gbla-pssi-waswas-fifa.jpg",
-   "alt": "Oknum Bobotoh Bawa Sajam dan Miras ke GBLA, PSSI Khawatir Sanksi FIFA",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/arsenal-juara-paruh-musim-unggul-6-poin.jpg",
+   "alt": "Arsenal Juara Paruh Musim, Unggul Enam Poin atas Manchester City",
    "score": 9,
    "body": [
-    "Persatuan Sepak Bola Seluruh Indonesia atau PSSI menyampaikan keprihatinan setelah ditemukan senjata tajam dan minuman keras yang diduga dibawa oknum suporter ke Stadion Gelora Bandung Lautan Api atau GBLA. Temuan itu terjadi saat pertandingan Persib melawan PSIM Yogyakarta yang berakhir imbang tanpa gol pada Minggu, 27 Desember 2026. Sekretaris Jenderal PSSI Yunus Nusi menyampaikan penyesalan tersebut di Jakarta pada Rabu, 30 Desember 2026, sebagaimana dilaporkan RCTI Plus dan Football5Star. PSSI menegaskan persoalan ini menyangkut oknum suporter, bukan seluruh Bobotoh, sehingga penilaian terhadap kejadian tersebut perlu membedakan tindakan perorangan dari kelompok suporter secara keseluruhan.",
-    "Menurut Yunus Nusi, Ketua Umum PSSI Erick Thohir juga memberikan perhatian terhadap temuan senjata tajam dan minuman keras di stadion. Perhatian itu muncul karena insiden di arena pertandingan tidak hanya berkaitan dengan ketertiban pada satu laga, tetapi juga dapat berlanjut menjadi proses disiplin. PSSI saat ini menunggu sidang Komite Disiplin yang dijadwalkan berlangsung pada Kamis, 31 Desember 2026. Hingga pernyataan Yunus disampaikan, belum ada keputusan Komite Disiplin mengenai sanksi, dan belum ada pula keputusan dari FIFA terkait peristiwa tersebut.",
-    "Kekhawatiran terbesar PSSI, menurut Yunus, bukan semata kemungkinan sanksi terhadap Persib sebagai tuan rumah pertandingan. PSSI menilai dampak yang lebih luas juga perlu diantisipasi, termasuk kemungkinan larangan atau banned dari FIFA yang dapat mengganggu Timnas Indonesia di level internasional. Kekhawatiran itu disampaikan sebagai risiko yang sedang diwaspadai federasi, bukan sebagai keputusan yang sudah dijatuhkan. Karena itu, hasil sidang Komite Disiplin menjadi tahap penting untuk mengetahui penilaian resmi dan langkah lanjutan setelah temuan di GBLA.",
-    "Peristiwa ini menempatkan keamanan stadion kembali menjadi sorotan menjelang pergantian tahun. Senjata tajam dan minuman keras merupakan benda yang tidak seharusnya berada di area pertandingan karena dapat membahayakan penonton, pemain, ofisial, dan petugas. Namun, laporan yang tersedia belum merinci jumlah barang yang ditemukan, identitas oknum yang membawanya, maupun tindak lanjut terhadap orang yang bersangkutan. Rincian tersebut belum dapat disimpulkan sebelum ada keterangan resmi lebih lanjut dari pihak berwenang atau hasil proses disiplin yang diumumkan.",
-    "PSSI berharap proses yang berjalan dapat memberikan kepastian tanpa menimbulkan dampak yang merugikan sepak bola Indonesia secara lebih luas. Untuk sementara, publik menunggu sidang Komite Disiplin pada 31 Desember 2026 dan keterangan resmi berikutnya. Selama belum ada putusan, dugaan mengenai bentuk sanksi terhadap Persib maupun kemungkinan sanksi FIFA masih sebatas kekhawatiran yang disampaikan PSSI. Federasi menekankan bahwa yang menjadi perhatian adalah ulah oknum, sementara keputusan akhir tetap bergantung pada mekanisme disiplin yang berlaku."
+    "Arsenal menutup paruh musim Liga Inggris sebagai pemuncak klasemen setelah meraih kemenangan penting di kandang Fulham. Bertanding pada Kamis, 31 Desember 2026, dini hari WIB, tim asuhan Arsenal menang dengan skor 2-1 dalam laga pekan ke-18. Hasil itu memastikan mereka menyandang status juara paruh musim, sebutan tidak resmi bagi tim yang memimpin klasemen ketika kompetisi memasuki pertengahan perjalanan.",
+    "Pertandingan berjalan tidak mudah bagi tim tamu. Fulham lebih dulu unggul melalui gol Calvin Bassey pada menit ke-12, membuat pendukung tuan rumah bergemuruh dan Arsenal berada dalam tekanan. Namun keunggulan itu tidak bertahan lama. Piero Hincapie menyamakan kedudukan pada menit ke-20, mengembalikan kepercayaan diri Arsenal. Menjelang turun minum, tepatnya menit ke-41, Christos Tzolis mencetak gol penentu yang membalikkan keadaan menjadi 2-1, dan skor tersebut bertahan hingga peluit akhir dibunyikan.",
+    "Kemenangan comeback itu terasa semakin berharga karena pesaing terdekat, Manchester City, gagal meraih poin penuh. City hanya bermain imbang tanpa gol melawan Everton, sehingga kehilangan kesempatan memangkas jarak di papan atas. Kombinasi hasil tersebut membuat Arsenal mengoleksi 41 poin dari 18 pertandingan, unggul enam poin atas Manchester City yang mengumpulkan 35 poin. Selisih enam poin memberi ruang bernapas, meski perjalanan liga masih panjang dan persaingan dipastikan belum selesai.",
+    "Pekan ke-18 juga menghadirkan hasil mencolok dari pertandingan lain. Liverpool menang meyakinkan 5-2 atas Aston Villa dalam laga yang kaya gol, Chelsea menghajar Ipswich Town dengan skor 4-0, sedangkan Manchester United menang 2-0 atas Sunderland. Rangkaian hasil itu memperlihatkan ketatnya persaingan di papan atas maupun papan tengah, di mana satu kemenangan atau kekalahan dapat mengubah posisi tim secara signifikan dalam klasemen sementara.",
+    "Bagi Arsenal, status juara paruh musim adalah modal psikologis yang penting, tetapi bukan jaminan gelar pada akhir musim. Konsistensi, kedalaman skuad, dan kemampuan menghindari kehilangan poin melawan tim papan bawah akan menentukan apakah keunggulan enam poin dapat dipertahankan. Pengalaman musim-musim sebelumnya menunjukkan perburuan gelar Liga Inggris kerap berubah arah pada paruh kedua, terutama ketika jadwal padat dan cedera mulai menguji ketahanan setiap tim.",
+    "Memasuki tahun 2027, sorotan akan tertuju pada respons Manchester City dan para pengejar lain dalam mengejar ketertinggalan. Arsenal berada di posisi terdepan dan kini menjadi tim yang diburu, dengan tekanan yang menyertainya setiap pekan. Apabila mereka mampu menjaga momentum kemenangan seperti saat membalikkan keadaan melawan Fulham, peluang mengakhiri penantian gelar akan terbuka lebar, tetapi satu kelengahan saja dapat membuat keunggulan enam poin menyusut dengan cepat."
    ],
-   "source": "RCTI+",
-   "sourceUrl": "https://www.rctiplus.com/news/detail/olahraga/5548513/oknum-bobotoh-bawa-sajam-dan-miras-ke-gbla--timnas-indonesia-bisa-kena-dampak"
+   "source": "Bola.net",
+   "sourceUrl": "https://www.bola.net/inggris/fulham-vs-arsenal-melesat-871112.html"
   },
   {
-   "slug": "kilang-lpg-cilamaya-terbakar",
-   "cat": "Peristiwa",
-   "title": "Kilang LPG Cilamaya Karawang Terbakar, Pertamina Tegaskan Bukan Asetnya",
-   "excerpt": "Padam 12.56 WIB, tak ada korban jiwa.",
+   "slug": "prabowo-sambut-2027-optimisme",
+   "cat": "Politik",
+   "title": "Prabowo Pesan Sambut 2027 dengan Optimisme, Pantau Tahun Baru Tanpa Hadir di Bundaran HI",
+   "excerpt": "Presiden pantau malam tahun baru, tak hadir di Bundaran HI.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kilang-lpg-cilamaya-terbakar.jpg",
-   "alt": "Kilang LPG Cilamaya Karawang Terbakar, Pertamina Tegaskan Bukan Asetnya",
-   "score": 9,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-sambut-2027-optimisme.jpg",
+   "alt": "Prabowo Pesan Sambut 2027 dengan Optimisme, Pantau Tahun Baru Tanpa Hadir di Bundaran HI",
+   "score": 8,
    "body": [
-    "Kebakaran terjadi di kilang atau plant LPG Cilamaya, Karawang, pada Kamis, 31 Desember 2026, sekitar pukul 11.15 WIB. Api dan asap hitam pekat dilaporkan membumbung dari instalasi pipa di fasilitas tersebut pada siang hari. Sejumlah warga juga melaporkan suara ledakan yang terdengar hingga kawasan Muara, menurut laporan Radar Karawang. Peristiwa itu sempat menarik perhatian masyarakat sekitar karena asap terlihat jelas, sementara penyebab pasti kebakaran belum diumumkan secara resmi oleh pihak berwenang hingga laporan awal diterbitkan.",
-    "Api dilaporkan berhasil dipadamkan sekitar pukul 12.56 WIB, menurut Newsare. Dalam penanganan kebakaran, tiga unit mobil pemadam kebakaran dikerahkan ke lokasi. Polisi memastikan tidak ada korban jiwa dalam peristiwa tersebut. Keterangan awal polisi menyebut kebakaran diduga berkaitan dengan kebocoran pipa penampung, tetapi dugaan itu masih bersifat awal dan belum menjadi kesimpulan resmi mengenai penyebab kebakaran. Nilai kerugian materiil juga belum diumumkan, sehingga besarnya kerusakan pada instalasi belum dapat dipastikan dari laporan yang tersedia.",
-    "Pertamina Patra Niaga menegaskan fasilitas yang terbakar bukan aset perusahaan dan bukan wilayah operasional Pertamina Subholding Downstream. Penegasan itu disampaikan VP Corporate Communication Pertamina Patra Niaga, Kitty Andhora, sebagaimana dilaporkan Transjabar. Pertamina juga menyatakan pasokan LPG tetap normal dan terjaga setelah kejadian di Cilamaya. Dengan demikian, menurut keterangan perusahaan, kebakaran pada fasilitas tersebut tidak mengganggu pasokan LPG yang menjadi tanggung jawab Pertamina, meskipun penyebab dan dampak kerusakan di lokasi masih menunggu penjelasan resmi.",
-    "Fasilitas LPG Cilamaya diketahui beroperasi sejak Oktober 2026. Latar peresmian fasilitas itu mencatat nilai investasi sekitar 36,93 juta dolar Amerika Serikat dengan kapasitas sekitar 160 ton per hari. Usia operasional yang masih tergolong baru membuat kebakaran ini menjadi perhatian, terutama karena api muncul pada instalasi pipa dan disertai laporan suara ledakan dari warga. Meski begitu, laporan awal belum menjelaskan bagian pipa yang diduga bocor, urutan kejadian sebelum api membesar, maupun hasil pemeriksaan teknis di lokasi.",
-    "Hingga kini, kepastian mengenai penyebab kebakaran masih menunggu hasil penyelidikan dan keterangan resmi lanjutan. Dugaan kebocoran pipa penampung yang disampaikan polisi perlu dibedakan dari kesimpulan akhir, karena pemeriksaan di lapangan dapat mengubah penilaian awal. Hal yang sudah dipastikan dari laporan awal adalah tidak ada korban jiwa, api padam sekitar pukul 12.56 WIB, dan Pertamina menyatakan pasokan LPG tetap normal. Perkembangan berikutnya akan menentukan apakah ada temuan keselamatan, tanggung jawab pengelola, serta langkah perbaikan pada fasilitas tersebut."
+    "Presiden Prabowo Subianto mengajak masyarakat menyambut tahun 2027 dengan optimisme, semangat, dan keyakinan bahwa keadaan akan jauh lebih baik dibandingkan 2026 dalam segala bidang. Pesan tersebut disampaikan Menteri Sekretaris Negara Prasetyo Hadi di kawasan Bundaran HI, Jakarta, pada Kamis malam, 31 Desember 2026, menjelang pergantian tahun. Penyampaian pesan di ruang publik yang menjadi salah satu titik perayaan malam Tahun Baru itu menempatkan ajakan tersebut langsung di hadapan warga yang berkumpul merayakan datangnya tahun baru.",
+    "Prasetyo Hadi memastikan Presiden Prabowo tidak menghadiri perayaan di Bundaran HI. Meski tidak hadir secara fisik di lokasi perayaan, Presiden disebut tetap memonitor jalannya malam pergantian tahun. Keterangan itu sekaligus menjawab pertanyaan mengenai keberadaan kepala negara pada malam tersebut, karena kehadiran pejabat negara di Bundaran HI kerap menjadi perhatian publik setiap perayaan Tahun Baru di ibu kota.",
+    "Menurut Prasetyo Hadi, selama sebulan terakhir Presiden menekankan persiapan dan mitigasi perayaan Natal dan Tahun Baru agar berlangsung aman, lancar, dan tertib. Penekanan itu menunjukkan perhatian pemerintah bukan hanya pada seremoni pergantian tahun, melainkan juga pada kesiapan pengamanan dan kelancaran kegiatan masyarakat selama masa libur akhir tahun. Persiapan yang ditekankan sejak jauh hari diharapkan membuat perayaan berjalan tanpa gangguan berarti bagi warga yang merayakan maupun yang tetap beraktivitas.",
+    "Peninjauan pengamanan malam Tahun Baru di Bundaran HI dilakukan Prasetyo Hadi bersama Kapolri Jenderal Suyudi Ario Seto dan Panglima TNI Jenderal Agus Subiyanto. Kehadiran unsur pemerintah, kepolisian, dan TNI dalam peninjauan yang sama mencerminkan koordinasi lintas institusi untuk menjaga ketertiban di titik keramaian. Bagi masyarakat, kehadiran aparat di lapangan menjadi bagian penting agar perayaan dapat dinikmati dengan rasa aman.",
+    "Pesan optimisme yang disampaikan pada malam pergantian tahun menjadi penanda harapan pemerintah memasuki 2027. Ajakan untuk meyakini keadaan yang lebih baik dibanding tahun sebelumnya memberi nada positif pada awal tahun, sekaligus menjadi pengingat bahwa perbaikan di berbagai bidang membutuhkan semangat bersama. Masyarakat kini menanti bagaimana harapan tersebut diterjemahkan dalam kebijakan dan kinerja pemerintah sepanjang 2027, sementara perayaan malam Tahun Baru sendiri menjadi momen refleksi sekaligus titik awal menyongsong tahun yang baru."
    ],
-   "source": "Radar Karawang",
-   "sourceUrl": "https://radarkarawang.id/kilang-lpg-cilamaya-karawang-terbakar-suara-ledakan-terdengar/"
+   "source": "Lingkar TV",
+   "sourceUrl": "https://lingkartv.com/mensesneg-presiden-prabowo-ajak-masyarakat/"
   },
   {
-   "slug": "dukcapil-pulih-514-daerah-ransomware",
+   "slug": "harga-bbm-1-januari-2027-tetap",
+   "cat": "Ekonomi",
+   "title": "Harga BBM 1 Januari 2027 Belum Berubah, Pertalite Tetap Rp10.000",
+   "excerpt": "Pertamax Jakarta Rp15.950, penyesuaian dibahas sesudah Tahun Baru.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/harga-bbm-1-januari-2027-tetap.jpg",
+   "alt": "Harga BBM 1 Januari 2027 Belum Berubah, Pertalite Tetap Rp10.000",
+   "score": 8,
+   "body": [
+    "Harga bahan bakar minyak Pertamina memasuki hari pertama tahun 2027 belum mengalami perubahan. Daftar harga yang berlaku pada Jumat, 1 Januari 2027, masih sama dengan daftar yang berlaku sejak 2 September 2026. Kepastian itu penting bagi masyarakat yang sempat mendengar isu kenaikan harga, terutama untuk Pertalite, menjelang pergantian tahun. Dengan harga yang tetap, pengguna kendaraan dapat memulai tahun baru tanpa tambahan beban biaya bahan bakar dari sisi harga resmi di SPBU.",
+    "Berdasarkan daftar harga yang dicek pada Jumat dini hari pukul 01.46 WIB melalui MyPertamina, Pertalite tetap dijual Rp10.000 per liter dan Biosolar subsidi Rp6.800 per liter. Untuk BBM nonsubsidi di Jakarta, Pertamax tercatat Rp15.950 per liter, Pertamax Green 95 Rp19.150 per liter, dan Pertamax Turbo Rp19.600 per liter. Sementara itu, Dexlite berada di level Rp23.700 per liter dan Pertamina Dex Rp25.200 per liter.",
+    "Isu mengenai Pertalite yang disebut-sebut bisa naik ke kisaran Rp12.000 sampai Rp14.000 per liter hingga kini belum menjadi keputusan resmi. Menteri Koordinator Perekonomian Airlangga Hartarto pada Selasa, 29 Desember 2026, menyatakan belum ada pembahasan mengenai hal tersebut. Pernyataan itu menegaskan bahwa angka yang beredar di masyarakat belum dapat dijadikan pegangan, karena penetapan harga BBM tetap menunggu keputusan pemerintah bersama pihak terkait.",
+    "Direktur Utama Pertamina Simon Aloysius Mantiri pada Rabu, 30 Desember 2026, menyebut penyesuaian harga BBM akan dibahas bersama pemerintah secepatnya setelah Tahun Baru. Artinya, peluang perubahan harga pada periode berikutnya masih terbuka, tetapi jadwal dan besarannya belum diumumkan. Masyarakat dan pelaku usaha yang bergantung pada bahan bakar karena itu perlu menunggu pengumuman resmi, bukan berpatokan pada isu yang belum terkonfirmasi.",
+    "Bagi rumah tangga, harga BBM yang tetap pada awal 2027 memberi kepastian sementara untuk mengatur pengeluaran transportasi dan kebutuhan harian. Bagi pelaku usaha, kepastian harga membantu perencanaan biaya distribusi pada awal tahun. Kelanjutan kebijakan harga BBM akan ditentukan hasil pembahasan pemerintah dan Pertamina setelah Tahun Baru, sehingga pengumuman resmi berikutnya menjadi hal yang ditunggu publik untuk memastikan apakah harga tetap dipertahankan atau disesuaikan. Selama belum ada pengumuman resmi yang mengubah daftar harga, masyarakat dapat berpegang pada harga yang saat ini berlaku di SPBU dan tidak perlu terpengaruh kabar kenaikan yang belum terkonfirmasi kebenarannya."
+   ],
+   "source": "SatuJam",
+   "sourceUrl": "https://satujam.com/bisnis/harga-bbm-1-januari-2027"
+  },
+  {
+   "slug": "cek-kesehatan-gratis-1324-juta",
+   "cat": "Kesehatan",
+   "title": "Cek Kesehatan Gratis Tembus 132,4 Juta Peserta, Lampaui Target 130 Juta",
+   "excerpt": "Lampaui target 130 juta, balita masih terendah 36 persen.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cek-kesehatan-gratis-1324-juta.jpg",
+   "alt": "Cek Kesehatan Gratis Tembus 132,4 Juta Peserta, Lampaui Target 130 Juta",
+   "score": 8,
+   "body": [
+    "Program Cek Kesehatan Gratis mencatat capaian melampaui target nasional pada penutup tahun 2026. Kementerian Kesehatan mencatat sebanyak 132,4 juta penduduk telah mengikuti program tersebut hingga 27 Desember 2026, melampaui target nasional sebesar 130 juta orang. Capaian itu disampaikan Kepala Biro Komunikasi dan Informasi Publik Kementerian Kesehatan Aji Muhawarman di Jakarta pada Kamis, 31 Desember 2026. Angka tersebut menunjukkan jangkauan program pemeriksaan kesehatan gratis yang luas di tengah masyarakat.",
+    "Dari total peserta, sebanyak 30,2 juta orang atau 23 persen berasal dari kategori Cek Kesehatan Gratis sekolah, sedangkan 102,22 juta orang atau 77 persen berasal dari kategori umum. Komposisi itu memperlihatkan program menjangkau peserta dari lingkungan pendidikan maupun masyarakat umum. Kementerian Kesehatan juga mencatat rata-rata kehadiran harian mencapai 485 ribu orang, sebuah angka yang menggambarkan tingginya pemanfaatan layanan pemeriksaan tersebut setiap hari.",
+    "Cakupan nasional program tercatat 46,6 persen terhadap sasaran, dengan 14 provinsi telah melampaui target 46 persen. Capaian provinsi tersebut menjadi penanda bahwa pelaksanaan program berjalan lebih cepat di sejumlah daerah dibandingkan target yang ditetapkan. Meski demikian, capaian nasional yang berada di bawah separuh sasaran menunjukkan masih ada ruang besar untuk memperluas jangkauan pemeriksaan kesehatan gratis ke lebih banyak penduduk pada tahun berikutnya.",
+    "Berdasarkan kelompok usia, cakupan tertinggi tercatat pada anak sekolah dan remaja sebesar 73,1 persen. Sebaliknya, cakupan terendah berada pada kelompok balita dan prasekolah yang baru mencapai 36 persen. Perbedaan itu menjadi perhatian karena kelompok usia dini termasuk yang membutuhkan pemantauan kesehatan secara berkala. Rendahnya cakupan balita menunjukkan perlunya dorongan lebih besar agar orang tua membawa anak mereka mengikuti pemeriksaan.",
+    "Memasuki 2027, Kementerian Kesehatan menargetkan cakupan program naik menjadi 55 persen atau sekitar 160 juta orang. Target yang lebih tinggi itu menuntut perluasan jangkauan, terutama pada kelompok dengan cakupan terendah seperti balita dan prasekolah. Keberhasilan melampaui target pada 2026 menjadi modal awal, tetapi tantangan berikutnya adalah memastikan pemeriksaan kesehatan gratis benar-benar merata dan dimanfaatkan seluruh kelompok masyarakat. Pemeriksaan kesehatan secara berkala pada dasarnya membantu masyarakat mengetahui kondisi tubuhnya lebih awal, sehingga langkah penanganan dapat dilakukan lebih cepat bila ditemukan masalah kesehatan yang perlu ditindaklanjuti oleh tenaga medis."
+   ],
+   "source": "Laras News",
+   "sourceUrl": "https://www.larasnews.com/news/kemenkes-catat-132-4-juta-peserta-ckg-balita-masih-jadi-kelompok-terendah/index.html"
+  },
+  {
+   "slug": "jumanji-open-world-geser-avengers",
+   "cat": "Entertainment",
+   "title": "Jumanji: Open World Geser Avengers: Doomsday di Box Office Indonesia",
+   "excerpt": "186.645 penonton hari pertama, Doomsday turun ke posisi dua.",
+   "read": "2 mnt baca",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jumanji-open-world-geser-avengers.jpg",
+   "alt": "Jumanji: Open World Geser Avengers: Doomsday di Box Office Indonesia",
+   "score": 8,
+   "body": [
+    "Film Jumanji: Open World langsung memuncaki box office harian Indonesia pada hari pertama penayangannya. Menurut data Cinepoint, film tersebut mengumpulkan 186.645 penonton pada Rabu, 30 Desember 2026. Capaian hari pertama itu sekaligus menggeser Avengers: Doomsday dari posisi puncak daftar film terlaris harian di bioskop Indonesia. Pergeseran posisi pada hari pembuka menunjukkan sambutan awal penonton yang kuat terhadap film yang baru masuk layar tersebut.",
+    "Avengers: Doomsday turun ke posisi kedua setelah menambah 118.409 penonton pada hari yang sama. Meski kalah dalam perolehan harian, total penonton film tersebut sejak tayang pada 16 Desember 2026 telah mencapai 6.775.122 orang. Angka total itu memperlihatkan bahwa Avengers: Doomsday tetap menjadi salah satu tontonan dengan akumulasi penonton sangat besar selama masa tayangnya di Indonesia, sekalipun posisi hariannya kini berada di bawah film pendatang baru.",
+    "Posisi ketiga box office harian ditempati film Datang Akan Pergi dengan perolehan 60.039 penonton pada hari yang sama. Total penonton film tersebut tercatat 538.804 orang. Kehadiran tiga film dengan perolehan harian yang berbeda cukup jauh memperlihatkan peta persaingan layar bioskop pada penghujung Desember 2026, ketika pilihan tontonan bagi penonton sedang beragam dan setiap film berebut perhatian pada masa libur akhir tahun.",
+    "Data penonton harian menjadi salah satu ukuran penting untuk membaca minat publik terhadap film yang sedang tayang. Perolehan besar pada hari pertama kerap menjadi sinyal awal mengenai daya tarik sebuah film, meskipun keberlanjutan capaian pada hari-hari berikutnya tetap menentukan total akhir penonton. Bagi pengelola bioskop dan distributor, pergerakan angka harian membantu menilai kebutuhan layar dan jadwal tayang selama film masih diputar.",
+    "Persaingan antara Jumanji: Open World dan Avengers: Doomsday akan ditentukan oleh konsistensi perolehan penonton pada hari-hari berikutnya. Film yang baru tayang perlu menjaga momentum hari pertama, sedangkan film yang telah lebih lama beredar mengandalkan akumulasi penonton yang sudah besar. Data Cinepoint pada hari-hari mendatang akan memperlihatkan apakah posisi puncak box office harian Indonesia tetap dipegang Jumanji: Open World atau kembali berubah mengikuti pilihan penonton. Bagi penonton, perubahan posisi tersebut menjadi gambaran bahwa selera tontonan dapat bergerak cepat dari hari ke hari, terutama ketika film baru yang dinanti akhirnya mulai tayang dan langsung menarik banyak penonton ke bioskop."
+   ],
+   "source": "MovieGo",
+   "sourceUrl": "https://moviegotoday.com/news/jumanji-open-world-puncaki-box-office-indonesia-dengan-186-645-penonton-sehari-1725"
+  },
+  {
+   "slug": "whatsapp-berhenti-iphone-ios-rentan",
    "cat": "Teknologi",
-   "title": "Layanan Dukcapil Pulih di 514 Daerah Usai Ransomware, Forensik Masih Jalan",
-   "excerpt": "Usai ransomware, forensik BSSN masih jalan.",
+   "title": "WhatsApp Akan Berhenti di iPhone Ber-iOS Rentan Mulai Januari 2027",
+   "excerpt": "Mulai Januari 2027, solusinya perbarui sistem operasi.",
    "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dukcapil-pulih-514-daerah-ransomware.jpg",
-   "alt": "Layanan Dukcapil Pulih di 514 Daerah Usai Ransomware, Forensik Masih Jalan",
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/whatsapp-berhenti-iphone-ios-rentan.jpg",
+   "alt": "WhatsApp Akan Berhenti di iPhone Ber-iOS Rentan Mulai Januari 2027",
    "score": 8,
    "body": [
-    "Layanan administrasi kependudukan dan pencatatan sipil atau Dukcapil dilaporkan pulih di 514 kabupaten dan kota setelah serangan ransomware yang terdeteksi pada Kamis malam, 24 Desember 2026. Serangan itu menyasar server lama Dinas Dukcapil kabupaten dan kota serta server pendukung pusat data. Pemulihan dilakukan bertahap selama beberapa hari, dari sebagian daerah pada akhir Desember hingga seluruh daerah dinyatakan kembali beroperasi. Direktorat Jenderal Dukcapil menyatakan pemulihan juga mencakup 38 provinsi, menurut keterangan Dirjen Dukcapil Teguh Setyabudi.",
-    "Tahap pemulihan tercatat bergerak cepat pada 28 hingga 30 Desember 2026. Pada 28 Desember sore, layanan telah pulih di 349 dari 514 daerah. Jumlah itu meningkat menjadi 489 daerah atau 95,14 persen pada 29 Desember pukul 16.00 WIB. Keesokan harinya, 30 Desember pukul 16.15 WIB, pemulihan mencapai 512 daerah atau 99,61 persen, dengan dua daerah yang masih tersisa yaitu Mamberamo Raya dan Yalimo. Pada 30 Desember pukul 18.18 WIB, seluruh 514 daerah dan 38 provinsi dinyatakan pulih.",
-    "Pada hari pemulihan tuntas itu, lebih dari 6.700 KTP elektronik dilaporkan dicetak. Angka tersebut menunjukkan layanan pencetakan dokumen kependudukan kembali berjalan setelah gangguan akibat serangan siber. Penanganan insiden dilakukan bersama Badan Siber dan Sandi Negara atau BSSN, dan jalur penyebaran serangan disebut telah diblokir. Langkah pemblokiran itu menjadi bagian penting dari pemulihan agar gangguan tidak meluas ke sistem lain, sementara pemeriksaan lanjutan terhadap jejak serangan masih dilakukan oleh tim terkait.",
-    "Soal keamanan data, analisis awal terhadap log belum menemukan indikasi kebocoran data kependudukan. Keterangan tersebut perlu dipahami sebagai hasil analisis awal, bukan jaminan final bahwa tidak ada data yang terdampak. Forensik digital masih berlanjut untuk memastikan ruang lingkup serangan dan kemungkinan dampaknya. Hingga laporan diterbitkan, pelaku serangan, jenis ransomware yang digunakan, serta ada atau tidaknya permintaan tebusan belum diumumkan kepada publik. Karena itu, kesimpulan mengenai motif dan pihak di balik serangan masih menunggu hasil pemeriksaan resmi.",
-    "Bagi warga yang membutuhkan layanan atau ingin memastikan kondisi layanan di daerahnya, Dukcapil mengarahkan masyarakat untuk menghubungi Halo Dukcapil 168. Pemulihan di seluruh daerah menjadi kabar penting setelah layanan sempat terganggu sejak serangan terdeteksi pada 24 Desember 2026. Meski layanan dinyatakan kembali beroperasi, proses forensik yang masih berjalan berarti pemantauan keamanan belum selesai. Hasil akhir pemeriksaan akan menentukan penilaian lengkap mengenai dampak serangan, termasuk kepastian soal data kependudukan yang selama ini menjadi perhatian utama masyarakat."
+    "WhatsApp menyatakan aplikasinya mulai Januari 2027 akan berhenti berfungsi pada iPhone dengan versi iOS yang rentan, sampai pengguna memperbarui sistem operasinya. Kebijakan itu menjadi peringatan penting bagi pengguna iPhone lama yang masih menjalankan versi iOS tertinggal. Langkah tersebut diambil karena malware terdeteksi menginfeksi iPhone dengan iOS lama, bahkan hanya melalui kunjungan ke situs yang terinfeksi, sehingga risiko keamanan pengguna dinilai tidak bisa dibiarkan.",
+    "Celah keamanan yang menjadi sumber masalah berada pada iOS, bukan pada aplikasi WhatsApp. Karena itu, memperbarui aplikasi WhatsApp saja tidak cukup untuk mengatasi risiko tersebut. Pengguna perlu memperbarui sistem operasi iPhone ke versi yang aman agar aplikasi dapat kembali berfungsi dan perangkat terlindungi dari celah yang dimanfaatkan malware. Penjelasan ini penting agar pengguna tidak salah mengira persoalan selesai hanya dengan memperbarui aplikasi dari toko aplikasi.",
+    "Pendaftaran akun WhatsApp baru juga mensyaratkan iOS yang mutakhir dan aman. Artinya, pengguna yang hendak membuat akun baru pada iPhone dengan sistem operasi rentan akan diminta memperbarui perangkatnya terlebih dahulu. Ketentuan itu memperlihatkan upaya WhatsApp menutup celah sejak awal penggunaan, bukan hanya pada akun yang sudah berjalan, demi mengurangi peluang serangan terhadap pengguna baru maupun pengguna lama.",
+    "Versi iOS terbaru yang disebut untuk tiap model antara lain iOS 27.3.1 untuk iPhone 11 ke atas dan iOS 18.7.13 untuk iPhone XS, XS Max, dan XR. Pengguna disarankan memeriksa ketersediaan pembaruan sistem operasi pada perangkat masing-masing dan memasangnya bila tersedia. Memperbarui sistem operasi secara berkala pada dasarnya merupakan langkah dasar menjaga keamanan ponsel, karena pembaruan umumnya membawa perbaikan atas celah yang telah diketahui.",
+    "Meski kebijakan mulai berlaku pada Januari 2027, tanggal pasti penghentian fungsi dan daftar versi iOS yang dianggap rentan belum dikonfirmasi resmi oleh WhatsApp. Daftar versi rentan yang beredar dari WABetaInfo juga belum dikonfirmasi. Karena itu, pengguna iPhone sebaiknya tidak menunggu sampai aplikasi benar-benar berhenti berfungsi, melainkan segera memeriksa dan memperbarui iOS perangkatnya agar tetap dapat memakai WhatsApp dengan aman. Langkah pencegahan sederhana itu jauh lebih baik dibandingkan menunggu perangkat terinfeksi, apalagi aplikasi pesan kini menjadi sarana komunikasi penting bagi keluarga, pekerjaan, dan berbagai urusan sehari-hari masyarakat."
    ],
-   "source": "ABC News ID",
-   "sourceUrl": "https://www.abcnews.co.id/dukcapil-pulihkan-489-daerah-ransomware"
-  },
-  {
-   "slug": "minna-padi-aset-440-miliar-disita",
-   "cat": "Hukum",
-   "title": "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita",
-   "excerpt": "3 petinggi tersangka dugaan insider trading.",
-   "read": "2 mnt baca",
-   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/minna-padi-aset-440-miliar-disita.jpg",
-   "alt": "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita",
-   "score": 8,
-   "body": [
-    "Badan Reserse Kriminal atau Bareskrim bersama Otoritas Jasa Keuangan atau OJK mengumumkan penetapan tiga petinggi PT Minna Padi Aset Manajemen atau MPAM sebagai tersangka pada Rabu, 30 Desember 2026. Ketiganya adalah Direktur Utama berinisial D, pemegang saham Edy Suwarno, dan Komisaris Eveline Listijosuputro. Penetapan tersangka itu berkaitan dengan dugaan praktik perdagangan orang dalam atau insider trading pada saham berkode PADI dan ANDI, serta dugaan penipuan melalui penawaran produk reksa dana. Seluruh tuduhan tersebut masih berupa dugaan penyidik dan para tersangka belum divonis pengadilan.",
-    "Dalam dugaan modus pertama, penyidik menilai 10 produk reksa dana diduga dijadikan lawan transaksi untuk kepentingan pribadi para tersangka pada saham PADI dan ANDI. Skema itu, menurut penyidik, berkaitan dengan transaksi saham yang diduga tidak dilakukan semata untuk kepentingan investor produk reksa dana. Rincian mengenai setiap transaksi dan peran masing masing tersangka masih menjadi bagian dari penyidikan. Karena proses hukum masih berjalan, dugaan tersebut belum dapat dianggap sebagai fakta yang telah terbukti sebelum diuji melalui persidangan dan putusan pengadilan yang berkekuatan hukum.",
-    "Modus kedua yang diungkap penyidik adalah penawaran imbal hasil tetap sebesar 11 sampai 12 persen dengan tenor enam sampai 12 bulan. Penempatan dana yang ditawarkan disebut minimal Rp500 juta. Sedikitnya 33 nasabah disebut terlibat dalam penawaran tersebut menurut salah satu sumber laporan. Janji imbal hasil tetap itu kini menjadi bagian dari dugaan penipuan yang diselidiki Bareskrim dan OJK. Jumlah nasabah dan nilai dana yang terkait masih dapat berkembang mengikuti pendalaman penyidikan, sehingga angka yang beredar perlu dibaca sebagai temuan sementara dari proses yang belum selesai.",
-    "Dalam penyidikan, aparat menyita aset dengan total nilai Rp440,51 miliar. Aset yang disita terdiri atas saham dan efek senilai Rp379.510.312.260 berdasarkan valuasi pada 4 November 2026, ditambah uang sekitar Rp61 miliar. Penyitaan itu dilakukan untuk mengamankan aset yang diduga berkaitan dengan perkara, sambil menunggu proses hukum berikutnya. Nilai aset sitaan dapat berubah mengikuti valuasi pasar, terutama untuk saham dan efek, sehingga angka tersebut melekat pada tanggal penilaian yang disampaikan penyidik dalam pengumuman resmi pada akhir Desember 2026.",
-    "Ketiga tersangka disebut telah ditahan sejak 16 November 2026. Namun, Eveline Listijosuputro dibantarkan pada 18 Desember 2026 karena alasan kesehatan jantung. Para tersangka terancam hukuman maksimal 10 tahun penjara dan denda Rp15 miliar berdasarkan Undang Undang Pasar Modal, menurut keterangan penyidik. Ancaman hukuman itu merupakan ketentuan maksimal yang disangkakan, bukan vonis. Kelanjutan perkara akan bergantung pada hasil penyidikan, pelimpahan berkas, dan pembuktian di pengadilan, sementara hak para tersangka untuk membela diri tetap berlaku dalam proses hukum."
-   ],
-   "source": "FloresPos",
-   "sourceUrl": "https://www.florespos.co.id/bareskrim-tersangka-minna-padi"
+   "source": "IndoTekno",
+   "sourceUrl": "https://indotekno.com/berita/whatsapp-akan-blokir-iphone-dengan-ios-rentan-mulai-januari-2027"
   }
  ],
  "categories": {
   "Politik": [
+   {
+    "slug": "prabowo-sambut-2027-optimisme",
+    "title": "Prabowo Pesan Sambut 2027 dengan Optimisme, Pantau Tahun Baru Tanpa Hadir di Bundaran HI",
+    "summary": "Presiden pantau malam tahun baru, tak hadir di Bundaran HI.",
+    "source": "Lingkar TV",
+    "sourceUrl": "https://lingkartv.com/mensesneg-presiden-prabowo-ajak-masyarakat/",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Presiden Prabowo Subianto mengajak masyarakat menyambut tahun 2027 dengan optimisme, semangat, dan keyakinan bahwa keadaan akan jauh lebih baik dibandingkan 2026 dalam segala bidang. Pesan tersebut disampaikan Menteri Sekretaris Negara Prasetyo Hadi di kawasan Bundaran HI, Jakarta, pada Kamis malam, 31 Desember 2026, menjelang pergantian tahun. Penyampaian pesan di ruang publik yang menjadi salah satu titik perayaan malam Tahun Baru itu menempatkan ajakan tersebut langsung di hadapan warga yang berkumpul merayakan datangnya tahun baru.",
+     "Prasetyo Hadi memastikan Presiden Prabowo tidak menghadiri perayaan di Bundaran HI. Meski tidak hadir secara fisik di lokasi perayaan, Presiden disebut tetap memonitor jalannya malam pergantian tahun. Keterangan itu sekaligus menjawab pertanyaan mengenai keberadaan kepala negara pada malam tersebut, karena kehadiran pejabat negara di Bundaran HI kerap menjadi perhatian publik setiap perayaan Tahun Baru di ibu kota.",
+     "Menurut Prasetyo Hadi, selama sebulan terakhir Presiden menekankan persiapan dan mitigasi perayaan Natal dan Tahun Baru agar berlangsung aman, lancar, dan tertib. Penekanan itu menunjukkan perhatian pemerintah bukan hanya pada seremoni pergantian tahun, melainkan juga pada kesiapan pengamanan dan kelancaran kegiatan masyarakat selama masa libur akhir tahun. Persiapan yang ditekankan sejak jauh hari diharapkan membuat perayaan berjalan tanpa gangguan berarti bagi warga yang merayakan maupun yang tetap beraktivitas.",
+     "Peninjauan pengamanan malam Tahun Baru di Bundaran HI dilakukan Prasetyo Hadi bersama Kapolri Jenderal Suyudi Ario Seto dan Panglima TNI Jenderal Agus Subiyanto. Kehadiran unsur pemerintah, kepolisian, dan TNI dalam peninjauan yang sama mencerminkan koordinasi lintas institusi untuk menjaga ketertiban di titik keramaian. Bagi masyarakat, kehadiran aparat di lapangan menjadi bagian penting agar perayaan dapat dinikmati dengan rasa aman.",
+     "Pesan optimisme yang disampaikan pada malam pergantian tahun menjadi penanda harapan pemerintah memasuki 2027. Ajakan untuk meyakini keadaan yang lebih baik dibanding tahun sebelumnya memberi nada positif pada awal tahun, sekaligus menjadi pengingat bahwa perbaikan di berbagai bidang membutuhkan semangat bersama. Masyarakat kini menanti bagaimana harapan tersebut diterjemahkan dalam kebijakan dan kinerja pemerintah sepanjang 2027, sementara perayaan malam Tahun Baru sendiri menjadi momen refleksi sekaligus titik awal menyongsong tahun yang baru."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-sambut-2027-optimisme.jpg"
+   },
    {
     "slug": "tarif-rp1-tahun-baru-jakarta",
     "title": "Tarif Rp1 KRL, LRT, MRT, Transjakarta Malam Tahun Baru sampai Dini Hari",
@@ -293,28 +360,46 @@
      "Peresmian ini menjadi bagian dari agenda pemerintah memperkuat layanan dasar di Papua. Tantangan berikutnya adalah memastikan rumah sakit tidak hanya megah secara fisik, tetapi juga mudah diakses warga, termasuk peserta jaminan kesehatan dan masyarakat dari daerah terpencil. Bila target 95 persen penyakit tuntas di daerah tercapai, beban rujukan jauh akan berkurang dan keluarga pasien tidak lagi menanggung perjalanan panjang. RSUP Jayapura kini memikul harapan besar sebagai pintu layanan kesehatan unggulan bagi Tanah Papua."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/prabowo-resmikan-rsup-jayapura.jpg"
-   },
-   {
-    "slug": "nama-mentan-pengganti-amran-diputuskan",
-    "title": "Nama Menteri Pertanian Pengganti Amran Sudah Diputuskan Prabowo, Tinggal Tunggu Pengumuman",
-    "summary": "Zulhas mengaku sudah tahu, tinggal pengumuman Prabowo.",
-    "source": "Ekoin.co",
-    "sourceUrl": "https://www.ekoin.co/politik-hukum/politik/zulhas-pastikan-nama-menteri-pertanian-pengganti-amran-sudah-diputuskan-prabowo-tinggal-tunggu-pengumuman/",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Kursi Menteri Pertanian yang kosong sejak Andi Amran Sulaiman dilantik menjadi Wakil Presiden pada 11 Desember 2026 disebut sudah memiliki calon pengisi. Amran dilantik menggantikan Gibran Rakabuming Raka yang mundur dari jabatan Wakil Presiden. Menteri Koordinator Bidang Pangan Zulkifli Hasan, yang akrab disapa Zulhas, memastikan Presiden Prabowo Subianto telah memutuskan sosok yang akan mengisi kursi Menteri Pertanian tersebut. Pernyataan itu diterbitkan pada Minggu, 27 Desember 2026, dan menjadi perkembangan terbaru dari isu perombakan kabinet yang menguat menjelang pergantian tahun.",
-     "Menurut Zulhas, ia sudah mengetahui nama pengganti Amran seusai rapat terbatas di kediaman Prabowo di Hambalang, Jawa Barat, beberapa waktu lalu. Meski begitu, ia enggan membocorkan nama tersebut kepada publik. Zulhas menilai pengumuman resmi merupakan hak prerogatif Presiden, sehingga nama itu akan diumumkan langsung oleh Prabowo dalam waktu dekat. Sampai Minggu, 27 Desember 2026, Istana belum mengumumkan jadwal maupun daftar nama reshuffle, sehingga identitas Menteri Pertanian baru belum dapat dipastikan dari pengumuman resmi.",
-     "Dalam perkembangan terpisah, nama Kepala Badan Gizi Nasional Sudaryono disebut menguat sebagai kandidat. Menteri Sekretaris Negara Prasetyo Hadi menilai kemunculan nama Sudaryono wajar karena ia pernah menjabat Wakil Menteri Pertanian dan memahami arah kebijakan pangan. Namun, Sudaryono sendiri enggan berspekulasi mengenai peluangnya. Ia mengaku memilih fokus memimpin Badan Gizi Nasional dan memperbaiki program Makan Bergizi Gratis. Dengan demikian, nama Sudaryono masih sebatas kandidat yang beredar dan tidak dapat ditulis sebagai keputusan Presiden.",
-     "Isu pengisian kursi Menteri Pertanian juga dikaitkan dengan kemungkinan reshuffle kabinet yang lebih luas. Utusan Khusus Presiden Bidang Ketahanan Pangan sekaligus Ketua Umum PPP Muhamad Mardiono menyebut Prabowo mempertimbangkan perombakan yang tidak hanya menyentuh kursi Menteri Pertanian. Sejumlah posisi strategis lain disebut belum terisi secara definitif, antara lain Wakil Menteri Imigrasi dan Pemasyarakatan, Kepala Badan Pangan Nasional, dan Kepala Staf Kepresidenan. Keterangan mengenai luasnya reshuffle itu masih berasal dari pernyataan Mardiono dan belum dikonfirmasi melalui pengumuman Istana.",
-     "Pengamat Parameter Politik Indonesia Adi Prayitno menilai momentum ini tepat bagi Prabowo untuk memastikan lingkaran kekuasaan terdalam diisi sosok yang loyal menjelang tahun ketiga masa jabatannya. Sementara itu, Direktur Eksekutif Literasi Politik Indonesia Ujang Komarudin pada Minggu, 27 Desember 2026, menilai reshuffle berpeluang didasarkan pada dua pertimbangan, yaitu evaluasi kinerja dan dinamika politik, ditambah kebutuhan kesatuan komando. Kedua penilaian tersebut merupakan pandangan pengamat, bukan keterangan resmi mengenai dasar keputusan Presiden.",
-     "Selama kursi Menteri Pertanian belum terisi definitif, kekosongan itu sementara ditangani langsung oleh Wakil Presiden Amran sesuai arahan rapat kabinet terakhir. Pengisian jabatan dinilai perlu segera dilakukan agar program swasembada pangan tidak terhambat persoalan koordinasi menjelang tahun anggaran 2027. Publik kini menunggu pengumuman resmi Prabowo, baik mengenai nama Menteri Pertanian baru maupun kemungkinan perubahan posisi lain di kabinet. Sumber: Ekoin.co dan BataviaPos."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/nama-mentan-pengganti-amran-diputuskan.jpg"
    }
   ],
   "Ekonomi": [
+   {
+    "slug": "harga-bbm-1-januari-2027-tetap",
+    "title": "Harga BBM 1 Januari 2027 Belum Berubah, Pertalite Tetap Rp10.000",
+    "summary": "Pertamax Jakarta Rp15.950, penyesuaian dibahas sesudah Tahun Baru.",
+    "source": "SatuJam",
+    "sourceUrl": "https://satujam.com/bisnis/harga-bbm-1-januari-2027",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Harga bahan bakar minyak Pertamina memasuki hari pertama tahun 2027 belum mengalami perubahan. Daftar harga yang berlaku pada Jumat, 1 Januari 2027, masih sama dengan daftar yang berlaku sejak 2 September 2026. Kepastian itu penting bagi masyarakat yang sempat mendengar isu kenaikan harga, terutama untuk Pertalite, menjelang pergantian tahun. Dengan harga yang tetap, pengguna kendaraan dapat memulai tahun baru tanpa tambahan beban biaya bahan bakar dari sisi harga resmi di SPBU.",
+     "Berdasarkan daftar harga yang dicek pada Jumat dini hari pukul 01.46 WIB melalui MyPertamina, Pertalite tetap dijual Rp10.000 per liter dan Biosolar subsidi Rp6.800 per liter. Untuk BBM nonsubsidi di Jakarta, Pertamax tercatat Rp15.950 per liter, Pertamax Green 95 Rp19.150 per liter, dan Pertamax Turbo Rp19.600 per liter. Sementara itu, Dexlite berada di level Rp23.700 per liter dan Pertamina Dex Rp25.200 per liter.",
+     "Isu mengenai Pertalite yang disebut-sebut bisa naik ke kisaran Rp12.000 sampai Rp14.000 per liter hingga kini belum menjadi keputusan resmi. Menteri Koordinator Perekonomian Airlangga Hartarto pada Selasa, 29 Desember 2026, menyatakan belum ada pembahasan mengenai hal tersebut. Pernyataan itu menegaskan bahwa angka yang beredar di masyarakat belum dapat dijadikan pegangan, karena penetapan harga BBM tetap menunggu keputusan pemerintah bersama pihak terkait.",
+     "Direktur Utama Pertamina Simon Aloysius Mantiri pada Rabu, 30 Desember 2026, menyebut penyesuaian harga BBM akan dibahas bersama pemerintah secepatnya setelah Tahun Baru. Artinya, peluang perubahan harga pada periode berikutnya masih terbuka, tetapi jadwal dan besarannya belum diumumkan. Masyarakat dan pelaku usaha yang bergantung pada bahan bakar karena itu perlu menunggu pengumuman resmi, bukan berpatokan pada isu yang belum terkonfirmasi.",
+     "Bagi rumah tangga, harga BBM yang tetap pada awal 2027 memberi kepastian sementara untuk mengatur pengeluaran transportasi dan kebutuhan harian. Bagi pelaku usaha, kepastian harga membantu perencanaan biaya distribusi pada awal tahun. Kelanjutan kebijakan harga BBM akan ditentukan hasil pembahasan pemerintah dan Pertamina setelah Tahun Baru, sehingga pengumuman resmi berikutnya menjadi hal yang ditunggu publik untuk memastikan apakah harga tetap dipertahankan atau disesuaikan. Selama belum ada pengumuman resmi yang mengubah daftar harga, masyarakat dapat berpegang pada harga yang saat ini berlaku di SPBU dan tidak perlu terpengaruh kabar kenaikan yang belum terkonfirmasi kebenarannya."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/harga-bbm-1-januari-2027-tetap.jpg"
+   },
+   {
+    "slug": "ump-2027-berlaku-jakarta-rp6136941",
+    "title": "UMP 2027 Mulai Berlaku 1 Januari, Jakarta Rp6.136.941",
+    "summary": "38 provinsi menetapkan, NTT terendah Rp2,60 juta.",
+    "source": "Periskop",
+    "sourceUrl": "https://periskop.id/ketenagakerjaan/20261228/gaji-bersih-umr-jakarta-2027",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Upah minimum provinsi serta upah minimum kabupaten dan kota tahun 2027 resmi mulai berlaku pada Jumat, 1 Januari 2027. Dengan berlakunya ketentuan baru ini, pekerja dan pengusaha di seluruh Indonesia memasuki tahun baru dengan acuan upah minimum yang telah ditetapkan pemerintah daerah masing-masing. Di DKI Jakarta, upah minimum provinsi atau UMP ditetapkan sebesar Rp6.136.941 per bulan, menjadikannya salah satu yang tertinggi di Indonesia.",
+     "Ketetapan UMP Jakarta tertuang dalam Keputusan Gubernur Nomor 1270 Tahun 2026. Nilai tersebut naik Rp407.065 atau sekitar 7,1 persen dibandingkan UMP tahun 2026 yang sebesar Rp5.729.876. Kenaikan ini berlaku bagi pekerja dengan masa kerja kurang dari satu tahun, sesuai ketentuan pengupahan yang menjadi dasar penetapan upah minimum. Bagi pekerja dengan masa kerja lebih lama, struktur dan skala upah perusahaan menjadi acuan yang perlu diperhatikan bersama.",
+     "Rekap yang dikutip sejumlah media menyebut sebanyak 38 provinsi sudah menetapkan UMP 2027. Di antara provinsi tersebut, Nusa Tenggara Timur tercatat memiliki UMP terendah sebesar Rp2.602.441 per bulan. Perbedaan nilai antarprovinsi mencerminkan beragamnya kondisi ekonomi, biaya hidup, dan kemampuan daerah dalam menetapkan upah minimum. Menariknya, upah minimum kota di Kota Bekasi mencapai Rp6.480.058, melampaui UMP Jakarta, sehingga pekerja perlu mencermati acuan yang berlaku di daerah tempatnya bekerja, bukan semata daerah tempat tinggal.",
+     "Berlakunya UMP dan UMK baru berdampak langsung pada slip gaji Januari 2027, terutama bagi pekerja yang selama ini menerima upah setara upah minimum. Pekerja diimbau mencocokkan slip gaji Januari dengan UMP atau UMK daerah tempat bekerja untuk memastikan perusahaan telah menerapkan ketentuan terbaru. Apabila ditemukan selisih yang tidak sesuai, pekerja dapat menanyakan klarifikasi kepada bagian sumber daya manusia perusahaan atau berkonsultasi dengan dinas ketenagakerjaan setempat.",
+     "Bagi dunia usaha, kenaikan upah minimum berarti penyesuaian biaya tenaga kerja yang perlu dihitung sejak awal tahun. Perusahaan yang padat karya umumnya paling merasakan dampaknya, sehingga perencanaan anggaran dan produktivitas menjadi kunci agar kenaikan upah dapat berjalan seiring keberlanjutan usaha. Di sisi lain, kenaikan upah minimum diharapkan menjaga daya beli pekerja di tengah kebutuhan hidup yang terus bergerak, sekaligus memberi kepastian hukum bagi kedua belah pihak.",
+     "Memasuki 2027, kepatuhan terhadap upah minimum akan menjadi salah satu indikator penting hubungan industrial yang sehat. Pemerintah daerah, pengawas ketenagakerjaan, serikat pekerja, dan pengusaha memiliki peran bersama memastikan ketentuan ini diterapkan secara benar. Pekerja yang memahami haknya dan pengusaha yang tertib administrasi akan membuat penerapan UMP 2027 berjalan lebih lancar, tanpa menimbulkan sengketa yang sebenarnya dapat dicegah sejak awal."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ump-2027-berlaku-jakarta-rp6136941.jpg"
+   },
    {
     "slug": "subsidi-energi-850-900-triliun",
     "title": "Subsidi Energi 2026 Bengkak ke Rp850-900 Triliun, Harga BBM Bersubsidi Dikaji",
@@ -422,46 +507,28 @@
      "Meski diumumkan mulai Januari 2027, program ini belum dapat diajukan masyarakat pada saat pengumuman disampaikan. Regulasi berbentuk Instruksi Presiden masih dalam tahap finalisasi dan ditargetkan rampung dalam lima hari atas permintaan Menteri Perumahan dan Kawasan Permukiman. Karena itu, calon penerima perlu menunggu terbitnya Instruksi Presiden serta kesiapan perbankan penyalur. Apabila berjalan sesuai target, skema bunga tetap dan uang muka ringan ini berpeluang membuka akses rumah pertama bagi kelas menengah, tetapi keberhasilannya akan ditentukan oleh kejelasan syarat, ketersediaan rumah, dan kecepatan penyaluran pada tahap awal."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/kpr-kelas-menengah-bunga-6-persen.jpg"
-   },
-   {
-    "slug": "ihsg-anjlok-rupiah-rekor-terlemah",
-    "title": "IHSG Tutup Anjlok 1,03 Persen ke 5.120,60, Rupiah Sentuh Rekor Terlemah Rp18.487",
-    "summary": "IHSG tutup turun 1,03 persen, rupiah sentuh Rp18.487 per dolar.",
-    "source": "KabarBursa",
-    "sourceUrl": "https://www.kabarbursa.com/market-hari-ini/ihsg-anjlok-103-persen-rupiah-cetak-rekor-terlemah",
-    "time": "29 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Indeks Harga Saham Gabungan (IHSG) ditutup anjlok pada perdagangan Selasa, 29 Desember 2026, di level 5.120,60. Indeks acuan Bursa Efek Indonesia itu turun 53,26 poin atau 1,03 persen dari penutupan Senin di 5.173,86, menurut laporan KabarBursa. Tekanan sempat terasa lebih dalam pada sesi pertama, ketika IHSG ditutup di 5.090,45 atau melemah 1,61 persen, dengan level terendah intraday 5.076 dan tertinggi 5.183. Indeks LQ45 juga melemah 1,47 persen ke level 536 pada sesi pertama.",
-     "Pelemahan pasar saham berjalan seiring tekanan pada nilai tukar rupiah. Rupiah spot sempat menyentuh kisaran Rp18.487 hingga Rp18.488 per dolar Amerika Serikat pada perdagangan intraday, level yang disebut sebagai rekor terlemah sepanjang sejarah. Pada penutupan, rupiah berada di sekitar Rp18.464 per dolar AS, melemah tujuh poin atau 0,04 persen dari Rp18.457. Data Refinitiv mencatat penutupan berbeda di Rp18.455, sehingga angka penutupan perlu dibaca menurut penyedia data dan jam pencatatannya.",
-     "Pemicu domestik yang paling banyak disebut analis dan pemberitaan adalah Peraturan Menteri Keuangan Nomor 95 Tahun 2026 tentang penerimaan negara bukan pajak dari hak negara lainnya di sektor energi dan sumber daya mineral. Aturan yang diterbitkan Kementerian Keuangan pada Senin malam itu menargetkan negara memperoleh minimal 60 persen dari total manfaat ekonomi tambang. Dalam penghitungannya, biaya penambangan dibatasi maksimal 50 persen dari pendapatan usaha, ketentuan yang dinilai menekan prospek emiten tambang.",
-     "Dampak aturan tersebut terlihat cepat pada saham energi dan bahan baku. Hingga pukul 09.48 WIB, saham INDY turun 6,79 persen, ADMR melemah 6,34 persen, dan PTBA turun 5,21 persen, menurut data Bareksa. Indeks sektor energi tercatat turun 2,8 persen, sedangkan indeks bahan baku dasar melemah 3,6 persen berdasarkan laporan Reuters. Dari sisi eksternal, indeks dolar AS menguat ke kisaran 106,43 hingga 106,454 dan imbal hasil surat utang pemerintah Amerika Serikat berada di 5,068 persen, sementara imbal hasil surat berharga negara tenor 10 tahun berada di sekitar 8,11 hingga 8,13 persen.",
-     "Pelemahan di Jakarta terasa berbeda dari sejumlah bursa Asia yang justru menguat pada hari yang sama, termasuk Kospi yang naik 1,9 persen ke 5.238,4 menurut KabarBursa. Karena itu, tekanan pada IHSG dan rupiah dinilai cenderung berasal dari faktor lokal, terutama respons pasar terhadap aturan baru sektor tambang. Sepanjang tahun ini, IHSG dilaporkan turun hampir 41 persen dibanding awal tahun dan mengarah pada penurunan tahunan terburuk sejak 2008. Bursa Efek Indonesia tinggal menyisakan satu sesi perdagangan tahun ini pada Rabu, 30 Desember 2026, karena 31 Desember merupakan hari libur bursa, sehingga arah pasar pada sesi terakhir akan menentukan penutup tahun yang berat bagi investor."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ihsg-anjlok-rupiah-rekor-terlemah.jpg"
-   },
-   {
-    "slug": "krl-lrt-jabodebek-rp1-tahun-baru",
-    "title": "KRL dan LRT Jabodebek Cuma Rp1 pada 31 Desember-1 Januari, Kereta Terakhir 03.26 WIB",
-    "summary": "Tarif khusus 31 Desember-1 Januari, kereta terakhir 03.26 WIB.",
-    "source": "Periskop.id",
-    "sourceUrl": "https://periskop.id/transportasi/20261228/tarif-rp1-krl-lrt-malam-tahun-baru-2027",
-    "time": "29 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Penumpang Commuter Line Jabodetabek dan LRT Jabodebek hanya membayar Rp1 per perjalanan pada Kamis, 31 Desember 2026, dan Jumat, 1 Januari 2027. Tarif khusus menyambut Tahun Baru itu diumumkan Direktur Utama PT KAI Bobby Rasyidin dalam keterangan resmi pada Senin, 28 Desember 2026. Kebijakan ini bukan berarti perjalanan gratis tanpa kartu, sebab penumpang tetap wajib melakukan tap in saat masuk dan tap out saat keluar stasiun.",
-     "KAI memperkirakan kedua layanan tersebut melayani total sekitar 2,5 juta pelanggan selama dua hari tarif khusus. Angka itu masih berupa proyeksi, bukan realisasi. Untuk mengantisipasi lonjakan pada malam pergantian tahun, KAI Commuter menyiapkan 28 perjalanan KRL tambahan mulai Kamis, 31 Desember, pukul 22.40 WIB. Kedatangan terakhir dijadwalkan pada Jumat, 1 Januari 2027, pukul 03.26 WIB di lintas Rangkasbitung, sehingga warga yang merayakan Tahun Baru tetap punya pilihan pulang dini hari.",
-     "Rincian perjalanan tambahan KRL tersebar di lima lintas. Lintas Bogor mendapat tujuh perjalanan dengan kedatangan terakhir pukul 02.34 WIB, Cikarang lima perjalanan hingga pukul 02.45 WIB, dan Rangkasbitung empat perjalanan hingga pukul 03.26 WIB. Lintas Tangerang mendapat empat perjalanan dengan kedatangan terakhir pukul 02.16 WIB, sedangkan Tanjung Priok mendapat delapan perjalanan hingga pukul 00.57 WIB. Penambahan ini diarahkan untuk mengurai kepadatan setelah perayaan tengah malam.",
-     "LRT Jabodebek juga memperpanjang jam operasi pada 26, 27, 29, dan 31 Desember. Pada malam Tahun Baru, kereta terakhir relasi Dukuh Atas BSI menuju Jatimulya berangkat pukul 01.13 WIB dan tiba pukul 02.01 WIB. Kereta terakhir menuju Harjamukti berangkat pukul 01.16 WIB dan tiba pukul 02.02 WIB. Manajer Humas LRT Jabodebek Radhitya Mardika menyebut ada 452 perjalanan pada 31 Desember, lalu 270 perjalanan jadwal reguler akhir pekan pada 1 Januari dengan tarif tetap Rp1.",
-     "Skala layanan kedua moda itu besar. KRL melayani 85 stasiun dengan sekitar 1,3 juta penumpang per hari, sedangkan LRT Jabodebek melayani 18 stasiun dengan sekitar 150 ribu penumpang per hari. LRT Jabodebek yang dikelola KAI perlu dibedakan dari LRT Jakarta milik Pemerintah Provinsi DKI Jakarta, yang baru membuka Stasiun Matraman dan Proklamasi pada Senin, 28 Desember. Pemerintah Provinsi DKI juga menetapkan tarif Rp1 untuk Transjakarta, MRT Jakarta, dan LRT Jakarta pada 31 Desember sampai 1 Januari.",
-     "Sumber: Periskop.id, BeritaNet."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/krl-lrt-jabodebek-rp1-tahun-baru.jpg"
    }
   ],
   "Hukum": [
+   {
+    "slug": "vonis-korupsi-cpo-pome-5-12-tahun",
+    "title": "Delapan Terdakwa Korupsi Ekspor CPO Modus POME Divonis 5-12 Tahun",
+    "summary": "Kerugian negara Rp7,37 triliun, modus limbah POME.",
+    "source": "PalangkaPost (ANTARA)",
+    "sourceUrl": "https://palangkapost.com/berita/10004255-delapan-terdakwa-kasus-korupsi-cpo-pome-divonis-hingga-12-tahun-penjara",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Pengadilan Tindak Pidana Korupsi pada Pengadilan Negeri Jakarta Pusat menjatuhkan vonis terhadap delapan terdakwa swasta dalam perkara korupsi ekspor minyak kelapa sawit mentah, atau CPO, bermodus limbah cair kelapa sawit yang dikenal sebagai POME. Putusan dibacakan pada Kamis, 31 Desember 2026, untuk perbuatan yang terjadi dalam periode 2022 hingga 2024. Majelis hakim menjatuhkan hukuman penjara yang bervariasi, mulai dari lima tahun hingga dua belas tahun, kepada para terdakwa.",
+     "Hakim Ketua Fajar Kusuma Aji menyatakan para terdakwa terbukti melakukan korupsi secara bersama-sama. Dalam pertimbangannya, majelis menyebut kerugian negara dalam perkara ini mencapai Rp7,37 triliun, angka yang menunjukkan besarnya dampak penyimpangan dalam tata niaga ekspor komoditas sawit. Modus POME menjadi inti perkara karena limbah cair kelapa sawit diduga dijadikan celah dalam proses ekspor, padahal komoditas yang diperdagangkan seharusnya mengikuti ketentuan ekspor CPO yang berlaku.",
+     "Vonis terberat, masing-masing dua belas tahun penjara, dijatuhkan kepada Tony dari PT Tanimas Edible Oil dan Randy Tjahyadi Maliwarna dari PT Trimitra Agro Jaya. Terdakwa lain menerima hukuman yang lebih ringan secara berjenjang. Van Ricardo divonis sembilan tahun, Erwin delapan tahun, Edy Susanto dan Yusrin Husin masing-masing tujuh tahun, sedangkan Felix dan Robin masing-masing lima tahun penjara. Selain pidana badan, setiap terdakwa juga dijatuhi denda Rp500 juta dengan ketentuan subsider 140 hari apabila denda tidak dibayar.",
+     "Putusan majelis tersebut lebih ringan dibandingkan tuntutan jaksa penuntut umum yang sebelumnya meminta hukuman antara dua belas hingga empat belas tahun penjara. Perbedaan antara tuntutan dan vonis merupakan hal yang lazim dalam proses peradilan, karena majelis hakim menilai fakta persidangan, peran masing-masing terdakwa, serta hal yang memberatkan dan meringankan sebelum menjatuhkan putusan. Meski demikian, besaran kerugian negara yang disebut majelis tetap menjadi catatan penting dalam perkara ini.",
+     "Menurut laporan yang beredar, para pihak memiliki waktu tujuh hari untuk menentukan sikap, termasuk mengajukan banding apabila tidak menerima putusan. Selama masa itu, putusan belum berkekuatan hukum tetap, sehingga status hukum para terdakwa masih dapat berubah mengikuti upaya hukum yang ditempuh. Praduga tak bersalah tetap perlu dihormati sampai ada putusan yang berkekuatan hukum tetap, dan publik berhak mengikuti perkembangan perkara ini melalui proses peradilan yang terbuka.",
+     "Kasus CPO bermodus POME menyoroti pentingnya pengawasan ketat terhadap ekspor komoditas strategis Indonesia. Sawit merupakan salah satu penopang devisa negara, sehingga celah dalam perizinan dan kepabeanan dapat menimbulkan kerugian besar bagi penerimaan negara. Ke depan, penguatan verifikasi dokumen ekspor, pengawasan lintas instansi, dan penegakan hukum yang konsisten dinilai penting agar praktik serupa tidak terulang dan kepercayaan terhadap tata kelola perdagangan sawit dapat dipulihkan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/vonis-korupsi-cpo-pome-5-12-tahun.jpg"
+   },
    {
     "slug": "minna-padi-aset-440-miliar-disita",
     "title": "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita",
@@ -587,28 +654,27 @@
      "Sumber: NewDay.id, BankPedia.id."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dua-tersangka-korupsi-bandara-dewadaru.jpg"
-   },
-   {
-    "slug": "empat-tersangka-penipuan-tiket-bts",
-    "title": "Empat Tersangka Penipuan Tiket Konser BTS Ditahan, 197 Korban Rugi Rp2,38 Miliar",
-    "summary": "197 korban, kerugian mencapai Rp2,38 miliar.",
-    "source": "KapanLagi",
-    "sourceUrl": "https://www.kapanlagi.com/korea/penipuan-tiket-konser-bts-rugikan-197-orang-hingga-rp238-miliar-4-tersangka-ditahan-c8c020.html",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Polda Metro Jaya menahan empat tersangka dugaan penipuan tiket konser grup BTS yang merugikan 197 korban dengan total kerugian Rp2.386.709.500 atau sekitar Rp2,38 miliar. Keempat tersangka berinisial MFDP, EPA, VN, dan NF diumumkan pada Senin, 28 Desember 2026. Menurut kepolisian, para tersangka diduga menawarkan jasa titip atau jastip pembelian tiket konser melalui WhatsApp, X, dan Instagram. Tiket yang dijanjikan kepada para korban diduga tidak pernah diserahkan, padahal uang pembayaran sudah diterima.",
-     "Rincian korban dari tiap tersangka berbeda beda. MFDP diduga merugikan 38 korban dengan nilai Rp782,2 juta. EPA diduga merugikan 70 korban dengan kerugian sekitar Rp500 juta. VN diduga merugikan 10 korban senilai Rp246,4 juta, sedangkan NF diduga merugikan 79 korban dengan kerugian Rp858 juta. Jika dijumlahkan, keempatnya mencapai 197 korban. Polisi menyebut selama Desember 2026 Sentra Pelayanan Kepolisian Terpadu menerima 14 laporan polisi terkait dugaan penipuan tiket konser tersebut.",
-     "Modus jastip menjadi celah karena permintaan tiket konser BTS sangat tinggi. Konser BTS World Tour Arirang digelar di Stadion Utama Gelora Bung Karno, Jakarta, pada 26, 27, dan 29 Desember 2026. Antusiasme penggemar membuat banyak orang mencari jalur tidak resmi ketika tiket reguler sulit diperoleh. Dalam situasi seperti itu, tawaran jasa titip di media sosial tampak meyakinkan, apalagi bila pelaku menampilkan percakapan, bukti transfer, atau janji kuota. Menurut polisi, kepercayaan itulah yang diduga dimanfaatkan para tersangka untuk mengumpulkan pembayaran dari korban.",
-     "Keempat tersangka dijerat Pasal 492 dan atau Pasal 486 Undang Undang Nomor 1 Tahun 2023 tentang Kitab Undang Undang Hukum Pidana. Ancaman hukuman maksimalnya disebut empat tahun penjara menurut laporan kepolisian. Status keempatnya saat ini adalah tersangka, sehingga dugaan perbuatan mereka masih harus dibuktikan dalam proses penyidikan dan persidangan. Polisi juga mengimbau korban lain yang merasa dirugikan agar melapor, mengingat jumlah korban yang tercatat sudah mencapai ratusan orang dan kerugian menembus miliaran rupiah.",
-     "Kasus ini menjadi pengingat keras bagi penggemar konser berskala besar. Pembelian tiket melalui perantara tidak resmi selalu menyimpan risiko, terutama bila penjual meminta pembayaran penuh di muka tanpa jaminan tiket elektronik atas nama pembeli. Penggemar disarankan hanya membeli melalui kanal resmi penyelenggara atau platform penjualan yang ditunjuk, memeriksa identitas penjual, dan menghindari transfer ke rekening pribadi yang tidak jelas. Bukti percakapan dan transfer juga penting disimpan apabila transaksi bermasalah dan perlu dilaporkan kepada kepolisian.",
-     "Penyidikan Polda Metro Jaya masih berlanjut untuk mendalami aliran uang dan kemungkinan adanya pihak lain yang terlibat. Polisi belum mengumumkan apakah seluruh kerugian korban dapat dipulihkan. Bagi para korban, penahanan empat tersangka menjadi langkah awal, tetapi kepastian pengembalian uang masih bergantung pada proses hukum dan penelusuran aset. Di tengah euforia konser BTS di Jakarta, kasus ini menunjukkan sisi gelap perburuan tiket, ketika keinginan menyaksikan idola berubah menjadi kerugian besar akibat dugaan penipuan."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/empat-tersangka-penipuan-tiket-bts.jpg"
    }
   ],
   "Entertainment": [
+   {
+    "slug": "jumanji-open-world-geser-avengers",
+    "title": "Jumanji: Open World Geser Avengers: Doomsday di Box Office Indonesia",
+    "summary": "186.645 penonton hari pertama, Doomsday turun ke posisi dua.",
+    "source": "MovieGo",
+    "sourceUrl": "https://moviegotoday.com/news/jumanji-open-world-puncaki-box-office-indonesia-dengan-186-645-penonton-sehari-1725",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Film Jumanji: Open World langsung memuncaki box office harian Indonesia pada hari pertama penayangannya. Menurut data Cinepoint, film tersebut mengumpulkan 186.645 penonton pada Rabu, 30 Desember 2026. Capaian hari pertama itu sekaligus menggeser Avengers: Doomsday dari posisi puncak daftar film terlaris harian di bioskop Indonesia. Pergeseran posisi pada hari pembuka menunjukkan sambutan awal penonton yang kuat terhadap film yang baru masuk layar tersebut.",
+     "Avengers: Doomsday turun ke posisi kedua setelah menambah 118.409 penonton pada hari yang sama. Meski kalah dalam perolehan harian, total penonton film tersebut sejak tayang pada 16 Desember 2026 telah mencapai 6.775.122 orang. Angka total itu memperlihatkan bahwa Avengers: Doomsday tetap menjadi salah satu tontonan dengan akumulasi penonton sangat besar selama masa tayangnya di Indonesia, sekalipun posisi hariannya kini berada di bawah film pendatang baru.",
+     "Posisi ketiga box office harian ditempati film Datang Akan Pergi dengan perolehan 60.039 penonton pada hari yang sama. Total penonton film tersebut tercatat 538.804 orang. Kehadiran tiga film dengan perolehan harian yang berbeda cukup jauh memperlihatkan peta persaingan layar bioskop pada penghujung Desember 2026, ketika pilihan tontonan bagi penonton sedang beragam dan setiap film berebut perhatian pada masa libur akhir tahun.",
+     "Data penonton harian menjadi salah satu ukuran penting untuk membaca minat publik terhadap film yang sedang tayang. Perolehan besar pada hari pertama kerap menjadi sinyal awal mengenai daya tarik sebuah film, meskipun keberlanjutan capaian pada hari-hari berikutnya tetap menentukan total akhir penonton. Bagi pengelola bioskop dan distributor, pergerakan angka harian membantu menilai kebutuhan layar dan jadwal tayang selama film masih diputar.",
+     "Persaingan antara Jumanji: Open World dan Avengers: Doomsday akan ditentukan oleh konsistensi perolehan penonton pada hari-hari berikutnya. Film yang baru tayang perlu menjaga momentum hari pertama, sedangkan film yang telah lebih lama beredar mengandalkan akumulasi penonton yang sudah besar. Data Cinepoint pada hari-hari mendatang akan memperlihatkan apakah posisi puncak box office harian Indonesia tetap dipegang Jumanji: Open World atau kembali berubah mengikuti pilihan penonton. Bagi penonton, perubahan posisi tersebut menjadi gambaran bahwa selera tontonan dapat bergerak cepat dari hari ke hari, terutama ketika film baru yang dinanti akhirnya mulai tayang dan langsung menarik banyak penonton ke bioskop."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/jumanji-open-world-geser-avengers.jpg"
+   },
    {
     "slug": "wali-tengah-malam-bundaran-hi",
     "title": "Wali Tampil Tepat Tengah Malam, Denny Caknan Panaskan Bundaran HI",
@@ -736,27 +802,27 @@
      "Total penonton film Indonesia rilisan 2026 tercatat 59,33 juta dari 175 judul per 9 Desember, di bawah 80,49 juta pada 2025 menurut pengolahan Cinepoint oleh Cultura. Film yang menembus satu juta penonton bertambah dari 22 per 9 Desember menjadi 23 akhir Desember. Posisi keenam Alas Roban 2.432.967 penonton, ketujuh Sekawan Limo 2: Gunung Klawih 2.125.006, dan posisi ke-23 Cerita Lila 1.004.835. Karena Desember belum berakhir saat data dicatat, angka akhir masih berpotensi naik."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/3726-mdpl-posisi-dua-film-terlaris.jpg"
-   },
-   {
-    "slug": "bts-hari-kedua-gbk-keluhan-air-minum",
-    "title": "Hari Kedua BTS di GBK Hari Ini, Keluhan Air Minum Hari Pertama Jadi Sorotan",
-    "summary": "Sekitar 65 ribu penonton, keluhan air minum disorot.",
-    "source": "LimaPagi",
-    "sourceUrl": "https://www.limapagi.id/bts-konser-hari-kedua-sugbk",
-    "time": "27 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 9,
-    "body": [
-     "Jakarta - Hari kedua konser BTS World Tour bertajuk ARIRANG digelar di Stadion Utama Gelora Bung Karno (GBK), Jakarta, Minggu, 27 Desember 2026. Gerbang luar, stan suvenir, dan area penggemar dibuka mulai pukul 11.00 WIB. Pemegang tiket VIP dapat masuk mulai pukul 15.00 WIB, sesi sound check dijadwalkan pukul 16.00 WIB, penonton reguler mulai masuk pukul 16.30 WIB, dan konser dimulai pukul 19.00 WIB. Jumlah penonton hari kedua diperkirakan sekitar 65.000 orang, angka yang perlu dibedakan dari kapasitas stadion sekitar 60.000 yang disebut Pemerintah Provinsi DKI Jakarta.",
-     "Perhatian pada hari kedua tertuju pada keluhan soal air minum yang muncul dari hari pertama, Sabtu, 26 Desember 2026. Seorang penonton dengan akun Threads @grevina mengeluh jumlah booth air minum terbatas dibandingkan jumlah penggemar yang hadir. Penonton tersebut mengaku pusing dan merasakan gejala dehidrasi karena sulit mendapatkan air serta tidak sanggup mengantre panjang. Ia juga mempertanyakan larangan membawa minuman dari luar area konser. Keluhan itu berasal dari satu unggahan penonton yang dikutip media, sehingga belum dapat digeneralisasi sebagai pengalaman seluruh penonton.",
-     "Larangan membawa makanan dan minuman dari luar merupakan bagian dari panduan promotor iMe Indonesia, sebagaimana diberitakan sebelumnya dan dikutip kembali dalam laporan keluhan tersebut. Aturan semacam itu lazim diterapkan pada konser berskala besar untuk keamanan dan ketertiban area, tetapi pelaksanaannya menuntut ketersediaan air minum yang mudah dijangkau di dalam venue. Dengan puluhan ribu orang berkumpul sejak siang dan konser baru dimulai malam hari, kebutuhan cairan penonton menjadi persoalan keselamatan dan kenyamanan yang tidak bisa dianggap sepele, apalagi bagi penonton yang datang lebih awal demi suvenir atau sound check.",
-     "Untuk hari kedua, penonton diimbau mencukupi kebutuhan cairan sebelum pemeriksaan di pintu masuk. Penonton juga disarankan membawa jas hujan ponco di dalam tas transparan, menyiapkan baterai cadangan untuk lightstick, serta menggunakan MRT, Transjakarta, atau shuttle gratis menuju GBK untuk mengurangi kepadatan kendaraan. Rangkaian konser di GBK berlangsung tiga hari, yakni 26, 27, dan 29 Desember 2026, tanpa pertunjukan pada 28 Desember. Sorotan berikutnya adalah apakah pengaturan air minum pada hari kedua dan hari ketiga berjalan lebih lancar setelah keluhan hari pertama mencuat ke publik.",
-     "Sumber: LimaPagi, Timelinenews."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bts-hari-kedua-gbk-keluhan-air-minum.jpg"
    }
   ],
   "Teknologi": [
+   {
+    "slug": "whatsapp-berhenti-iphone-ios-rentan",
+    "title": "WhatsApp Akan Berhenti di iPhone Ber-iOS Rentan Mulai Januari 2027",
+    "summary": "Mulai Januari 2027, solusinya perbarui sistem operasi.",
+    "source": "IndoTekno",
+    "sourceUrl": "https://indotekno.com/berita/whatsapp-akan-blokir-iphone-dengan-ios-rentan-mulai-januari-2027",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "WhatsApp menyatakan aplikasinya mulai Januari 2027 akan berhenti berfungsi pada iPhone dengan versi iOS yang rentan, sampai pengguna memperbarui sistem operasinya. Kebijakan itu menjadi peringatan penting bagi pengguna iPhone lama yang masih menjalankan versi iOS tertinggal. Langkah tersebut diambil karena malware terdeteksi menginfeksi iPhone dengan iOS lama, bahkan hanya melalui kunjungan ke situs yang terinfeksi, sehingga risiko keamanan pengguna dinilai tidak bisa dibiarkan.",
+     "Celah keamanan yang menjadi sumber masalah berada pada iOS, bukan pada aplikasi WhatsApp. Karena itu, memperbarui aplikasi WhatsApp saja tidak cukup untuk mengatasi risiko tersebut. Pengguna perlu memperbarui sistem operasi iPhone ke versi yang aman agar aplikasi dapat kembali berfungsi dan perangkat terlindungi dari celah yang dimanfaatkan malware. Penjelasan ini penting agar pengguna tidak salah mengira persoalan selesai hanya dengan memperbarui aplikasi dari toko aplikasi.",
+     "Pendaftaran akun WhatsApp baru juga mensyaratkan iOS yang mutakhir dan aman. Artinya, pengguna yang hendak membuat akun baru pada iPhone dengan sistem operasi rentan akan diminta memperbarui perangkatnya terlebih dahulu. Ketentuan itu memperlihatkan upaya WhatsApp menutup celah sejak awal penggunaan, bukan hanya pada akun yang sudah berjalan, demi mengurangi peluang serangan terhadap pengguna baru maupun pengguna lama.",
+     "Versi iOS terbaru yang disebut untuk tiap model antara lain iOS 27.3.1 untuk iPhone 11 ke atas dan iOS 18.7.13 untuk iPhone XS, XS Max, dan XR. Pengguna disarankan memeriksa ketersediaan pembaruan sistem operasi pada perangkat masing-masing dan memasangnya bila tersedia. Memperbarui sistem operasi secara berkala pada dasarnya merupakan langkah dasar menjaga keamanan ponsel, karena pembaruan umumnya membawa perbaikan atas celah yang telah diketahui.",
+     "Meski kebijakan mulai berlaku pada Januari 2027, tanggal pasti penghentian fungsi dan daftar versi iOS yang dianggap rentan belum dikonfirmasi resmi oleh WhatsApp. Daftar versi rentan yang beredar dari WABetaInfo juga belum dikonfirmasi. Karena itu, pengguna iPhone sebaiknya tidak menunggu sampai aplikasi benar-benar berhenti berfungsi, melainkan segera memeriksa dan memperbarui iOS perangkatnya agar tetap dapat memakai WhatsApp dengan aman. Langkah pencegahan sederhana itu jauh lebih baik dibandingkan menunggu perangkat terinfeksi, apalagi aplikasi pesan kini menjadi sarana komunikasi penting bagi keluarga, pekerjaan, dan berbagai urusan sehari-hari masyarakat."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/whatsapp-berhenti-iphone-ios-rentan.jpg"
+   },
    {
     "slug": "dukcapil-pulih-514-daerah-ransomware",
     "title": "Layanan Dukcapil Pulih di 514 Daerah Usai Ransomware, Forensik Masih Jalan",
@@ -886,28 +952,28 @@
      "Ke depan, ukuran keberhasilan adopsi AI Indonesia tidak cukup dibaca dari rekor 105 juta pengguna. Angka token dan dorongan Komdigi ke petani, UMKM, dan perdesaan menunjukkan pekerjaan lanjutan yang masih terbuka, yakni memperluas pemakaian dari sekadar akses menuju penggunaan yang memberi nilai tambah. Selama kesenjangan antara jumlah pengguna dan intensitas pemakaian belum tertutup, status terbesar di Asia Tenggara masih menyisakan catatan tentang kedalaman manfaatnya."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/pengguna-ai-generatif-indonesia-105-juta.jpg"
-   },
-   {
-    "slug": "ruu-ai-belum-prioritas-2027",
-    "title": "3,66 Miliar Kunjungan ke Situs AI, RUU AI Indonesia Belum Masuk Prioritas 2027",
-    "summary": "Dua Perpres peta jalan dan etika AI masih rancangan.",
-    "source": "Garuda Citizen",
-    "sourceUrl": "https://www.garudacitizen.com/ruu-ai/",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 7,
-    "body": [
-     "JAKARTA - Desakan agar Indonesia memiliki undang-undang khusus kecerdasan artifisial atau artificial intelligence (AI) kembali menguat menjelang akhir 2026. Anggota Komisi I DPR Abraham Sridjaja dari Partai Golkar, melalui keterangan tertulis di Jakarta pada Selasa, 22 Desember 2026, meminta pemerintah dan DPR segera membahas Rancangan Undang-Undang (RUU) Kecerdasan Artifisial. Ia menyatakan, \"Setiap hari data bangsa ini mengalir ke mesin milik pihak lain\", sementara Indonesia belum mempunyai undang-undang khusus yang mengatur AI.",
-     "Abraham menyebut kunjungan dari Indonesia ke situs AI sepanjang 2025 mencapai sekitar 3,66 miliar kali. Angka tersebut disebut sebagai yang tertinggi di Asia Tenggara dan keenam di dunia. Namun angka itu merupakan estimasi trafik pihak ketiga dari AITools.xyz yang mencakup lebih dari 9.500 situs, bukan data resmi jumlah pengguna. Dalam data yang sama, Amerika Serikat mencatat 26,92 miliar kunjungan, India 11,96 miliar kunjungan, dan total global mencapai 125,7 miliar kunjungan. Indonesia menyumbang 2,9 persen dari total tersebut. Kunjungan juga tidak sama dengan jumlah orang, sedangkan sesi melalui aplikasi telepon seluler tidak dihitung. Survei yang dikutip dari ulasan analis Lembaga Administrasi Negara menunjukkan 85,3 persen dari 2.380 responden pernah memakai AI dan 61,1 persen memakainya setiap minggu atau setiap hari.",
-     "Status legislasi RUU AI belum menunjukkan jadwal pembahasan yang pasti. RUU tersebut masuk Program Legislasi Nasional (Prolegnas) jangka menengah 2025 hingga 2029 yang berisi 211 RUU. RUU AI juga menjadi satu dari enam RUU baru usulan DPR pada rapat paripurna 8 Desember 2026. Akan tetapi, RUU itu tidak masuk daftar 64 RUU Prolegnas Prioritas 2027, termasuk setelah perubahan prioritas pada 17 Desember 2026. Akibatnya, pembahasan belum dapat dipastikan berlangsung pada tahun depan meskipun kebutuhan pengaturannya terus disuarakan.",
-     "Wakil Ketua Komisi I DPR Sukamta pada Rabu, 23 Desember 2026, mengusulkan sepuluh aspek pengaturan. Usulan tersebut antara lain mencakup pengaturan berbasis risiko, pelindungan data, audit terhadap AI berisiko tinggi, pencegahan deepfake, serta hak warga untuk mengetahui, mengoreksi, dan mengajukan keberatan atas keputusan AI yang berdampak besar. Di sisi pemerintah, rancangan Peraturan Presiden tentang Peta Jalan AI Nasional 2026 hingga 2029 dan Etika AI masih disiapkan. Kedua rancangan itu dijanjikan terbit pada awal 2026, tetapi hingga pertengahan Desember masih berstatus rancangan. Kementerian Komunikasi dan Digital pada 18 Desember 2026 masih menyiapkannya, sedangkan siaran pers 28 Juli 2026 menyebut penyusunan telah tuntas dan menunggu penetapan Presiden. Abraham menilai Peraturan Presiden belum cukup karena sanksi pidana hanya dapat dimuat dalam undang-undang atau peraturan daerah.",
-     "Kementerian Komunikasi dan Digital bersama Badan Riset dan Inovasi Nasional (BRIN) merampungkan rancangan pedoman teknis etika dan tata kelola AI untuk instansi pemerintah pada Rabu, 23 Desember 2026. Pedoman itu memuat lima prinsip, yakni transparansi algoritma, akuntabilitas keputusan, keadilan bebas bias, perlindungan privasi, dan kendali manusia. Instansi pemerintah dilarang mengunggah dokumen rahasia dan data kependudukan ke AI publik asing tanpa persetujuan keamanan data nasional. Keputusan besar juga tidak boleh diambil AI secara sepihak. Status pedoman tersebut masih berupa rancangan dan akan melalui konsultasi publik sebelum menjadi standar nasional pada awal kuartal pertama 2027.",
-     "Kebutuhan aturan semakin terasa karena risiko penyalahgunaan AI sudah tercatat. Otoritas Jasa Keuangan menerima 1.379 laporan penipuan terindikasi AI hingga akhir Juni 2026, dengan modus terbanyak berupa investasi yang memakai deepfake tokoh publik. Laporan pada Desember menyebut jumlahnya sekitar 2.200, tetapi angka tersebut berasal dari periode yang berbeda. Sebagai perbandingan, Uni Eropa telah memiliki AI Act sejak 2024, undang-undang AI Korea Selatan berlaku mulai 22 Januari 2026, dan Vietnam mulai 1 Maret 2026. Pemerintah Indonesia juga mengembangkan AI Talent Factory di empat perguruan tinggi, model bahasa Sahabat-AI, rencana AI Factory di Batang, serta kerja sama Danantara dan Palo Alto Networks senilai 100 juta dolar Amerika Serikat untuk keamanan siber, komputasi awan, dan AI. Tantangan berikutnya adalah memastikan pengembangan teknologi tersebut berjalan seiring dengan aturan yang memberi kepastian hukum dan perlindungan bagi warga."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ruu-ai-belum-prioritas-2027.jpg"
    }
   ],
   "Olahraga": [
+   {
+    "slug": "arsenal-juara-paruh-musim-unggul-6-poin",
+    "title": "Arsenal Juara Paruh Musim, Unggul Enam Poin atas Manchester City",
+    "summary": "Comeback 2-1 atas Fulham, City ditahan Everton 0-0.",
+    "source": "Bola.net",
+    "sourceUrl": "https://www.bola.net/inggris/fulham-vs-arsenal-melesat-871112.html",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Arsenal menutup paruh musim Liga Inggris sebagai pemuncak klasemen setelah meraih kemenangan penting di kandang Fulham. Bertanding pada Kamis, 31 Desember 2026, dini hari WIB, tim asuhan Arsenal menang dengan skor 2-1 dalam laga pekan ke-18. Hasil itu memastikan mereka menyandang status juara paruh musim, sebutan tidak resmi bagi tim yang memimpin klasemen ketika kompetisi memasuki pertengahan perjalanan.",
+     "Pertandingan berjalan tidak mudah bagi tim tamu. Fulham lebih dulu unggul melalui gol Calvin Bassey pada menit ke-12, membuat pendukung tuan rumah bergemuruh dan Arsenal berada dalam tekanan. Namun keunggulan itu tidak bertahan lama. Piero Hincapie menyamakan kedudukan pada menit ke-20, mengembalikan kepercayaan diri Arsenal. Menjelang turun minum, tepatnya menit ke-41, Christos Tzolis mencetak gol penentu yang membalikkan keadaan menjadi 2-1, dan skor tersebut bertahan hingga peluit akhir dibunyikan.",
+     "Kemenangan comeback itu terasa semakin berharga karena pesaing terdekat, Manchester City, gagal meraih poin penuh. City hanya bermain imbang tanpa gol melawan Everton, sehingga kehilangan kesempatan memangkas jarak di papan atas. Kombinasi hasil tersebut membuat Arsenal mengoleksi 41 poin dari 18 pertandingan, unggul enam poin atas Manchester City yang mengumpulkan 35 poin. Selisih enam poin memberi ruang bernapas, meski perjalanan liga masih panjang dan persaingan dipastikan belum selesai.",
+     "Pekan ke-18 juga menghadirkan hasil mencolok dari pertandingan lain. Liverpool menang meyakinkan 5-2 atas Aston Villa dalam laga yang kaya gol, Chelsea menghajar Ipswich Town dengan skor 4-0, sedangkan Manchester United menang 2-0 atas Sunderland. Rangkaian hasil itu memperlihatkan ketatnya persaingan di papan atas maupun papan tengah, di mana satu kemenangan atau kekalahan dapat mengubah posisi tim secara signifikan dalam klasemen sementara.",
+     "Bagi Arsenal, status juara paruh musim adalah modal psikologis yang penting, tetapi bukan jaminan gelar pada akhir musim. Konsistensi, kedalaman skuad, dan kemampuan menghindari kehilangan poin melawan tim papan bawah akan menentukan apakah keunggulan enam poin dapat dipertahankan. Pengalaman musim-musim sebelumnya menunjukkan perburuan gelar Liga Inggris kerap berubah arah pada paruh kedua, terutama ketika jadwal padat dan cedera mulai menguji ketahanan setiap tim.",
+     "Memasuki tahun 2027, sorotan akan tertuju pada respons Manchester City dan para pengejar lain dalam mengejar ketertinggalan. Arsenal berada di posisi terdepan dan kini menjadi tim yang diburu, dengan tekanan yang menyertainya setiap pekan. Apabila mereka mampu menjaga momentum kemenangan seperti saat membalikkan keadaan melawan Fulham, peluang mengakhiri penantian gelar akan terbuka lebar, tetapi satu kelengahan saja dapat membuat keunggulan enam poin menyusut dengan cepat."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/arsenal-juara-paruh-musim-unggul-6-poin.jpg"
+   },
    {
     "slug": "sajam-gbla-pssi-waswas-fifa",
     "title": "Oknum Bobotoh Bawa Sajam dan Miras ke GBLA, PSSI Khawatir Sanksi FIFA",
@@ -1037,28 +1103,27 @@
      "Premier League memasuki fase krusial ketika setiap poin menentukan arah perburuan gelar. Arsenal tetap memimpin klasemen dengan 38 poin, namun Manchester City dengan 34 poin siap memanfaatkan setiap terpeleset berikutnya. Crystal Palace membuktikan tim papan tengah pun mampu merepotkan pemuncak klasemen bila bertahan rapi dan tajam memanfaatkan bola mati. Arsenal kini dituntut segera memulihkan ketangguhan pertahanan, karena gelar juara jarang dimenangkan tim yang terus membiarkan lawan mencetak gol pada momen momen penentu."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/crystal-palace-tahan-arsenal-1-1.jpg"
-   },
-   {
-    "slug": "persib-ditahan-psim-0-0-gbla",
-    "title": "Persib Kembali Mandul di GBLA, Ditahan PSIM 0-0 di Laga Penutup 2026",
-    "summary": "Dua laga kandang tanpa gol, tertahan peringkat empat.",
-    "source": "Oase.media",
-    "sourceUrl": "https://oase.media/hasil-persib-vs-psim-yogyakarta-maung-bandung-kembali-gagal-menang-di-kandang",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Persib Bandung kembali gagal meraih kemenangan di kandang setelah bermain imbang 0-0 melawan PSIM Yogyakarta pada pekan ke-17 BRI Super League 2026/2027. Pertandingan digelar di Stadion Gelora Bandung Lautan Api, Bandung, pada Minggu, 27 Desember 2026, malam dan dimulai pukul 19.00 WIB. Menurut satu sumber, laga tersebut disaksikan 29.014 penonton. Hasil tanpa gol itu membuat Persib menutup kalender pertandingan 2026 dengan catatan dua laga kandang beruntun tanpa kemenangan dan tanpa mencetak gol.",
-     "Sebelum ditahan PSIM, Persib juga bermain imbang 0-0 melawan Bhayangkara Lampung FC pada Rabu, 23 Desember 2026. Dari dua pertandingan kandang tersebut, Maung Bandung hanya mengumpulkan dua dari enam poin maksimal. Catatan itu kontras dengan laju sebelumnya ketika Persib menang tiga kali beruntun atas Persebaya Surabaya, PSS Sleman, dan Arema FC. Ketajaman lini depan pun menjadi sorotan karena peluang yang tercipta di hadapan pendukung sendiri belum berhasil diubah menjadi gol.",
-     "Kiper PSIM Cahya Supriadi menjadi salah satu penentu hasil pertandingan. Ia berulang kali menggagalkan peluang Balsa Sekulic, termasuk situasi satu lawan satu pada menit ke-32. Cahya juga menepis tembakan Mariano Peralta pada menit ke-43 dan sepakan melengkung Eliano Reijnders pada menit ke-82. Peluang terbaik Persib datang melalui sundulan Thom Haye yang menyambar umpan silang Peralta, tetapi bola membentur mistar gawang pada tambahan waktu babak pertama. Rangkaian peluang itu menunjukkan Persib menekan, tetapi penyelesaian akhir belum membuahkan hasil.",
-     "Pelatih Persib Igor Tolic mencoba mengubah keadaan melalui pergantian pemain. Berguinho masuk pada menit ke-64, Luciano Guaycochea pada menit ke-67, lalu Beckham Putra dan Uilliam Barros dimasukkan menjelang menit ke-80. Namun, perubahan tersebut belum menghasilkan gol hingga pertandingan berakhir. Peninjauan VAR pada menit ke-90+3 tidak berujung kartu merah. Julio Cesar menerima kartu kuning, dan masing-masing tim mengoleksi tiga kartu kuning tanpa kartu merah sepanjang pertandingan.",
-     "Hasil imbang ini menempatkan Persib di peringkat keempat klasemen per 27 Desember 2026 dengan 30 poin dari 16 pertandingan, hasil sembilan kemenangan, tiga imbang, dan empat kekalahan. Persib terpaut tujuh poin dari pemuncak klasemen Dewa United yang mengoleksi 37 poin dari 17 laga. Persija berada di peringkat kedua dengan 36 poin, Persita ketiga dengan 32 poin dari 16 laga, dan Bali United kelima dengan 30 poin dari 17 laga. Sementara itu, PSIM asuhan Risto Vidakovic menempati peringkat ke-13 dengan 19 poin dari 17 pertandingan, hasil lima kemenangan, empat imbang, dan delapan kekalahan.",
-     "Bagi PSIM, satu poin dari Bandung menjadi hasil tandang yang berharga. PSIM kini berjarak lima poin dari Persebaya yang berada di peringkat ke-16, batas atas zona degradasi. Bagi Persib, pekerjaan rumah terbesar menjelang putaran berikutnya adalah memperbaiki penyelesaian akhir agar dominasi peluang dapat berubah menjadi kemenangan, terutama saat bermain di kandang sendiri. Sumber: Oase.media dan InilahSulsel."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/persib-ditahan-psim-0-0-gbla.jpg"
    }
   ],
   "Kesehatan": [
+   {
+    "slug": "cek-kesehatan-gratis-1324-juta",
+    "title": "Cek Kesehatan Gratis Tembus 132,4 Juta Peserta, Lampaui Target 130 Juta",
+    "summary": "Lampaui target 130 juta, balita masih terendah 36 persen.",
+    "source": "Laras News",
+    "sourceUrl": "https://www.larasnews.com/news/kemenkes-catat-132-4-juta-peserta-ckg-balita-masih-jadi-kelompok-terendah/index.html",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Program Cek Kesehatan Gratis mencatat capaian melampaui target nasional pada penutup tahun 2026. Kementerian Kesehatan mencatat sebanyak 132,4 juta penduduk telah mengikuti program tersebut hingga 27 Desember 2026, melampaui target nasional sebesar 130 juta orang. Capaian itu disampaikan Kepala Biro Komunikasi dan Informasi Publik Kementerian Kesehatan Aji Muhawarman di Jakarta pada Kamis, 31 Desember 2026. Angka tersebut menunjukkan jangkauan program pemeriksaan kesehatan gratis yang luas di tengah masyarakat.",
+     "Dari total peserta, sebanyak 30,2 juta orang atau 23 persen berasal dari kategori Cek Kesehatan Gratis sekolah, sedangkan 102,22 juta orang atau 77 persen berasal dari kategori umum. Komposisi itu memperlihatkan program menjangkau peserta dari lingkungan pendidikan maupun masyarakat umum. Kementerian Kesehatan juga mencatat rata-rata kehadiran harian mencapai 485 ribu orang, sebuah angka yang menggambarkan tingginya pemanfaatan layanan pemeriksaan tersebut setiap hari.",
+     "Cakupan nasional program tercatat 46,6 persen terhadap sasaran, dengan 14 provinsi telah melampaui target 46 persen. Capaian provinsi tersebut menjadi penanda bahwa pelaksanaan program berjalan lebih cepat di sejumlah daerah dibandingkan target yang ditetapkan. Meski demikian, capaian nasional yang berada di bawah separuh sasaran menunjukkan masih ada ruang besar untuk memperluas jangkauan pemeriksaan kesehatan gratis ke lebih banyak penduduk pada tahun berikutnya.",
+     "Berdasarkan kelompok usia, cakupan tertinggi tercatat pada anak sekolah dan remaja sebesar 73,1 persen. Sebaliknya, cakupan terendah berada pada kelompok balita dan prasekolah yang baru mencapai 36 persen. Perbedaan itu menjadi perhatian karena kelompok usia dini termasuk yang membutuhkan pemantauan kesehatan secara berkala. Rendahnya cakupan balita menunjukkan perlunya dorongan lebih besar agar orang tua membawa anak mereka mengikuti pemeriksaan.",
+     "Memasuki 2027, Kementerian Kesehatan menargetkan cakupan program naik menjadi 55 persen atau sekitar 160 juta orang. Target yang lebih tinggi itu menuntut perluasan jangkauan, terutama pada kelompok dengan cakupan terendah seperti balita dan prasekolah. Keberhasilan melampaui target pada 2026 menjadi modal awal, tetapi tantangan berikutnya adalah memastikan pemeriksaan kesehatan gratis benar-benar merata dan dimanfaatkan seluruh kelompok masyarakat. Pemeriksaan kesehatan secara berkala pada dasarnya membantu masyarakat mengetahui kondisi tubuhnya lebih awal, sehingga langkah penanganan dapat dilakukan lebih cepat bila ditemukan masalah kesehatan yang perlu ditindaklanjuti oleh tenaga medis."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/cek-kesehatan-gratis-1324-juta.jpg"
+   },
    {
     "slug": "skrining-jkn-hari-terakhir-2026",
     "title": "Hari Terakhir Skrining Riwayat Kesehatan JKN 2026 untuk Peserta 15 Tahun ke Atas",
@@ -1188,28 +1253,27 @@
      "Dengan data pekan ke-50, ISPA tetap menjadi laporan terbanyak dan jaraknya terhadap diare akut sangat lebar. Namun, makna angka tersebut terletak pada beban surveilans yang tercatat, bukan klaim jumlah orang unik. Pembacaan yang tepat atas atribusi data menjadi penting agar publik memahami skala laporan tanpa melebihkan kepastian diagnosis pada setiap laporan yang masuk. Selama libur akhir tahun, kewaspadaan terhadap ISPA, flu, diare, keracunan makanan, hipertensi, kelelahan, demam berdarah dengue, dan leptospirosis di wilayah berpotensi banjir menjadi pengingat bahwa angka surveilans berkaitan langsung dengan risiko kesehatan masyarakat pada masa mobilitas tinggi."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/ispa-19-juta-laporan-terbanyak-2026.jpg"
-   },
-   {
-    "slug": "dbd-sumsel-5024-kasus-34-meninggal",
-    "title": "DBD Sumsel 5.024 Kasus, 34 Meninggal, Kematian Naik 13 Orang dalam Dua Pekan",
-    "summary": "Kematian naik 13 orang hanya dalam dua pekan.",
-    "source": "IniSumsel",
-    "sourceUrl": "https://www.inisumsel.com/detail/47771/34-warga-sumsel-meninggal-akibat-dbd-sepanjang-2026-banyuasin-catat-kematian-tertinggi-13-orang",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Dinas Kesehatan Sumatera Selatan mencatat 5.024 kasus demam berdarah dengue atau DBD sepanjang 2026 hingga 23 Desember 2026, dengan 34 orang meninggal dunia. Angka tersebut naik dibandingkan sepanjang 2025 yang mencatat 4.436 kasus dan 20 kematian. Meski demikian, menurut satu sumber, jumlah kasus tahun ini masih berada di bawah catatan 2024 yang mencapai 6.264 kasus. Data itu disampaikan Kepala Bidang Pencegahan dan Pengendalian Penyakit Dinas Kesehatan Sumatera Selatan Ira Primadesa pada Jumat, 25 Desember 2026, dan dikembangkan dalam pemberitaan pada 27 Desember 2026.",
-     "Ira menjelaskan pada Sabtu, 26 Desember 2026, bahwa sebagian besar kematian disebabkan keterlambatan pasien datang ke rumah sakit. Ketika akhirnya mendapat perawatan, kondisi pasien sudah memasuki dengue shock syndrome, yaitu fase kritis infeksi dengue yang ditandai kegagalan sirkulasi darah. Pada sejumlah kasus, kondisi tersebut diperparah penyakit penyerta. Penjelasan itu menunjukkan kecepatan mencari pertolongan medis menjadi faktor penting, terutama ketika demam tidak kunjung membaik atau muncul tanda bahaya.",
-     "Jumlah kematian meningkat cepat menjelang akhir tahun. Pada 7 Desember 2026, kematian tercatat 21 orang, lalu bertambah menjadi 34 orang per 23 Desember 2026. Dengan demikian, terdapat tambahan 13 kematian dalam waktu sekitar dua pekan. Pola bulanan menunjukkan kasus tertinggi terjadi pada November dengan 568 kasus, disusul Juli sebanyak 510 kasus, sedangkan Desember sementara mencatat 494 kasus hingga tanggal 23. Bulan dengan kasus terendah adalah Mei sebanyak 312 kasus, Maret 320 kasus, dan April 324 kasus. Puncak kasus disebut seiring masuknya musim penghujan.",
-     "Kabupaten Banyuasin menjadi wilayah dengan kematian tertinggi, yaitu 13 orang dari 1.007 kasus. Berikutnya Muara Enim mencatat lima kematian dari 720 kasus. Lubuklinggau dan Musi Banyuasin masing-masing mencatat tiga kematian. Lahat, OKU Timur, dan Pagar Alam masing-masing mencatat dua kematian. Adapun PALI, Palembang, Ogan Ilir, dan OKU masing-masing mencatat satu kematian, menurut rincian Dinas Kesehatan Sumatera Selatan. Sebaran tersebut memperlihatkan beban DBD tidak merata antarwilayah, dengan Banyuasin menjadi daerah yang paling membutuhkan perhatian.",
-     "Dinas Kesehatan mengimbau masyarakat segera memeriksakan diri ke fasilitas kesehatan begitu mengalami demam, menjaga pola hidup bersih dan sehat, serta tidak membiarkan wadah air terbuka yang dapat menjadi tempat jentik nyamuk dengue berkembang biak. Imbauan itu penting karena keterlambatan datang ke rumah sakit disebut sebagai penyebab utama pada sebagian besar kasus kematian. Masyarakat juga perlu waspada selama musim hujan, ketika genangan dan wadah air di sekitar rumah berpotensi menjadi tempat perkembangbiakan nyamuk.",
-     "Angka 5.024 kasus dan 34 kematian belum merupakan angka final satu tahun penuh karena Desember 2026 belum berakhir dan musim hujan masih berlanjut. Kewaspadaan pasca-El Nino serta pemberantasan sarang nyamuk menjadi pekerjaan rumah bagi pemerintah kabupaten dan kota di Sumatera Selatan. Tanpa langkah pencegahan yang konsisten dan penanganan medis yang cepat, jumlah kasus maupun kematian masih berpeluang bertambah pada sisa akhir tahun. Sumber: IniSumsel dan NusantaraTerkini."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dbd-sumsel-5024-kasus-34-meninggal.jpg"
    }
   ],
   "Budaya": [
+   {
+    "slug": "swara-prambanan-2026-sambut-2027",
+    "title": "Swara Prambanan 2026 Sambut 2027 di Kaki Candi, Target 10.000 Penonton",
+    "summary": "Pamungkas dan Astrid tampil di Lapangan Brahma-Wisnu malam pergantian tahun.",
+    "source": "RBTV Jogja",
+    "sourceUrl": "https://official.rbtvjogja.tv/article.php?slug=swara-prambanan-2026-perpaduan-musik-modern-dan-seni-budaya-di-malam-tahun-baru",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 7,
+    "body": [
+     "Kompleks Candi Prambanan menjadi panggung perayaan malam pergantian tahun lewat Swara Prambanan 2026. Acara itu digelar pada Kamis, 31 Desember 2026, di Lapangan Brahma dan Wisnu, kompleks Candi Prambanan, Sleman, dan diselenggarakan oleh InJourney Destination Management. Penyelenggaraan tahun ini merupakan edisi keempat festival musik lintas generasi tersebut, yang memadukan pertunjukan musik modern dengan suasana kawasan cagar budaya pada malam menyambut tahun 2027.",
+     "Pamungkas dan Astrid tampil sebagai bintang tamu spesial dalam acara tersebut. Keduanya didukung oleh Om Janema, Skandal, Sunlotus, dan Niskala, band-band dari Yogyakarta yang ikut mengisi panggung. Kehadiran musisi dengan latar dan generasi pendengar yang berbeda menjadi ciri festival ini, sehingga penonton dari beragam usia dapat menikmati rangkaian pertunjukan dalam satu malam di kaki candi. Kembang api juga kembali dihadirkan sebagai bagian dari perayaan pergantian tahun.",
+     "Penyelenggara menargetkan sekitar 10.000 penonton hadir dalam Swara Prambanan 2026. Tiket reguler dijual seharga Rp100.000 per orang. Target jumlah penonton itu menunjukkan skala acara yang disiapkan penyelenggara untuk malam tahun baru di Prambanan, sekaligus menjadi ukuran antusiasme publik terhadap festival yang kini memasuki penyelenggaraan keempat. Dengan lokasi di Lapangan Brahma dan Wisnu, penonton menikmati musik dengan latar kompleks candi yang menjadi ikon kawasan tersebut.",
+     "Swara Prambanan tidak berdiri sendiri dalam rangkaian libur Natal dan Tahun Baru di kawasan Prambanan. Rangkaian acara juga memuat Sendratari Ramayana, The Legend of Roro Jonggrang, dan Shinta Obong, yang menampilkan seni pertunjukan berbasis kisah klasik. Selain itu, Pasar Medang digelar pada 27 hingga 31 Desember 2026 dengan sekitar 30 tenant UMKM. Kehadiran pasar tersebut memberi ruang bagi pelaku usaha kecil untuk ikut merasakan keramaian pengunjung selama masa liburan akhir tahun.",
+     "Perpaduan festival musik, sendratari, dan pasar UMKM menjadikan Prambanan salah satu titik perayaan akhir tahun yang menonjolkan budaya sekaligus hiburan populer. Bagi penonton, malam pergantian tahun di kaki candi menawarkan pengalaman yang berbeda dari perayaan di pusat kota, karena pertunjukan modern berlangsung berdampingan dengan warisan budaya yang telah lama menjadi daya tarik kawasan itu. Edisi keempat ini juga menandai keberlanjutan Swara Prambanan sebagai agenda tahunan penyambut tahun baru di Sleman."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/swara-prambanan-2026-sambut-2027.jpg"
+   },
    {
     "slug": "lagoifest-bintan-sabang-merauke",
     "title": "LagoiFest Bintan: Pagelaran Sabang Merauke Perdana di Malam Tahun Baru",
@@ -1340,28 +1404,27 @@
      "Festival akan ditutup dengan agenda Melepas Matahari pada 31 Desember 2026 di Lapangan Puputan Badung. Penutup pada hari terakhir tahun itu melengkapi rangkaian Denfest ke-19 yang dimulai dari Catur Muka pada 28 Desember. Dengan 202 UMKM, sekitar 300 talenta Peed Aya, dan tribut berisi sekitar 50 talenta, edisi tahun ini kembali menempatkan Denpasar sebagai tuan rumah perayaan akhir tahun berskala kota. Rangkaian empat hari itu memberi ruang bagi pengunjung untuk melihat pertunjukan sekaligus mengenal produk UMKM yang lolos kurasi, sementara tema harmoni menjadi benang merah yang menghubungkan seni pertunjukan, kuliner, kriya, fesyen, agro, dan kopi dalam satu festival rakyat di pusat Denpasar."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/denfest-ke-19-dibuka-catur-muka.jpg"
-   },
-   {
-    "slug": "festival-angklung-iii-garut",
-    "title": "Garut Punya Penggiat Angklung Terbanyak, Festival Angklung III Dibuka Bupati",
-    "summary": "Tema Harmoni Warisan Takbenda, angklung didorong masuk sekolah.",
-    "source": "GarutBerkabar",
-    "sourceUrl": "https://garutberkabar.com/festival-angklung-iii-garut-2026-perkuat-pelestarian-budaya-dan-regenerasi-seniman-lintas-generasi/",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 6,
-    "body": [
-     "GARUT - Bupati Garut Abdusy Syakur Amin membuka Festival Angklung III Tahun 2026 di Art Center Garut, Kecamatan Tarogong Kidul, pada Minggu, 27 Desember 2026. Festival tersebut digelar Dewan Pimpinan Daerah Perhimpunan Penggiat Angklung Indonesia (DPD PPAI) Kabupaten Garut dengan tema Harmoni Warisan Takbenda Merajut Kebersamaan dan Inovasi Lintas Generasi. Kegiatan ini menjadi ruang pertemuan penggiat, pendidik, pemerintah, dan komunitas untuk memperkuat pelestarian angklung sekaligus membahas regenerasi pemain dan instruktur.",
-     "Sejumlah pihak hadir dalam pembukaan festival. Di antaranya Anggota Komisi V DPRD Jawa Barat Tom Maskun, kepala dinas pendidikan, pariwisata dan kebudayaan, serta komunikasi dan informatika Kabupaten Garut, Ketua Persatuan Guru Republik Indonesia Garut, Ketua Dewan Pimpinan Pusat PPAI Sam Udjo, dan Ketua DPD PPAI Garut Tita Ratna Riani. Kehadiran unsur pemerintah, legislatif, pendidik, dan organisasi penggiat menunjukkan pelestarian angklung tidak hanya dibicarakan sebagai pertunjukan, tetapi juga dikaitkan dengan pendidikan, kebijakan kebudayaan, dan pengembangan ekonomi masyarakat.",
-     "Bupati Abdusy Syakur Amin menyebut angklung bukan sekadar instrumen tradisional. Menurutnya, angklung menjadi sarana kebersamaan, kedisiplinan, dan kerja sama karena setiap pemain memegang peran dan nada yang harus diselaraskan dengan pemain lain. Ia mendorong pengenalan dan pembelajaran angklung diperluas melalui sekolah. Bupati juga melihat potensi ekonomi dari bambu sebagai bahan baku produksi angklung, terutama di Cisewu dan daerah serupa. Pemerintah daerah menyatakan dukungan agar angklung dapat menjadi penggerak pembangunan, ekonomi, dan budaya. Dorongan tersebut membuka peluang menghubungkan pelestarian seni dengan rantai produksi bahan baku dan keterampilan masyarakat.",
-     "Tom Maskun menilai festival tersebut merupakan langkah positif untuk menjaga warisan budaya takbenda yang diakui secara internasional. Ia menyebut DPRD Jawa Barat tengah menginisiasi rapat daerah pemajuan kebudayaan yang direncanakan ditetapkan pada 30 Desember 2026. Menurut Tom, angklung merupakan bagian dari sejarah dan identitas budaya Sunda, bukan hanya pertunjukan atau produk ekonomi kreatif. Penegasan itu penting agar pengembangan angklung tidak berhenti pada nilai jual, tetapi tetap menjaga pengetahuan, teknik, dan nilai kebersamaan yang melekat pada kesenian tersebut.",
-     "Ketua DPP PPAI Sam Udjo mengungkapkan Kabupaten Garut kini menjadi daerah dengan jumlah penggiat atau grup angklung terbanyak. Berikutnya adalah Cianjur, lalu Samarinda dan Surabaya. Klaim tersebut disampaikan Sam Udjo sebagai ketua organisasi penggiat dan bukan hasil sensus resmi pemerintah. Ia menilai pengenalan jenis angklung masih perlu diperluas, termasuk angklung buhun atau angklung kuno. Sam Udjo juga berharap angklung terintegrasi dalam pendidikan seni di sekolah, termasuk pembelajaran karawitan, sehingga generasi muda mengenal ragam angklung dan tidak hanya satu bentuk yang paling umum dipertunjukkan.",
-     "Festival Angklung III merupakan kelanjutan Training of Trainers instruktur swadaya yang digelar pada 14 November 2025 dan diikuti 39 calon instruktur. Hasil pelatihan tersebut ditampilkan melalui asesmen Resital ke-3 Tahun 2026. Komunitas angklung di Garut juga tumbuh melalui Angklung Sang Pendidik dan sanggar di tingkat kecamatan. Tantangan berikutnya adalah mengubah festival tahunan menjadi ekosistem yang berkelanjutan. Regenerasi instruktur, penyusunan pembelajaran di sekolah, dan penguatan rantai produksi bambu akan menjadi ujian bagi kebijakan pemajuan kebudayaan Jawa Barat pada akhir Desember 2026 serta pelaksanaan program pelestarian pada tahun berikutnya."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/festival-angklung-iii-garut.jpg"
    }
   ],
   "Sains": [
+   {
+    "slug": "dua-bibit-siklon-97s-98s",
+    "title": "Dua Bibit Siklon 97S dan 98S Kepung Indonesia di Pergantian Tahun",
+    "summary": "Angin maksimum 20 knot, peluang jadi siklon tropis kategori rendah.",
+    "source": "Periskop",
+    "sourceUrl": "https://periskop.id/nasional/20261231/bmkg-hujan-malam-tahun-baru-2027",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Dua bibit siklon tropis terpantau di sekitar wilayah Indonesia pada pergantian tahun. Prakirawan BMKG Miftah pada Kamis, 31 Desember 2026, menyebut bibit siklon 97S berada di Laut Arafuru, selatan Kepulauan Tanimbar, Maluku, sedangkan bibit siklon 98S berada di Samudra Hindia, selatan Jawa. Bibit siklon 97S terbentuk pada 29 Desember 2026. Kehadiran dua sistem cuaca itu menjadi perhatian karena keduanya berada di perairan yang mengapit wilayah Indonesia dari sisi timur dan selatan.",
+     "Kedua bibit siklon tersebut memiliki angin maksimum 20 knot, atau sekitar 37 kilometer per jam, dengan tekanan minimum sekitar 1.009 hektopaskal. Bibit siklon 97S bergerak ke arah timur, sedangkan 98S bergerak ke barat-barat daya. Arah gerak yang berbeda itu menunjukkan masing-masing sistem berkembang mengikuti kondisi atmosfer di wilayahnya. Meski kecepatan anginnya tercatat sama, posisi dan arah pergerakan keduanya membuat dampak cuaca yang ditimbulkan perlu dipantau secara terpisah oleh BMKG.",
+     "Peluang kedua bibit siklon itu berkembang menjadi siklon tropis dalam 48 hingga 72 jam ke depan dinilai berada pada kategori rendah. Penilaian tersebut berarti kemungkinan penguatan menjadi siklon tropis dalam rentang waktu itu tidak besar, tetapi pemantauan tetap dilakukan karena sistem cuaca di laut dapat berubah mengikuti perkembangan kondisi atmosfer. Informasi mengenai peluang ini penting agar masyarakat memahami tingkat ancaman secara proporsional, tanpa mengabaikan potensi hujan lebat yang menyertainya.",
+     "Dampak yang sudah diantisipasi dari keberadaan dua bibit siklon itu adalah hujan sangat lebat hingga ekstrem pada malam pergantian tahun. Status Awas untuk hujan sangat lebat sampai ekstrem diberlakukan di Jawa Barat, Jawa Timur, dan Maluku. Wilayah-wilayah tersebut menjadi perhatian khusus karena curah hujan dengan intensitas sangat tinggi dapat mengganggu aktivitas warga, terutama pada malam ketika banyak orang berada di luar rumah untuk merayakan pergantian tahun.",
+     "Dengan dua bibit siklon yang terpantau bersamaan, BMKG terus memantau perkembangan 97S dan 98S, termasuk perubahan kecepatan angin, tekanan, dan arah geraknya. Masyarakat di wilayah berstatus Awas diimbau mengikuti informasi resmi cuaca dan waspada terhadap hujan sangat lebat hingga ekstrem. Perkembangan dalam 48 hingga 72 jam ke depan akan menentukan apakah kedua bibit siklon itu melemah, bertahan, atau justru menguat, sehingga pembaruan prakiraan cuaca menjadi rujukan utama selama awal tahun 2027."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/dua-bibit-siklon-97s-98s.jpg"
+   },
    {
     "slug": "ombak-selatan-jawa-brin-10-pantai",
     "title": "Ombak Pantai Selatan Jawa Memuncak, BRIN Petakan 10 Pantai Kewaspadaan",
@@ -1492,28 +1555,47 @@
      "Bila pengujian berlanjut, hasil mengenai silika, pengotor, stabilitas material, efisiensi pemulihan, serta kebutuhan bahan kimia dan energi akan menjadi penentu arah pengembangan. Untuk saat ini, Dieng menjadi lokasi uji penting bagi gagasan memanfaatkan air garam panas bumi sebagai sumber litium alternatif. Nilai berita riset ini ada pada proses pembuktiannya, bukan pada klaim produksi yang belum terjadi. Pengujian aliran kontinu dengan brine aktual pada temperatur lapangan membuat riset ini diuji pada kondisi yang lebih dekat dengan keadaan Dieng, sehingga tantangan silika, pengotor, material pemisah, efisiensi pemulihan, bahan kimia, dan energi dapat dinilai secara lebih nyata."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/brin-uji-litium-panas-bumi-dieng.jpg"
-   },
-   {
-    "slug": "bibit-siklon-96p-laut-koral",
-    "title": "Bibit Siklon 96P di Laut Koral, Peluang Jadi Siklon Sedang hingga Tinggi",
-    "summary": "Tekanan minimum 999 hPa, gelombang 2,5-4 meter sampai 30 Desember.",
-    "source": "RedaksiKonten",
-    "sourceUrl": "https://redaksikonten.com/artikel/bibit-siklon-tropis-96p-bmkg-laut-koral",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memantau bibit siklon tropis 96P di Laut Koral, sebelah tenggara Papua Selatan, sebagaimana dilaporkan pada Minggu, 27 Desember 2026. Sistem cuaca tersebut memiliki tekanan minimum 999 hektopaskal dan bergerak ke arah tenggara. Sebutan bibit berarti 96P belum menjadi siklon tropis. Posisinya berada di laut tenggara Papua Selatan, bukan di daratan Indonesia, sehingga masyarakat perlu membedakan antara sistem yang sedang dipantau dan siklon yang sudah terbentuk.",
-     "Prakirawan BMKG Lintang Alya Nuha menyebut peluang 96P berkembang menjadi siklon tropis dalam 48 hingga 72 jam ke depan berada pada kategori sedang hingga tinggi. Pada rentang waktu yang sama, intensitasnya diperkirakan kembali melemah sambil bergerak ke selatan hingga barat daya mendekati daratan Queensland, Australia. Dua penilaian tersebut tidak saling bertentangan. Peluang sistem menguat dinilai sedang hingga tinggi, tetapi arah geraknya menjauhi Indonesia. Karena itu, 96P tidak dapat ditulis sudah menjadi siklon dan tidak pula disebut akan menghantam Indonesia berdasarkan laporan pemantauan tersebut.",
-     "Sebagai pembanding, BMKG sebelumnya menganalisis bibit siklon 95P di Teluk Carpentaria pada Rabu, 23 Desember 2026. Sistem tersebut bertekanan 1007 hektopaskal dengan peluang menjadi siklon yang rendah. Tekanan minimum 96P yang tercatat 999 hektopaskal lebih rendah daripada 95P, dan peluang perkembangannya dinilai lebih besar. Meski demikian, koordinat pasti dan kecepatan angin maksimum 96P belum disebut dalam laporan yang dirujuk. Ketiadaan data tersebut membuat kekuatan angin sistem belum dapat dirinci lebih jauh tanpa menunggu pembaruan resmi BMKG.",
-     "Dampak yang sudah terasa di perairan Indonesia adalah gelombang tinggi. BMKG Maritim memberlakukan peringatan dini sejak 27 Desember 2026 pukul 08.00 WITA hingga Rabu, 30 Desember 2026, pukul 08.00 WITA. Gelombang setinggi 2,5 hingga 4 meter diperkirakan terjadi di Laut Natuna Utara dan Selat Karimata bagian utara. Gelombang sedang setinggi 1,25 hingga 2,5 meter antara lain diperkirakan di Perairan Maratua, Berau, dan Kutai Timur di Kalimantan Timur, Selat Makassar bagian selatan dan utara, serta Laut Sulawesi bagian tengah.",
-     "Pemicu kondisi maritim tersebut merupakan gabungan keberadaan 96P di timur laut Australia dan pola tekanan rendah di Samudra Hindia sebelah barat Australia. Angin utara ekuator bertiup dari barat laut hingga timur laut dengan kecepatan 10 hingga 30 knot. BMKG mengingatkan batas risiko pelayaran berbeda menurut jenis kapal. Perahu nelayan berisiko pada angin 15 knot dan gelombang 1,25 meter, kapal tongkang pada angin 16 knot dan gelombang 1,5 meter, sedangkan kapal feri berisiko pada angin 21 knot dan gelombang 2,5 meter. Perbedaan batas ini penting karena gelombang yang masih dapat dilalui kapal besar belum tentu aman bagi perahu kecil.",
-     "Transportasi udara juga diminta mewaspadai awan cumulonimbus di Jambi, Kepulauan Bangka Belitung, Banten, Jawa Barat, Jawa Tengah, sebagian Kalimantan, Nusa Tenggara Barat, Sulawesi bagian tengah hingga selatan, Maluku, serta Papua bagian barat dan selatan. Pemantauan selama 48 hingga 72 jam berikutnya akan menentukan apakah 96P benar berkembang menjadi siklon tropis saat bergerak mendekati Queensland. Bagi Indonesia, perhatian utama saat ini adalah keselamatan pelayaran dan penerbangan selama peringatan gelombang serta awan cumulonimbus masih berlaku."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bibit-siklon-96p-laut-koral.jpg"
    }
   ],
   "Bencana": [
+   {
+    "slug": "awas-hujan-ekstrem-maluku-1-januari",
+    "title": "BNPB Peringatkan Hujan Ekstrem Status Awas di Lima Daerah Maluku pada 1 Januari",
+    "summary": "16 provinsi Siaga, bibit siklon 97S dan 98S terpantau.",
+    "source": "Pojok (ANTARA)",
+    "sourceUrl": "https://pojok.co.id/berita/utamakan-keselamatan-bnpb-waspada-potensi-hujan-ekstrem-1-januari",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 9,
+    "body": [
+     "Badan Nasional Penanggulangan Bencana atau BNPB mengingatkan masyarakat untuk mewaspadai potensi hujan sangat lebat hingga ekstrem pada Jumat, 1 Januari 2027. Peringatan berstatus Awas dikeluarkan untuk lima wilayah di Provinsi Maluku, yakni Kepulauan Aru, Kepulauan Tanimbar, Maluku Barat Daya, Maluku Tenggara, dan Kota Tual. Status Awas merupakan tingkatan tertinggi dalam peringatan dini cuaca, sehingga warga di wilayah tersebut diminta meningkatkan kewaspadaan sejak pagi hari.",
+     "Selain Maluku, status Siaga hujan lebat hingga sangat lebat juga mencakup 16 provinsi. Di antaranya Aceh, Sumatera Utara, Riau, Jawa Barat, Jawa Tengah, Bali, Kalimantan Selatan, dan Sulawesi Selatan. Wilayah berstatus Siaga tetap berpotensi mengalami genangan, banjir, sambaran petir, serta tanah longsor, terutama di kawasan yang selama ini dikenal rawan. Perbedaan jumlah provinsi Siaga dapat muncul antarlembaga, sehingga masyarakat disarankan mengikuti pembaruan resmi dari BNPB dan BMKG di daerah masing-masing.",
+     "Pelaksana Tugas Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB, Berton Panjaitan, menyebut bibit siklon tropis 97S di Laut Arafura berpotensi memicu angin kencang serta gelombang setinggi 1 hingga 2,5 meter di Laut Arafura dan Laut Timor. Kondisi laut seperti itu berisiko bagi pelayaran, nelayan, dan aktivitas masyarakat pesisir. Sementara itu, Badan Meteorologi, Klimatologi, dan Geofisika atau BMKG juga memantau bibit siklon 98S di Samudra Hindia, selatan Pulau Jawa, yang turut memengaruhi pola cuaca di sekitarnya.",
+     "Kombinasi hujan ekstrem, angin kencang, dan gelombang tinggi menuntut kesiapsiagaan berlapis. Di darat, ancaman utama berupa banjir, genangan yang melumpuhkan lalu lintas, pohon tumbang, dan longsor di lereng yang jenuh air. Di laut, gelombang tinggi dapat membahayakan perahu nelayan dan kapal kecil, sedangkan di pesisir, air pasang yang bertemu hujan deras berpotensi memperparah genangan. Karena itu, aktivitas di sungai, pantai, dan lereng rawan sebaiknya dibatasi selama peringatan berlaku.",
+     "Masyarakat diimbau memantau informasi cuaca resmi, menyiapkan tas siaga berisi dokumen penting dan kebutuhan dasar, serta mengetahui jalur evakuasi terdekat. Warga yang tinggal di bantaran sungai dan kawasan rendah perlu bersiap mengungsi lebih awal apabila air mulai naik, tanpa menunggu keadaan memburuk. Pengendara juga diminta berhati-hati terhadap jalan licin dan jarak pandang yang menurun saat hujan lebat, serta menghindari berteduh di bawah pohon atau papan reklame ketika angin kencang dan petir terjadi.",
+     "Peringatan di hari pertama 2027 ini menjadi pengingat bahwa musim hujan masih berlangsung dan dinamika atmosfer di sekitar Indonesia tetap aktif. Pemerintah daerah di wilayah Awas dan Siaga diharapkan menyiagakan personel serta peralatan penanganan darurat, sementara masyarakat menjaga keselamatan diri dan keluarga sebagai prioritas. Pembaruan status cuaca berikutnya dari BNPB dan BMKG akan menentukan apakah kewaspadaan perlu ditingkatkan atau dapat dilonggarkan dalam beberapa hari ke depan."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/awas-hujan-ekstrem-maluku-1-januari.jpg"
+   },
+   {
+    "slug": "banjir-bandang-parigi-moutong-1-tewas-9-hilang",
+    "title": "Banjir Bandang Parigi Moutong, 1 Meninggal dan 9 Hilang, Desa Pebounang Terisolir",
+    "summary": "Delapan jembatan putus, Desa Pebounang terisolir.",
+    "source": "Pemkab Parigi Moutong",
+    "sourceUrl": "https://www.parigimoutongkab.go.id/duka-di-penghujung-tahun-banjir-bandang-terjang-kecamatan-palasa-satu-warga-meninggal-dan-sembilan-hilang/",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 10,
+    "body": [
+     "Duka menyelimuti penghujung tahun di Kabupaten Parigi Moutong, Sulawesi Tengah. Banjir bandang menerjang Desa Pebounang dan Desa Bobalo di Kecamatan Palasa pada Kamis, 31 Desember 2026, sekitar pukul 14.20 WITA, setelah hujan deras mengguyur kawasan itu. Laporan Pusat Pengendalian Operasi Badan Penanggulangan Bencana Daerah, atau Pusdalops BPBD, diterima pada pukul 15.21 WITA, dan situasi terus berkembang hingga petang hari ketika air belum juga menunjukkan tanda surut.",
+     "Data sementara yang dihimpun BPBD mencatat satu warga meninggal dunia dan sembilan orang lainnya masih dinyatakan hilang. Di Desa Pebounang, dua rumah dilaporkan hanyut terbawa arus, sedangkan di Desa Bobalo sebanyak enam kepala keluarga terdampak banjir. Kerusakan infrastruktur juga tergolong berat. Delapan jembatan dilaporkan putus, terdiri atas enam jembatan di Pebounang dan dua jembatan di Bobalo, sehingga akses keluar masuk desa terganggu dan sebagian wilayah sulit dijangkau dari luar.",
+     "Akibat putusnya jembatan dan tingginya genangan, Desa Pebounang hingga petang masih terisolir. Kondisi itu menyulitkan upaya penyaluran bantuan sekaligus pencarian korban yang hilang, karena jalur darat yang biasa dilalui warga dan petugas tidak lagi dapat dilewati dengan aman. Banjir yang belum surut juga membuat petugas harus berhitung cermat sebelum bergerak, mengingat arus sungai yang deras dapat membahayakan keselamatan tim di lapangan maupun warga yang masih bertahan di sekitar lokasi terdampak.",
+     "Tim Reaksi Cepat BPBD bersama aparat desa, TNI, dan Polri dilaporkan fokus pada pencarian dan evakuasi korban. Prioritas utama petugas adalah menemukan sembilan warga yang hilang serta memastikan warga terdampak berada di tempat yang aman. Pendataan kerusakan rumah dan infrastruktur juga berjalan seiring penanganan darurat, sebab angka korban dan kerugian yang beredar saat ini masih bersifat sementara dan dapat berubah mengikuti hasil pencarian serta laporan terbaru dari lapangan.",
+     "Peristiwa di Palasa menjadi pengingat bahwa hujan deras di kawasan sungai dapat berubah menjadi ancaman serius dalam waktu singkat, terutama ketika debit air naik dan jembatan penghubung tidak mampu menahan terjangan arus. Warga di sekitar bantaran sungai diimbau tetap waspada terhadap kemungkinan banjir susulan, menjauhi arus deras, dan segera melapor kepada aparat desa atau petugas BPBD apabila melihat tanda bahaya, agar evakuasi dapat dilakukan lebih cepat dan korban tambahan dapat dihindari.",
+     "Kelanjutan penanganan akan sangat bergantung pada surutnya air dan terbukanya kembali akses ke Pebounang. Selama jembatan masih putus, distribusi logistik dan mobilisasi alat berat berpotensi terhambat. Pemerintah daerah dan tim gabungan diharapkan terus memperbarui data korban secara terbuka, sementara keluarga sembilan warga yang hilang menunggu kabar dengan cemas di tengah suasana tahun baru yang seharusnya menjadi momen berkumpul bersama keluarga."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-bandang-parigi-moutong-1-tewas-9-hilang.jpg"
+   },
    {
     "slug": "gempa-trenggalek-m64-13-rumah-rusak",
     "title": "Gempa Magnitudo 6,4 Guncang Tenggara Trenggalek, 13 Rumah Rusak",
@@ -1622,47 +1704,27 @@
      "Sumber: Flores Pos, Portal Events."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/bmkg-14-provinsi-siaga-hujan.jpg"
-   },
-   {
-    "slug": "banjir-rendam-tujuh-kabupaten-bnpb",
-    "title": "Banjir Rendam Tujuh Kabupaten, BNPB Minta Daerah Siaga Jelang Tahun Baru",
-    "summary": "Natuna sampai Bima, BNPB minta daerah siaga.",
-    "source": "BeritaNet",
-    "sourceUrl": "https://berita-net.com/2026/12/28/banjir-rendam-tujuh-kabupaten-bnpb-minta-daerah-siaga/",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "Banjir merendam tujuh kabupaten di sejumlah provinsi pada 27 sampai 28 Desember 2026, menjelang libur Tahun Baru. Badan Nasional Penanggulangan Bencana atau BNPB meminta daerah meningkatkan kesiapsiagaan menghadapi cuaca ekstrem selama Natal dan Tahun Baru. Pelaksana Tugas Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB Berton SP Panjaitan menyampaikan laporan itu pada Senin, 28 Desember 2026. Daerah terdampak meliputi Natuna, Kudus, Bojonegoro, Nias Utara, Asahan, Murung Raya, dan Bima.",
-     "Di Kudus, Sungai Setro dan Sungai Beno meluap setelah tanggul di Desa Terban jebol lagi pada Sabtu, 26 Desember 2026. Banjir berdampak pada Desa Pladen, Sidomulyo, dan Bulungkulon di Kecamatan Jekulo, serta jalan Pantura kawasan Pura Terban. Sekitar 30 hektare sawah ikut terdampak. Menurut BNPB, genangan mulai surut dan perbaikan tanggul dilanjutkan pada Senin. Tanggul yang pernah jebol terbukti masih rawan ketika debit sungai kembali tinggi, sehingga pemantauan dan perbaikan darurat menjadi pekerjaan mendesak.",
-     "Di Bojonegoro, banjir melanda Desa Dander pada Minggu malam dan merendam 121 rumah. Di Asahan, luapan Sungai Silau merendam 86 rumah di Buntu Pane, Prapat Janji, dan Karya Ambalutu. Di Nias Utara, Sungai Nalua dan Tarowayi meluap dan berdampak pada Desa Lolofaoso serta Lolomboli di Kecamatan Lotu. Sementara itu, banjir di Natuna terjadi di Serasan dan Serasan Timur. Di Bima, genangan dilaporkan di Desa Pandai, Kecamatan Woha, dan Desa Piong, Kecamatan Sanggar, dengan satu jembatan terputus menurut laporan yang diterima BNPB.",
-     "Murung Raya menghadapi kombinasi angin kencang, hujan, dan banjir. Angin kencang dan hujan merusak rumah di Desa Muara Untu, sedangkan banjir melanda Desa Sungai Lobang. Rentetan kejadian di banyak provinsi dalam dua hari ini didominasi banjir dan cuaca ekstrem menurut BNPB. Pola tersebut lazim terjadi pada puncak musim hujan, ketika tanah sudah jenuh air dan sungai cepat meluap. Karena itu, daerah aliran sungai, kawasan pesisir, dan permukiman di dataran rendah diminta waspada terhadap genangan susulan bila hujan lebat kembali turun.",
-     "BNPB mengimbau pemerintah daerah menyiagakan personel, peralatan, dan logistik selama libur akhir tahun. Warga di bantaran sungai diminta memantau tinggi muka air dan segera mengungsi bila air naik cepat. Pengendara diingatkan berhati hati melewati jalan tergenang karena arus dapat menyeret kendaraan dan lubang jalan tidak terlihat. Kewaspadaan ini penting mengingat mobilitas warga meningkat pada libur Natal dan Tahun Baru, sementara cuaca ekstrem berpotensi mengganggu perjalanan darat.",
-     "Hingga laporan Senin disampaikan, penanganan berfokus pada pendataan rumah terdampak, pembersihan material, dan perbaikan infrastruktur rusak, termasuk tanggul di Kudus. BNPB belum merinci total warga terdampak dari seluruh kabupaten. Pemerintah daerah diminta tidak lengah karena hujan lebat masih berpotensi terjadi. Bagi warga tujuh kabupaten terdampak, surutnya air bukan akhir kewaspadaan, sebab tanggul, jembatan, dan saluran air yang rusak harus dipulihkan sebelum hujan berikutnya datang."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-rendam-tujuh-kabupaten-bnpb.jpg"
-   },
-   {
-    "slug": "banjir-surabaya-selatan-kereta-terlambat",
-    "title": "Hujan Dua Jam Tenggelamkan Surabaya Selatan, Empat Kereta Terlambat hingga 78 Menit",
-    "summary": "Genangan 20-40 cm, KA Dhoho terlambat 78 menit.",
-    "source": "MediaKompeten",
-    "sourceUrl": "https://www.mediakompeten.co.id/banjir-surabaya-ganggu-perjalanan-kereta",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "SURABAYA - Hujan deras disertai angin kencang selama sekitar dua jam pada Minggu sore, 27 Desember 2026, menggenangi sejumlah kawasan Surabaya selatan dan mengganggu lalu lintas jalan raya serta perjalanan kereta api hingga malam hari. Hujan mulai mengguyur sekitar pukul 16.55 WIB. Air kemudian bertahan di sejumlah titik permukiman dan ruas jalan, membuat kendaraan melaju lebih lambat dan sebagian pengendara memilih memutar balik untuk menghindari kendaraan yang mogok.",
-     "Hingga pukul 22.20 WIB, genangan masih ditemukan di Tenggilis, Kendangsari, Margorejo, Siwalankerto, dan permukiman Jalan Jemur Andayani. Ketinggiannya dilaporkan berkisar 20 hingga 30 sentimeter di sejumlah lokasi. Laporan lain mencatat genangan di Jemursari sekitar 20 sentimeter, sedangkan Tenggilis mencapai sekitar 40 sentimeter atau hampir selutut orang dewasa. Kawasan Jambangan juga dilaporkan terendam hingga petang. Perbedaan angka tersebut menunjukkan ketinggian air tidak sama di setiap titik dan berubah mengikuti waktu pemantauan, sehingga warga perlu memperhatikan kondisi ruas yang akan dilalui, bukan hanya mengandalkan satu angka umum.",
-     "Sekitar pukul 21.00 WIB, pengendara di Jalan Margorejo memilih memutar balik setelah melihat kendaraan mogok di tengah genangan. Setelah puluhan kendaraan pemadam dikerahkan, air di Margorejo berangsur surut. Namun permukiman Jemursari masih dilaporkan banjir setinggi 10 hingga 30 sentimeter. Kepala Bidang Kedaruratan dan Logistik Badan Penanggulangan Bencana Daerah (BPBD) Surabaya, Linda Novanti, menyatakan penanganan masih berlangsung pada Minggu malam. Video warga juga menunjukkan arus lalu lintas di kawasan Trans Icon Mall, Jalan Ahmad Yani, tersendat karena sepeda motor dan mobil bergerak perlahan saat menerjang genangan.",
-     "Dampak banjir tidak berhenti di jalan raya. Genangan terpantau di rel kawasan Jalan Ahmad Yani, tepatnya KM 10+300 petak Waru hingga Wonokromo, pada pukul 18.24 WIB. Gangguan bertambah ketika pohon tumbang dilaporkan menghalangi jalur di KM 13+000 pada pukul 19.05 WIB. Kombinasi air di rel dan pohon tumbang membuat sejumlah perjalanan kereta harus menunggu penanganan petugas sebelum dapat melintas dengan aman.",
-     "Data PT Kereta Api Indonesia (KAI) Daerah Operasi 8 Surabaya hingga pukul 19.42 WIB mencatat KA 438 Dhoho terlambat 78 menit, KA 493 Jenggala terlambat 56 menit, KA 44 Pandalungan terlambat 44 menit, dan KA 481 Supas terlambat 37 menit. KA 47 Pandalungan juga sempat terlambat 15 menit. Manager Humas KAI Daop 8 Surabaya, Mahendro Trang Bawono, menyatakan petugas langsung menangani gangguan setelah menerima laporan. Penanganan dilakukan dengan berkoordinasi bersama pengatur perjalanan di Stasiun Waru dan Wonokromo serta unit jalan rel. KAI menyampaikan permohonan maaf atas ketidaknyamanan yang dialami pelanggan akibat keterlambatan tersebut.",
-     "Hingga Minggu malam, belum ada keterangan resmi dari BPBD maupun Pemerintah Kota Surabaya mengenai jumlah seluruh titik genangan, jumlah rumah terdampak, dan target waktu air surut. Karena itu, dampak banjir terhadap permukiman belum dapat disimpulkan secara menyeluruh. Warga diimbau berhati-hati saat melintasi kawasan tergenang dan menghindari pohon besar ketika hujan disertai angin kencang. Kewaspadaan masih diperlukan karena Jawa Timur masuk daftar provinsi berstatus Siaga hujan lebat pada Senin, 28 Desember 2026, menurut Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), sehingga genangan susulan berpotensi terjadi apabila hujan kembali turun deras."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/banjir-surabaya-selatan-kereta-terlambat.jpg"
    }
   ],
   "Peristiwa": [
+   {
+    "slug": "car-free-night-sudirman-thamrin",
+    "title": "Car Free Night Sudirman-Thamrin, 30 Titik Ditutup hingga 01.00 WIB",
+    "summary": "Transportasi umum tarif Rp1 dan beroperasi hingga 02.00 WIB.",
+    "source": "NTVNews",
+    "sourceUrl": "https://www.ntvnews.id/news/01133228/ruas-jalan-ini-ditutup-saat-malam-tahun-baru-di-jakarta",
+    "time": "01 Jan 2027",
+    "read": "2 mnt baca",
+    "score": 8,
+    "body": [
+     "Jakarta menutup malam pergantian tahun dengan kebijakan Car Free Night di koridor Sudirman-Thamrin. Dinas Perhubungan DKI Jakarta menerapkan rekayasa lalu lintas di 30 titik pada malam Tahun Baru 2027, dengan penutupan yang bersifat situasional mulai pukul 17.00 WIB pada Kamis, 31 Desember 2026, hingga pukul 01.00 WIB pada Jumat, 1 Januari 2027. Penutupan itu mencakup koridor Sudirman-Thamrin dan jalan-jalan penghubung di sekitarnya, kawasan yang menjadi salah satu pusat keramaian warga saat menyambut tahun baru.",
+     "Kebijakan tersebut membuat ruang jalan di jantung ibu kota untuk sementara dialihkan dari kendaraan bermotor kepada pejalan kaki dan warga yang merayakan malam pergantian tahun. Sifat penutupan yang situasional berarti pengaturan di lapangan menyesuaikan kondisi kepadatan dan kebutuhan pengamanan pada malam itu. Bagi pengendara yang melintas di sekitar koridor tersebut, rekayasa lalu lintas menjadi hal yang harus diperhitungkan sejak sore hari, karena akses menuju jalan-jalan penghubung ikut terdampak selama penutupan berlangsung hingga lewat tengah malam.",
+     "Untuk mengawal pengaturan itu, sebanyak 2.171 petugas Dinas Perhubungan DKI Jakarta dikerahkan. Polda Metro Jaya juga menyiapkan 3.357 personel gabungan serta 36 kantong parkir dengan kapasitas sekitar 24.000 kendaraan. Kehadiran kantong parkir tersebut memberi pilihan bagi warga yang datang dengan kendaraan pribadi, sementara personel gabungan disiagakan untuk menjaga ketertiban dan kelancaran arus di titik-titik yang ditutup maupun di ruas sekitarnya selama perayaan berlangsung.",
+     "Di sisi angkutan umum, warga mendapat kemudahan tarif dan jam layanan. Tarif Transjakarta, MRT Jakarta, dan LRT Jakarta ditetapkan sebesar Rp1 pada 31 Desember 2026 hingga 1 Januari 2027. Jam operasional ketiga layanan itu juga diperpanjang hingga pukul 02.00 WIB. Dengan tarif yang sangat murah dan layanan yang berjalan lebih lama dari biasanya, warga yang merayakan malam tahun baru di kawasan Sudirman-Thamrin memiliki pilihan pulang menggunakan transportasi umum setelah penutupan jalan berakhir.",
+     "Kombinasi penutupan jalan, pengerahan petugas, penyediaan kantong parkir, dan perpanjangan layanan angkutan umum menunjukkan upaya pemerintah daerah dan kepolisian mengelola keramaian malam tahun baru secara terpadu. Setelah pukul 01.00 WIB penutupan berakhir, sedangkan layanan transportasi umum masih berjalan hingga pukul 02.00 WIB, memberi jeda bagi warga untuk meninggalkan kawasan perayaan secara bertahap. Pengaturan serupa menjadi bagian penting dari penyelenggaraan malam pergantian tahun di Jakarta, ketika konsentrasi massa di ruang publik pusat kota meningkat tajam dalam waktu singkat."
+    ],
+    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/car-free-night-sudirman-thamrin.jpg"
+   },
    {
     "slug": "kilang-lpg-cilamaya-terbakar",
     "title": "Kilang LPG Cilamaya Karawang Terbakar, Pertamina Tegaskan Bukan Asetnya",
@@ -1791,25 +1853,6 @@
      "Aktivitas Senin ini menegaskan Gunung Ibu masih menunjukkan erupsi berulang dalam rentang waktu singkat. Dua kolom abu teramati pada pagi hari, disusul catatan erupsi siang dengan visual tidak teramati. Bagi warga dan pihak yang beraktivitas di sekitar Halmahera Barat, rujukan keselamatan tetap pada imbauan PVMBG, yakni menjauhi radius 2 kilometer dan perluasan sektoral 3,5 kilometer ke utara kawah. Catatan erupsi pukul 12.50 WIT dengan visual tidak teramati menunjukkan pemantauan tetap berlanjut setelah dua erupsi pagi, sedangkan batas radius 2 kilometer dan perluasan sektoral 3,5 kilometer ke utara kawah tetap menjadi pegangan keselamatan bagi masyarakat sekitar."
     ],
     "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/semeru-erupsi-awan-panas-5-km.jpg"
-   },
-   {
-    "slug": "operasi-lilin-lima-hari-36-meninggal",
-    "title": "Lima Hari Operasi Lilin: Kecelakaan Turun 12,77 Persen, 36 Orang Meninggal",
-    "summary": "Lima hari Operasi Lilin, santunan Rp1,85 miliar.",
-    "source": "AFU.id",
-    "sourceUrl": "https://afu.id/nasional/angka-kecelakaan-libur-nataru-turun-1277-persen-korlantas-polri-siapkan-skema-arus-balik-dan-evaluasi-lebaran-2027",
-    "time": "28 Dec 2026",
-    "read": "2 mnt baca",
-    "score": 8,
-    "body": [
-     "BEKASI - Korps Lalu Lintas (Korlantas) Polri mencatat kecelakaan lalu lintas selama Operasi Lilin 2026 hingga Minggu, 27 Desember 2026, turun 12,77 persen dibandingkan periode yang sama tahun sebelumnya. Jumlah korban meninggal dunia juga turun 19,61 persen menjadi 36 orang. Angka tersebut disampaikan Kepala Korlantas Polri Irjen Pol Aries Syahbudin saat memantau arus lalu lintas di Command Center PJR Korlantas KM 29 Tol Jakarta hingga Cikampek, Cikarang Utara, Kabupaten Bekasi, pada Minggu siang.",
-     "Direktur Operasi PT Jasa Raharja, Ariyandi, menyebut pembayaran klaim untuk 36 korban meninggal selama masa Natal dan Tahun Baru hingga Minggu telah mencapai Rp1,85 miliar. Operasi Lilin sendiri digelar selama 12 hari, mulai 23 Desember 2026 hingga 3 Januari 2027. Dengan demikian, persentase penurunan yang disampaikan Korlantas merupakan capaian sementara setelah lima hari operasi, bukan hasil akhir seluruh musim liburan. Jumlah absolut kecelakaan, rincian korban luka, dan sebaran kejadian per provinsi juga belum dirinci dalam pemberitaan sumber, sehingga penurunan persentase tersebut belum dapat dihitung menjadi total kecelakaan oleh publik.",
-     "Arus lalu lintas sejauh ini dinilai relatif normal dan terkendali. Korlantas menyebut belum ada penumpukan ekstrem di jalur keluar Jakarta, baik ke arah timur maupun barat. Rekayasa one way penuh di jalan tol belum diberlakukan. Contraflow hanya diterapkan secara situasional di titik kepadatan, sedangkan one way difokuskan pada jalur kawasan wisata. Pengaturan tersebut menunjukkan kepolisian masih menyesuaikan skema lalu lintas dengan volume kendaraan di lapangan, bukan menerapkan satu pola untuk semua ruas.",
-     "Minggu, 27 Desember 2026, diprediksi menjadi puncak arus balik Natal. Volume kendaraan diperkirakan meningkat mulai pukul 13.00 hingga 14.00 WIB sampai malam karena masyarakat kembali dari tempat wisata dan kampung halaman untuk bekerja pada Senin. Korlantas menyiapkan contraflow di Tol Jakarta hingga Cikampek apabila volume naik tajam. Selain itu, Tol Fungsional Bogor hingga Ciawi hingga Sukabumi segmen Cibolang hingga Parungkuda dioperasikan dua arah sejak Minggu pagi untuk membantu mengurai perjalanan.",
-     "Data Posko Pusat Angkutan Natal dan Tahun Baru pada hari keempat, Sabtu, 26 Desember 2026, menunjukkan mobilitas masyarakat masih tinggi. Dalam 12 jam pemantauan, sebanyak 98.675 kendaraan keluar melalui lima gerbang tol utama di Jawa, terdiri atas Cikupa 38.644 kendaraan, Ciawi Utama 21.230 kendaraan, Kalihurip Utama 17.980 kendaraan, Cikampek Utama 16.061 kendaraan, dan Merak 4.760 kendaraan. Pada periode yang sama, 54.341 kendaraan tercatat masuk. Penyeberangan di empat pelabuhan utama, yakni Merak, Bakauheni, Ketapang, dan Gilimanuk, berjalan normal. Sebanyak 424 perjalanan kapal dari 37 pelabuhan pantauan mengangkut 83.881 penumpang dan 21.055 kendaraan. Sementara itu, 389 perjalanan kereta api melayani 243.565 penumpang dan 1.261 penerbangan mengangkut 110.064 penumpang.",
-     "Korlantas tetap mewaspadai cuaca dan bencana hidrometeorologi selama arus balik hingga puncak arus balik Tahun Baru pada 3 Januari 2027. Pemantauan dilakukan dengan berkoordinasi untuk memperbarui prakiraan BMKG. Pengamanan tahun ini juga akan dievaluasi beberapa bulan mendatang bersama Jasa Marga sebagai bahan persiapan Idul Fitri 2027. Penurunan kecelakaan pada lima hari pertama menjadi capaian awal, tetapi hasil akhirnya baru dapat dinilai setelah Operasi Lilin selesai dan seluruh data kecelakaan selama masa liburan terkumpul."
-    ],
-    "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/operasi-lilin-lima-hari-36-meninggal.jpg"
    }
   ]
  },

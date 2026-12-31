@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T20:46:08",
+  "generated": "2026-12-31T21:41:03",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -65,6 +65,12 @@
           "source_slug": "ump-jakarta-2027-tiga-opsi",
           "first_used": "2026-12-03",
           "last_used": "2026-12-03"
+        },
+        {
+          "file": "ump-2027-berlaku-jakarta-rp6136941.jpg",
+          "source_slug": "ump-2027-berlaku-jakarta-rp6136941",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -1182,6 +1188,12 @@
           "source_slug": "banjir-longsor-sumbar-71-ribu-jiwa",
           "first_used": "2026-12-29",
           "last_used": "2026-12-29"
+        },
+        {
+          "file": "banjir-bandang-parigi-moutong-1-tewas-9-hilang.jpg",
+          "source_slug": "banjir-bandang-parigi-moutong-1-tewas-9-hilang",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -1368,7 +1380,7 @@
           "file": "maluku-awas-hujan-ekstrem.jpg",
           "source_slug": "maluku-awas-hujan-ekstrem",
           "first_used": "2026-12-30",
-          "last_used": "2026-12-31"
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -1550,6 +1562,12 @@
           "source_slug": "ckg-128-juta",
           "first_used": "2026-12-07",
           "last_used": "2026-12-21"
+        },
+        {
+          "file": "cek-kesehatan-gratis-1324-juta.jpg",
+          "source_slug": "cek-kesehatan-gratis-1324-juta",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -1645,6 +1663,12 @@
           "source_slug": "bnpb-banjir-longsor-lima-provinsi-natal",
           "first_used": "2026-12-25",
           "last_used": "2026-12-25"
+        },
+        {
+          "file": "awas-hujan-ekstrem-maluku-1-januari.jpg",
+          "source_slug": "awas-hujan-ekstrem-maluku-1-januari",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -5573,7 +5597,7 @@
           "file": "semeru-erupsi-awan-panas-5-km.jpg",
           "source_slug": "semeru-erupsi-awan-panas-5-km",
           "first_used": "2026-12-27",
-          "last_used": "2026-12-31"
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -16941,6 +16965,56 @@
       "file": "minna-padi-aset-440-miliar-disita.jpg",
       "title": "Tiga Petinggi Minna Padi Jadi Tersangka, Aset Rp440,51 Miliar Disita",
       "first_used": "2026-12-31"
+    },
+    "banjir-bandang-parigi-moutong-1-tewas-9-hilang": {
+      "file": "banjir-bandang-parigi-moutong-1-tewas-9-hilang.jpg",
+      "title": "Banjir Bandang Parigi Moutong, 1 Meninggal dan 9 Hilang, Desa Pebounang Terisolir",
+      "first_used": "2027-01-01"
+    },
+    "vonis-korupsi-cpo-pome-5-12-tahun": {
+      "file": "vonis-korupsi-cpo-pome-5-12-tahun.jpg",
+      "title": "Delapan Terdakwa Korupsi Ekspor CPO Modus POME Divonis 5-12 Tahun",
+      "first_used": "2027-01-01"
+    },
+    "ump-2027-berlaku-jakarta-rp6136941": {
+      "file": "ump-2027-berlaku-jakarta-rp6136941.jpg",
+      "title": "UMP 2027 Mulai Berlaku 1 Januari, Jakarta Rp6.136.941",
+      "first_used": "2027-01-01"
+    },
+    "awas-hujan-ekstrem-maluku-1-januari": {
+      "file": "awas-hujan-ekstrem-maluku-1-januari.jpg",
+      "title": "BNPB Peringatkan Hujan Ekstrem Status Awas di Lima Daerah Maluku pada 1 Januari",
+      "first_used": "2027-01-01"
+    },
+    "arsenal-juara-paruh-musim-unggul-6-poin": {
+      "file": "arsenal-juara-paruh-musim-unggul-6-poin.jpg",
+      "title": "Arsenal Juara Paruh Musim, Unggul Enam Poin atas Manchester City",
+      "first_used": "2027-01-01"
+    },
+    "prabowo-sambut-2027-optimisme": {
+      "file": "prabowo-sambut-2027-optimisme.jpg",
+      "title": "Prabowo Pesan Sambut 2027 dengan Optimisme, Pantau Tahun Baru Tanpa Hadir di Bundaran HI",
+      "first_used": "2027-01-01"
+    },
+    "harga-bbm-1-januari-2027-tetap": {
+      "file": "harga-bbm-1-januari-2027-tetap.jpg",
+      "title": "Harga BBM 1 Januari 2027 Belum Berubah, Pertalite Tetap Rp10.000",
+      "first_used": "2027-01-01"
+    },
+    "cek-kesehatan-gratis-1324-juta": {
+      "file": "cek-kesehatan-gratis-1324-juta.jpg",
+      "title": "Cek Kesehatan Gratis Tembus 132,4 Juta Peserta, Lampaui Target 130 Juta",
+      "first_used": "2027-01-01"
+    },
+    "jumanji-open-world-geser-avengers": {
+      "file": "jumanji-open-world-geser-avengers.jpg",
+      "title": "Jumanji: Open World Geser Avengers: Doomsday di Box Office Indonesia",
+      "first_used": "2027-01-01"
+    },
+    "whatsapp-berhenti-iphone-ios-rentan": {
+      "file": "whatsapp-berhenti-iphone-ios-rentan.jpg",
+      "title": "WhatsApp Akan Berhenti di iPhone Ber-iOS Rentan Mulai Januari 2027",
+      "first_used": "2027-01-01"
     }
   }
 }
