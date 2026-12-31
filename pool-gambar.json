@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T12:43:57",
+  "generated": "2026-12-31T16:03:14",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12341,6 +12341,19 @@
           "source_slug": "adegan-rahasia-gta-6-putar-balik-misi-safe-word-telepon-nicole-berubah",
           "first_used": "2026-12-31",
           "last_used": "2026-12-31"
+        }
+      ]
+    },
+    "papua cpns formasi khusus": {
+      "aliases": [
+        "papua cpns formasi khusus"
+      ],
+      "images": [
+        {
+          "file": "img/pool/formasi-putra-dan-putri-papua-cpns-dua-dokumen-bukti-ambang-skd-286-dan-kursi-yang-tidak-bisa-diambil-jalur-lain.jpg",
+          "source_slug": "formasi-putra-dan-putri-papua-cpns-dua-dokumen-bukti-ambang-skd-286-dan-kursi-yang-tidak-bisa-diambil-jalur-lain",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     }
