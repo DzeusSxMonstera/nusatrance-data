@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:54:50",
+  "generated": "2027-01-01T00:01:42",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12415,6 +12415,19 @@
         {
           "file": "cara-merebus-telur-supaya-matang-sempurna-dan-mudah-dikupas.jpg",
           "source_slug": "cara-merebus-telur-supaya-matang-sempurna-dan-mudah-dikupas",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
+        }
+      ]
+    },
+    "olahragawan-berprestasi": {
+      "aliases": [
+        "olahragawan-berprestasi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/formasi-olahragawan-berprestasi-cpns-jalur-khusus-yang-hanya-ada-di-kemenpora-dan-tahun-ini-pintunya-tertutup.jpg",
+          "source_slug": "formasi-olahragawan-berprestasi-cpns-jalur-khusus-yang-hanya-ada-di-kemenpora-dan-tahun-ini-pintunya-tertutup",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
         }
