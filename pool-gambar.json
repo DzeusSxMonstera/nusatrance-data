@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T21:43:30",
+  "generated": "2027-01-01T23:54:15",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12528,6 +12528,32 @@
         {
           "file": "img/pool/nik-dan-nomor-kk-tidak-terbaca-di-sscasn-kenapa-verifikasi-gagal-dan-jalur-perbaikannya.jpg",
           "source_slug": "nik-dan-nomor-kk-tidak-terbaca-di-sscasn-kenapa-verifikasi-gagal-dan-jalur-perbaikannya",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
+        }
+      ]
+    },
+    "grafik batang diagram lingkaran berita": {
+      "aliases": [
+        "grafik batang diagram lingkaran berita"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-membaca-grafik-batang-dan-diagram-lingkaran-di-berita.jpg",
+          "source_slug": "cara-membaca-grafik-batang-dan-diagram-lingkaran-di-berita",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
+        }
+      ]
+    },
+    "memasak satu orang hemat bahan": {
+      "aliases": [
+        "memasak satu orang hemat bahan"
+      ],
+      "images": [
+        {
+          "file": "img/pool/cara-memasak-untuk-satu-orang-tanpa-boros-bahan.jpg",
+          "source_slug": "cara-memasak-untuk-satu-orang-tanpa-boros-bahan",
           "first_used": "2027-01-02",
           "last_used": "2027-01-02"
         }
