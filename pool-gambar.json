@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:01:42",
+  "generated": "2027-01-01T04:45:20",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12428,6 +12428,19 @@
         {
           "file": "img/pool/formasi-olahragawan-berprestasi-cpns-jalur-khusus-yang-hanya-ada-di-kemenpora-dan-tahun-ini-pintunya-tertutup.jpg",
           "source_slug": "formasi-olahragawan-berprestasi-cpns-jalur-khusus-yang-hanya-ada-di-kemenpora-dan-tahun-ini-pintunya-tertutup",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
+        }
+      ]
+    },
+    "garasi hamlet gta 6 brankas": {
+      "aliases": [
+        "garasi hamlet gta 6 brankas"
+      ],
+      "images": [
+        {
+          "file": "img/pool/garasi-belakang-penjara-hamlet-gta-6-brankas-tanpa-kode-8500-dolar-rute-loot-lain.jpg",
+          "source_slug": "garasi-belakang-penjara-hamlet-gta-6-brankas-tanpa-kode-8500-dolar-rute-loot-lain",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
         }
