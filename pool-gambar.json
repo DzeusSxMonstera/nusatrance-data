@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:03:31",
+  "generated": "2027-01-01T10:06:16",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -366,6 +366,12 @@
           "source_slug": "ihsg-tutup-2026-anjlok-40-persen",
           "first_used": "2026-12-31",
           "last_used": "2026-12-31"
+        },
+        {
+          "file": "ihsg-tutup-2026-turun-4042-persen-rupiah-terlemah.jpg",
+          "source_slug": "ihsg-tutup-2026-turun-4042-persen-rupiah-terlemah",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -734,7 +740,7 @@
           "file": "bts-ditutup-gbk-80-negara.jpg",
           "source_slug": "bts-ditutup-gbk-80-negara",
           "first_used": "2026-12-30",
-          "last_used": "2026-12-30"
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -829,7 +835,7 @@
           "file": "timnas-tc-bali-25-pemain.jpg",
           "source_slug": "timnas-tc-bali-25-pemain",
           "first_used": "2026-12-31",
-          "last_used": "2026-12-31"
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -1192,6 +1198,12 @@
         {
           "file": "banjir-bandang-parigi-moutong-1-tewas-9-hilang.jpg",
           "source_slug": "banjir-bandang-parigi-moutong-1-tewas-9-hilang",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
+        },
+        {
+          "file": "banjir-bandang-parigi-moutong-5-tewas-12-dicari.jpg",
+          "source_slug": "banjir-bandang-parigi-moutong-5-tewas-12-dicari",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
         }
@@ -1804,7 +1816,7 @@
           "file": "tiga-film-indonesia-berebut-penonton-natal.jpg",
           "source_slug": "tiga-film-indonesia-berebut-penonton-natal",
           "first_used": "2026-12-25",
-          "last_used": "2026-12-25"
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -2000,6 +2012,12 @@
           "source_slug": "gempa-trenggalek-m64-13-rumah-rusak",
           "first_used": "2026-12-31",
           "last_used": "2026-12-31"
+        },
+        {
+          "file": "gempa-m64-selatan-jawa-70-bangunan-rusak.jpg",
+          "source_slug": "gempa-m64-selatan-jawa-70-bangunan-rusak",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -5662,6 +5680,12 @@
           "source_slug": "kewarganegaraan-ganda-anak-perkawinan-campur",
           "first_used": "2026-12-19",
           "last_used": "2026-12-22"
+        },
+        {
+          "file": "dpr-desak-investigasi-kebakaran-kilang-lpg-cilamaya.jpg",
+          "source_slug": "dpr-desak-investigasi-kebakaran-kilang-lpg-cilamaya",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
         }
       ]
     },
@@ -17079,6 +17103,56 @@
     "whatsapp-berhenti-iphone-ios-rentan": {
       "file": "whatsapp-berhenti-iphone-ios-rentan.jpg",
       "title": "WhatsApp Akan Berhenti di iPhone Ber-iOS Rentan Mulai Januari 2027",
+      "first_used": "2027-01-01"
+    },
+    "banjir-bandang-parigi-moutong-5-tewas-12-dicari": {
+      "file": "banjir-bandang-parigi-moutong-5-tewas-12-dicari.jpg",
+      "title": "Banjir Bandang Parigi Moutong: Lima Meninggal, Sekitar 12 Masih Dicari",
+      "first_used": "2027-01-01"
+    },
+    "ihsg-tutup-2026-turun-4042-persen-rupiah-terlemah": {
+      "file": "ihsg-tutup-2026-turun-4042-persen-rupiah-terlemah.jpg",
+      "title": "IHSG Tutup 2026 Turun 40,42 Persen, Rupiah Rekor Terlemah, Investor Justru Melonjak",
+      "first_used": "2027-01-01"
+    },
+    "pasien-jkn-empat-daerah-tak-dirujuk-berjenjang": {
+      "file": "pasien-jkn-empat-daerah-tak-dirujuk-berjenjang.jpg",
+      "title": "Mulai 1 Januari 2027, Pasien JKN di Empat Daerah Tak Lagi Dirujuk Berjenjang",
+      "first_used": "2027-01-01"
+    },
+    "xpander-tol-gempol-pasuruan-tiga-tewas": {
+      "file": "xpander-tol-gempol-pasuruan-tiga-tewas.jpg",
+      "title": "Xpander Keluarga Jember Tabrak Kendaraan di Tol Gempol-Pasuruan, Tiga Orang Tewas",
+      "first_used": "2027-01-01"
+    },
+    "gempa-m64-selatan-jawa-70-bangunan-rusak": {
+      "file": "gempa-m64-selatan-jawa-70-bangunan-rusak.jpg",
+      "title": "Gempa M6,4 Selatan Jawa: 70 Bangunan Rusak di Malang-Lumajang, Data Masih Sementara",
+      "first_used": "2027-01-01"
+    },
+    "zero-odol-berlaku-penuh-1-januari-2027": {
+      "file": "zero-odol-berlaku-penuh-1-januari-2027.jpg",
+      "title": "Zero ODOL Berlaku Penuh 1 Januari 2027, Uji Coba ETLE Catat 124.691 Pelanggaran",
+      "first_used": "2027-01-01"
+    },
+    "ransomware-dukcapil-ktp-el-belum-pulih-semua": {
+      "file": "ransomware-dukcapil-ktp-el-belum-pulih-semua.jpg",
+      "title": "Ransomware Dukcapil: Tujuh Daerah di Jateng Terdampak, KTP-el Belum Pulih Semua",
+      "first_used": "2027-01-01"
+    },
+    "serangan-siber-indonesia-2579-juta-semester-i-2026": {
+      "file": "serangan-siber-indonesia-2579-juta-semester-i-2026.jpg",
+      "title": "Serangan Siber ke Indonesia 257,9 Juta Kali pada Semester I 2026, Naik 93,3 Persen",
+      "first_used": "2027-01-01"
+    },
+    "chip-nvidia-data-center-dalam-negeri": {
+      "file": "chip-nvidia-data-center-dalam-negeri.jpg",
+      "title": "Pemerintah Tegaskan Chip Nvidia untuk Data Center Dalam Negeri, Bukan Dijual Keluar",
+      "first_used": "2027-01-01"
+    },
+    "dpr-desak-investigasi-kebakaran-kilang-lpg-cilamaya": {
+      "file": "dpr-desak-investigasi-kebakaran-kilang-lpg-cilamaya.jpg",
+      "title": "DPR Desak ESDM Investigasi Kebakaran Kilang LPG Cilamaya, Cek Lingkungan dan Keselamatan",
       "first_used": "2027-01-01"
     }
   }
