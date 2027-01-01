@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source_note": "Artikel orisinal Redaksi NusaTrance. Bukan ringkasan berita. Ditulis dan diperiksa redaksi; angka dan klaim faktual hanya yang terverifikasi.",
  "articles": [
   {
@@ -12319,6 +12319,55 @@
     {
      "name": "GTA 6 Forums",
      "url": "https://gta6forums.com/threads/gta-6-update-january-2027-and-when-the-next-patch-might-arrive.774/"
+    }
+   ]
+  },
+  {
+   "slug": "nik-dan-nomor-kk-tidak-terbaca-di-sscasn-kenapa-verifikasi-gagal-dan-jalur-perbaikannya",
+   "title": "NIK dan Nomor KK Tidak Terbaca di SSCASN: Kenapa Verifikasi Gagal dan Jalur Perbaikannya",
+   "excerpt": "Pesan bahwa Nomor Induk Kependudukan dan nomor Kartu Keluarga tidak ditemukan sering muncul pada langkah paling awal pendaftaran Calon Pegawai Negeri Sipil, yaitu saat pelamar baru membuat akun di portal Sistem Seleksi Calon Aparatur Sipil Negara. Belum ada formasi yang dipilih, belum ada dokumen yang diunggah, tetapi pintu masuknya sudah tertutup.",
+   "category": "CPNS",
+   "author": "Redaksi NusaTrance",
+   "date": "2027-01-02",
+   "dateLabel": "2 Januari 2027",
+   "tags": [
+    "cpns",
+    "sscasn",
+    "nik",
+    "kartu-keluarga",
+    "dukcapil",
+    "helpdesk-sscasn"
+   ],
+   "body": [
+    "Pesan bahwa Nomor Induk Kependudukan dan nomor Kartu Keluarga tidak ditemukan sering muncul pada langkah paling awal pendaftaran Calon Pegawai Negeri Sipil, yaitu saat pelamar baru membuat akun di portal Sistem Seleksi Calon Aparatur Sipil Negara. Belum ada formasi yang dipilih, belum ada dokumen yang diunggah, tetapi pintu masuknya sudah tertutup. Kegagalan ini kerap dibaca sebagai tanda bahwa nomor identitasnya tidak sah. Pembacaan itu keliru. Dalam banyak kasus, masalahnya terletak pada ketidaksesuaian antara isian pelamar dan data kependudukan yang tercatat, atau pada data kependudukan yang belum sinkron antar sistem.",
+    "Badan Kepegawaian Negara menjelaskan bahwa data pelamar pada portal SSCASN diverifikasi secara sistem dengan data kependudukan yang dikelola Direktorat Jenderal Kependudukan dan Pencatatan Sipil Kementerian Dalam Negeri. Interoperabilitas itu dipakai antara lain untuk memastikan pelamar adalah Warga Negara Indonesia, yang memang menjadi salah satu syarat mendaftar CPNS. Konsekuensinya jelas. SSCASN tidak menilai kebenaran dari ingatan pelamar, melainkan mencocokkan isian dengan catatan kependudukan resmi. Bila satu unsur saja berbeda, proses pembuatan akun dapat berhenti sebelum pelamar sempat masuk ke tahap pendaftaran formasi.",
+    "Unsur yang dicocokkan bukan hanya NIK dan nomor KK. Pada halaman pembuatan akun, pelamar mengisi nama lengkap sesuai Kartu Tanda Penduduk, tempat dan tanggal lahir, jenis kelamin, serta kabupaten atau kota penerbit KTP. Halaman akun SSCASN memberi peringatan khusus untuk kolom terakhir itu: yang diminta adalah kabupaten atau kota tempat KTP diterbitkan, bukan tempat lahir, dan pilihan harus diambil dari daftar saran yang muncul, bukan diketik bebas. Pelamar yang mengisi kota kelahiran pada kolom penerbit KTP bisa ditolak walaupun NIK-nya benar. Ini contoh kesalahan kecil yang akibatnya terasa besar, karena pesan galatnya sering dibaca seolah seluruh identitasnya bermasalah.",
+    "Langkah pemeriksaan pertama karena itu harus membosankan dan teliti. Cocokkan NIK digit demi digit dengan KTP elektronik, lalu nomor KK dengan kartu keluarga terbaru yang dimiliki keluarga. Periksa ejaan nama, termasuk gelar atau singkatan yang tidak tercantum di KTP. Periksa tempat lahir dan tanggal lahir persis seperti tertulis, bukan seperti yang biasa ditulis di ijazah atau riwayat hidup. Periksa pula apakah nomor KK yang dipakai masih nomor yang berlaku. Keluarga yang baru pindah, baru pecah kartu keluarga, atau baru memperbarui dokumen bisa saja memegang nomor KK lama di ingatan, sementara catatan resmi sudah memakai nomor yang baru. Bila ditemukan satu perbedaan, perbaiki isiannya dan coba lagi sebelum melapor ke mana pun.",
+    "Persoalan menjadi berbeda bila semua isian sudah sama persis dengan KTP dan KK terbaru, tetapi sistem tetap menyatakan data tidak ditemukan atau tidak sesuai. Pada titik ini, dugaan bergeser dari kesalahan ketik ke ketidaksinkronan data kependudukan. Pengumuman seleksi yang diterbitkan instansi, termasuk pengumuman Badan Kepegawaian Negara sendiri, berulang kali memberi arahan yang sama: pelamar yang mengalami kendala data NIK dan nomor KK diminta menghubungi atau melaporkan kepada Dinas Kependudukan dan Pencatatan Sipil setempat. Arahan itu masuk akal karena yang berwenang memperbaiki catatan kependudukan adalah Dukcapil, bukan panitia seleksi dan bukan instansi yang membuka formasi.",
+    "Jalur Dukcapil ini punya kelebihan dan kekurangan yang perlu ditimbang pelamar. Kelebihannya, perbaikan dilakukan pada sumber datanya, sehingga manfaatnya tidak berhenti pada satu pendaftaran CPNS. Data yang sudah sinkron juga akan terbaca pada layanan publik lain yang memakai NIK. Kekurangannya, pelamar harus berurusan dengan kantor layanan dan mengikuti antrean serta jam kerja setempat, dan hasil perbaikan tidak selalu terbaca pada sistem lain pada menit yang sama. Karena itu, mengurusnya pada hari terakhir pendaftaran adalah strategi yang buruk. Pelamar yang membuat akun jauh sebelum tenggat punya ruang untuk menunggu sinkronisasi, sedangkan pelamar yang mulai pada malam penutupan tidak punya ruang itu sama sekali.",
+    "Selain Dukcapil, Badan Kepegawaian Negara menyediakan layanan bantuan resmi melalui Helpdesk SSCASN. Layanan ini menampung pengaduan kendala pendaftaran, termasuk menu untuk NIK dan KK yang tidak ditemukan serta data yang tidak sesuai. Pelamar mengisi data diri yang diminta dan mengunggah dokumen pendukung, lalu menyimpan nomor tiket untuk memantau status pengaduan. Dua jalur ini sering dibingungkan, padahal fungsinya berbeda. Helpdesk SSCASN menangani kendala pada sisi portal seleksi, misalnya akun yang tidak bisa dibuat atau NIK yang dinyatakan sudah terdaftar. Dukcapil menangani kebenaran catatan kependudukannya. Melapor ke jalur yang salah membuat waktu habis tanpa menyentuh akar masalah.",
+    "Kasus NIK yang dinyatakan sudah terdaftar layak dibedakan secara tegas dari kasus NIK tidak ditemukan. Satu NIK hanya dapat dipakai untuk satu kali registrasi akun. Bila pelamar merasa belum pernah membuat akun tetapi sistem menyatakan NIK-nya sudah dipakai, jalurnya adalah pengaduan melalui Helpdesk SSCASN pada menu NIK didaftarkan orang lain, lengkap dengan dokumen identitas yang diminta. Yang tidak boleh dilakukan adalah meminjam NIK anggota keluarga atau membuat akun dengan identitas orang lain. Halaman akun SSCASN memperingatkan bahwa penggunaan NIK dan data pribadi orang lain untuk mendaftar merupakan tindak kejahatan dan dapat dikenai hukuman sesuai peraturan. Jalan pintas itu bukan hanya berisiko hukum, tetapi juga membuat seluruh pendaftaran tidak sah sejak awal.",
+    "Ada pula jebakan yang muncul sesudah akun berhasil dibuat. Halaman SSCASN mengingatkan bahwa setelah pendaftaran akun diproses, pelamar tidak dapat lagi mengubah data seperti nama, tempat lahir, tanggal lahir, dan pas foto. Artinya, ketelitian pada langkah verifikasi identitas bukan sekadar syarat teknis untuk lewat, melainkan penentu data yang akan mengikat pelamar sepanjang seleksi. Nama pada akun yang berbeda ejaannya dengan ijazah dapat menimbulkan pertanyaan pada seleksi administrasi. Tanggal lahir yang keliru dapat berbenturan dengan syarat batas usia. Pelamar yang terburu-buru melewati halaman ini demi cepat memilih formasi sedang menukar kecepatan beberapa menit dengan risiko yang jauh lebih mahal.",
+    "Ulasan jujurnya, sistem verifikasi berbasis data kependudukan ini punya dua sisi yang sama-sama nyata. Sisi baiknya, negara menutup celah pendaftaran ganda dan pemalsuan identitas sejak pintu masuk, dan pelamar yang datanya rapi tidak perlu membuktikan kewarganegaraannya berulang kali di setiap instansi. Sisi beratnya, beban ketidaksinkronan data negara ikut ditanggung warga yang sedang mengejar tenggat seleksi. Warga yang KTP-nya sah dan KK-nya sah tetap bisa tertahan hanya karena catatan antar sistem belum bertemu. Keadilan proseduralnya bergantung pada kecepatan layanan perbaikan, dan di sinilah membuat akun lebih awal menjadi satu-satunya perlindungan yang sepenuhnya berada di tangan pelamar.",
+    "Urutan tindakan yang masuk akal karena itu sederhana. Pertama, buat akun SSCASN segera setelah pendaftaran dibuka, jangan menunggu pilihan formasi final. Kedua, bila verifikasi gagal, cocokkan ulang seluruh isian dengan KTP dan KK terbaru, termasuk kolom kabupaten atau kota penerbit KTP. Ketiga, bila isian sudah benar tetapi tetap ditolak, hubungi Dinas Dukcapil setempat untuk pemeriksaan dan sinkronisasi data, sambil mengajukan pengaduan ke Helpdesk SSCASN bila kendalanya menyangkut akun. Keempat, simpan nomor tiket pengaduan dan tangkapan layar pesan galat sebagai bukti kronologi. Kelima, jangan pernah menyerahkan NIK dan nomor KK kepada pihak yang menawarkan jasa percepatan di luar kanal resmi, karena dua nomor itu adalah kunci identitas yang dipakai jauh melampaui satu seleksi CPNS.",
+    "Pada akhirnya, pesan NIK tidak terbaca bukan vonis bahwa seseorang tidak layak menjadi pegawai negeri. Pesan itu adalah tanda bahwa dua catatan tentang orang yang sama belum bertemu. Pertemuan itu diurus di Dukcapil untuk datanya dan di Helpdesk SSCASN untuk akunnya. Pelamar yang memahami pembagian kerja ini tidak akan menghabiskan masa pendaftaran dengan mencoba ulang isian yang sama berkali-kali, dan yang lebih penting, tidak akan menyerahkan identitasnya kepada calo. Seleksi CPNS memang dimulai dari ujian kompetensi, tetapi bagi sebagian pelamar, ujian pertamanya adalah membuktikan bahwa dirinya tercatat dengan benar oleh negara."
+   ],
+   "readMinutes": 6,
+   "_words": 1178,
+   "img": "https://raw.githubusercontent.com/DzeusSxMonstera/nusatrance-data/main/img/pool/nik-dan-nomor-kk-tidak-terbaca-di-sscasn-kenapa-verifikasi-gagal-dan-jalur-perbaikannya.jpg",
+   "alt": "Ilustrasi NIK dan Nomor KK Tidak Terbaca di SSCASN: Kenapa Verifikasi Gagal dan Jalur Perbaikannya NusaTrance",
+   "sources": [
+    {
+     "name": "BKN, Siaran Pers Pendaftaran CPNS 2024 (interoperabilitas data Dukcapil)",
+     "url": "https://www.bkn.go.id/storage/2024/08/SIARAN-PERS-Nomor-008-RILIS-BKN-VIII-2024-19-Agustus-2024.pdf"
+    },
+    {
+     "name": "SSCASN BKN, halaman pembuatan akun",
+     "url": "https://daftar-sscasn.bkn.go.id/akun"
+    },
+    {
+     "name": "Bernasnews, cara mengatasi NIK tidak ditemukan di SSCASN",
+     "url": "https://bernasnews.com/2026/11/25/cara-mengatasi-nik-tidak-ditemukan-atau-sudah-dipakai-pada-pendaftaran-cpns-2026-di-sscasn/"
     }
    ]
   }

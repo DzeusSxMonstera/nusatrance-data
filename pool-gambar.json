@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T12:44:14",
+  "generated": "2027-01-01T16:02:21",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12493,6 +12493,19 @@
           "source_slug": "senapan-melayang-atap-spbu-rockridge-gta-6-kotak-biru-gun-pistols-sisa-pengembangan",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
+        }
+      ]
+    },
+    "nik kk sscasn dukcapil verifikasi": {
+      "aliases": [
+        "nik kk sscasn dukcapil verifikasi"
+      ],
+      "images": [
+        {
+          "file": "img/pool/nik-dan-nomor-kk-tidak-terbaca-di-sscasn-kenapa-verifikasi-gagal-dan-jalur-perbaikannya.jpg",
+          "source_slug": "nik-dan-nomor-kk-tidak-terbaca-di-sscasn-kenapa-verifikasi-gagal-dan-jalur-perbaikannya",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     }
