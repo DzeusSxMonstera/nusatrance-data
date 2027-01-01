@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T16:02:21",
+  "generated": "2027-01-01T21:43:30",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -741,6 +741,12 @@
           "source_slug": "bts-ditutup-gbk-80-negara",
           "first_used": "2026-12-30",
           "last_used": "2027-01-01"
+        },
+        {
+          "file": "penipuan-tiket-bts-262-korban-rp37-miliar.jpg",
+          "source_slug": "penipuan-tiket-bts-262-korban-rp37-miliar",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -835,7 +841,7 @@
           "file": "timnas-tc-bali-25-pemain.jpg",
           "source_slug": "timnas-tc-bali-25-pemain",
           "first_used": "2026-12-31",
-          "last_used": "2027-01-01"
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -1206,6 +1212,12 @@
           "source_slug": "banjir-bandang-parigi-moutong-5-tewas-12-dicari",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
+        },
+        {
+          "file": "banjir-parigi-moutong-tanggap-darurat-14-hari.jpg",
+          "source_slug": "banjir-parigi-moutong-tanggap-darurat-14-hari",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -1816,7 +1828,7 @@
           "file": "tiga-film-indonesia-berebut-penonton-natal.jpg",
           "source_slug": "tiga-film-indonesia-berebut-penonton-natal",
           "first_used": "2026-12-25",
-          "last_used": "2027-01-01"
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -1832,6 +1844,12 @@
           "source_slug": "duta-palma-dituntut-819-triliun",
           "first_used": "2026-11-21",
           "last_used": "2026-11-21"
+        },
+        {
+          "file": "ekspor-batu-bara-sawit-satu-pintu-dsi.jpg",
+          "source_slug": "ekspor-batu-bara-sawit-satu-pintu-dsi",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -2018,6 +2036,12 @@
           "source_slug": "gempa-m64-selatan-jawa-70-bangunan-rusak",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
+        },
+        {
+          "file": "gempa-trenggalek-207-bangunan-rusak-12-daerah.jpg",
+          "source_slug": "gempa-trenggalek-207-bangunan-rusak-12-daerah",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -17180,6 +17204,56 @@
       "file": "dpr-desak-investigasi-kebakaran-kilang-lpg-cilamaya.jpg",
       "title": "DPR Desak ESDM Investigasi Kebakaran Kilang LPG Cilamaya, Cek Lingkungan dan Keselamatan",
       "first_used": "2027-01-01"
+    },
+    "banjir-parigi-moutong-tanggap-darurat-14-hari": {
+      "file": "banjir-parigi-moutong-tanggap-darurat-14-hari.jpg",
+      "title": "Banjir Bandang Parigi Moutong: Tanggap Darurat 14 Hari, Angka Korban Diperselisihkan",
+      "first_used": "2027-01-02"
+    },
+    "tarif-transjakarta-rp5000-mulai-2-januari-2027": {
+      "file": "tarif-transjakarta-rp5000-mulai-2-januari-2027.jpg",
+      "title": "Tarif Transjakarta Resmi Naik Jadi Rp5.000 Mulai 2 Januari 2027",
+      "first_used": "2027-01-02"
+    },
+    "penipuan-tiket-bts-262-korban-rp37-miliar": {
+      "file": "penipuan-tiket-bts-262-korban-rp37-miliar.jpg",
+      "title": "Penipuan Tiket Konser BTS: 48 Laporan, 262 Korban, Kerugian Rp3,7 Miliar",
+      "first_used": "2027-01-02"
+    },
+    "bursa-transfer-super-league-dibuka-2-januari-2027": {
+      "file": "bursa-transfer-super-league-dibuka-2-januari-2027.jpg",
+      "title": "Bursa Transfer Paruh Musim Super League Dibuka, 18 Klub Berburu Amunisi",
+      "first_used": "2027-01-02"
+    },
+    "gempa-trenggalek-207-bangunan-rusak-12-daerah": {
+      "file": "gempa-trenggalek-207-bangunan-rusak-12-daerah.jpg",
+      "title": "Gempa Trenggalek: 207 Rumah dan Fasilitas Umum Rusak di 12 Daerah",
+      "first_used": "2027-01-02"
+    },
+    "empat-terdakwa-anak-kasus-silva-dituntut-20-tahun": {
+      "file": "empat-terdakwa-anak-kasus-silva-dituntut-20-tahun.jpg",
+      "title": "Empat Terdakwa Anak Kasus Silva Dituntut 20 Tahun Penjara",
+      "first_used": "2027-01-02"
+    },
+    "ekspor-batu-bara-sawit-satu-pintu-dsi": {
+      "file": "ekspor-batu-bara-sawit-satu-pintu-dsi.jpg",
+      "title": "Ekspor Batu Bara, Sawit, dan Ferro Alloy Wajib Satu Pintu Lewat Danantara",
+      "first_used": "2027-01-02"
+    },
+    "klaim-minyak-jambi-merang-1-miliar-barel-disangsikan": {
+      "file": "klaim-minyak-jambi-merang-1-miliar-barel-disangsikan.jpg",
+      "title": "Klaim Minyak Lebih dari 1 Miliar Barel Jambi Merang Disangsikan Pengamat",
+      "first_used": "2027-01-02"
+    },
+    "118-anggota-keb-papua-kembali-ke-nkri": {
+      "file": "118-anggota-keb-papua-kembali-ke-nkri.jpg",
+      "title": "118 Anggota KEB Papua Kembali ke NKRI Sepanjang 2026",
+      "first_used": "2027-01-02"
+    },
+    "irish-bella-melahirkan-putra-1-januari-2027": {
+      "file": "irish-bella-melahirkan-putra-1-januari-2027.jpg",
+      "title": "Irish Bella Melahirkan Putra Hasqiyal De Beule Sabri pada 1 Januari 2027",
+      "first_used": "2027-01-02"
     }
   }
 }
