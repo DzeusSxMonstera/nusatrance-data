@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:06:16",
+  "generated": "2027-01-01T12:44:14",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12478,6 +12478,19 @@
         {
           "file": "ijazah-luar-negeri-untuk-cpns-penyetaraan-dan-konversi-ipk-yang-menentukan-lolos-administrasi.jpg",
           "source_slug": "ijazah-luar-negeri-untuk-cpns-penyetaraan-dan-konversi-ipk-yang-menentukan-lolos-administrasi",
+          "first_used": "2027-01-01",
+          "last_used": "2027-01-01"
+        }
+      ]
+    },
+    "senapan melayang Rockridge GTA 6": {
+      "aliases": [
+        "senapan melayang rockridge gta 6"
+      ],
+      "images": [
+        {
+          "file": "img/pool/senapan-melayang-atap-spbu-rockridge-gta-6-kotak-biru-gun-pistols-sisa-pengembangan.jpg",
+          "source_slug": "senapan-melayang-atap-spbu-rockridge-gta-6-kotak-biru-gun-pistols-sisa-pengembangan",
           "first_used": "2027-01-01",
           "last_used": "2027-01-01"
         }
