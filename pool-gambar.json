@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T00:01:04",
+  "generated": "2027-01-02T08:02:30",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12567,6 +12567,19 @@
         {
           "file": "img/pool/ipk-minimal-cpns-tidak-satu-angka-untuk-semua-instansi-cara-membaca-syaratnya-sebelum-memilih-formasi.jpg",
           "source_slug": "ipk-minimal-cpns-tidak-satu-angka-untuk-semua-instansi-cara-membaca-syaratnya-sebelum-memilih-formasi",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
+        }
+      ]
+    },
+    "meterai cpns e-meterai": {
+      "aliases": [
+        "meterai cpns e-meterai"
+      ],
+      "images": [
+        {
+          "file": "img/pool/meterai-cpns-2026-tempel-atau-elektronik-sama-sama-sah-satu-dokumen-gabungan-cukup-satu-meterai.jpg",
+          "source_slug": "meterai-cpns-2026-tempel-atau-elektronik-sama-sama-sah-satu-dokumen-gabungan-cukup-satu-meterai",
           "first_used": "2027-01-02",
           "last_used": "2027-01-02"
         }
