@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T08:02:30",
+  "generated": "2027-01-02T10:08:42",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -164,6 +164,12 @@
           "source_slug": "ferli-hidayat-tersangka-ke-10-makar",
           "first_used": "2026-12-19",
           "last_used": "2026-12-19"
+        },
+        {
+          "file": "ncw-desak-prabowo-copot-menteri-ketum-partai-diduga-makar.jpg",
+          "source_slug": "ncw-desak-prabowo-copot-menteri-ketum-partai-diduga-makar",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -559,6 +565,12 @@
           "source_slug": "komdigi-larang-biaya-tambahan-sisa-kuota",
           "first_used": "2026-12-24",
           "last_used": "2026-12-24"
+        },
+        {
+          "file": "reza-arap-streamer-youtube-nomor-2-dunia.jpg",
+          "source_slug": "reza-arap-streamer-youtube-nomor-2-dunia",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -1541,6 +1553,12 @@
           "source_slug": "persib-ditahan-psim-0-0-gbla",
           "first_used": "2026-12-28",
           "last_used": "2026-12-28"
+        },
+        {
+          "file": "persib-peringkat-7-asia-di-atas-al-nassr.jpg",
+          "source_slug": "persib-peringkat-7-asia-di-atas-al-nassr",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
         }
       ]
     },
@@ -17305,6 +17323,56 @@
     "irish-bella-melahirkan-putra-1-januari-2027": {
       "file": "irish-bella-melahirkan-putra-1-januari-2027.jpg",
       "title": "Irish Bella Melahirkan Putra Hasqiyal De Beule Sabri pada 1 Januari 2027",
+      "first_used": "2027-01-02"
+    },
+    "ncw-desak-prabowo-copot-menteri-ketum-partai-diduga-makar": {
+      "file": "ncw-desak-prabowo-copot-menteri-ketum-partai-diduga-makar.jpg",
+      "title": "NCW Desak Prabowo Copot Menteri Ketum Partai yang Diduga Terseret Makar",
+      "first_used": "2027-01-02"
+    },
+    "operasi-gabungan-12-perkara-narkoba-326-ton-ketamin": {
+      "file": "operasi-gabungan-12-perkara-narkoba-326-ton-ketamin.jpg",
+      "title": "Operasi Gabungan Bongkar 12 Perkara Narkoba, 3,26 Ton Ketamin Disita dari 3 Kapal",
+      "first_used": "2027-01-02"
+    },
+    "pencarian-hari-ketiga-parigi-moutong-4-tewas-14-hilang": {
+      "file": "pencarian-hari-ketiga-parigi-moutong-4-tewas-14-hilang.jpg",
+      "title": "Pencarian Hari Ketiga Parigi Moutong: 4 Tewas, 14 Masih Hilang, Data Diralat",
+      "first_used": "2027-01-02"
+    },
+    "reza-arap-streamer-youtube-nomor-2-dunia": {
+      "file": "reza-arap-streamer-youtube-nomor-2-dunia.jpg",
+      "title": "Reza Arap Streamer YouTube Nomor 2 Dunia, Kalahkan IShowSpeed",
+      "first_used": "2027-01-02"
+    },
+    "persib-peringkat-7-asia-di-atas-al-nassr": {
+      "file": "persib-peringkat-7-asia-di-atas-al-nassr.jpg",
+      "title": "Persib Bandung di Atas Al Nassr Cristiano Ronaldo di Ranking Poin Klub AFC",
+      "first_used": "2027-01-02"
+    },
+    "minat-investasi-rp17000-triliun-realisasi-10-persen": {
+      "file": "minat-investasi-rp17000-triliun-realisasi-10-persen.jpg",
+      "title": "Wapres Amran: Minat Investasi Rp17.000 Triliun, yang Terealisasi Baru 10 Persen",
+      "first_used": "2027-01-02"
+    },
+    "jatim-maluku-awas-hujan-ekstrem-12-provinsi-siaga": {
+      "file": "jatim-maluku-awas-hujan-ekstrem-12-provinsi-siaga.jpg",
+      "title": "Jatim-Maluku Status Awas Hujan Ekstrem Sabtu Ini, 12 Provinsi Siaga",
+      "first_used": "2027-01-02"
+    },
+    "148-kecelakaan-hari-pertama-2027-31-tewas": {
+      "file": "148-kecelakaan-hari-pertama-2027-31-tewas.jpg",
+      "title": "Hari Pertama 2027: 148 Kecelakaan, 31 Tewas, Polri Ingatkan Jangan Mengemudi Mengantuk",
+      "first_used": "2027-01-02"
+    },
+    "stok-hp-itc-menipis-krisis-chip-memori": {
+      "file": "stok-hp-itc-menipis-krisis-chip-memori.jpg",
+      "title": "Stok HP di ITC Menipis, Krisis Chip Memori Global Tekan Harga",
+      "first_used": "2027-01-02"
+    },
+    "kpk-23-ott-2026-135-tersangka": {
+      "file": "kpk-23-ott-2026-135-tersangka.jpg",
+      "title": "KPK Catat 23 OTT Sepanjang 2026, 135 Orang Jadi Tersangka",
       "first_used": "2027-01-02"
     }
   }
