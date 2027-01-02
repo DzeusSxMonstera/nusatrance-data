@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T23:54:15",
+  "generated": "2027-01-02T00:01:04",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12554,6 +12554,19 @@
         {
           "file": "img/pool/cara-memasak-untuk-satu-orang-tanpa-boros-bahan.jpg",
           "source_slug": "cara-memasak-untuk-satu-orang-tanpa-boros-bahan",
+          "first_used": "2027-01-02",
+          "last_used": "2027-01-02"
+        }
+      ]
+    },
+    "ipk-cpns": {
+      "aliases": [
+        "ipk-cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/ipk-minimal-cpns-tidak-satu-angka-untuk-semua-instansi-cara-membaca-syaratnya-sebelum-memilih-formasi.jpg",
+          "source_slug": "ipk-minimal-cpns-tidak-satu-angka-untuk-semua-instansi-cara-membaca-syaratnya-sebelum-memilih-formasi",
           "first_used": "2027-01-02",
           "last_used": "2027-01-02"
         }
