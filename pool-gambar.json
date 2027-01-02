@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T12:43:55",
+  "generated": "2027-01-02T16:02:36",
   "repo": "DzeusSxMonstera/nusatrance-data",
   "branch": "main",
   "img_dir": "img/pool",
@@ -12613,6 +12613,19 @@
           "source_slug": "jendela-rilis-gta-6-versi-pc-kuartal-pertama-2027-terbuka-rockstar-belum-mengumumkan",
           "first_used": "2027-01-02",
           "last_used": "2027-01-02"
+        }
+      ]
+    },
+    "tata tertib hari ujian SKD CPNS": {
+      "aliases": [
+        "tata tertib hari ujian skd cpns"
+      ],
+      "images": [
+        {
+          "file": "img/pool/tata-tertib-hari-ujian-skd-cpns-pin-registrasi-tutup-lima-menit-sebelum-ujian-salah-pakaian-pun-gugur.jpg",
+          "source_slug": "tata-tertib-hari-ujian-skd-cpns-pin-registrasi-tutup-lima-menit-sebelum-ujian-salah-pakaian-pun-gugur",
+          "first_used": "2027-01-03",
+          "last_used": "2027-01-03"
         }
       ]
     }
